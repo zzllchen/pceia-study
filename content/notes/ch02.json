@@ -1,0 +1,380 @@
+{
+  "id": "ch02", "part": "A", "num": 2,
+  "title": {"zh": "保险的基本原则", "en": "Basic principles of insurance"},
+  "summary": {"zh": "六大原则，人寿保险讲一次，普通保险再讲一次。先学会每个原则是什么，再记清楚它在哪一类保单适用、哪一类不适用。", "en": "Six principles, taught once for life insurance and again for general insurance. Learn what each one means, then which policies it applies to and which it does not."},
+  "focus": [
+    {"zh": "保险利益何时必须存在：人寿、普通、海上各不相同", "en": "When insurable interest must exist: life, general and marine all differ"},
+    {"zh": "赔偿、代位求偿、分摊适用于哪些保单（人寿、个人意外、医药卡最常考）", "en": "Which policies follow indemnity, subrogation and contribution (life, personal accident and medical cards are the favourites)"},
+    {"zh": "无心与欺诈性违约的补救，尤其是保费能不能保留", "en": "Remedies for innocent and fraudulent breach, above all whether the premium is kept"},
+    {"zh": "透露义务的四种例外，消费者与非消费者契约的分别", "en": "The four exceptions to disclosure, and consumer or non-consumer contracts"},
+    {"zh": "人寿保单两年不可抗辩，以及唯一的例外", "en": "The two-year incontestability rule for life policies and its one exception"},
+    {"zh": "分摊计算、近因、受保风险与未受保风险及除外风险的分别", "en": "Contribution sums, proximate cause, and insured, uninsured and excluded perils"}
+  ],
+  "sections": [
+    {"id": "2.1", "pg": 34, "title": {"zh": "六大基本原则", "en": "The six principles"}, "blocks": [
+      {"t": "table", "head": [{"zh": "原则", "en": "Principle"}, {"zh": "一句话", "en": "In one line"}], "rows": [
+        [{"zh": "至高真诚", "en": "Utmost good faith"}, {"zh": "双方都要给准确、完整的信息", "en": "Both sides give accurate, complete information"}],
+        [{"zh": "保险利益", "en": "Insurable interest"}, {"zh": "与被保的人或物有财务或法律关系", "en": "A financial or legal link to the person or thing insured"}],
+        [{"zh": "赔偿", "en": "Indemnity"}, {"zh": "回到损失前的财务状况，不能从中获利", "en": "Back to the financial position before the loss, with no profit"}],
+        [{"zh": "代位求偿", "en": "Subrogation"}, {"zh": "保险公司代替受保人，向有责任的第三方追讨", "en": "The insurer steps into the insured's shoes and recovers from the third party at fault"}],
+        [{"zh": "分摊", "en": "Contribution"}, {"zh": "几份保单保同一风险，各公司按保险金额比例分担", "en": "Several policies cover one risk, so insurers share by sum insured"}],
+        [{"zh": "近因（课本也写“直接原因”）", "en": "Proximate cause"}, {"zh": "引发一连串事件的主要原因，决定赔不赔", "en": "The main cause that starts the chain of events and decides whether the policy pays"}]
+      ]},
+      {"t": "key", "zh": "代位求偿和分摊都在保护 **赔偿** 原则：同一笔损失，不能拿两次钱。", "en": "Subrogation and contribution both protect **indemnity**: nobody is paid twice for one loss."},
+      {"t": "trap", "zh": "代位求偿是向 **有过错的第三方** 追讨；分摊是 **几家保险公司之间** 分账。", "en": "Subrogation recovers from **the third party at fault**. Contribution shares the bill **between insurers**."},
+      {"t": "mnemo", "zh": "顺序记“真、益、赔、代、摊、因”。", "en": "Useful Insurance Is Simple, Clear, Practical: Utmost good faith, Insurable interest, Indemnity, Subrogation, Contribution, Proximate cause."}
+    ]},
+    {"id": "2.2.1a", "pg": 35, "title": {"zh": "人寿：至高真诚与透露义务", "en": "Life: utmost good faith and disclosure"}, "blocks": [
+      {"t": "p", "zh": "至高真诚的拉丁文是 uberrima fides。一般买卖讲“买者自慎”（caveat emptor），保险却不同：只有投保人清楚自己的情况，保险公司要靠对方主动说出来。", "en": "The Latin name is uberrima fides. Ordinary sales follow caveat emptor (buyer beware). Insurance is different: only the applicant knows the facts, so the insurer relies on being told."},
+      {"t": "key", "zh": "**重要事实**（课本也写“重大事实”）：保险公司一旦知道，就会影响它 **接不接受风险** 或 **用什么条款** 的信息。", "en": "**Material fact**: information that would change **whether the insurer accepts the risk** or **on what terms**."},
+      {"t": "table", "head": [{"zh": "附表 9（第 129 条）", "en": "Schedule 9 (section 129)"}, {"zh": "讲什么", "en": "What it covers"}], "rows": [
+        [{"zh": "第 4 段", "en": "Paragraph 4"}, {"zh": "非消费者契约：主动透露自己知道的，以及理性人会认为相关的事", "en": "Non-consumer contracts: volunteer what you know and what a reasonable person would see as relevant"}],
+        [{"zh": "第 5 段", "en": "Paragraph 5"}, {"zh": "消费者契约：公司提出具体问题，消费者合理谨慎地回答", "en": "Consumer contracts: the insurer asks specific questions, the consumer answers with reasonable care"}],
+        [{"zh": "第 6 段", "en": "Paragraph 6"}, {"zh": "双方采取合理谨慎措施的责任", "en": "The duty on both sides to take reasonable care"}],
+        [{"zh": "第 7 段", "en": "Paragraph 7"}, {"zh": "受保人违反诚信时的补救", "en": "Remedies when the insured breaches good faith"}],
+        [{"zh": "第 11 段", "en": "Paragraph 11"}, {"zh": "保险公司签约前的义务：资料真实、解释透露义务、不误导", "en": "The insurer's own duty before contract: true facts, explain the duty, do not mislead"}]
+      ]},
+      {"t": "table", "head": [{"zh": "不必透露的四种情况", "en": "Four things you need not disclose"}, {"zh": "例子", "en": "Example"}], "rows": [
+        [{"zh": "降低风险的事项", "en": "Facts that lower the risk"}, {"zh": "开始运动和健康饮食", "en": "Starting to exercise and eat well"}],
+        [{"zh": "众所周知的事项", "en": "Common knowledge"}, {"zh": "已经痊愈的普通流感", "en": "An ordinary flu that has cleared up"}],
+        [{"zh": "保险公司已经知道的事项", "en": "Facts the insurer already knows"}, {"zh": "以往索赔记录里已有的季节性过敏", "en": "A seasonal allergy already in past claim records"}],
+        [{"zh": "保险公司放弃的事项", "en": "Facts the insurer has waived"}, {"zh": "客户写“曾有高血压”，公司没有追问就出单", "en": "The client writes “had high blood pressure” and the insurer issues the policy without asking more"}]
+      ]},
+      {"t": "p", "zh": "答案空白、不完整或答非所问，而公司没有追问，也当作 **放弃**。不过申请时特别问到的事仍要回答，课本也建议把相关健康信息全部说出来，避免日后争议。", "en": "If an answer is blank, incomplete or off the point and the insurer does not follow up, that is also a **waiver**. Anything the insurer specifically asks must still be answered, and the book advises telling all relevant health facts to avoid later disputes."},
+      {"t": "ul", "items": [
+        {"zh": "申请表格是透露信息的主要工具，公司要设计 **具体的问题**", "en": "The proposal form is the main tool for disclosure, so the insurer must ask **specific questions**"},
+        {"zh": "申请人要准确填写，并说明表格没有涵盖的特殊情况", "en": "The applicant fills it in accurately and mentions special circumstances the form does not cover"},
+        {"zh": "公司必须以 **书面** 告知透露义务；义务持续到契约签订、变更或续约为止", "en": "The insurer must explain the duty **in writing**. The duty lasts until the contract is made, varied or renewed"}
+      ]},
+      {"t": "key", "zh": "义务是双向的。保险公司误导客户、违反签约前的义务，投保人有权 **解除或取消契约**。", "en": "The duty runs both ways. If the insurer misleads the client before contract, the policy owner may **rescind or cancel the contract**."}
+    ]},
+    {"id": "2.2.1b", "pg": 38, "title": {"zh": "违反诚信与补救", "en": "Breach of good faith and remedies"}, "blocks": [
+      {"t": "p", "zh": "违反诚信有两种方式：**虚假陈述**（说了假的）和 **不透露**（该说的没有说）。不论存心还是无心，契约都变成可以撤销。课本的图把蓄意和欺诈归一组，粗心和无心归另一组。", "en": "Good faith is breached in two ways: **misrepresentation** (saying something false) and **non-disclosure** (leaving something out). Deliberate or not, the contract becomes voidable. The book's diagram groups deliberate with fraudulent, and careless with innocent."},
+      {"t": "table", "head": [{"zh": "违约类型", "en": "Type of breach"}, {"zh": "意思", "en": "Meaning"}, {"zh": "保险公司通常怎样做", "en": "Usual response"}], "rows": [
+        [{"zh": "欺诈性", "en": "Fraudulent"}, {"zh": "存心骗，例如隐瞒刚确诊的癌症", "en": "Meant to deceive, such as hiding a new cancer diagnosis"}, {"zh": "撤销保单，没收保费", "en": "Avoid the policy and keep the premium"}],
+        [{"zh": "粗心", "en": "Careless"}, {"zh": "疏忽，没有恶意", "en": "Negligent, with no bad intent"}, {"zh": "调整条款、除外有关病况或加收保费", "en": "Change terms, exclude the condition or charge more"}],
+        [{"zh": "无心", "en": "Innocent"}, {"zh": "已尽最大努力诚实，仍然出错", "en": "Best effort to be honest, yet still wrong"}, {"zh": "较宽容，例如修改保单内容", "en": "More lenient, such as amending the policy"}]
+      ]},
+      {"t": "table", "head": [{"zh": "保险公司有权……", "en": "May the insurer..."}, {"zh": "无心违约", "en": "Innocent breach"}, {"zh": "欺诈性违约", "en": "Fraudulent breach"}], "rows": [
+        [{"zh": "撤销整个保单？", "en": "Avoid the whole policy?"}, {"zh": "有", "en": "Yes"}, {"zh": "有", "en": "Yes"}],
+        [{"zh": "保留保费？", "en": "Keep the premium?"}, {"zh": "**没有**", "en": "**No**"}, {"zh": "**有**", "en": "**Yes**"}],
+        [{"zh": "不追究，让保单继续有效？", "en": "Overlook it and keep the policy in force?"}, {"zh": "有", "en": "Yes"}, {"zh": "有", "en": "Yes"}],
+        [{"zh": "只拒绝某一次索赔，保单照旧有效？", "en": "Refuse one claim but keep the policy in force?"}, {"zh": "没有", "en": "No"}, {"zh": "没有", "en": "No"}]
+      ]},
+      {"t": "trap", "zh": "四行里只有 **保留保费** 的答案不同。最后一行两边都是“没有”：保险公司不能一边拒赔某一次索赔，一边让保单继续。", "en": "Only the **keep the premium** row differs. The last row is “No” for both: the insurer cannot refuse one claim and leave the policy running."},
+      {"t": "ul", "items": [
+        {"zh": "**意图**：存心误导，还是忘记或误解？这是关键", "en": "**Intent**: meant to mislead, or forgot or misunderstood? This is the key test"},
+        {"zh": "**严重性**：有没有改变风险状况？", "en": "**Seriousness**: did it change the risk?"},
+        {"zh": "**回应**：补救要配合违约的性质", "en": "**Response**: the remedy fits the kind of breach"}
+      ]},
+      {"t": "now", "zh": "今天按 2013 年金融服务法令附表 9 第 16 段，**消费者** 契约的误述如果只是粗心或无心，保险公司要在知道真相就完全不会承保时，才可以撤销保单，而且必须退还保费；否则只能改用不同条款，或按比例减少赔款。考试仍以课本为准：无心违约可撤销保单，但不可保留保费。", "en": "Today, under Financial Services Act 2013 Schedule 9 paragraph 16, when a misstatement in a **consumer** contract is only careless or innocent, the insurer may avoid the policy only if it would not have contracted on any terms, and must return the premium; otherwise it applies different terms or cuts the claim in proportion. The exam follows the book: for innocent breach the insurer may avoid the policy but may not keep the premium."}
+    ]},
+    {"id": "2.2.1c", "pg": 41, "title": {"zh": "消费者与非消费者保险契约", "en": "Consumer and non-consumer contracts"}, "blocks": [
+      {"t": "key", "zh": "**消费者保险契约**：由个人签订、变更或续保，目的 **完全** 与自己的贸易、业务或专业无关。例如个人汽车、房屋、个人健康和个人责任保险。", "en": "**Consumer insurance contract**: made, varied or renewed by an individual **wholly** for purposes unrelated to their trade, business or profession. Examples: private motor, home, personal health and personal liability."},
+      {"t": "table", "head": [{"zh": "阶段", "en": "Stage"}, {"zh": "消费者契约", "en": "Consumer contract"}, {"zh": "非消费者契约", "en": "Non-consumer contract"}], "rows": [
+        [{"zh": "签约前", "en": "Before contract"}, {"zh": "公司问具体问题，消费者谨慎作答", "en": "Insurer asks specific questions, consumer answers with care"}, {"zh": "投保人主动透露知道的和理性人应知的事", "en": "Applicant volunteers what they know and what a reasonable person would know"}],
+        [{"zh": "续保时", "en": "At renewal"}, {"zh": "回答问题，或更新以前说过的事", "en": "Answer questions or update what was said before"}, {"zh": "告知风险的重大变更；续保视为 **新契约**", "en": "Report major changes in the risk. Renewal counts as a **new contract**"}],
+        [{"zh": "有效期内", "en": "While in force"}, {"zh": "合理谨慎地透露自己知道相关的事", "en": "Take reasonable care to disclose what they know is relevant"}, {"zh": "持续透露新的重大事项", "en": "Keep disclosing new major facts"}],
+        [{"zh": "索赔时", "en": "At a claim"}, {"zh": "如实索赔，不可欺诈", "en": "Claim honestly, no fraud"}, {"zh": "如实索赔，不可欺诈", "en": "Claim honestly, no fraud"}]
+      ]},
+      {"t": "trap", "zh": "公司 **没有问** 怎么办？消费者契约：如实答完表格就算尽了义务，没有问的视为公司放弃，不能以未透露为由拒赔。非消费者契约：就算没有问，重要事实仍要 **主动说**。", "en": "What if the insurer **did not ask**? Consumer contract: answering the form fully and honestly is enough. What was not asked is waived, and the insurer cannot refuse the claim for non-disclosure. Non-consumer contract: material facts must be **volunteered** even when nobody asks."},
+      {"t": "table", "head": [{"zh": "非消费者契约", "en": "Non-consumer contract"}, {"zh": "保障谁或什么", "en": "Who or what it protects"}], "rows": [
+        [{"zh": "商业保险", "en": "Commercial"}, {"zh": "企业和组织的营运风险", "en": "The operating risks of businesses"}],
+        [{"zh": "职业责任（E&O，错误和遗漏），也叫职业赔偿保险", "en": "Professional liability (E&O, errors and omissions), also called professional indemnity"}, {"zh": "医生、律师、建筑师、顾问的专业疏忽", "en": "Professional mistakes by doctors, lawyers, architects and consultants"}],
+        [{"zh": "董事和高级职员责任（D&O）", "en": "Directors and officers liability (D&O)"}, {"zh": "公司董事和高层的个人资产", "en": "The personal assets of directors and senior officers"}],
+        [{"zh": "再保险", "en": "Reinsurance"}, {"zh": "主保险公司，把部分风险转给再保险公司", "en": "The ceding insurer, which passes part of its risk to a reinsurer"}],
+        [{"zh": "海上保险", "en": "Marine"}, {"zh": "货物、船体、第三方责任；对象是船东和货主", "en": "Cargo, hull and third-party liability, for ship and cargo owners"}],
+        [{"zh": "特殊保险", "en": "Specialty"}, {"zh": "航空、网络、环境责任、恐怖主义、产品责任、活动取消", "en": "Aviation, cyber, environmental, terrorism, product liability, event cancellation"}]
+      ]}
+    ]},
+    {"id": "2.2.1d", "pg": 43, "title": {"zh": "人寿契约的不可抗辩性", "en": "Incontestability of life policies"}, "blocks": [
+      {"t": "key", "zh": "人寿保单在受保人 **在世时** 生效 **超过两年** 后，保险公司不能因为投保书或体检报告有不准确的陈述，就宣布契约无效。", "en": "Once a life policy has been in force for **more than two years** while the life insured is **alive**, the insurer cannot void it over inaccurate statements in the proposal or medical report."},
+      {"t": "p", "zh": "这条规则在附表 9 第 13 段，适用于 **所有** 人寿保险契约，不分消费者或非消费者。", "en": "The rule is in Schedule 9 paragraph 13. It covers **all** life contracts, consumer or not."},
+      {"t": "p", "zh": "唯一的例外要由保险公司证明，而且 **两点都要成立**：", "en": "There is one exception. The insurer must prove **both** points:"},
+      {"t": "ul", "items": [
+        {"zh": "陈述涉及 **重要事项**：早知道的话，公司会拒保，或只肯用较差的条款承保", "en": "The statement concerned a **material matter**: had it known, the insurer would have declined or offered worse terms"},
+        {"zh": "保单持有人或受保人是 **故意** 误导或隐瞒", "en": "The policy owner or life insured misled or hid it **on purpose**"}
+      ]},
+      {"t": "eg", "zh": "林先生的寿险保单生效三年后去世。公司发现他漏报了轻微的皮肤敏感，属于无心之失。这时公司不能撤销保单，受益人照样获得赔付。", "en": "Mr Lim dies three years after his life policy started. The insurer finds he left out a mild skin allergy by mistake. It cannot avoid the policy, and the beneficiaries are paid."},
+      {"t": "trap", "zh": "两年不是免死金牌。**故意欺诈加上重要事项**，过了两年仍可追究。", "en": "Two years is not a free pass. **Fraud plus a material matter** can still be challenged after that."}
+    ]},
+    {"id": "2.2.2", "pg": 44, "title": {"zh": "人寿：保险利益", "en": "Life: insurable interest"}, "blocks": [
+      {"t": "p", "zh": "依据是 2013 年金融服务法令附表 8（第 128 条）。替别人投保人寿，却没有保险利益，保单 **无效**。", "en": "The rule is in Schedule 8 (section 128) of the Financial Services Act 2013. A life policy on someone in whom you have no insurable interest is **void**."},
+      {"t": "table", "head": [{"zh": "视为有保险利益", "en": "Deemed insurable interest"}, {"zh": "例子", "en": "Example"}], "rows": [
+        [{"zh": "配偶或子女", "en": "Spouse or child"}, {"zh": "父母替孩子买人寿保险", "en": "Parents insure their child"}],
+        [{"zh": "投保时未成年的受监护人", "en": "A ward who is a minor when insured"}, {"zh": "监护人替受监护的孩子投保", "en": "A guardian insures the child in their care"}],
+        [{"zh": "雇员", "en": "Employee"}, {"zh": "公司替关键员工投保", "en": "A company insures a key employee"}],
+        [{"zh": "赡养或教育费所依赖的人", "en": "A person relied on for maintenance or education"}, {"zh": "受抚养人替主要照顾者投保；自测题也把孩子对父母的生命算作有保险利益", "en": "A dependant insures the main caregiver. The self-test also counts a child's interest in a parent's life"}]
+      ]},
+      {"t": "key", "zh": "人寿保险的保险利益，只需要在 **保单生效时** 存在。", "en": "For life insurance, insurable interest is needed only **when the policy takes effect**."},
+      {"t": "ul", "items": [
+        {"zh": "**团体人寿**：保单不会只因团体保单持有人没有保险利益就无效", "en": "**Group life**: the policy is not void merely because the group policy owner has no insurable interest"},
+        {"zh": "**债权人**：法令没有明文列出，但普通法和行业惯例承认债权人对债务人的生命有保险利益，以 **债务金额** 为限（《马来西亚阿特金法院表格》也支持）", "en": "**Creditors**: the Act does not name them, but common law and practice accept that a creditor may insure a debtor's life **up to the debt** (Atkin's Court Forms Malaysia supports this)"}
+      ]},
+      {"t": "calc", "zh": "债权人最多可以投保多少", "en": "How much a creditor may insure", "steps": [
+        {"zh": "借出 RM80,000，投保前对方已还 RM30,000", "en": "RM80,000 was lent and RM30,000 repaid before the policy starts"},
+        {"zh": "尚欠：RM80,000 - RM30,000 = RM50,000", "en": "Still owed: RM80,000 - RM30,000 = RM50,000"},
+        {"zh": "保险利益以 **RM50,000** 为限", "en": "Insurable interest is limited to **RM50,000**"}
+      ]}
+    ]},
+    {"id": "2.2.3", "pg": 46, "title": {"zh": "人寿产品：哪些讲赔偿", "en": "Life products: which ones indemnify"}, "blocks": [
+      {"t": "p", "zh": "人寿保险的死亡利益是事先约定的金额，与受益人实际损失多少钱无关，所以 **不是赔偿契约**。", "en": "A death benefit is a sum agreed in advance. It has nothing to do with how much money the beneficiaries lose, so life insurance is **not a contract of indemnity**."},
+      {"t": "table", "head": [{"zh": "原则", "en": "Principle"}, {"zh": "人寿、严重疾病、意外附加利益", "en": "Life, critical illness and accident riders"}, {"zh": "医药卡或健康保险", "en": "Medical card or health insurance"}], "rows": [
+        [{"zh": "赔偿", "en": "Indemnity"}, {"zh": "不适用，付预定金额", "en": "No. Pays a fixed sum"}, {"zh": "**适用**，付实际医疗费，以保单限额为上限", "en": "**Yes**. Pays actual medical costs up to the limit"}],
+        [{"zh": "代位求偿", "en": "Subrogation"}, {"zh": "通常不适用", "en": "Usually no"}, {"zh": "**适用**，可向肇事方追讨", "en": "**Yes**. May recover from the party at fault"}],
+        [{"zh": "分摊", "en": "Contribution"}, {"zh": "通常不适用，各自全额赔付", "en": "Usually no. Each policy pays in full"}, {"zh": "**可以适用**，几家公司分担", "en": "**May apply**. Insurers may share"}],
+        [{"zh": "近因", "en": "Proximate cause"}, {"zh": "适用", "en": "Yes"}, {"zh": "适用", "en": "Yes"}]
+      ]},
+      {"t": "calc", "zh": "严重疾病附加利益和医药卡一起赔", "en": "A critical illness rider and a medical card together", "steps": [
+        {"zh": "严重疾病保额 RM50,000；医药卡限额 RM40,000；医疗费 RM20,000", "en": "Critical illness sum RM50,000, medical card limit RM40,000, medical bill RM20,000"},
+        {"zh": "严重疾病：付整笔 RM50,000，不看医疗费", "en": "Critical illness pays the whole RM50,000, whatever the bill"},
+        {"zh": "医药卡：只付实际费用 RM20,000", "en": "The medical card pays only the actual RM20,000"},
+        {"zh": "合计 **RM70,000**", "en": "Total **RM70,000**"}
+      ]},
+      {"t": "trap", "zh": "意外附加利益付预定金额，不是赔偿。但如果附有 **医疗费用补偿** 条款，那一部分可能符合赔偿原则。", "en": "An accident rider pays a fixed sum, so it does not indemnify. If it also **reimburses medical bills**, that part may follow indemnity."}
+    ]},
+    {"id": "2.2.4", "pg": 47, "title": {"zh": "医药卡的代位求偿", "en": "Subrogation under a medical card"}, "blocks": [
+      {"t": "p", "zh": "第三方要为受保人的伤病负责时，医疗保险公司付了医疗费，就可以向对方或对方的保险公司追讨。", "en": "When a third party is to blame for the injury, the medical insurer that paid the bill may recover it from that party or that party's insurer."},
+      {"t": "ol", "items": [
+        {"zh": "公司先付医疗费，受保人不必等官司结束", "en": "The insurer pays the bill first, so the insured need not wait for a lawsuit"},
+        {"zh": "公司 **自费**，以 **受保人的名义** 起诉肇事方", "en": "The insurer sues the wrongdoer **at its own cost**, in **the insured's name**"},
+        {"zh": "受保人必须配合，提供资料并签署文件", "en": "The insured must help by giving information and signing papers"},
+        {"zh": "追回的钱用来抵销公司付出的赔款", "en": "The money recovered makes good what the insurer paid"}
+      ]},
+      {"t": "key", "zh": "代位的权利以保险公司 **已付的赔款** 为限。", "en": "The insurer's right goes only as far as **what it has paid**."},
+      {"t": "p", "zh": "好处是两方面的：受保人马上得到治疗费，保险公司收回成本，保费也较容易保持稳定。", "en": "Both sides gain. The insured gets treatment money at once, and the insurer recovers its cost, which helps keep premiums stable."}
+    ]},
+    {"id": "2.2.5", "pg": 48, "title": {"zh": "人寿与健康：分摊和近因", "en": "Life and health: contribution and proximate cause"}, "blocks": [
+      {"t": "ul", "items": [
+        {"zh": "人寿、严重疾病和意外附加利益：每份保单独立，各付全部利益", "en": "Life, critical illness and accident riders: each policy stands alone and pays its full benefit"},
+        {"zh": "健康保险：有两份或以上时，公司之间可能分担费用", "en": "Health insurance: with two or more policies, insurers may share the cost"},
+        {"zh": "近因原则对 **两类都适用**：起因必须在承保范围内，否则可以拒赔", "en": "Proximate cause applies to **both**: the cause must be covered, or the claim may be refused"}
+      ]},
+      {"t": "calc", "zh": "两份人寿保单，受保人身故", "en": "Two life policies when the life insured dies", "steps": [
+        {"zh": "A 保单 RM150,000，B 保单 RM250,000", "en": "Policy A RM150,000, policy B RM250,000"},
+        {"zh": "人寿不分摊，两份都全额赔付", "en": "Life policies do not contribute, so both pay in full"},
+        {"zh": "受益人共得 RM150,000 + RM250,000 = **RM400,000**", "en": "Beneficiaries receive RM150,000 + RM250,000 = **RM400,000**"}
+      ]}
+    ]},
+    {"id": "2.3", "pg": 49, "title": {"zh": "人寿对普通：一张表看懂", "en": "Life against general: one table"}, "blocks": [
+      {"t": "table", "head": [{"zh": "原则", "en": "Principle"}, {"zh": "人寿保险", "en": "Life insurance"}, {"zh": "普通保险", "en": "General insurance"}], "rows": [
+        [{"zh": "至高真诚", "en": "Utmost good faith"}, {"zh": "适用，另有两年不可抗辩规则", "en": "Yes, with the two-year incontestability rule"}, {"zh": "适用，有效期内要持续透露重大变更", "en": "Yes, with a continuing duty to report major changes"}],
+        [{"zh": "保险利益何时要有", "en": "When insurable interest must exist"}, {"zh": "**保单生效时**", "en": "**When the policy takes effect**"}, {"zh": "**开始时和损失发生时**；海上货物看损失时", "en": "**At the start and at the time of loss**. Marine cargo: at the loss"}],
+        [{"zh": "赔偿", "en": "Indemnity"}, {"zh": "不适用（医药卡除外）", "en": "No (except medical cards)"}, {"zh": "适用（个人意外除外）", "en": "Yes (except personal accident)"}],
+        [{"zh": "代位求偿", "en": "Subrogation"}, {"zh": "通常不适用（医药卡除外）", "en": "Usually no (except medical cards)"}, {"zh": "适用（个人意外除外）", "en": "Yes (except personal accident)"}],
+        [{"zh": "分摊", "en": "Contribution"}, {"zh": "通常不适用（医药卡除外）", "en": "Usually no (except medical cards)"}, {"zh": "适用（个人意外除外）", "en": "Yes (except personal accident)"}],
+        [{"zh": "近因", "en": "Proximate cause"}, {"zh": "适用", "en": "Yes"}, {"zh": "适用", "en": "Yes"}]
+      ]},
+      {"t": "key", "zh": "赔偿、代位求偿、分摊是 **一组**：保单讲赔偿，另外两个才跟着来。", "en": "Indemnity, subrogation and contribution come **as a set**. If a policy indemnifies, the other two follow."},
+      {"t": "trap", "zh": "两个反例最爱考。**个人意外** 属于普通保险，却不讲赔偿；**医药卡** 放在人寿部分讲，却讲赔偿。", "en": "Two odd ones are exam favourites. **Personal accident** is general insurance but does not indemnify. A **medical card** is taught under life insurance but does indemnify."},
+      {"t": "mnemo", "zh": "“命无价，物有价”：生命和肢体无法用金钱衡量，所以付约定金额；财物有价，所以赔实际损失。", "en": "Lives have no price, things do. Lives and limbs pay an agreed sum. Things pay the actual loss."}
+    ]},
+    {"id": "2.3.1", "pg": 49, "title": {"zh": "普通：至高真诚", "en": "General: utmost good faith"}, "blocks": [
+      {"t": "table", "head": [{"zh": "保单", "en": "Policy"}, {"zh": "常见的重要事实", "en": "Typical material facts"}], "rows": [
+        [{"zh": "财产", "en": "Property"}, {"zh": "没有安全系统；位置、建筑类型、占用情况、以往损坏和索赔", "en": "No security system. Location, construction, occupancy, past damage and claims"}],
+        [{"zh": "汽车", "en": "Motor"}, {"zh": "驾驶记录、以往事故和索赔、车辆改装、违法记录", "en": "Driving record, past accidents and claims, modifications, offences"}]
+      ]},
+      {"t": "table", "head": [{"zh": "阶段", "en": "Stage"}, {"zh": "要做什么", "en": "What must be done"}], "rows": [
+        [{"zh": "签约前", "en": "Before contract"}, {"zh": "双方都要如实、清楚、及时；公司要说明保障、条款、除外责任和免赔额", "en": "Both sides are truthful, clear and prompt. The insurer explains cover, terms, exclusions and the deductible"}],
+        [{"zh": "续保", "en": "Renewal"}, {"zh": "续保等于新契约，受保人要报告重大变化，公司重新评估保费", "en": "Renewal is a new contract. The insured reports major changes and the insurer reviews the premium"}],
+        [{"zh": "有效期内", "en": "While in force"}, {"zh": "**契约变更**（换车、加司机）或 **风险增加** 时必须通知", "en": "Tell the insurer when **the contract changes** (new car, extra driver) or **the risk increases**"}],
+        [{"zh": "索赔时", "en": "At a claim"}, {"zh": "有一般真诚义务；明知没有损失还索赔就是欺诈", "en": "A general duty of good faith. Claiming a loss you know did not happen is fraud"}]
+      ]},
+      {"t": "key", "zh": "被保财产的风险增加而没有通知，保障就 **不再生效**，除非保险公司同意有关变更。", "en": "If the risk to the property increases and the insurer is not told, cover **stops**, unless the insurer agrees to the change."},
+      {"t": "eg", "zh": "怡保一家布店失火，烧掉 RM30,000 的布料，店主却报 RM50,000。公司可以拒绝整个索赔、取消保单，还可以采取法律行动。", "en": "A fabric shop in Ipoh loses RM30,000 of cloth in a fire, but the owner claims RM50,000. The insurer may refuse the whole claim, cancel the policy and take legal action."}
+    ]},
+    {"id": "2.3.2", "pg": 53, "title": {"zh": "普通：保险利益是什么、何时要有", "en": "General: insurable interest, what and when"}, "blocks": [
+      {"t": "p", "zh": "受保人必须对保险对象有法律或财务利益：东西损毁，自己会亏钱或要负法律责任。没有保险利益，保险契约 **无效**。", "en": "The insured must have a legal or financial interest: if the thing is damaged, they lose money or become liable. Without it the contract is **void**."},
+      {"t": "table", "head": [{"zh": "保险", "en": "Insurance"}, {"zh": "保险对象", "en": "Subject matter insured"}], "rows": [
+        [{"zh": "汽车", "en": "Motor"}, {"zh": "车辆和第三方责任", "en": "The vehicle and third-party liability"}],
+        [{"zh": "海上", "en": "Marine"}, {"zh": "货物和船体", "en": "Cargo and hull"}],
+        [{"zh": "寿险及个人意外", "en": "Life and personal accident"}, {"zh": "生命与肢体", "en": "Life and limb"}],
+        [{"zh": "航空", "en": "Aviation"}, {"zh": "飞机和乘客责任", "en": "Aircraft and passenger liability"}],
+        [{"zh": "火灾", "en": "Fire"}, {"zh": "建筑及内容", "en": "Buildings and contents"}]
+      ]},
+      {"t": "trap", "zh": "**保险对象** 是被保的物、人或责任；**保险契约的对象** 是受保人的 **财务利益**。两个词只差几个字，答案完全不同。", "en": "The **subject matter of insurance** is the thing, person or liability covered. The **subject matter of the contract** is the insured's **financial interest**."},
+      {"t": "eg", "zh": "银行为一间 RM600,000 的房子发放 RM250,000 贷款。火灾保单的保险对象是房子，但银行的财务利益只有 RM250,000。", "en": "A bank lends RM250,000 on a house worth RM600,000. The house is the subject matter insured, but the bank's financial interest is only RM250,000."},
+      {"t": "table", "head": [{"zh": "保险契约", "en": "Contract"}, {"zh": "契约的对象（财务利益）", "en": "Subject matter of the contract (financial interest)"}], "rows": [
+        [{"zh": "火灾（银行）", "en": "Fire (bank)"}, {"zh": "贷款金额", "en": "The loan amount"}],
+        [{"zh": "汽车", "en": "Motor"}, {"zh": "汽车的市场价值", "en": "The car's market value"}],
+        [{"zh": "房屋", "en": "Home"}, {"zh": "房产的重置价值", "en": "The property's replacement value"}],
+        [{"zh": "商业责任", "en": "Commercial liability"}, {"zh": "企业总资产或潜在责任", "en": "The firm's total assets or potential liability"}]
+      ]},
+      {"t": "key", "zh": "普通保险要 **两个时间都有** 保险利益：保险开始时，以及损失发生时。", "en": "General insurance needs insurable interest at **both times**: at the start and when the loss happens."}
+    ]},
+    {"id": "2.3.2e", "pg": 55, "title": {"zh": "海上例外与谁有保险利益", "en": "The marine exception and who has an interest"}, "blocks": [
+      {"t": "key", "zh": "海上货物在运输途中常常易手，所以保险利益只看 **损失发生时**。", "en": "Marine cargo often changes hands on the way, so insurable interest is judged **at the time of loss**."},
+      {"t": "eg", "zh": "进口商以成本加运费（C&F）条款买货，还没有付款，也还没有取得所有权。因为预期会拥有货物，他仍然可以先投保。", "en": "An importer buys goods on cost and freight (C&F) terms. Unpaid and without title yet, the importer can still insure them because ownership is expected."},
+      {"t": "trap", "zh": "这个例外只属于海上保险。打算买车的人，在成为车主之前 **不能** 替那辆车投保。", "en": "The exception is for marine only. Someone planning to buy a car **cannot** insure it before owning it."},
+      {"t": "table", "head": [{"zh": "谁", "en": "Who"}, {"zh": "为什么有保险利益", "en": "Why they have an interest"}], "rows": [
+        [{"zh": "业主（拥有人）", "en": "Owner"}, {"zh": "财产受损，自己直接亏损", "en": "Damage is their direct loss"}],
+        [{"zh": "受托人", "en": "Trustee"}, {"zh": "替受益人保全信托财产", "en": "Preserves trust property for beneficiaries"}],
+        [{"zh": "代理员", "en": "Agent"}, {"zh": "保障自己代为照顾的财产", "en": "Protects property in their care"}],
+        [{"zh": "抵押权人（贷方）", "en": "Mortgagee (lender)"}, {"zh": "财产是贷款的担保", "en": "The property secures the loan"}],
+        [{"zh": "租用者", "en": "Tenant"}, {"zh": "对租用地方的责任，以及自己的内容物", "en": "Liability for the premises and their own contents"}]
+      ]},
+      {"t": "p", "zh": "**责任保险** 的保险利益来自对第三方的潜在法律责任，例如企业营运时可能伤到别人。课本的例表把租用者和企业主列在责任保险，拥有人、受托人、代理员和抵押权人列在财产保险。", "en": "In **liability insurance** the interest comes from possible legal liability to a third party, such as a business injuring someone. The book's table of examples puts the tenant and the business owner under liability insurance, and the owner, trustee, agent and mortgagee under property insurance."}
+    ]},
+    {"id": "2.3.2g", "pg": 57, "title": {"zh": "普通保单的转让", "en": "Assigning a general policy"}, "blocks": [
+      {"t": "p", "zh": "转让人把保单的权利和责任交给受让人。受让人站在转让人的位置：权利一样，弱点也一样。", "en": "The assignor passes the rights and duties to the assignee. The assignee stands in the same place, with the same rights and the same weaknesses."},
+      {"t": "key", "zh": "保险公司能用来拒赔转让人的理由，**同样可以用来拒赔受让人**。", "en": "Any ground for refusing the assignor **can also be used against the assignee**."},
+      {"t": "p", "zh": "一般规则：卖车或卖房时，必须 **事先** 取得保险公司同意，并以书面提供新拥有人的资料，否则转让可能无效。", "en": "The general rule: when a car or house is sold, the insurer's **prior** consent is needed, with written details of the new owner. Otherwise the assignment may not be valid."},
+      {"t": "table", "head": [{"zh": "不必事先同意的例外", "en": "Exceptions to prior consent"}, {"zh": "说明", "en": "Notes"}], "rows": [
+        [{"zh": "海运货物保单", "en": "Marine cargo policy"}, {"zh": "1906 年海上保险法令允许自由转让，方便国际贸易；银行也靠海上保险证书的保障替买方开信用证", "en": "The Marine Insurance Act 1906 lets it be freely assigned, which helps trade. Marine certificates also give banks security to issue letters of credit for buyers"}],
+        [{"zh": "遗嘱或法律的实施", "en": "By will or operation of law"}, {"zh": "例如受保人去世，火险利益自动转给法定个人代表或遗产", "en": "On death, the fire policy interest may pass to the legal personal representative or estate"}]
+      ]},
+      {"t": "trap", "zh": "同样是海上保险，**货物** 可以自由转让；**船体** 通常有条款要求保险公司事先书面同意。", "en": "Both are marine, but **cargo** is freely assignable while **hull** policies usually require the insurer's prior written consent."}
+    ]},
+    {"id": "2.3.3", "pg": 58, "title": {"zh": "普通：赔偿", "en": "General: indemnity"}, "blocks": [
+      {"t": "key", "zh": "赔实际损失，但 **不超过保单限额**。目标是恢复损失前的财务状况，不让受保人从中获利。", "en": "Pay the actual loss, **never above the policy limit**. The aim is to restore the earlier financial position, with no profit."},
+      {"t": "table", "head": [{"zh": "保险", "en": "Insurance"}, {"zh": "怎样衡量赔偿", "en": "How indemnity is measured"}], "rows": [
+        [{"zh": "财产", "en": "Property"}, {"zh": "修理、更换或复原的费用（恢复价值）；非建筑物的保额以市场价值为基础，建筑物要扣除磨损和折旧", "en": "Cost to repair, replace or reinstate (reinstatement value). Sums insured on non-buildings use market value. Buildings are less wear, tear and depreciation"}],
+        [{"zh": "责任", "en": "Liability"}, {"zh": "法庭可能判给的特殊和一般损害赔偿，加辩护和法律费用", "en": "Special and general damages a court may award, plus defence and legal costs"}],
+        [{"zh": "金钱", "en": "Pecuniary"}, {"zh": "实际经济损失，例如忠诚保证保险赔偿雇员不诚实造成的损失", "en": "The actual money lost, such as fidelity guarantee cover for staff dishonesty"}],
+        [{"zh": "海上", "en": "Marine"}, {"zh": "开始时约定的价值（约定价值），全损时照付，不受市价变动影响", "en": "The value agreed at the start (agreed value), paid on total loss whatever the market does"}]
+      ]},
+      {"t": "p", "zh": "受保人也可能拿到 **少于损失** 的钱，原因有三：保额不足（平均条款）、免赔额（也叫自付额、自赔额）、保单限额。", "en": "The insured may also receive **less than the loss**, for three reasons: under-insurance (average), the excess (also called the deductible), or the policy limit."},
+      {"t": "calc", "zh": "赔偿与限额", "en": "Indemnity and limits", "steps": [
+        {"zh": "维修限额 RM300,000，实际维修费 RM120,000：付 RM120,000", "en": "Repair limit RM300,000, actual repairs RM120,000: pay RM120,000"},
+        {"zh": "租金限额 RM10,000，实际租金损失 RM15,000：付 RM10,000", "en": "Rent limit RM10,000, actual rent lost RM15,000: pay RM10,000"},
+        {"zh": "每一项都取 **较小** 的数，合计 **RM130,000**", "en": "Take the **smaller** figure each time. Total **RM130,000**"}
+      ]},
+      {"t": "calc", "zh": "扣除折旧", "en": "Taking off depreciation", "steps": [
+        {"zh": "建筑物复原费用 RM100,000，磨损和折旧 10%", "en": "Reinstating a building costs RM100,000, wear and depreciation 10%"},
+        {"zh": "折旧：RM100,000 x 10% = RM10,000", "en": "Depreciation: RM100,000 x 10% = RM10,000"},
+        {"zh": "赔款：RM100,000 - RM10,000 = **RM90,000**", "en": "Payment: RM100,000 - RM10,000 = **RM90,000**"}
+      ]},
+      {"t": "calc", "zh": "平均条款（保额不足），公式在 B 部分第 9 章", "en": "Average (under-insurance), formula from Part B chapter 9", "steps": [
+        {"zh": "赔款 = 投保额 ÷ 实际价值 x 损失", "en": "Payment = sum insured ÷ actual value x loss"},
+        {"zh": "房子值 RM500,000，只投保 RM250,000，火灾损失 RM60,000", "en": "A house worth RM500,000 is insured for RM250,000. The fire loss is RM60,000"},
+        {"zh": "RM250,000 ÷ RM500,000 = 一半", "en": "RM250,000 ÷ RM500,000 = one half"},
+        {"zh": "赔款 = **RM30,000**，另一半自己承担", "en": "Payment = **RM30,000**. The insured bears the other half"}
+      ]},
+      {"t": "trap", "zh": "人寿和个人意外付 **约定的一次性金额或收入的倍数**，不看实际损失，因为生命和肢体无法用金钱衡量。", "en": "Life and personal accident pay **an agreed lump sum or a multiple of income**, not the actual loss, because life and limb cannot be priced."}
+    ]},
+    {"id": "2.3.4", "pg": 59, "title": {"zh": "普通：代位求偿与残值", "en": "General: subrogation and salvage"}, "blocks": [
+      {"t": "p", "zh": "保险公司赔了受保人，就可以代替受保人向肇事的第三方追讨同一笔钱。受保人不会得到两次赔偿，肇事者也不能逃避责任。", "en": "After paying the insured, the insurer may recover the same money from the third party at fault. The insured is not paid twice, and the wrongdoer does not escape."},
+      {"t": "table", "head": [{"zh": "权利从哪里来", "en": "Where the right comes from"}, {"zh": "重点", "en": "Key point"}], "rows": [
+        [{"zh": "普通法", "en": "Common law"}, {"zh": "保单不写也有；在保险公司 **赔付之后** 行使", "en": "Exists even if the policy is silent. Used **after** the insurer pays"}],
+        [{"zh": "契约（保单条款）", "en": "Contract (policy condition)"}, {"zh": "可以让保险公司在 **赔付之前** 就开始追讨，更能掌握过程", "en": "Can let the insurer start recovery **before** it pays, giving it more control"}]
+      ]},
+      {"t": "eg", "zh": "店主请保安公司送现金去银行，途中现金丢失。店主向保险公司索赔后，保险公司可以向保安公司追讨同一笔损失。", "en": "A shop owner hires guards to take cash to the bank and the cash is lost. Once the owner claims on the policy, the insurer may recover the same loss from the security firm."},
+      {"t": "trap", "zh": "代位求偿通常只适用于 **财产和责任** 保险。个人意外和人寿的受保人可以拿保单利益，**同时** 向肇事者索偿。", "en": "Subrogation usually applies only to **property and liability** cover. Under personal accident or life, the insured may take the benefit **and** sue the wrongdoer."},
+      {"t": "p", "zh": "**残值**：以全损赔付后，保险公司可以接管受损财产或残骸，卖掉来抵销部分赔款。这个权利来自代位求偿原则。", "en": "**Salvage**: after paying a total loss, the insurer may take over the damaged property or wreck and sell it to offset part of the payment. This right comes from subrogation."},
+      {"t": "calc", "zh": "残值怎样减少保险公司的损失", "en": "How salvage cuts the insurer's loss", "steps": [
+        {"zh": "汽车全损，保险公司赔 RM80,000", "en": "A car is a total loss and the insurer pays RM80,000"},
+        {"zh": "残骸卖得 RM15,000", "en": "The wreck sells for RM15,000"},
+        {"zh": "净损失 RM80,000 - RM15,000 = **RM65,000**", "en": "Net loss RM80,000 - RM15,000 = **RM65,000**"}
+      ]}
+    ]},
+    {"id": "2.3.5", "pg": 62, "title": {"zh": "普通：分摊", "en": "General: contribution"}, "blocks": [
+      {"t": "p", "zh": "同一风险买了几份保单，受保人不能索赔超过实际损失。分摊必须 **五个条件全部符合**：", "en": "With several policies on one risk, the insured cannot claim more than the actual loss. Contribution needs **all five conditions**:"},
+      {"t": "ul", "items": [
+        {"zh": "保单在损失发生时 **生效**", "en": "The policies are **in force** at the time of loss"},
+        {"zh": "保障 **共同的利益**", "en": "They cover a **common interest**"},
+        {"zh": "保障造成损失的 **共同风险**", "en": "They cover the **common peril** that caused the loss"},
+        {"zh": "涉及 **相同的对象**", "en": "They cover the **same subject matter**"},
+        {"zh": "保单有 **法律效力**", "en": "They are **legally enforceable**"}
+      ]},
+      {"t": "key", "zh": "每家应付 = 该公司的保险金额 ÷ 所有公司的总保险金额 x 损失。", "en": "Each insurer pays: its sum insured ÷ total sum insured x the loss."},
+      {"t": "calc", "zh": "两家公司分摊", "en": "Two insurers", "steps": [
+        {"zh": "A 公司 RM30,000，B 公司 RM70,000，总额 RM100,000；损失 RM20,000", "en": "Insurer A RM30,000, insurer B RM70,000, total RM100,000. Loss RM20,000"},
+        {"zh": "A 公司占 30%：RM20,000 x 30% = **RM6,000**", "en": "A has 30%: RM20,000 x 30% = **RM6,000**"},
+        {"zh": "B 公司占 70%：RM20,000 x 70% = **RM14,000**", "en": "B has 70%: RM20,000 x 70% = **RM14,000**"},
+        {"zh": "检查：RM6,000 + RM14,000 = RM20,000，刚好等于损失", "en": "Check: RM6,000 + RM14,000 = RM20,000, exactly the loss"}
+      ]},
+      {"t": "calc", "zh": "三家公司分摊", "en": "Three insurers", "steps": [
+        {"zh": "保额 RM10,000、RM20,000、RM20,000，总额 RM50,000；损失 RM5,000", "en": "Sums insured RM10,000, RM20,000 and RM20,000, total RM50,000. Loss RM5,000"},
+        {"zh": "先看损失占总保额多少：RM5,000 ÷ RM50,000 = 10%", "en": "Quick way: loss over total sum insured is RM5,000 ÷ RM50,000 = 10%"},
+        {"zh": "每家付自己保额的 10%：**RM1,000、RM2,000、RM2,000**", "en": "Each pays 10% of its own sum insured: **RM1,000, RM2,000 and RM2,000**"}
+      ]},
+      {"t": "p", "zh": "分摊源自普通法。如今多数财产保单都有 **分摊条款**，规定受保人要向所有保险公司索赔，各公司只付自己的比例。", "en": "Contribution comes from common law. Most property policies now carry a **contribution condition**: the insured must claim from every insurer, and each pays only its share."},
+      {"t": "trap", "zh": "**个人意外** 虽然是普通保险，却不分摊：每份保单各自付约定金额。", "en": "**Personal accident** is general insurance but does not contribute. Each policy pays its agreed sum."}
+    ]},
+    {"id": "2.3.6", "pg": 63, "title": {"zh": "普通：近因", "en": "General: proximate cause"}, "blocks": [
+      {"t": "key", "zh": "近因是 **主动、有效** 的主要原因：它引发一连串事件，中间没有新的独立力量介入。经典定义来自 1907 年的 Pawsey 案。", "en": "The proximate cause is the **active, efficient** main cause. It sets off a chain of events with no new independent force breaking in. The classic definition comes from the Pawsey case of 1907."},
+      {"t": "trap", "zh": "近因不是“时间最近”或“距离最近”，而是 **主导** 的原因。与损失没有直接关系的叫 **远因**。", "en": "Proximate does not mean nearest in time or place. It means the **dominant** cause. A cause with no direct link to the loss is a **remote cause**."},
+      {"t": "table", "head": [{"zh": "风险", "en": "Peril"}, {"zh": "意思", "en": "Meaning"}, {"zh": "能加保吗", "en": "Can it be added?"}], "rows": [
+        [{"zh": "受保风险", "en": "Insured peril"}, {"zh": "保单承保的损失原因，例如电线短路引起的火灾", "en": "A cause the policy covers, such as a fire from a short circuit"}, {"zh": "已经受保", "en": "Already covered"}],
+        [{"zh": "未受保风险", "en": "Uninsured peril"}, {"zh": "保单没有承保，但也没有明文排除", "en": "Not covered, but not expressly excluded"}, {"zh": "**可以**，付额外保费", "en": "**Yes**, for extra premium"}],
+        [{"zh": "除外风险", "en": "Excluded peril"}, {"zh": "保单明文规定不承保，更适合由别的保单承保", "en": "Expressly shut out, better covered by another kind of policy"}, {"zh": "**不可以**，加钱也不行", "en": "**No**, not even for more premium"}]
+      ]},
+      {"t": "trap", "zh": "课本有两种说法。这里比较三种风险，除外风险 **不能** 加保；第 4 章讲批单，却说部分除外风险付额外保费就 **可以** 加回。题目比较未受保和除外风险，跟本章；题目讲批单，跟第 4 章。", "en": "The book says two things. Here, comparing the three perils, an excluded peril **cannot** be added. Chapter 4, on endorsements, says some excluded risks **can** be added back for extra premium. If the question compares uninsured and excluded perils, follow this chapter. If it is about endorsements, follow chapter 4."},
+      {"t": "p", "zh": "受保风险的直接后果也要赔。例如消防员救火时喷水造成的水损，视为 **火灾造成** 的损失。", "en": "Direct results of an insured peril are paid too. Water damage from fighting a fire counts as **caused by the fire**."},
+      {"t": "table", "head": [{"zh": "几个原因同时发生", "en": "Causes acting together"}, {"zh": "保险公司怎样负责", "en": "What the insurer pays"}], "rows": [
+        [{"zh": "没有除外风险", "en": "No excluded peril"}, {"zh": "看近因；近因是受保风险就赔", "en": "Look at the proximate cause. If it is insured, pay"}],
+        [{"zh": "其中一个是除外风险", "en": "One is excluded"}, {"zh": "除外风险优先，由它引起的损失不赔", "en": "The exclusion wins. Loss from it is not paid"}],
+        [{"zh": "受保和未受保，损失 **可以区分**", "en": "Insured and uninsured, loss **can be separated**"}, {"zh": "只赔受保风险造成的部分", "en": "Pay only the part from the insured peril"}],
+        [{"zh": "受保和未受保，损失 **无法区分**", "en": "Insured and uninsured, loss **cannot be separated**"}, {"zh": "负全责（前提是不涉及除外风险）", "en": "Pay in full (provided no excluded peril is involved)"}]
+      ]},
+      {"t": "calc", "zh": "火灾与风灾同时发生，火险保单不保风灾", "en": "Fire and storm together, fire policy without storm cover", "steps": [
+        {"zh": "火灾损失 RM45,000，风灾损失 RM15,000", "en": "Fire damage RM45,000, wind damage RM15,000"},
+        {"zh": "可以区分：只赔 **RM45,000**", "en": "If separable: pay only **RM45,000**"},
+        {"zh": "无法区分：RM45,000 + RM15,000，全赔 **RM60,000**", "en": "If not separable: RM45,000 + RM15,000, pay the full **RM60,000**"}
+      ]},
+      {"t": "ul", "items": [
+        {"zh": "**接连发生**：最初的原因受保，原则上就要赔；但保单明文排除的后续损失不赔，例如火灾后的盗窃", "en": "**One after another**: if the first cause is insured, the insurer is on the face of it liable. Later losses that are expressly excluded are not paid, such as theft after a fire"},
+        {"zh": "事件链一开始就是除外风险：完全不赔", "en": "If the chain starts with an excluded peril, nothing is paid"},
+        {"zh": "新的独立原因打断事件链：看新原因受保还是除外", "en": "If a new independent cause breaks the chain, ask whether that new cause is insured or excluded"}
+      ]},
+      {"t": "eg", "zh": "汽车修理厂的火险没有加保爆炸。先爆炸、后起火：不赔。先起火、后爆炸：火灾造成的损失要赔；如果两种损失无法区分，爆炸造成的也一起赔。", "en": "A garage's fire policy has no explosion cover. Explosion first, then fire: not paid. Fire first, then explosion: the fire loss is paid, and the explosion loss too if the two cannot be separated."},
+      {"t": "ul", "items": [
+        {"zh": "屋顶早有结构问题，暴风雨时塌下：近因是旧有的问题，不是风暴，保险公司可能不赔", "en": "A roof with old structural faults falls in during a storm: the proximate cause is the old fault, not the storm, so the insurer may not pay"},
+        {"zh": "有心脏病的人遇上意外而去世，但心脏正常的人本来可以复原：课本仍把意外当作近因，要赔", "en": "A person with heart disease dies after an accident that someone with a normal heart would survive: the book still treats the accident as the proximate cause, so it is paid"},
+        {"zh": "因意外入院，却死于住院时感染的疾病，而疾病是除外风险：近因是疾病，个人意外保单不赔", "en": "An accident puts someone in hospital, but an illness caught there causes the death, and illness is excluded: the proximate cause is the illness, so the personal accident policy does not pay"}
+      ]}
+    ]},
+    {"id": "2.3.7", "pg": 67, "title": {"zh": "普通：损失最小化", "en": "General: loss minimisation"}, "blocks": [
+      {"t": "key", "zh": "事故发生后，受保人有义务采取 **合理措施减少损失**。袖手旁观可能影响理赔。", "en": "After an insured event, the insured must take **reasonable steps to reduce the loss**. Doing nothing may affect the claim."},
+      {"t": "p", "zh": "以商业大楼失火为例，合理的行动包括：", "en": "In a fire at a commercial building, reasonable steps include:"},
+      {"t": "ul", "items": [
+        {"zh": "马上通知消防局", "en": "Calling the fire brigade at once"},
+        {"zh": "疏散员工和客户", "en": "Getting staff and customers out"},
+        {"zh": "用灭火器控制火势，启动灭火系统", "en": "Using extinguishers and switching on the fire suppression system"}
+      ]},
+      {"t": "trap", "zh": "这是受保人的 **义务**，不是保险公司的好意请求。做得好，索赔也可能处理得更顺利。", "en": "This is the insured's **duty**, not a favour to the insurer. Doing it well may also help the claim go smoothly."}
+    ]}
+  ],
+  "numbers": [
+    {"n": "6 项", "n_en": "6 principles", "zh": "至高真诚、保险利益、赔偿、代位求偿、分摊、近因", "en": "Utmost good faith, insurable interest, indemnity, subrogation, contribution, proximate cause", "pg": 34},
+    {"n": "附表 9（第 129 条）", "n_en": "Schedule 9 (s.129)", "zh": "2013 年金融服务法令：透露义务、违约补救、不可抗辩", "en": "Financial Services Act 2013: disclosure, remedies and incontestability", "pg": 35},
+    {"n": "附表 8（第 128 条）", "n_en": "Schedule 8 (s.128)", "zh": "2013 年金融服务法令：人寿保险的保险利益", "en": "Financial Services Act 2013: insurable interest in life insurance", "pg": 44},
+    {"n": "第 4 段", "n_en": "Paragraph 4", "zh": "附表 9：非消费者契约签约前的透露义务", "en": "Schedule 9: disclosure before non-consumer contracts", "pg": 35},
+    {"n": "第 5 段", "n_en": "Paragraph 5", "zh": "附表 9：消费者契约签约前的透露义务", "en": "Schedule 9: disclosure before consumer contracts", "pg": 37},
+    {"n": "第 11 段", "n_en": "Paragraph 11", "zh": "附表 9：保险公司签约前的义务", "en": "Schedule 9: the insurer's duty before contract", "pg": 37},
+    {"n": "4 种", "n_en": "4 exceptions", "zh": "不必透露：降低风险、众所周知、公司已知、公司放弃", "en": "No need to disclose: lowers risk, common knowledge, already known, waived", "pg": 36},
+    {"n": "2 年", "n_en": "2 years", "zh": "人寿保单在受保人在世时生效超过两年，不可抗辩", "en": "A life policy in force over two years while the life insured is alive is incontestable", "pg": 43},
+    {"n": "2 个时间", "n_en": "2 points in time", "zh": "普通保险的保险利益：开始时和损失发生时", "en": "General insurance needs insurable interest at the start and at the loss", "pg": 55},
+    {"n": "1906", "n_en": "1906", "zh": "海上保险法令：海运货物保单可以自由转让", "en": "Marine Insurance Act: cargo policies are freely assignable", "pg": 58},
+    {"n": "5 个条件", "n_en": "5 conditions", "zh": "分摊：生效、共同利益、共同风险、相同对象、有法律效力", "en": "Contribution: in force, common interest, common peril, same subject matter, enforceable", "pg": 62},
+    {"n": "1907", "n_en": "1907", "zh": "Pawsey 案，近因的经典定义", "en": "The Pawsey case, the classic definition of proximate cause", "pg": 64}
+  ],
+  "cards": [
+    {"f": {"zh": "保险六大原则", "en": "The six principles of insurance"}, "b": {"zh": "至高真诚、保险利益、赔偿、代位求偿、分摊、近因", "en": "Utmost good faith, insurable interest, indemnity, subrogation, contribution, proximate cause"}, "pg": 34},
+    {"f": {"zh": "什么是重要事实？", "en": "What is a material fact?"}, "b": {"zh": "会影响保险公司接不接受风险，或用什么条款的事实", "en": "A fact that affects whether the insurer accepts the risk, or on what terms"}, "pg": 37},
+    {"f": {"zh": "不必透露的四种事项", "en": "Four things you need not disclose"}, "b": {"zh": "降低风险的、众所周知的、保险公司已知道的、保险公司放弃的", "en": "Facts that lower the risk, common knowledge, facts already known, facts waived"}, "pg": 36},
+    {"f": {"zh": "保险公司签约前误导客户，后果？", "en": "The insurer misleads a client before contract. Result?"}, "b": {"zh": "投保人有权解除或取消契约", "en": "The policy owner may rescind or cancel the contract"}, "pg": 37},
+    {"f": {"zh": "无心违约：保费能保留吗？", "en": "Innocent breach: may the insurer keep the premium?"}, "b": {"zh": "不能。可以撤销保单，但不可保留保费", "en": "No. It may avoid the policy but not keep the premium"}, "pg": 38},
+    {"f": {"zh": "欺诈性违约：保费能保留吗？", "en": "Fraudulent breach: may the insurer keep the premium?"}, "b": {"zh": "能。撤销保单，并保留保费", "en": "Yes. It may avoid the policy and keep the premium"}, "pg": 38},
+    {"f": {"zh": "什么是消费者保险契约？", "en": "What is a consumer insurance contract?"}, "b": {"zh": "个人签订，目的完全与自己的贸易、业务或专业无关", "en": "Made by an individual, wholly unrelated to their trade, business or profession"}, "pg": 41},
+    {"f": {"zh": "E&O 保险保障谁？", "en": "Who does E&O cover protect?"}, "b": {"zh": "医生、律师、建筑师、顾问等专业人士（职业责任）", "en": "Professionals such as doctors, lawyers, architects and consultants"}, "pg": 42},
+    {"f": {"zh": "人寿保单不可抗辩的期限", "en": "When does a life policy become incontestable?"}, "b": {"zh": "受保人在世时，保单生效超过两年", "en": "After more than two years in force while the life insured is alive"}, "pg": 43},
+    {"f": {"zh": "过了两年还能抗辩吗？", "en": "Can it be challenged after two years?"}, "b": {"zh": "可以，但公司要证明涉及重要事项，而且是故意欺诈", "en": "Yes, if the insurer proves a material matter and deliberate fraud"}, "pg": 43},
+    {"f": {"zh": "人寿：保险利益何时要有？", "en": "Life: when must insurable interest exist?"}, "b": {"zh": "只在保单生效时", "en": "Only when the policy takes effect"}, "pg": 45},
+    {"f": {"zh": "普通：保险利益何时要有？", "en": "General: when must insurable interest exist?"}, "b": {"zh": "保险开始时，以及损失发生时", "en": "At the start and at the time of loss"}, "pg": 55},
+    {"f": {"zh": "海上：保险利益何时要有？", "en": "Marine: when must insurable interest exist?"}, "b": {"zh": "损失发生时，因为货物途中常易手", "en": "At the time of loss, because cargo often changes hands"}, "pg": 55},
+    {"f": {"zh": "债权人可替债务人投保多少？", "en": "How much may a creditor insure a debtor for?"}, "b": {"zh": "以债务金额为限", "en": "Up to the amount of the debt"}, "pg": 45},
+    {"f": {"zh": "医药卡讲赔偿吗？", "en": "Does a medical card indemnify?"}, "b": {"zh": "讲。补偿实际医疗费，以保单限额为上限", "en": "Yes. It repays actual medical costs up to the policy limit"}, "pg": 47},
+    {"f": {"zh": "个人意外讲赔偿吗？", "en": "Does personal accident indemnify?"}, "b": {"zh": "不讲。付约定金额，也不分摊，通常没有代位求偿", "en": "No. It pays an agreed sum, with no contribution and usually no subrogation"}, "pg": 59},
+    {"f": {"zh": "保险契约的对象是什么？", "en": "What is the subject matter of the contract?"}, "b": {"zh": "受保人的财务利益，不是被保的物件", "en": "The insured's financial interest, not the thing insured"}, "pg": 54},
+    {"f": {"zh": "转让普通保单要先做什么？", "en": "What comes before assigning a general policy?"}, "b": {"zh": "事先取得保险公司同意；海运货物、遗嘱和法律的实施除外", "en": "Get the insurer's prior consent, except for marine cargo, wills and operation of law"}, "pg": 57},
+    {"f": {"zh": "海上保险怎样定全损赔款？", "en": "How is a marine total loss valued?"}, "b": {"zh": "按约定价值，不受后来市价影响", "en": "At the agreed value, whatever the later market price"}, "pg": 59},
+    {"f": {"zh": "什么是残值？", "en": "What is salvage?"}, "b": {"zh": "全损赔付后，保险公司接管受损财产，卖掉抵销赔款", "en": "After paying a total loss, the insurer takes the damaged property and sells it to offset the payment"}, "pg": 61},
+    {"f": {"zh": "分摊公式", "en": "Contribution formula"}, "b": {"zh": "该公司保险金额 ÷ 总保险金额 x 损失", "en": "Its sum insured ÷ total sum insured x the loss"}, "pg": 62},
+    {"f": {"zh": "近因是哪一个原因？", "en": "Which cause is the proximate cause?"}, "b": {"zh": "主导、有效的原因，不是时间或距离最近的", "en": "The dominant, effective cause, not the nearest in time or place"}, "pg": 64},
+    {"f": {"zh": "未受保与除外风险，哪个能加保？", "en": "Uninsured or excluded peril: which can be added?"}, "b": {"zh": "未受保风险可付额外保费加保；除外风险不可以（第 4 章讲批单时另有说法）", "en": "An uninsured peril, for extra premium. An excluded peril cannot be added (chapter 4 differs when it covers endorsements)"}, "pg": 65},
+    {"f": {"zh": "受保和未受保损失分不开，赔多少？", "en": "Insured and uninsured loss cannot be separated. How much is paid?"}, "b": {"zh": "全赔，只要不涉及除外风险", "en": "All of it, as long as no excluded peril is involved"}, "pg": 66},
+    {"f": {"zh": "火灾后的盗窃被排除，赔吗？", "en": "Theft after a fire is excluded. Is it paid?"}, "b": {"zh": "不赔，即使近因是火灾", "en": "No, even if fire is the proximate cause"}, "pg": 67},
+    {"f": {"zh": "事故后受保人有什么义务？", "en": "What must the insured do after an accident?"}, "b": {"zh": "采取合理措施，把损失减到最低", "en": "Take reasonable steps to keep the loss as small as possible"}, "pg": 67}
+  ]
+}

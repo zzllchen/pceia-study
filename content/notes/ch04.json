@@ -1,0 +1,247 @@
+{
+  "id": "ch04", "part": "A", "num": 4,
+  "title": {"zh": "保险契约", "en": "The insurance contract"},
+  "summary": {"zh": "保单就是一份契约。这一章讲契约怎样成立、保单由哪些部分组成，以及契约什么时候会无效、可撤销或不可执行。", "en": "A policy is a contract. This chapter covers how a contract is formed, what the parts of a policy are, and when a contract is void, voidable or unenforceable."},
+  "focus": [
+    {"zh": "有效契约的五个要素：献议和接受、意图、报酬、立约能力、法律形式", "en": "The five essentials of a valid contract: offer and acceptance, intention, consideration, capacity, legal form"},
+    {"zh": "献议、反献议和接受：谁提出，谁接受", "en": "Offer, counter-offer and acceptance: who makes each one"},
+    {"zh": "保单的六个部分，尤其是执行条款与附表", "en": "The six parts of a policy, above all the operative clause and the schedule"},
+    {"zh": "无效、可撤销、不可执行三种契约的分别", "en": "Void, voidable and unenforceable contracts"},
+    {"zh": "未成年人投保与转让保单：10 岁、16 岁、18 岁三条线", "en": "Minors buying and assigning policies: the lines at 10, 16 and 18"},
+    {"zh": "不利解释原则、单方性质、15 天冷静期", "en": "Contra proferentem, the unilateral contract, the 15-day cooling-off period"}
+  ],
+  "sections": [
+    {"id": "4.1", "pg": 100, "title": {"zh": "契约与契约法令", "en": "Contracts and contract law"}, "blocks": [
+      {"t": "p", "zh": "契约是有 **法律约束力** 的协议，法院会承认它，也会执行它。保单同样是契约，所以客户可以放心依靠它。", "en": "A contract is an agreement with **legal force**: the courts recognise it and enforce it. A policy is a contract too, so a client can rely on it."},
+      {"t": "table", "head": [{"zh": "法律", "en": "Law"}, {"zh": "管什么", "en": "What it covers"}], "rows": [
+        [{"zh": "1950 年契约法令（1974 年修订）", "en": "Contracts Act 1950 (revised 1974)"}, {"zh": "大多数契约的一般原则：形成、有效性、可执行性。包括买卖、就业、租用和保险", "en": "General rules for most contracts: formation, validity, enforceability. Covers sale, employment, hire and insurance"}],
+        [{"zh": "2013 年金融服务法令附表 9", "en": "Financial Services Act 2013, Schedule 9"}, {"zh": "保险契约的专门规定", "en": "Special rules for insurance contracts"}]
+      ]},
+      {"t": "key", "zh": "两者有冲突时，**以附表 9 为准**（附表 9 第 1(2) 段）。", "en": "If the two conflict, **Schedule 9 prevails** (Schedule 9, paragraph 1(2))."}
+    ]},
+    {"id": "4.1.1", "pg": 100, "title": {"zh": "保单的六个部分", "en": "Six parts of a policy"}, "blocks": [
+      {"t": "table", "head": [{"zh": "部分", "en": "Part"}, {"zh": "写什么", "en": "What it says"}, {"zh": "认出它", "en": "How to spot it"}], "rows": [
+        [{"zh": "序言条款", "en": "Recital clause"}, {"zh": "契约的当事人；投保书和声明是契约的基础；保费已付或同意付", "en": "The parties; the proposal and declaration as the basis of the contract; premium paid or agreed"}, {"zh": "谁和谁订约", "en": "Who is contracting"}],
+        [{"zh": "执行条款", "en": "Operative clause"}, {"zh": "承保范围：保单在什么情况下生效，什么事件会引发索赔", "en": "The scope of cover: when the policy operates and which event triggers a claim"}, {"zh": "发生什么就赔", "en": "What must happen"}],
+        [{"zh": "附表", "en": "Schedule"}, {"zh": "这位受保人、这项风险的个别资料", "en": "Details of this insured and this risk"}, {"zh": "姓名、日期、金额", "en": "Names, dates, amounts"}],
+        [{"zh": "除外责任", "en": "Exclusions"}, {"zh": "不在保障范围内的风险", "en": "Risks that are not covered"}, {"zh": "什么不赔", "en": "What is not paid"}],
+        [{"zh": "条件", "en": "Conditions"}, {"zh": "双方的职责、权利和义务", "en": "Duties, rights and obligations of both sides"}, {"zh": "要做到什么", "en": "What each side must do"}],
+        [{"zh": "见证声明（签名）", "en": "Attestation (signature)"}, {"zh": "授权人签名，确认保单真实有效", "en": "An authorised person signs to confirm the policy is genuine and valid"}, {"zh": "谁签名", "en": "Who signs"}]
+      ]},
+      {"t": "mnemo", "zh": "顺序记“序、执、附、除、条、签”。", "en": "R-O-S-E, then C and S: Recital, Operative, Schedule, Exclusions, then Conditions and Signature."},
+      {"t": "p", "zh": "执行条款的例子：寿险写明受保人身故时支付保险金额；普通保险写明承保的风险（例如火灾财产损失）和赔偿的基础。", "en": "Examples of an operative clause: a life policy says the sum insured is paid on death. A general policy names the risk covered (such as fire damage to property) and the basis of payment, which is indemnity."},
+      {"t": "p", "zh": "**附表** 常见的资料（不同保单会有不同）：", "en": "Details often found in the **schedule** (they vary by policy):"},
+      {"t": "ul", "items": [
+        {"zh": "受保人姓名；人寿保险还有出生日期或年龄", "en": "Name of the insured, plus date of birth or age for life cover"},
+        {"zh": "保险开始日期或保险期限；投保书和声明的日期", "en": "Start date or period of insurance; date of the proposal and declaration"},
+        {"zh": "受保利益的描述、风险状况、保险金额", "en": "Description of the interest insured, situation of the risk, sum insured"},
+        {"zh": "保费、服务税（如有）、印花税", "en": "Premium, service tax (if any), stamp duty"}
+      ]},
+      {"t": "p", "zh": "**除外责任** 有两个主要原因。战争、恐怖主义和核风险的损失是灾难性的；另一些风险由别的保单承保更合适，例如盗窃不在火灾保单内，要买商业盗窃保单。", "en": "There are two main reasons for an **exclusion**. War, terrorism and nuclear losses are catastrophic. Other risks belong in a separate policy: theft is not in a fire policy but in a burglary policy."},
+      {"t": "key", "zh": "部分除外风险可以加回保障：付额外保费，用 **批单** 附加到保单。", "en": "Some excluded risks can be added back: pay extra premium and add them by **endorsement**."},
+      {"t": "trap", "zh": "第 2 章比较未受保和除外风险时，课本说除外风险加钱也不能加保。题目讲 **批单**，跟本章；题目比较两种 **风险**，跟第 2 章。", "en": "When chapter 2 compares uninsured and excluded perils, the book says an excluded peril cannot be added even for more premium. If the question is about an **endorsement**, follow this chapter. If it compares the two **perils**, follow chapter 2."},
+      {"t": "table", "head": [{"zh": "条件的作用", "en": "What a condition can do"}, {"zh": "例子", "en": "Example"}], "rows": [
+        [{"zh": "赔偿的先决条件", "en": "Set a step before the insurer is liable"}, {"zh": "出事后必须立即通知保险公司", "en": "Tell the insurer at once after a loss"}],
+        [{"zh": "限制保障", "en": "Limit the cover"}, {"zh": "寿险生效首 12 个月内自杀不赔", "en": "No cover for suicide in the first 12 months of a life policy"}],
+        [{"zh": "给予特别权益", "en": "Give a special right"}, {"zh": "15 天的冷静期", "en": "The 15-day cooling-off period"}],
+        [{"zh": "关系到契约根本", "en": "Go to the root of the contract"}, {"zh": "付了保费，保险公司才承担风险", "en": "Premium must be paid before the insurer is on risk"}]
+      ]},
+      {"t": "trap", "zh": "执行条款与附表容易混淆。“**发生什么事就赔**”是执行条款；“**谁、多少钱、哪段时间**”是附表。", "en": "Operative clause or schedule? **What event leads to payment** is the operative clause. **Who, how much and for how long** is the schedule."},
+      {"t": "trap", "zh": "“附表”有两个意思：保单的附表是客户资料；金融服务法令的附表 8、附表 9 是法律条文。", "en": "“Schedule” has two meanings. A policy schedule holds the client's details. Schedules 8 and 9 of the Financial Services Act are legal provisions."}
+    ]},
+    {"id": "4.1.2", "pg": 101, "title": {"zh": "六大原则速览", "en": "The six principles at a glance"}, "blocks": [
+      {"t": "p", "zh": "第 2 章已经详细讲过，这里只要认得出每一项。", "en": "Chapter 2 covers these in full. Here you only need to recognise each one."},
+      {"t": "table", "head": [{"zh": "原则", "en": "Principle"}, {"zh": "一句话", "en": "In one line"}], "rows": [
+        [{"zh": "至高真诚（uberrimae fidei，第 2 章写作 uberrima fides）", "en": "Utmost good faith (uberrimae fidei, written uberrima fides in chapter 2)"}, {"zh": "双方都要诚实，并透露所有重要事实", "en": "Both sides are honest and disclose every material fact"}],
+        [{"zh": "保险利益", "en": "Insurable interest"}, {"zh": "对保险对象有法律或经济利益", "en": "A legal or financial interest in what is insured"}],
+        [{"zh": "赔偿", "en": "Indemnity"}, {"zh": "回到出事前的财务状况，不多也不少", "en": "Back to the financial position before the loss, no better and no worse"}],
+        [{"zh": "代位求偿", "en": "Subrogation"}, {"zh": "赔付后，保险公司代替受保人向有过错的第三方追讨", "en": "After paying, the insurer takes over the insured's rights against the party at fault"}],
+        [{"zh": "近因", "en": "Proximate cause"}, {"zh": "找出主导的原因（课本这里写“最直接的原因”），再看它是否受保", "en": "Find the dominant cause (the book says “most direct” here), then see if it is covered"}],
+        [{"zh": "分摊", "en": "Contribution"}, {"zh": "几份保单保同一风险，各公司按比例分担", "en": "Several policies on one risk: the insurers share the loss in proportion"}]
+      ]},
+      {"t": "key", "zh": "**赔偿、代位求偿、分摊** 都有同一个目的：不让受保人从损失中获利。", "en": "**Indemnity, subrogation and contribution** share one aim: the insured must not profit from a loss."},
+      {"t": "eg", "zh": "巴生一间店失火，救火的水也弄湿了墙壁。损失的近因是火灾，不是水。", "en": "A shop in Klang catches fire and the water used to fight it soaks the walls. The proximate cause of the loss is the fire, not the water."}
+    ]},
+    {"id": "4.2.1a", "pg": 103, "title": {"zh": "五个要素；献议、接受与意图", "en": "Five essentials; offer, acceptance and intention"}, "blocks": [
+      {"t": "ol", "items": [
+        {"zh": "**献议和接受**", "en": "**Offer and acceptance**"},
+        {"zh": "**建立法律关系的意图**", "en": "**Intention to create legal relations**"},
+        {"zh": "**报酬**", "en": "**Consideration**"},
+        {"zh": "**法定／立约能力**", "en": "**Legal capacity to contract**"},
+        {"zh": "**法律形式**", "en": "**Legal form**"}
+      ]},
+      {"t": "mnemo", "zh": "记“献、意、报、能、式”：有人提出和接受，真心想签，互相付出，有能力签，形式合法。", "en": "“On Insurance Contracts, Check Form”: Offer and acceptance, Intention, Consideration, Capacity, Form."},
+      {"t": "table", "head": [{"zh": "动作", "en": "Action"}, {"zh": "谁做", "en": "Who"}, {"zh": "法律上是", "en": "In law it is"}], "rows": [
+        [{"zh": "交上填好并签名的投保申请表格", "en": "Sends in a completed, signed proposal form"}, {"zh": "投保人", "en": "Proposer"}, {"zh": "献议", "en": "Offer"}],
+        [{"zh": "缮发保单或临时保险凭证（承保通知书）", "en": "Issues a policy or cover note"}, {"zh": "保险公司", "en": "Insurer"}, {"zh": "接受", "en": "Acceptance"}],
+        [{"zh": "愿意承保，但修改条款或加条件", "en": "Will cover, but with changed terms or conditions"}, {"zh": "保险公司", "en": "Insurer"}, {"zh": "反献议", "en": "Counter-offer"}],
+        [{"zh": "答应或不答应修改后的条款", "en": "Agrees or does not agree to the new terms"}, {"zh": "投保人", "en": "Proposer"}, {"zh": "接受或拒绝反献议", "en": "Accepts or rejects the counter-offer"}],
+        [{"zh": "完全不承保", "en": "Declines the risk"}, {"zh": "保险公司", "en": "Insurer"}, {"zh": "拒绝，契约没有成立", "en": "Rejection: no contract"}]
+      ]},
+      {"t": "key", "zh": "通常是 **投保人提出献议，保险公司接受**。表格可以直接交给公司，也可以经代理员提交，所以代理员不是契约的必要要素。", "en": "Normally the **proposer makes the offer and the insurer accepts**. The form can go straight to the insurer or through an agent, so an agent is not an essential of the contract."},
+      {"t": "eg", "zh": "怡保的林先生投保寿险，公司说要加收 20% 保费才接受。这是反献议。林先生答应，契约才成立。", "en": "Mr Lim in Ipoh applies for life cover. The insurer will accept only with 20% more premium. That is a counter-offer. There is a contract only once Mr Lim agrees."},
+      {"t": "p", "zh": "无论口头或书面契约，双方都要 **意见一致**（consensus ad idem）：对所有条款和基本要素有相同的理解。投保人用提交表格来表示意图；保险公司用评估申请、缮发保单或提出反献议来表示。", "en": "Whether oral or written, a contract needs **consensus ad idem**, a meeting of minds: both sides understand all the terms and basic elements in the same way. A proposer shows intention by sending in the form. An insurer shows it by assessing the proposal, issuing the policy or making a counter-offer."},
+      {"t": "trap", "zh": "意图看 **外在的行为和言辞**，不看心里没有说出来的想法。课本自测题问契约有法律约束力的关键特征，标准答案是 **建立法律关系的意图**，不是自由缔约、善意或盖章。", "en": "Intention is judged by **outward acts and words**, not by what someone secretly thinks. The book's self-test asks for the key feature that makes a contract legally binding. Its answer is the **intention to create legal relations**, not free choice, good faith or a seal."}
+    ]},
+    {"id": "4.2.1b", "pg": 103, "title": {"zh": "报酬与“保障前付款”", "en": "Consideration and cash before cover"}, "blocks": [
+      {"t": "p", "zh": "报酬是双方互相付出的代价：一方得到权利或好处，另一方承担负担、损失或责任。", "en": "Consideration is what each side gives in exchange: one side gains a right or benefit, the other takes on a burden, loss or duty."},
+      {"t": "table", "head": [{"zh": "谁", "en": "Who"}, {"zh": "付出的报酬", "en": "Consideration given"}], "rows": [
+        [{"zh": "投保人", "en": "Policyholder"}, {"zh": "保费", "en": "The premium"}],
+        [{"zh": "保险公司", "en": "Insurer"}, {"zh": "承诺承保或赔偿", "en": "The promise to cover or indemnify"}]
+      ]},
+      {"t": "trap", "zh": "这里的“报酬”是法律用语，不是薪水，也不是代理员的佣金。", "en": "“Consideration” is a legal term. It is not a salary, and not the agent's commission."},
+      {"t": "table", "head": [{"zh": "情况", "en": "Situation"}, {"zh": "规则", "en": "Rule"}], "rows": [
+        [{"zh": "英国法律", "en": "English law"}, {"zh": "同意付保费就够了，还没有付款，契约也可能成立", "en": "Agreeing to pay is enough. A contract may exist before any payment"}],
+        [{"zh": "马来西亚：汽车、个人旅行、个人意外保险", "en": "Malaysia: motor, personal travel, personal accident"}, {"zh": "“保障前付款”：实际付了保费，契约才完成，公司才承担风险", "en": "“Cash before cover”: the premium must actually be paid to complete the contract and put the insurer on risk"}],
+        [{"zh": "海上保险", "en": "Marine"}, {"zh": "公司常预先同意延长保障，额外保费事后才算", "en": "The insurer often agrees in advance to extend cover and works out the extra premium later"}]
+      ]},
+      {"t": "key", "zh": "**契约成立** 和 **风险开始** 可以是两个时间。保险公司可以规定，收到保费之前不承担风险。", "en": "**Contract formed** and **risk started** can be two different moments. An insurer may say it is not on risk until the premium is paid."}
+    ]},
+    {"id": "4.2.1c", "pg": 104, "title": {"zh": "立约能力与未成年人", "en": "Capacity and minors"}, "blocks": [
+      {"t": "p", "zh": "双方通常要达到法定年龄、心智健全，而且没有受到胁迫或不当影响。在保险中，**未满 18 岁** 就是未成年人，一般没有权利签约。", "en": "Both sides must normally be of legal age, of sound mind, and free from coercion or undue influence. In insurance a **minor is anyone under 18**, who generally cannot contract."},
+      {"t": "p", "zh": "2013 年金融服务法令第 128 条和附表 8 第 4 段开了例外，让未成年人投保 **人寿保险**。对象可以是自己，或自己有保险利益的人。", "en": "Section 128 and Schedule 8 paragraph 4 of the Financial Services Act 2013 make an exception and let minors buy **life insurance**. They may insure themselves or someone in whom they have an insurable interest."},
+      {"t": "table", "head": [{"zh": "年龄", "en": "Age"}, {"zh": "投保人寿保险", "en": "Buy life cover"}, {"zh": "转让自己的寿险保单", "en": "Assign own life policy"}, {"zh": "接受寿险保单的转让", "en": "Take an assignment"}], "rows": [
+        [{"zh": "满 10 岁，未满 16 岁", "en": "10 to under 16"}, {"zh": "可以，要书面同意", "en": "Yes, with written consent"}, {"zh": "可以，要书面同意", "en": "Yes, with written consent"}, {"zh": "可以，要书面同意", "en": "Yes, with written consent"}],
+        [{"zh": "满 16 岁，未满 18 岁", "en": "16 to under 18"}, {"zh": "可以，不用同意", "en": "Yes, no consent needed"}, {"zh": "可以，要书面同意", "en": "Yes, with written consent"}, {"zh": "可以", "en": "Yes"}]
+      ]},
+      {"t": "key", "zh": "书面同意来自 **父母或监护人**。**投资连接保险**（第 5 章写作“投资连结”）要满 **18 岁** 才可以投保。", "en": "The written consent comes from a **parent or guardian**. **Investment-linked** cover needs age **18** or above."},
+      {"t": "trap", "zh": "满 16 岁的分别：**投保** 不用同意，**转让自己的保单** 还是要书面同意。", "en": "At 16 the rule splits: **buying** needs no consent, but **assigning your own policy** still needs written consent."},
+      {"t": "p", "zh": "保险公司也要有立约能力。它根据 2016 年公司法令注册为公众公司，是独立的法人，与股东分开，所以可以用自己的名义签约。还不起债时，它可能被清盘或清算。", "en": "The insurer needs capacity too. It is registered as a public company under the Companies Act 2016 and is a legal person separate from its shareholders, so it can contract in its own name. If it cannot pay its debts it may be wound up or liquidated."}
+    ]},
+    {"id": "4.2.1d", "pg": 105, "title": {"zh": "法律形式与冷静期", "en": "Legal form and the cooling-off period"}, "blocks": [
+      {"t": "p", "zh": "书面形式有两个好处：内容更明确，也避免人们一时冲动就签约。", "en": "Writing has two benefits: the terms are clearer, and people are less likely to sign on impulse."},
+      {"t": "table", "head": [{"zh": "法律", "en": "Law"}, {"zh": "对形式的要求", "en": "Form required"}], "rows": [
+        [{"zh": "马来西亚", "en": "Malaysia"}, {"zh": "所有保险契约都要书面", "en": "All insurance contracts must be in writing"}],
+        [{"zh": "英国法律", "en": "English law"}, {"zh": "一般不必书面，可以口头给予保障，例如通过电话", "en": "Writing is generally not needed. Cover can be given orally, for example by phone"}],
+        [{"zh": "1906 年海上保险法令第 22 条", "en": "Marine Insurance Act 1906, section 22"}, {"zh": "海上保险契约必须书面，这是英国规则的例外", "en": "Marine contracts must be in writing, the exception to the English rule"}],
+        [{"zh": "1987 年陆路交通法令第 91 条", "en": "Road Transport Act 1987, section 91"}, {"zh": "车险要有生效中的保单；文件须按规定格式签发并交付", "en": "Motor cover needs a policy in force, with the document issued in the set form and delivered"}]
+      ]},
+      {"t": "key", "zh": "人寿保单 **递送后 15 天内**，投保人可以退回保单来取消，保险公司要立即退还全部保费（2013 年金融服务法令附表 8 第 2 段）。这段时间叫冷静期，也叫免费阅览期或自由阅览期。", "en": "Within **15 days after a life policy is delivered**, the policyholder may return it to cancel, and the insurer must refund the full premium at once (Financial Services Act 2013, Schedule 8, paragraph 2). This is the cooling-off or free look period."},
+      {"t": "now", "zh": "现行法律同样给 15 天，但保险公司可以从退款中扣除体检费用（附表 8 第 2 段）。考试以课本为准：退还全部保费。", "en": "The law today also gives 15 days, but the insurer may deduct the cost of a medical examination from the refund (Schedule 8, paragraph 2). The exam follows the book: a full refund."},
+      {"t": "trap", "zh": "15 天从 **保单递送** 开始算，不是从填表或付保费那天算。", "en": "The 15 days run from **delivery of the policy**, not from the day of the proposal or the payment."}
+    ]},
+    {"id": "4.2.1e", "pg": 105, "title": {"zh": "解释、责任与违约", "en": "Interpretation, duties and breach"}, "blocks": [
+      {"t": "key", "zh": "**不利解释原则**（contra proferentem）：条款含糊时，通常按 **对受保人有利** 的意思解释，因为契约由保险公司起草，它本来有机会写清楚。", "en": "**Contra proferentem**: an unclear term is normally read **in favour of the insured**, because the insurer drafted the contract and had the chance to make it clear."},
+      {"t": "eg", "zh": "车险保单保障“碰撞”，却没有说明撞到路边石墩算不算。这种含糊很可能按对车主有利的意思解释。", "en": "A motor policy covers “collision” but does not say if hitting a roadside bollard counts. The unclear word is likely to be read in the owner's favour."},
+      {"t": "table", "head": [{"zh": "投保人的责任", "en": "Policyholder's duties"}, {"zh": "保险公司的责任", "en": "Insurer's duties"}], "rows": [
+        [{"zh": "支付保费", "en": "Pay the premium"}, {"zh": "提供约定的保障", "en": "Provide the agreed cover"}],
+        [{"zh": "及时报告索赔", "en": "Report claims promptly"}, {"zh": "调查并支付有效的索赔", "en": "Investigate and pay valid claims"}],
+        [{"zh": "索赔时与保险公司合作", "en": "Cooperate during a claim"}, {"zh": "及时、准确地提供保单和索赔资料", "en": "Give timely, accurate policy and claim information"}]
+      ]},
+      {"t": "table", "head": [{"zh": "谁违约", "en": "Who is in breach"}, {"zh": "可能的后果", "en": "Possible result"}], "rows": [
+        [{"zh": "保险公司", "en": "Insurer"}, {"zh": "赔偿受保人，金额等于契约正常履行时应得的利益", "en": "Pays damages equal to what the insured would have received if the contract had been performed"}],
+        [{"zh": "受保人（例如不付保费）", "en": "Insured (such as not paying the premium)"}, {"zh": "保险公司可以取消保单", "en": "The insurer may cancel the policy"}]
+      ]}
+    ]},
+    {"id": "4.2.2", "pg": 106, "title": {"zh": "无效、可撤销、不可执行", "en": "Void, voidable and unenforceable"}, "blocks": [
+      {"t": "table", "head": [{"zh": "类型", "en": "Type"}, {"zh": "状态", "en": "Status"}, {"zh": "常见原因", "en": "Common reasons"}, {"zh": "例子", "en": "Example"}], "rows": [
+        [{"zh": "无效", "en": "Void"}, {"zh": "根本不是契约，谁都不受约束", "en": "Not a contract at all. Binds no one"}, {"zh": "缺少献议、接受、报酬等基本要素，或契约非法、违反公共政策", "en": "An essential such as offer, acceptance or consideration is missing, or it is illegal or against public policy"}, {"zh": "为陌生人投保寿险，没有保险利益", "en": "Life cover on a stranger, with no insurable interest"}],
+        [{"zh": "可撤销", "en": "Voidable"}, {"zh": "有效，直到被宣布无效", "en": "Valid until set aside"}, {"zh": "胁迫、不当影响、虚假陈述", "en": "Coercion, undue influence, misrepresentation"}, {"zh": "投保人故意隐瞒旧病", "en": "The proposer deliberately hides an old illness"}],
+        [{"zh": "不可执行", "en": "Unenforceable"}, {"zh": "可能要素齐全，但法律上执行不了", "en": "May have every essential, but cannot be enforced in law"}, {"zh": "书写方式不合规定、没有行为能力、超过诉讼时效", "en": "Not in the written form required, no capacity, or out of time to sue"}, {"zh": "过了诉讼时效才起诉", "en": "Suing after the limitation period"}]
+      ]},
+      {"t": "mnemo", "zh": "无效是“从来没有”；可撤销是“现在有，可以取消”；不可执行是“有，但法院帮不上忙”。", "en": "Void: never was. Voidable: is, but can be ended. Unenforceable: is, but the court cannot help."},
+      {"t": "p", "zh": "另外两种会导致无效的情况：双方从一开始就没有意见一致；没有履行保单的先决条件，例如寿险要求先付保费才开始保障。", "en": "Two more situations can make a contract void: the parties never had a meeting of minds, or a condition precedent was not met, such as a life policy that needs the premium paid before cover starts."},
+      {"t": "p", "zh": "投保人为自己或附表 8 列明的人以外的人投保寿险时，**投保时** 必须对那个人的生命有保险利益，否则保单无效。", "en": "When a policyholder insures the life of anyone other than themselves or a person listed in Schedule 8, there must be an insurable interest in that life **when the policy is taken out**. If not, the policy is void."},
+      {"t": "key", "zh": "可撤销契约由受害方选择。**撤销**：当作从来没有存在过。**确认**：继续有效。", "en": "With a voidable contract the injured party chooses. **Rescind** it and it is treated as if it never existed. **Affirm** it and it stays valid."},
+      {"t": "trap", "zh": "课本有几处前后说法不同。非法活动的保单：一处说无效，一处说不可执行。错误：一处说无效，一处说可撤销。谁可以撤销：一处说受害方，一处说任何一方。选项里只出现其中一个说法时，就选那个；看到“**有效，但可以撤销**”，就是可撤销契约。", "en": "The book is not consistent in a few places. A policy for illegal acts is called void in one place and unenforceable in another. Mistake is called void, then voidable. The right to rescind belongs to the injured party, then to either party. If only one of these appears among the options, choose it. If you read “**valid, but can be rescinded**”, it is a voidable contract."},
+      {"t": "p", "zh": "附表 9 第 11(1) 段禁止保险公司、代理员、经纪人和财务顾问用下面的手法，诱使人签订、更改或续保：", "en": "Schedule 9 paragraph 11(1) forbids insurers, agents, brokers and financial advisers from using these means to get someone to take out, change or renew a contract:"},
+      {"t": "ul", "items": [
+        {"zh": "误导、虚假或欺骗的陈述，不论是不是欺诈", "en": "A misleading, false or deceptive statement, whether fraudulent or not"},
+        {"zh": "以欺诈手段隐瞒重要事实", "en": "Fraudulently hiding a material fact"},
+        {"zh": "代理员使用保险公司没有授权的销售手册或销售说明", "en": "For an agent, using a sales brochure or illustration the insurer has not authorised"}
+      ]},
+      {"t": "key", "zh": "被这样诱导的人可以 **撤销** 契约。1950 年契约法令第 19 条：因胁迫而同意的一方，也可以选择撤销。", "en": "A person induced in this way may **rescind** the contract. Under section 19 of the Contracts Act 1950, a party whose consent was forced by coercion may also choose to rescind."}
+    ]},
+    {"id": "4.2.3", "pg": 108, "title": {"zh": "单方性质与欺诈", "en": "Unilateral nature and fraud"}, "blocks": [
+      {"t": "key", "zh": "保险契约（尤其是寿险）是 **单方** 契约：只有 **保险公司** 作出有法律约束力的承诺。投保人付了保费，公司就要提供保障，投保人不用再作其他承诺。", "en": "An insurance contract, life cover above all, is **unilateral**: only the **insurer** makes a legally binding promise. Once the premium is paid, the insurer must provide the cover, and the policyholder makes no further promise."},
+      {"t": "trap", "zh": "单方不等于“只有一个人签约”。契约仍然有两方，只是作出约束性承诺的是一方。买卖契约多数是 **双边**：两边都承担义务。", "en": "Unilateral does not mean only one party. There are still two parties, but only one makes a binding promise. Most sale contracts are **bilateral**: both sides take on duties."},
+      {"t": "p", "zh": "**欺诈** 是故意歪曲重要事实，影响保单的缮发、定价或条款。例如隐瞒已有的疾病，或假装死亡来领取死亡利益。", "en": "**Fraud** is deliberately misstating a material fact so that it affects the issue, price or terms of a policy. Hiding an existing illness and faking a death to collect the benefit are both fraud."},
+      {"t": "p", "zh": "发现欺诈后，保险公司可能采取下列行动，要看保单条款和当地法律：", "en": "Once fraud is found, an insurer may take these steps, depending on the policy terms and the local law:"},
+      {"t": "ul", "items": [
+        {"zh": "追溯增加保费", "en": "Raise the premium with retrospective effect"},
+        {"zh": "取消保单", "en": "Cancel the policy"},
+        {"zh": "拒绝支付索赔", "en": "Refuse to pay the claim"},
+        {"zh": "对欺诈的一方采取法律行动", "en": "Take legal action against the party who committed the fraud"}
+      ]}
+    ]},
+    {"id": "4.3", "pg": 109, "title": {"zh": "填写投保申请表格", "en": "Filling in the proposal form"}, "blocks": [
+      {"t": "ol", "items": [
+        {"zh": "**提供全面的资料**：个人情况、病史和其他影响风险评估的因素", "en": "**Give full information**: personal details, medical history and anything else that affects the assessment of the risk"},
+        {"zh": "**不懂就问**：向代理员或顾问请教，明白自己的回答有什么影响", "en": "**Ask when unsure**: get guidance from an agent or adviser and know what your answers mean"},
+        {"zh": "**提交前检查**：改正错误，补上遗漏", "en": "**Check before sending**: correct mistakes and fill in gaps"}
+      ]},
+      {"t": "key", "zh": "表格要 **准确、如实**。它就是投保人的献议，也是契约的基础。", "en": "The form must be **accurate and truthful**. It is the proposer's offer and the basis of the contract."}
+    ]},
+    {"id": "4.4", "pg": 109, "title": {"zh": "争议解决：调解", "en": "Settling disputes: mediation"}, "blocks": [
+      {"t": "p", "zh": "调解是一种替代争议解决（ADR）程序。**中立的第三方**（调解员）协助双方找到都能接受的方案。", "en": "Mediation is a form of alternative dispute resolution (ADR). A **neutral third party**, the mediator, helps both sides reach a solution they can both accept."},
+      {"t": "table", "head": [{"zh": "优势", "en": "Advantage"}, {"zh": "为什么", "en": "Why"}], "rows": [
+        [{"zh": "保密性", "en": "Confidentiality"}, {"zh": "谈话内容不公开，双方可以坦白说", "en": "Talks stay private, so both sides can speak freely"}],
+        [{"zh": "成本效益", "en": "Cost-effectiveness"}, {"zh": "手续较少，通常比诉讼或仲裁便宜；双方可以商定怎样分担费用", "en": "Fewer formalities, usually cheaper than court or arbitration; the parties can agree how to split the fee"}],
+        [{"zh": "灵活性", "en": "Flexibility"}, {"zh": "双方一起设计适合自己的方案", "en": "The parties shape a solution that suits them"}],
+        [{"zh": "维护关系", "en": "Preserving the relationship"}, {"zh": "重视沟通和合作，争议之后还可以继续来往", "en": "It favours open talk, so the relationship can go on afterwards"}]
+      ]},
+      {"t": "trap", "zh": "调解员 **协助** 双方达成协议，不是像法官那样作出判决。", "en": "A mediator **helps** the parties agree. The mediator does not give a judgment as a judge does."}
+    ]},
+    {"id": "4.5", "pg": 110, "title": {"zh": "数码化对保险契约的影响", "en": "Digital insurance contracts"}, "blocks": [
+      {"t": "table", "head": [{"zh": "三个好处", "en": "Three benefits"}, {"zh": "怎样做到", "en": "How"}], "rows": [
+        [{"zh": "简化流程", "en": "Simpler process"}, {"zh": "在线填表、自动承保，更快缮发保单", "en": "Online forms and automated underwriting, so policies are issued faster"}],
+        [{"zh": "提高透明度", "en": "More transparency"}, {"zh": "区块链记录不能篡改，双方看到同样的资料", "en": "Blockchain records cannot be altered, and both sides see the same information"}],
+        [{"zh": "自动处理索赔", "en": "Automatic claims"}, {"zh": "智能契约在条件符合时自动赔付", "en": "A smart contract pays by itself once the set conditions are met"}]
+      ]},
+      {"t": "table", "head": [{"zh": "四个挑战", "en": "Four challenges"}, {"zh": "保险公司要做什么", "en": "What the insurer must do"}], "rows": [
+        [{"zh": "数据安全", "en": "Data security"}, {"zh": "加强网络安全，遵守 GDPR 等数据保护法规", "en": "Strong cyber security, and follow data protection rules such as the GDPR"}],
+        [{"zh": "隐私", "en": "Privacy"}, {"zh": "收集和使用个人资料前，取得知情同意", "en": "Get informed consent before collecting and using personal data"}],
+        [{"zh": "法律效力", "en": "Legal validity"}, {"zh": "符合电子契约和电子签名的法律要求", "en": "Meet the legal rules on electronic contracts and signatures"}],
+        [{"zh": "客户教育", "en": "Customer education"}, {"zh": "让客户明白在线交易的权利、责任和风险", "en": "Help clients understand their rights, duties and risks online"}]
+      ]},
+      {"t": "eg", "zh": "三个用途：在线比较价格和购买保单；航班延误时智能契约自动赔付；把保单、批单和理赔记录存在区块链上。", "en": "Three uses: comparing prices and buying a policy online; a smart contract that pays by itself when a flight is delayed; keeping policies, endorsements and claim records on a blockchain."},
+      {"t": "trap", "zh": "题目常把好处和挑战混在一起。**变快、变透明、自动赔** 是好处；**安全、隐私、合法、教育** 是要解决的问题。", "en": "Questions like to mix benefits with challenges. **Faster, clearer, automatic** are benefits. **Security, privacy, validity, education** are issues to solve."}
+    ]}
+  ],
+  "numbers": [
+    {"n": "1950", "n_en": "1950", "zh": "契约法令（1974 年修订），管大多数契约", "en": "Contracts Act (revised 1974), which governs most contracts", "pg": 100},
+    {"n": "附表 9 第 1(2) 段", "n_en": "Schedule 9, para 1(2)", "zh": "与 1950 年契约法令冲突时，以附表 9 为准", "en": "Schedule 9 prevails over the Contracts Act 1950 if they conflict", "pg": 100},
+    {"n": "6 个", "n_en": "6 parts", "zh": "保单的部分：序言、执行、附表、除外责任、条件、签名", "en": "Parts of a policy: recital, operative, schedule, exclusions, conditions, signature", "pg": 100},
+    {"n": "12 个月", "n_en": "12 months", "zh": "寿险生效后这段时间内自杀，不受保障", "en": "Suicide within this time from the start of a life policy is not covered", "pg": 101},
+    {"n": "5 个", "n_en": "5 essentials", "zh": "有效契约的要素", "en": "Essentials of a valid contract", "pg": 103},
+    {"n": "18 岁", "n_en": "Age 18", "zh": "未满就是未成年人；投资连接保险的最低年龄", "en": "Anyone younger is a minor; minimum age for investment-linked cover", "pg": 104},
+    {"n": "10 岁", "n_en": "Age 10", "zh": "有父母或监护人书面同意，可以投保寿险的最低年龄", "en": "Lowest age for life cover, with a parent's or guardian's written consent", "pg": 104},
+    {"n": "16 岁", "n_en": "Age 16", "zh": "投保寿险不用同意；转让自己的保单仍要书面同意", "en": "Can buy life cover without consent; assigning one's own policy still needs written consent", "pg": 104},
+    {"n": "第 128 条", "n_en": "Section 128", "zh": "2013 年金融服务法令：连同附表 8 第 4 段，让未成年人投保寿险", "en": "Financial Services Act 2013: with Schedule 8 paragraph 4, lets minors buy life cover", "pg": 104},
+    {"n": "2016", "n_en": "2016", "zh": "公司法令：保险公司依此注册为公众公司", "en": "Companies Act: insurers are registered as public companies under it", "pg": 104},
+    {"n": "15 天", "n_en": "15 days", "zh": "人寿保单递送后的冷静期（附表 8 第 2 段）", "en": "Cooling-off period after a life policy is delivered (Schedule 8, paragraph 2)", "pg": 105},
+    {"n": "1906，第 22 条", "n_en": "1906, section 22", "zh": "海上保险法令：海上保险契约必须书面", "en": "Marine Insurance Act: marine contracts must be in writing", "pg": 105},
+    {"n": "1987，第 91 条", "n_en": "1987, section 91", "zh": "陆路交通法令：车险要有生效中的保单", "en": "Road Transport Act: motor cover needs a policy in force", "pg": 105},
+    {"n": "附表 9 第 11(1) 段", "n_en": "Schedule 9, para 11(1)", "zh": "禁止用误导、隐瞒或未授权的销售资料诱使人投保", "en": "No misleading statements, concealment or unauthorised sales material to win business", "pg": 107},
+    {"n": "第 19 条", "n_en": "Section 19", "zh": "1950 年契约法令：受胁迫的一方可以撤销契约", "en": "Contracts Act 1950: a party who was coerced may rescind", "pg": 107}
+  ],
+  "cards": [
+    {"f": {"zh": "契约是什么？", "en": "What is a contract?"}, "b": {"zh": "有法律约束力的协议，法院会承认和执行", "en": "An agreement with legal force that the courts recognise and enforce"}, "pg": 100},
+    {"f": {"zh": "附表 9 与契约法令冲突，以谁为准？", "en": "Schedule 9 conflicts with the Contracts Act. Which wins?"}, "b": {"zh": "2013 年金融服务法令附表 9", "en": "Schedule 9 of the Financial Services Act 2013"}, "pg": 100},
+    {"f": {"zh": "序言条款", "en": "Recital clause"}, "b": {"zh": "说明契约的当事人，并指出投保书和声明是契约的基础", "en": "States the parties and that the proposal and declaration are the basis of the contract"}, "pg": 100},
+    {"f": {"zh": "执行条款", "en": "Operative clause"}, "b": {"zh": "说明保单何时生效、什么事件会引发索赔", "en": "Says when the policy operates and which event triggers a claim"}, "pg": 101},
+    {"f": {"zh": "保单附表", "en": "Policy schedule"}, "b": {"zh": "个别资料：姓名、期限、保险金额、保费、税", "en": "Individual details: name, period, sum insured, premium, taxes"}, "pg": 101},
+    {"f": {"zh": "除外风险怎样加回保障？", "en": "How is an excluded risk added back?"}, "b": {"zh": "部分除外风险可以：付额外保费，用批单附加", "en": "Some can be: pay extra premium and add them by endorsement"}, "pg": 101},
+    {"f": {"zh": "见证声明（签名）", "en": "Attestation (signature)"}, "b": {"zh": "授权人签名，确认保单真实有效", "en": "An authorised person signs to confirm the policy is genuine and valid"}, "pg": 101},
+    {"f": {"zh": "有效契约的五个要素", "en": "Five essentials of a valid contract"}, "b": {"zh": "献议和接受、意图、报酬、立约能力、法律形式", "en": "Offer and acceptance, intention, consideration, capacity, legal form"}, "pg": 103},
+    {"f": {"zh": "投保时谁提出献议？", "en": "Who makes the offer?"}, "b": {"zh": "投保人，提交填好并签名的投保申请表格", "en": "The proposer, by sending in a completed and signed proposal form"}, "pg": 103},
+    {"f": {"zh": "保险公司怎样表示接受？", "en": "How does the insurer accept?"}, "b": {"zh": "缮发保单或临时保险凭证（承保通知书）", "en": "By issuing a policy or a cover note"}, "pg": 103},
+    {"f": {"zh": "反献议是什么？", "en": "What is a counter-offer?"}, "b": {"zh": "保险公司愿意承保，但要修改条款或加条件；投保人可接受或拒绝", "en": "The insurer will cover on changed terms, which the proposer may accept or reject"}, "pg": 103},
+    {"f": {"zh": "Consensus ad idem", "en": "Consensus ad idem"}, "b": {"zh": "意见一致：双方对所有条款和基本要素有相同的理解", "en": "Meeting of minds: both sides understand all terms and basics in the same way"}, "pg": 103},
+    {"f": {"zh": "意图怎样判断？", "en": "How is intention judged?"}, "b": {"zh": "看外在的行为和言辞，不看内心的想法", "en": "By outward acts and words, not by private thoughts"}, "pg": 103},
+    {"f": {"zh": "双方的报酬分别是什么？", "en": "What is each side's consideration?"}, "b": {"zh": "投保人付保费；保险公司承诺承保或赔偿", "en": "The policyholder pays the premium; the insurer promises cover or indemnity"}, "pg": 103},
+    {"f": {"zh": "“保障前付款”适用于哪三种？", "en": "Which three classes are cash before cover?"}, "b": {"zh": "汽车保险、个人旅行保险、个人意外保险", "en": "Motor, personal travel and personal accident"}, "pg": 104},
+    {"f": {"zh": "15 岁可以投保寿险吗？", "en": "Can a 15-year-old buy life cover?"}, "b": {"zh": "可以，要有父母或监护人的书面同意", "en": "Yes, with the written consent of a parent or guardian"}, "pg": 104},
+    {"f": {"zh": "17 岁转让自己的寿险保单，要什么？", "en": "What does a 17-year-old need to assign their own life policy?"}, "b": {"zh": "父母或监护人的书面同意", "en": "Written consent of a parent or guardian"}, "pg": 104},
+    {"f": {"zh": "投资连接保险的最低年龄", "en": "Minimum age for investment-linked cover"}, "b": {"zh": "18 岁", "en": "18"}, "pg": 104},
+    {"f": {"zh": "人寿保险的冷静期", "en": "Cooling-off period for life cover"}, "b": {"zh": "保单递送后 15 天内可退回保单，取回全部保费", "en": "Return the policy within 15 days of delivery and get the full premium back"}, "pg": 105},
+    {"f": {"zh": "英国法律下哪种契约必须书面？", "en": "Under English law, which contract must be written?"}, "b": {"zh": "海上保险契约（1906 年海上保险法令第 22 条）", "en": "Marine insurance (Marine Insurance Act 1906, section 22)"}, "pg": 105},
+    {"f": {"zh": "Contra proferentem", "en": "Contra proferentem"}, "b": {"zh": "不利解释原则：条款含糊，按对受保人有利的意思解释", "en": "An unclear term is read in favour of the insured"}, "pg": 105},
+    {"f": {"zh": "无效契约", "en": "Void contract"}, "b": {"zh": "缺少基本要素，根本不是契约，对任何一方都没有约束力", "en": "An essential is missing. It is no contract at all and binds neither side"}, "pg": 106},
+    {"f": {"zh": "可撤销契约", "en": "Voidable contract"}, "b": {"zh": "有效，但可以选择撤销；例如因胁迫或虚假陈述而订立", "en": "Valid, but can be rescinded, for example after coercion or misrepresentation"}, "pg": 107},
+    {"f": {"zh": "不可执行的契约", "en": "Unenforceable contract"}, "b": {"zh": "可能要素齐全，但不能依法执行，例如超过诉讼时效", "en": "May have every essential but cannot be enforced, such as when it is out of time"}, "pg": 108},
+    {"f": {"zh": "为什么说保险是单方契约？", "en": "Why is insurance a unilateral contract?"}, "b": {"zh": "只有保险公司作出有法律约束力的承诺", "en": "Only the insurer makes a legally binding promise"}, "pg": 108},
+    {"f": {"zh": "调解的四个优势", "en": "Four advantages of mediation"}, "b": {"zh": "保密、省成本、灵活、维护关系", "en": "Confidential, cost-effective, flexible, preserves the relationship"}, "pg": 109},
+    {"f": {"zh": "智能契约", "en": "Smart contract"}, "b": {"zh": "预先设定的条件一符合，就自动执行和赔付", "en": "Runs and pays by itself once the set conditions are met"}, "pg": 110}
+  ]
+}

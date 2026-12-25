@@ -1,0 +1,2092 @@
+[
+ {
+  "id": "ch05-001",
+  "sec": "5.1",
+  "pg": 115,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "在保险代理关系中，“主方”通常是指谁？",
+   "en": "In an insurance agency, who is usually the “principal”?"
+  },
+  "o": [
+   {
+    "zh": "保单持有人",
+    "en": "The policy owner"
+   },
+   {
+    "zh": "保险公司",
+    "en": "The insurer"
+   },
+   {
+    "zh": "保险代理员",
+    "en": "The insurance agent"
+   },
+   {
+    "zh": "保单受益人",
+    "en": "The beneficiary"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "代理员代表另一方行事，被代表的一方就是主方，在保险业即保险公司。",
+   "en": "An agent acts for another party, the principal. In insurance that is the insurer."
+  },
+  "x": [
+   {
+    "zh": "保单持有人是与保险公司订约的第三方。",
+    "en": "The policy owner is the third party who contracts with the insurer."
+   },
+   null,
+   {
+    "zh": "代理员是代表主方行事的人。",
+    "en": "The agent is the one who acts for the principal."
+   },
+   {
+    "zh": "受益人领取赔偿，不参与代理关系。",
+    "en": "A beneficiary receives the payout and is not part of the agency."
+   }
+  ],
+  "past": [
+   "S1",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch05-002",
+  "sec": "5.1",
+  "pg": 115,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "根据 2013 年金融服务法令，代表保险公司做下列哪些事的人属于保险代理员？",
+   "en": "Under the Financial Services Act 2013, a person doing which of these for an insurer is an insurance agent?"
+  },
+  "st": [
+   {
+    "zh": "争取投保申请",
+    "en": "Obtaining proposals"
+   },
+   {
+    "zh": "洽谈保单",
+    "en": "Negotiating a policy"
+   },
+   {
+    "zh": "处理更新保单的事宜",
+    "en": "Handling renewal of a policy"
+   },
+   {
+    "zh": "代表客户比较多家公司的保单",
+    "en": "Comparing many insurers' policies for a client"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II 和 IV",
+    "en": "II and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "争取投保、洽谈保单、处理投保或更新事宜，都是代表保险公司的代理工作。",
+   "en": "Obtaining proposals, negotiating and handling renewals are all agency work done for the insurer."
+  },
+  "x": [
+   {
+    "zh": "漏了 III：更新保单也包括在内。",
+    "en": "This misses III. Renewal work is included."
+   },
+   {
+    "zh": "IV 是经纪人的工作，而且漏了 I 和 III。",
+    "en": "IV is broker's work, and I and III are missing."
+   },
+   null,
+   {
+    "zh": "IV 是代表客户，不是代表保险公司。",
+    "en": "IV acts for the client, not the insurer."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch05-004",
+  "sec": "5.1.1",
+  "pg": 115,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "拉姆告诉代理员他曾患心脏病，代理员没有写进投保书，也没有通知公司。双方没有串通。法律会怎样看待保险公司？",
+   "en": "Ram tells the agent he had heart disease. The agent leaves it off the form and does not tell the insurer. There was no collusion. How is the insurer treated in law?"
+  },
+  "o": [
+   {
+    "zh": "已经知道拉姆的病史",
+    "en": "As already knowing Ram's history"
+   },
+   {
+    "zh": "不知情，因此可以拒赔",
+    "en": "As unaware, so it may refuse to pay"
+   },
+   {
+    "zh": "只在代理员承认后才算知道",
+    "en": "As knowing only once the agent admits it"
+   },
+   {
+    "zh": "只在代理员没有违法时才算知道",
+    "en": "As knowing only if the agent broke no law"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "代理员洽谈保险时掌握的知识，被视为保险公司的知识。",
+   "en": "What an agent knows while negotiating insurance is treated as the insurer's knowledge."
+  },
+  "x": [
+   null,
+   {
+    "zh": "代理员知情就等于公司知情，公司不能说不知道。",
+    "en": "The agent knew, so the insurer cannot claim it did not."
+   },
+   {
+    "zh": "法律直接推定，不需要代理员承认。",
+    "en": "The law presumes it. No admission is needed."
+   },
+   {
+    "zh": "不管代理员有没有违反法令，这项推定都适用。",
+    "en": "The rule applies whether or not the agent broke the Act."
+   }
+  ],
+  "past": [
+   "S3",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch05-005",
+  "sec": "5.1.1",
+  "pg": 115,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "在哪一种情况下，代理员掌握的资料**不会**被视为保险公司的知识？",
+   "en": "In which case is an agent's knowledge **NOT** treated as the insurer's?"
+  },
+  "o": [
+   {
+    "zh": "代理员忘记把资料交给公司",
+    "en": "The agent forgot to pass it on"
+   },
+   {
+    "zh": "代理员违反了公司的内部指示",
+    "en": "The agent broke an internal instruction"
+   },
+   {
+    "zh": "代理员与投保人串通隐瞒事实",
+    "en": "The agent and policyholder colluded to hide it"
+   },
+   {
+    "zh": "代理员上任还不到一年",
+    "en": "The agent has served for under a year"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "投保人若与代理员串通或纵容，就不能靠这条规则保护自己。",
+   "en": "A policyholder who colludes with the agent cannot rely on this rule."
+  },
+  "x": [
+   {
+    "zh": "忘记转交不影响推定，公司仍算知道。",
+    "en": "Forgetting makes no difference. The insurer is still treated as knowing."
+   },
+   {
+    "zh": "违反指示或法令，推定依然有效。",
+    "en": "The rule holds even if the agent broke instructions or the Act."
+   },
+   null,
+   {
+    "zh": "服务年资与这条规则无关。",
+    "en": "Length of service has nothing to do with it."
+   }
+  ],
+  "past": [
+   "S3",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch05-006",
+  "sec": "5.1.1",
+  "pg": 115,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "保险公司终止了阿里的代理合约。要避免继续为阿里的言行负责，公司必须做什么？",
+   "en": "An insurer ends Ali's agency. What must it do to stop being responsible for what he says and does?"
+  },
+  "o": [
+   {
+    "zh": "只发撤销通知给阿里本人",
+    "en": "Send a notice of revocation to Ali only"
+   },
+   {
+    "zh": "采取一切合理措施通知保单持有人",
+    "en": "Take all reasonable steps to tell policy owners"
+   },
+   {
+    "zh": "退还阿里经手的全部保费",
+    "en": "Refund all premiums Ali handled"
+   },
+   {
+    "zh": "等待合约终止满一年",
+    "en": "Wait a full year after the end date"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "除非公司已采取一切合理措施让保单持有人知道，否则前代理员的言行仍可能约束公司。",
+   "en": "Unless the insurer has taken all reasonable steps to tell policy owners, a former agent may still bind it."
+  },
+  "x": [
+   {
+    "zh": "只通知阿里，客户仍然不知道他已离任，公司仍可能要负责。",
+    "en": "If only Ali is told, clients still do not know he has left, so the insurer may still be responsible."
+   },
+   null,
+   {
+    "zh": "退还保费不会让客户知道代理权已终止。",
+    "en": "Refunds do not tell clients the agency has ended."
+   },
+   {
+    "zh": "没有等待一年的规定。",
+    "en": "There is no one-year waiting rule."
+   }
+  ]
+ },
+ {
+  "id": "ch05-007",
+  "sec": "5.1.2",
+  "pg": 116,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "代理员越权签了一份合约，主方事后表示接受。这种代理关系通过什么建立？",
+   "en": "An agent signs a contract without power and the principal later accepts it. How was the agency created?"
+  },
+  "o": [
+   {
+    "zh": "协议",
+    "en": "Agreement"
+   },
+   {
+    "zh": "客观需要",
+    "en": "Necessity"
+   },
+   {
+    "zh": "法律的实施",
+    "en": "Operation of law"
+   },
+   {
+    "zh": "追认",
+    "en": "Ratification"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "先行事、后认可，就是追认。主方因此要对后果负责。",
+   "en": "Act first, approval later: that is ratification. The principal becomes responsible for the result."
+  },
+  "x": [
+   {
+    "zh": "协议是在行事之前已经授权。",
+    "en": "Agreement means power was given beforehand."
+   },
+   {
+    "zh": "客观需要是紧急时代为作决定。",
+    "en": "Necessity is deciding for someone in an emergency."
+   },
+   {
+    "zh": "法律的实施是终止代理的原因之一，不是建立的方式。",
+    "en": "Operation of law can end an agency. It is not how one is created."
+   },
+   null
+  ],
+  "past": [
+   "T1",
+   "S1",
+   "S3",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch05-008",
+  "sec": "5.1.2",
+  "pg": 116,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "慧玲在车祸中昏迷，朋友替她同意医生立刻动手术。这属于哪一种代理？",
+   "en": "Hui Ling is unconscious after a crash. A friend agrees to immediate surgery for her. Which kind of agency is this?"
+  },
+  "o": [
+   {
+    "zh": "客观需要的代理",
+    "en": "Agency of necessity"
+   },
+   {
+    "zh": "追认的代理",
+    "en": "Agency by ratification"
+   },
+   {
+    "zh": "协议代理",
+    "en": "Agency by agreement"
+   },
+   {
+    "zh": "保付代理",
+    "en": "Del credere agency"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "情况紧急，当事人又无法作决定，别人才可以代为决定。",
+   "en": "It was urgent and she could not decide, so someone else could decide for her."
+  },
+  "x": [
+   null,
+   {
+    "zh": "追认需要当事人事后认可越权行为，这里是紧急代决。",
+    "en": "Ratification needs later approval of an unauthorised act. This was an emergency decision."
+   },
+   {
+    "zh": "她事先没有授权给朋友。",
+    "en": "She gave her friend no authority beforehand."
+   },
+   {
+    "zh": "保付代理是代理员担保第三方付款，与此无关。",
+    "en": "A del credere agent guarantees a third party's payment. That is not the case here."
+   }
+  ]
+ },
+ {
+  "id": "ch05-009",
+  "sec": "5.1.2",
+  "pg": 116,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "马来西亚的保险代理关系实际上如何建立？",
+   "en": "How is an insurance agency actually created in Malaysia?"
+  },
+  "o": [
+   {
+    "zh": "口头答应即可",
+    "en": "By spoken promise alone"
+   },
+   {
+    "zh": "由国家银行委派",
+    "en": "By appointment from Bank Negara"
+   },
+   {
+    "zh": "签订书面契约",
+    "en": "By signing a written contract"
+   },
+   {
+    "zh": "通过客观需要",
+    "en": "By necessity"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "本地所有保险代理都通过明文协议委托，即签订书面契约。",
+   "en": "All insurance agencies here are created by express agreement, in a written contract."
+  },
+  "x": [
+   {
+    "zh": "实际做法是签书面契约，不靠口头承诺。",
+    "en": "In practice a written contract is signed, not just a promise made."
+   },
+   {
+    "zh": "国家银行监管行业，不委派代理员。",
+    "en": "Bank Negara regulates the industry. It does not appoint agents."
+   },
+   null,
+   {
+    "zh": "客观需要只适用于紧急情况。",
+    "en": "Necessity applies only to emergencies."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch05-010",
+  "sec": "5.1.2",
+  "pg": 116,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项通常**不会**列在代理合约里？",
+   "en": "Which of these would normally **NOT** be set out in an agency contract?"
+  },
+  "o": [
+   {
+    "zh": "代理员的权力与职务",
+    "en": "The agent's powers and duties"
+   },
+   {
+    "zh": "客户保单的除外责任",
+    "en": "Exclusions in clients' policies"
+   },
+   {
+    "zh": "代理合约的期限",
+    "en": "How long the agency lasts"
+   },
+   {
+    "zh": "佣金和其他报酬",
+    "en": "Commission and other pay"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "代理合约规范主方与代理员的关系。除外责任写在客户的保单里，不在代理合约。",
+   "en": "The agency contract governs principal and agent. Exclusions are set out in the client's policy, not in the agency contract."
+  },
+  "x": [
+   {
+    "zh": "权力和职务是合约的核心内容。",
+    "en": "Powers and duties are at the heart of the contract."
+   },
+   null,
+   {
+    "zh": "期限会清楚列明。",
+    "en": "The duration is stated."
+   },
+   {
+    "zh": "佣金和其他应付报酬会列明。",
+    "en": "Commission and other pay are stated."
+   }
+  ]
+ },
+ {
+  "id": "ch05-011",
+  "sec": "5.1.3",
+  "pg": 116,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "代理员要销售投资连结人寿保险，除了 PCEIA，还需要通过哪一项考试？",
+   "en": "Besides PCEIA, which exam must an agent pass to sell investment-linked life insurance?"
+  },
+  "o": [
+   {
+    "zh": "TBE",
+    "en": "TBE"
+   },
+   {
+    "zh": "BAMC",
+    "en": "BAMC"
+   },
+   {
+    "zh": "SPM",
+    "en": "SPM"
+   },
+   {
+    "zh": "CEILLI",
+    "en": "CEILLI"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "CEILLI 就是投资连结人寿保险证书考试。",
+   "en": "CEILLI is the Certificate Examination in Investment-Linked Life Insurance."
+  },
+  "x": [
+   {
+    "zh": "TBE 是回教保险基础考试。",
+    "en": "TBE is the Takaful Basic Examination."
+   },
+   {
+    "zh": "BAMC 是代理社管理课程。",
+    "en": "BAMC is an agency management course."
+   },
+   {
+    "zh": "SPM 是中学学历考试。",
+    "en": "SPM is a school-leaving exam."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch05-012",
+  "sec": "5.1.3",
+  "pg": 116,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "谁有责任确保代理员掌握最新的执照要求？",
+   "en": "Who is responsible for making sure an agent knows the latest licensing rules?"
+  },
+  "o": [
+   {
+    "zh": "代理员自己",
+    "en": "The agent"
+   },
+   {
+    "zh": "委托他的保险公司",
+    "en": "The insurer that appointed the agent"
+   },
+   {
+    "zh": "亚洲保险学院",
+    "en": "The Asian Institute of Insurance"
+   },
+   {
+    "zh": "国家银行",
+    "en": "Bank Negara"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "要求可能改变，代理员须自行向委托公司、Aii 或国家银行查询最新规定。",
+   "en": "Rules may change, so agents must check with their insurer, Aii or Bank Negara."
+  },
+  "x": [
+   null,
+   {
+    "zh": "代理员可以向公司查询，但掌握最新规定是他自己的责任。",
+    "en": "The agent can ask the insurer, but keeping up to date is the agent's own duty."
+   },
+   {
+    "zh": "学院主办执照考试，也可以答复查询，但责任在代理员。",
+    "en": "The institute runs the exams and can answer questions, but the duty lies with the agent."
+   },
+   {
+    "zh": "国家银行是监管机构，代理员应该主动向它查询。",
+    "en": "Bank Negara is the regulator. It is for the agent to go and ask."
+   }
+  ]
+ },
+ {
+  "id": "ch05-013",
+  "sec": "5.2",
+  "pg": 116,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "主方没有指示如何处理某类文件，但市场上有清楚的惯例。代理员可以怎样做？",
+   "en": "The principal gave no instruction on a certain document, but the market has a clear custom. What may the agent do?"
+  },
+  "o": [
+   {
+    "zh": "停止一切代理工作",
+    "en": "Stop all agency work"
+   },
+   {
+    "zh": "交给副代理员决定",
+    "en": "Let a sub-agent decide"
+   },
+   {
+    "zh": "按照市场惯例行事",
+    "en": "Follow the market custom"
+   },
+   {
+    "zh": "按照客户的利益行事",
+    "en": "Act in the client's interest"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "没有明确指示而市场有明确惯例时，代理员可以遵循惯例。",
+   "en": "With no clear instruction but a clear custom, the agent may follow the custom."
+  },
+  "x": [
+   {
+    "zh": "没有必要停止工作。",
+    "en": "There is no need to stop work."
+   },
+   {
+    "zh": "代理员不可把职务委托给副代理员。",
+    "en": "An agent may not delegate duties to a sub-agent."
+   },
+   null,
+   {
+    "zh": "代理员必须以主方的利益为先。",
+    "en": "An agent must put the principal's interest first."
+   }
+  ]
+ },
+ {
+  "id": "ch05-014",
+  "sec": "5.2",
+  "pg": 116,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "代理员雅思敏让办公室职员替她复印和归档文件。这样做是否违反“亲自执行职务”？",
+   "en": "Agent Yasmin has her office clerk copy and file documents. Does this break the duty to act in person?"
+  },
+  "o": [
+   {
+    "zh": "违反，因为任何工作都不可委托",
+    "en": "Yes, because nothing may be delegated"
+   },
+   {
+    "zh": "没有违反，因为只是日常文书工作",
+    "en": "No, because it is only routine clerical work"
+   },
+   {
+    "zh": "违反，除非客户书面同意",
+    "en": "Yes, unless the client agrees in writing"
+   },
+   {
+    "zh": "没有违反，因为职员也是副代理员",
+    "en": "No, because the clerk is also a sub-agent"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "代理员必须亲力亲为，但日常文书和行政工作可以交给职员。",
+   "en": "An agent must act in person, but routine clerical and administrative work may go to staff."
+  },
+  "x": [
+   {
+    "zh": "规则有例外：日常文书工作可以交给职员。",
+    "en": "The rule has an exception for routine clerical work."
+   },
+   null,
+   {
+    "zh": "例外不取决于客户是否同意。",
+    "en": "The exception does not depend on the client."
+   },
+   {
+    "zh": "职员不是副代理员，而且不可委托副代理员。",
+    "en": "A clerk is not a sub-agent, and delegating to a sub-agent is not allowed."
+   }
+  ],
+  "past": [
+   "M1",
+   "S1"
+  ]
+ },
+ {
+  "id": "ch05-015",
+  "sec": "5.2",
+  "pg": 116,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "代理员私下向修车厂收取介绍费，没有告诉保险公司。他违反了哪一项责任？",
+   "en": "An agent secretly takes a referral fee from a workshop and does not tell the insurer. Which duty has he broken?"
+  },
+  "o": [
+   {
+    "zh": "服从指示",
+    "en": "Obeying instructions"
+   },
+   {
+    "zh": "提供完整账目",
+    "en": "Giving full accounts"
+   },
+   {
+    "zh": "赔偿主方",
+    "en": "Indemnifying the principal"
+   },
+   {
+    "zh": "对主方秉持真诚",
+    "en": "Good faith to the principal"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "真诚责任要求代理员不隐瞒、不泄密，也不私下收取佣金。",
+   "en": "Good faith means no hiding facts, no leaking secrets and no secret commission."
+  },
+  "x": [
+   {
+    "zh": "题目没有说他违反了某项指示。",
+    "en": "Nothing says he disobeyed an instruction."
+   },
+   {
+    "zh": "交账是把替主方收的款项交还；核心问题是私下得利。",
+    "en": "Accounting is about handing over money collected. The key problem is the secret gain."
+   },
+   {
+    "zh": "赔偿是主方对代理员的责任。",
+    "en": "Indemnity is owed by the principal to the agent."
+   },
+   null
+  ],
+  "past": [
+   "T1",
+   "S1",
+   "E1"
+  ]
+ },
+ {
+  "id": "ch05-016",
+  "sec": "5.2",
+  "pg": 117,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "代理员代保险公司收到客户的保费后，应该怎样处理？",
+   "en": "An agent collects a client's premium for the insurer. What must the agent do with it?"
+  },
+  "o": [
+   {
+    "zh": "全部交给保险公司",
+    "en": "Hand it all to the insurer"
+   },
+   {
+    "zh": "先扣除自己的佣金，再交余额",
+    "en": "Take out the commission, then hand over the rest"
+   },
+   {
+    "zh": "存入自己户口直到保单期满",
+    "en": "Hold it until the policy ends"
+   },
+   {
+    "zh": "先用来付代理社的开销，月底补回",
+    "en": "Use it for agency expenses and put it back at month end"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "代理员有责任保存妥善账目，并把代收的所有款项支付给主方。",
+   "en": "The agent must keep proper accounts and pay over all money collected for the principal."
+  },
+  "x": [
+   null,
+   {
+    "zh": "代收的款项要全部交出，佣金由主方按代理合约支付。",
+    "en": "Everything collected must be handed over. The principal pays the commission under the agency contract."
+   },
+   {
+    "zh": "款项属于主方，不能留在代理员户口。",
+    "en": "The money belongs to the principal and cannot sit in the agent's account."
+   },
+   {
+    "zh": "保费属于主方，不可以挪用。代理社的开销通常用佣金来付。",
+    "en": "The premium belongs to the principal and must not be used. Agency expenses are usually paid out of commission."
+   }
+  ],
+  "past": [
+   "M1",
+   "S1"
+  ]
+ },
+ {
+  "id": "ch05-017",
+  "sec": "5.2",
+  "pg": 117,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "代理员以欺诈手段签下几份保单。除了起诉，主方还可以采取哪一项补救？",
+   "en": "An agent signs several policies by fraud. Besides suing, what remedy does the principal have?"
+  },
+  "o": [
+   {
+    "zh": "拒付佣金，但必须保留那些契约",
+    "en": "Refuse commission but keep the contracts in force"
+   },
+   {
+    "zh": "把佣金减半后继续合约",
+    "en": "Halve the commission and carry on"
+   },
+   {
+    "zh": "撤销那些契约并拒付佣金",
+    "en": "Cancel the contracts and refuse commission"
+   },
+   {
+    "zh": "先付清佣金，才可以解雇他",
+    "en": "Pay all the commission first, then dismiss the agent"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "违约若带有欺诈性，主方可以撤销通过该代理员签订的契约，并拒绝支付佣金。",
+   "en": "If the breach is fraudulent, the principal may cancel the contracts made through the agent and refuse commission."
+  },
+  "x": [
+   {
+    "zh": "违约带有欺诈时，主方也可以撤销那些契约，不必保留。",
+    "en": "When the breach is fraudulent, the principal may cancel the contracts too. It need not keep them."
+   },
+   {
+    "zh": "减半佣金不是列明的补救方法。",
+    "en": "Halving commission is not one of the remedies."
+   },
+   null,
+   {
+    "zh": "严重违约可以不通知、不赔偿就解雇；带有欺诈时还可以拒付佣金。",
+    "en": "Serious breach allows dismissal without notice or compensation, and with fraud the commission may be refused."
+   }
+  ],
+  "past": [
+   "C2"
+  ]
+ },
+ {
+  "id": "ch05-018",
+  "sec": "5.2",
+  "pg": 117,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "代理员没有履行责任时，主方可以采取哪些行动？",
+   "en": "If an agent fails in his duties, what can the principal do?"
+  },
+  "st": [
+   {
+    "zh": "起诉要求赔偿违约损失",
+    "en": "Sue for loss from breach of contract"
+   },
+   {
+    "zh": "因代理员拒绝归还财产而起诉侵权",
+    "en": "Sue in tort for refusing to return property"
+   },
+   {
+    "zh": "严重违约时不通知就解雇",
+    "en": "Dismiss without notice for serious breach"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "三项都是主方的补救措施。若违约带欺诈性，还可以撤销契约并拒付佣金。",
+   "en": "All three are remedies. If the breach is fraudulent, the principal may also cancel contracts and refuse commission."
+  },
+  "x": [
+   {
+    "zh": "漏了 III：严重违约可以立即解雇。",
+    "en": "This misses III. Serious breach allows instant dismissal."
+   },
+   null,
+   {
+    "zh": "漏了 I：主方可以要求赔偿违约损失。",
+    "en": "This misses I. The principal can claim for breach of contract."
+   },
+   {
+    "zh": "漏了 II：拒绝归还财产属于侵权。",
+    "en": "This misses II. Refusing to return property is a tort."
+   }
+  ],
+  "past": [
+   "M1",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch05-019",
+  "sec": "5.3",
+  "pg": 117,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "代理员按公司指示合法行事，却被第三方起诉。他因此付出的费用应由谁承担？",
+   "en": "An agent lawfully follows the insurer's instructions but is sued by a third party. Who should bear his costs?"
+  },
+  "o": [
+   {
+    "zh": "代理员自己",
+    "en": "The agent"
+   },
+   {
+    "zh": "保单持有人",
+    "en": "The policy owner"
+   },
+   {
+    "zh": "亚洲保险学院",
+    "en": "The Asian Institute of Insurance"
+   },
+   {
+    "zh": "主方",
+    "en": "The principal"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "代理员在权限内合法行事，主方有义务赔偿他因此面对的后果。",
+   "en": "When the agent acts lawfully within authority, the principal must indemnify him."
+  },
+  "x": [
+   {
+    "zh": "只有越权或违法时，代理员才要自己承担。",
+    "en": "Agents bear the cost only when they act outside authority or unlawfully."
+   },
+   {
+    "zh": "保单持有人对代理员没有赔偿责任。",
+    "en": "The policy owner owes the agent no indemnity."
+   },
+   {
+    "zh": "学院负责考试与培训，不承担赔偿。",
+    "en": "The institute runs exams and training. It does not indemnify agents."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch05-020",
+  "sec": "5.3",
+  "pg": 117,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "下列哪一项**不是**主方对代理员的责任？",
+   "en": "Which of these is **NOT** a duty of the principal to the agent?"
+  },
+  "o": [
+   {
+    "zh": "持续提供培训和认证",
+    "en": "Ongoing training and certification"
+   },
+   {
+    "zh": "支付约定的佣金",
+    "en": "Paying the agreed commission"
+   },
+   {
+    "zh": "赔偿代理员合法行事的后果",
+    "en": "Indemnifying the agent for lawful acts"
+   },
+   {
+    "zh": "按代理合约支付报酬",
+    "en": "Paying as the agency contract says"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "主方的两项责任是支付约定报酬和赔偿代理员。不断提供培训、替代理员挡住竞争，都不是主方的责任。",
+   "en": "The two duties are to pay the agreed remuneration and to indemnify. Ongoing training and shielding agents from competition are not duties of the principal."
+  },
+  "x": [
+   null,
+   {
+    "zh": "支付佣金是主方的首要责任。",
+    "en": "Paying commission is a main duty."
+   },
+   {
+    "zh": "权限内的合法行为，由主方承担后果。",
+    "en": "The principal bears the results of lawful acts within authority."
+   },
+   {
+    "zh": "报酬按代理合约列明的结构支付。",
+    "en": "Pay follows the structure in the agency contract."
+   }
+  ]
+ },
+ {
+  "id": "ch05-021",
+  "sec": "5.4",
+  "pg": 118,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "保险公司发电邮，准许代理员在本月内给新客户保费折扣。这是哪一种权力？",
+   "en": "An insurer emails an agent permission to give new clients a discount this month. Which authority is this?"
+  },
+  "o": [
+   {
+    "zh": "明显的权力",
+    "en": "Apparent authority"
+   },
+   {
+    "zh": "默许的实际权力",
+    "en": "Implied actual authority"
+   },
+   {
+    "zh": "明示的实际权力",
+    "en": "Express actual authority"
+   },
+   {
+    "zh": "客观需要的权力",
+    "en": "Authority of necessity"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "主方清楚说明授予的权力，不论口头或书面，都是明示的实际权力。",
+   "en": "Power the principal states clearly, spoken or written, is express actual authority."
+  },
+  "x": [
+   {
+    "zh": "明显权力是没有实权但看起来有。",
+    "en": "Apparent authority only looks real."
+   },
+   {
+    "zh": "默许权力没有明说，这里已经写明。",
+    "en": "Implied authority is not stated. Here it is in writing."
+   },
+   null,
+   {
+    "zh": "客观需要只在紧急时出现。",
+    "en": "Necessity arises only in an emergency."
+   }
+  ],
+  "past": [
+   "M1",
+   "S2"
+  ]
+ },
+ {
+  "id": "ch05-022",
+  "sec": "5.4",
+  "pg": 118,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "代理员获准销售寿险保单。合约没有提到报价，但他向客户提供报价。他行使的是什么权力？",
+   "en": "An agent may sell life policies. The contract does not mention quotations, but he gives a client one. What authority is he using?"
+  },
+  "o": [
+   {
+    "zh": "明示的实际权力",
+    "en": "Express actual authority"
+   },
+   {
+    "zh": "默许的实际权力",
+    "en": "Implied actual authority"
+   },
+   {
+    "zh": "明显的权力",
+    "en": "Apparent authority"
+   },
+   {
+    "zh": "追认的权力",
+    "en": "Ratified authority"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "报价是销售保单必须或惯常要做的事，所以默许他有这项权力。",
+   "en": "Quoting is needed or usual when selling policies, so the power is implied."
+  },
+  "x": [
+   {
+    "zh": "合约没有明说可以报价。",
+    "en": "The contract does not state it."
+   },
+   null,
+   {
+    "zh": "他确实有权，不只是看起来有。",
+    "en": "He really has the power. It does not just look that way."
+   },
+   {
+    "zh": "主方没有事后认可越权行为。",
+    "en": "There was no later approval of an unauthorised act."
+   }
+  ],
+  "past": [
+   "S2"
+  ]
+ },
+ {
+  "id": "ch05-023",
+  "sec": "5.4",
+  "pg": 118,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "某代理员已离职，但他的照片仍在保险公司的宣传册上。客户因此向他买了保单。保险公司可能要承认这份保单，因为：",
+   "en": "An agent has left, but his photo is still in the insurer's brochure. A client buys a policy from him because of it. Why may the insurer have to honour the policy?"
+  },
+  "o": [
+   {
+    "zh": "他仍有明示的实际权力",
+    "en": "He still has express authority"
+   },
+   {
+    "zh": "客户已经追认他的行为",
+    "en": "The client ratified his act"
+   },
+   {
+    "zh": "代理合约自动延长一年",
+    "en": "The agency extends itself for a year"
+   },
+   {
+    "zh": "公司使他看起来仍有权力",
+    "en": "The insurer made him look authorised"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "主方的宣传品使客户合理相信他代表公司，这就是明显权力。",
+   "en": "The principal's own material led the client to reasonably believe he spoke for the insurer. That is apparent authority."
+  },
+  "x": [
+   {
+    "zh": "离职后实际权力已经终止。",
+    "en": "His actual authority ended when he left."
+   },
+   {
+    "zh": "追认由主方作出，不是客户。",
+    "en": "Ratification is done by the principal, not the client."
+   },
+   {
+    "zh": "没有自动延长的规定。",
+    "en": "There is no such automatic extension."
+   },
+   null
+  ],
+  "past": [
+   "M1",
+   "S2"
+  ]
+ },
+ {
+  "id": "ch05-024",
+  "sec": "5.4",
+  "pg": 118,
+  "kind": "direct",
+  "level": 3,
+  "q": {
+   "zh": "明显（表面）权力必须来自谁的言行？",
+   "en": "Whose words or conduct must create apparent authority?"
+  },
+  "o": [
+   {
+    "zh": "主方",
+    "en": "The principal"
+   },
+   {
+    "zh": "代理员",
+    "en": "The agent"
+   },
+   {
+    "zh": "第三方",
+    "en": "The third party"
+   },
+   {
+    "zh": "监管机构",
+    "en": "The regulator"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "只有主方以口头或行为向第三方表示“他可以代表我”，明显权力才成立。",
+   "en": "It exists only if the principal, by words or conduct, tells the third party that the agent may act for it."
+  },
+  "x": [
+   null,
+   {
+    "zh": "代理员自称有权，不足以约束主方。",
+    "en": "An agent's own claim does not bind the principal."
+   },
+   {
+    "zh": "第三方是相信的一方，不是制造表象的一方。",
+    "en": "The third party believes the appearance. It does not create it."
+   },
+   {
+    "zh": "监管机构不参与授予代理权。",
+    "en": "A regulator does not grant agency powers."
+   }
+  ]
+ },
+ {
+  "id": "ch05-025",
+  "sec": "5.4",
+  "pg": 118,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "明显权力可能在下列哪些情况出现？",
+   "en": "In which of these cases can apparent authority arise?"
+  },
+  "st": [
+   {
+    "zh": "主方限制了代理员的权限，第三方不知道",
+    "en": "The principal limits the agent's power and the third party does not know"
+   },
+   {
+    "zh": "某人从未受委任，但看起来像主方的代理员",
+    "en": "Someone never appointed looks like the principal's agent"
+   },
+   {
+    "zh": "代理权已终止，第三方不知道",
+    "en": "The authority has ended and the third party does not know"
+   },
+   {
+    "zh": "第三方清楚知道代理权已终止",
+    "en": "The third party knows the authority has ended"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "III 和 IV",
+    "en": "III and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "三种情况的共同点是第三方不知道真相，并合理相信对方有权。",
+   "en": "In all three, the third party does not know the truth and reasonably believes there is authority."
+  },
+  "x": [
+   {
+    "zh": "漏了 III：第三方不知权限已终止也算。",
+    "en": "This misses III. Not knowing the authority ended also counts."
+   },
+   {
+    "zh": "IV 错误：知道真相就不能说被误导。",
+    "en": "IV is wrong. Someone who knows the truth is not misled."
+   },
+   null,
+   {
+    "zh": "IV 错误：第三方已知道代理权终止。",
+    "en": "IV is wrong. The third party already knows the authority ended."
+   }
+  ]
+ },
+ {
+  "id": "ch05-026",
+  "sec": "5.4",
+  "pg": 118,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "“惯例权力”是下列哪一种权力的另一个名称？",
+   "en": "“Usual or customary authority” is another name for which authority?"
+  },
+  "o": [
+   {
+    "zh": "明显的权力",
+    "en": "Apparent authority"
+   },
+   {
+    "zh": "默许的实际权力",
+    "en": "Implied actual authority"
+   },
+   {
+    "zh": "明示的实际权力",
+    "en": "Express actual authority"
+   },
+   {
+    "zh": "追认的权力",
+    "en": "Ratified authority"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "默许权力让代理员做该行业一般要做的事，所以也叫一般权力或惯例权力。",
+   "en": "Implied authority lets an agent do what is normally done in the trade, so it is also called usual or customary."
+  },
+  "x": [
+   {
+    "zh": "明显权力又叫表面权力。",
+    "en": "Apparent authority is also called ostensible."
+   },
+   null,
+   {
+    "zh": "明示权力是主方直接说明的。",
+    "en": "Express authority is stated directly."
+   },
+   {
+    "zh": "追认是事后认可，不是权力的别名。",
+    "en": "Ratification is later approval, not another name for this."
+   }
+  ]
+ },
+ {
+  "id": "ch05-027",
+  "sec": "5.4",
+  "pg": 118,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "保险公司给代理员的指示写得含糊不清。代理员最恰当的做法是什么？",
+   "en": "An insurer's instruction to an agent is unclear. What is the best thing for the agent to do?"
+  },
+  "o": [
+   {
+    "zh": "按自己的理解去做",
+    "en": "Act on his own reading"
+   },
+   {
+    "zh": "请客户决定",
+    "en": "Ask the client to decide"
+   },
+   {
+    "zh": "不理会该指示",
+    "en": "Ignore the instruction"
+   },
+   {
+    "zh": "要求主方详细说明",
+    "en": "Ask the principal to explain"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "明示权力来自主方的指示，指示不清楚就应要求主方阐明。",
+   "en": "Express authority comes from the principal's instructions, so unclear ones should be clarified."
+  },
+  "x": [
+   {
+    "zh": "误解指示可能使代理员越权。",
+    "en": "A wrong reading may take the agent outside his authority."
+   },
+   {
+    "zh": "客户不是授权的一方。",
+    "en": "The client does not give the authority."
+   },
+   {
+    "zh": "代理员有责任服从合法指示，不能不理会。",
+    "en": "The agent must obey lawful instructions, not ignore them."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch05-028",
+  "sec": "5.6",
+  "pg": 119,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不会**使代理关系终止？",
+   "en": "Which of these does **NOT** end an agency?"
+  },
+  "o": [
+   {
+    "zh": "一名保单持有人去世",
+    "en": "A policy owner dies"
+   },
+   {
+    "zh": "主方破产",
+    "en": "The principal becomes bankrupt"
+   },
+   {
+    "zh": "合约期限届满",
+    "en": "The contract term ends"
+   },
+   {
+    "zh": "代理员发出放弃通知",
+    "en": "The agent gives notice of renunciation"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "主方或代理员去世，代理才会终止。保单持有人是第三方，他去世不影响主方与代理员的关系。",
+   "en": "The agency ends if the principal or the agent dies. A policy owner is a third party, so the death does not affect principal and agent."
+  },
+  "x": [
+   null,
+   {
+    "zh": "任何一方破产都会使代理终止。",
+    "en": "Bankruptcy of either party ends the agency."
+   },
+   {
+    "zh": "期限届满，代理自然终止。",
+    "en": "The agency ends when its term ends."
+   },
+   {
+    "zh": "代理员可以通过放弃通知结束关系。",
+    "en": "An agent can end it by renouncing."
+   }
+  ],
+  "past": [
+   "M1",
+   "S1",
+   "S2",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch05-029",
+  "sec": "5.6",
+  "pg": 119,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "主方主动结束代理关系时发出的通知叫什么？",
+   "en": "What is the notice called when the principal chooses to end the agency?"
+  },
+  "o": [
+   {
+    "zh": "放弃通知",
+    "en": "Notice of renunciation"
+   },
+   {
+    "zh": "更新通知",
+    "en": "Renewal notice"
+   },
+   {
+    "zh": "撤销通知",
+    "en": "Notice of revocation"
+   },
+   {
+    "zh": "损失通知",
+    "en": "Notice of loss"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "主方撤销，代理员放弃：两种通知分别由不同的一方发出。",
+   "en": "The principal revokes and the agent renounces. Each notice comes from a different side."
+  },
+  "x": [
+   {
+    "zh": "放弃通知由代理员发给主方。",
+    "en": "Renunciation is given by the agent to the principal."
+   },
+   {
+    "zh": "更新通知与保单续保有关。",
+    "en": "A renewal notice concerns continuing a policy."
+   },
+   null,
+   {
+    "zh": "损失通知由受保人在索赔时发出。",
+    "en": "A notice of loss is given by the insured when claiming."
+   }
+  ],
+  "past": [
+   "S1",
+   "S2"
+  ]
+ },
+ {
+  "id": "ch05-030",
+  "sec": "5.6",
+  "pg": 119,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "下列哪些情况会使代理关系终止？",
+   "en": "Which of these end an agency?"
+  },
+  "st": [
+   {
+    "zh": "代理员精神错乱",
+    "en": "The agent becomes insane"
+   },
+   {
+    "zh": "授权的交易已经完成",
+    "en": "The authorised transaction is complete"
+   },
+   {
+    "zh": "主方破产",
+    "en": "The principal becomes bankrupt"
+   },
+   {
+    "zh": "新法律使代理契约不合法",
+    "en": "A new law makes the agency contract illegal"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "精神错乱、交易完成、主方破产和契约变得不合法，都会终止代理。客户破产不算，因为他不是代理关系的一方。",
+   "en": "Insanity, completing the job, bankruptcy of the principal and illegality all end an agency. A client going bankrupt does not, as the client is not a party to it."
+  },
+  "x": [
+   {
+    "zh": "漏了 II 和 IV。",
+    "en": "This misses II and IV."
+   },
+   {
+    "zh": "漏了 III：主方或代理员破产，代理都会终止。",
+    "en": "This misses III. Bankruptcy of the principal or the agent ends the agency."
+   },
+   {
+    "zh": "漏了 I：代理员精神错乱也会终止代理。",
+    "en": "This misses I. Insanity of the agent ends it too."
+   },
+   null
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch05-031",
+  "sec": "5.7",
+  "pg": 119,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "附表 7 禁止与别人串通，操纵金融产品的条款或特点。几家保险公司采用同一套保费率，在什么情况下**不算**违反这一项？",
+   "en": "Schedule 7 bans colluding with others to fix the features or terms of a financial product. Several insurers use the same premium rates. When is this **NOT** a breach?"
+  },
+  "o": [
+   {
+    "zh": "各公司已经签了书面协议",
+    "en": "When the insurers have signed a written agreement"
+   },
+   {
+    "zh": "客户在投保书上签名同意",
+    "en": "When customers agree by signing the proposal form"
+   },
+   {
+    "zh": "保费率比市场价格低",
+    "en": "When the rates are below the market price"
+   },
+   {
+    "zh": "保费率已获国家银行批准",
+    "en": "When Bank Negara has approved the rates"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "附表 7 有一个例外：已获国家银行批准的税率、保费率或保单条款，不算串通操纵。",
+   "en": "Schedule 7 has one exception. Tariffs, premium rates or policy terms approved by Bank Negara do not count as collusion."
+  },
+  "x": [
+   {
+    "zh": "私下签协议正是串通，不是例外。",
+    "en": "A private agreement is itself collusion, not an exception."
+   },
+   {
+    "zh": "客户签名不能让被禁止的行为变成合法。",
+    "en": "A customer's signature does not make a banned practice lawful."
+   },
+   {
+    "zh": "例外看的是有没有获得批准，不是价格高低。",
+    "en": "The exception depends on approval, not on how low the price is."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch05-032",
+  "sec": "5.7",
+  "pg": 119,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "银行职员对客户说：“你不买这份人寿保险，我们就不批你的房贷。”这属于哪一种禁止行为？",
+   "en": "A bank officer says: “Unless you buy this life policy, we will not approve your home loan.” Which prohibited conduct is this?"
+  },
+  "o": [
+   {
+    "zh": "以一样产品作为另一样的条件",
+    "en": "Making one product a condition for another"
+   },
+   {
+    "zh": "与他人串通操纵保单条款",
+    "en": "Colluding with others over policy terms"
+   },
+   {
+    "zh": "对产品的价钱作出虚假陈述",
+    "en": "Making a false statement about price"
+   },
+   {
+    "zh": "要求客户为没接受的产品付款",
+    "en": "Demanding payment for something not accepted"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "以买保险作为批贷款的条件，就是搭售，附表 7 明文禁止。",
+   "en": "Making insurance a condition of a loan is a tie-in, which Schedule 7 forbids."
+  },
+  "x": [
+   null,
+   {
+    "zh": "题目没有提到与任何人串通。",
+    "en": "No collusion with anyone is mentioned."
+   },
+   {
+    "zh": "职员没有对价钱作虚假陈述。",
+    "en": "The officer made no false claim about price."
+   },
+   {
+    "zh": "职员是施压促成购买，还没有要求付款。",
+    "en": "The officer is forcing a purchase, not yet demanding payment."
+   }
+  ]
+ },
+ {
+  "id": "ch05-033",
+  "sec": "5.7",
+  "pg": 119,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "代理员随口对客户说，某保单的回报“肯定比定期存款高一倍”，却没有查证。他的行为属于：",
+   "en": "Without checking, an agent tells a client a policy's return is “definitely double a fixed deposit”. His conduct is:"
+  },
+  "o": [
+   {
+    "zh": "可接受，因为他没有存心欺骗",
+    "en": "Acceptable, as he did not mean to deceive"
+   },
+   {
+    "zh": "可接受，因为客户可以自行查证",
+    "en": "Acceptable, as the client can check"
+   },
+   {
+    "zh": "被禁止，因为鲁莽地作出误导性的比较",
+    "en": "Prohibited, as a reckless and misleading comparison"
+   },
+   {
+    "zh": "被禁止，因为代理员不可谈论回报",
+    "en": "Prohibited, as agents may never mention returns"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "鲁莽地作出误导、虚假或欺骗性的承诺、预测或比较，同样被禁止。",
+   "en": "Recklessly making misleading or false promises, forecasts or comparisons is also prohibited."
+  },
+  "x": [
+   {
+    "zh": "没有存心也可能是鲁莽，仍被禁止。",
+    "en": "Even without intent it can be reckless, and that is prohibited."
+   },
+   {
+    "zh": "客户能不能查证，不能免除代理员的责任。",
+    "en": "The client's ability to check does not excuse the agent."
+   },
+   null,
+   {
+    "zh": "可以谈回报，但内容不能误导。",
+    "en": "Returns may be discussed, as long as it is not misleading."
+   }
+  ]
+ },
+ {
+  "id": "ch05-034",
+  "sec": "5.7",
+  "pg": 119,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一家公司寄出客户从未答应购买的保单，再发信威胁：不付保费就起诉。这违反附表 7 的哪一类行为？",
+   "en": "A company sends a policy the client never agreed to buy, then threatens to sue unless the premium is paid. Which part of Schedule 7 is broken?"
+  },
+  "o": [
+   {
+    "zh": "操纵产品的条款",
+    "en": "Controlling a product's terms"
+   },
+   {
+    "zh": "要求为未接受的产品付款",
+    "en": "Demanding payment for something not accepted"
+   },
+   {
+    "zh": "隐瞒产品的重要事实",
+    "en": "Hiding material facts"
+   },
+   {
+    "zh": "以一样产品作为另一样的条件",
+    "en": "Making one product a condition for another"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "客户没有以口头或书面接受献议，就不可要求他付款，威胁起诉也不行。",
+   "en": "No payment may be demanded, even by threat of legal action, unless the client has accepted the offer."
+  },
+  "x": [
+   {
+    "zh": "题目没有涉及与他人操纵条款。",
+    "en": "Nothing here involves fixing terms with others."
+   },
+   null,
+   {
+    "zh": "问题不是隐瞒资料，而是强行收款。",
+    "en": "The issue is forced payment, not hidden facts."
+   },
+   {
+    "zh": "题目没有涉及另一样产品。",
+    "en": "No second product is involved."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch05-035",
+  "sec": "5.7",
+  "pg": 120,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不是**禁止商业行为条例的目的？",
+   "en": "Which of these is **NOT** an aim of the rules on prohibited conduct?"
+  },
+  "o": [
+   {
+    "zh": "保护金融消费者",
+    "en": "Protecting financial consumers"
+   },
+   {
+    "zh": "维护公平竞争",
+    "en": "Keeping competition fair"
+   },
+   {
+    "zh": "培养对金融体系的信任",
+    "en": "Building trust in the financial system"
+   },
+   {
+    "zh": "统一各公司的产品价格",
+    "en": "Making every company charge the same price"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "四个目的是保护消费者、促进公平、培养信任和监管合规。条例禁止串通操纵，不是要各公司价格一致。",
+   "en": "The four aims are consumer protection, fairness, trust and compliance. The rules ban collusion. They do not aim for one price everywhere."
+  },
+  "x": [
+   {
+    "zh": "保护消费者是首要目的。",
+    "en": "Protecting consumers is the main aim."
+   },
+   {
+    "zh": "禁止串通和操纵，是为了公平竞争。",
+    "en": "Banning collusion keeps competition fair."
+   },
+   {
+    "zh": "受到保护的消费者才会信任体系。",
+    "en": "Consumers who feel protected will trust the system."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch05-036",
+  "sec": "5.7",
+  "pg": 119,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "下列哪些行为在附表 7 中被禁止？",
+   "en": "Which of these are prohibited by Schedule 7?"
+  },
+  "st": [
+   {
+    "zh": "以骚扰手段逼客户付款",
+    "en": "Harassing a client into paying"
+   },
+   {
+    "zh": "不诚实地隐瞒重要事实来促成交易",
+    "en": "Dishonestly hiding material facts to win a sale"
+   },
+   {
+    "zh": "采用国家银行批准的保费率",
+    "en": "Using a premium rate approved by Bank Negara"
+   },
+   {
+    "zh": "与别人串通操纵产品条款，损害产品",
+    "en": "Colluding to control a product's terms, to its detriment"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "施压、隐瞒和串通都被禁止。经国家银行批准的保费率是例外。",
+   "en": "Pressure, hiding facts and collusion are all prohibited. A rate approved by Bank Negara is the exception."
+  },
+  "x": [
+   null,
+   {
+    "zh": "III 是获准的做法，而且漏了 II 和 IV。",
+    "en": "III is allowed, and II and IV are missing."
+   },
+   {
+    "zh": "III 是获准的做法，而且漏了 I。",
+    "en": "III is allowed, and I is missing."
+   },
+   {
+    "zh": "III 经国家银行批准，不算违规。",
+    "en": "III is approved by Bank Negara, so it is not a breach."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch05-037",
+  "sec": "5.2",
+  "pg": 116,
+  "kind": "not",
+  "level": 2,
+  "past": [
+   "T1",
+   "S1",
+   "C2"
+  ],
+  "q": {
+   "zh": "下列哪一项**不是**代理员对主方的责任？",
+   "en": "Which of these is **NOT** a duty an agent owes to the principal?"
+  },
+  "o": [
+   {
+    "zh": "服从主方的合法指示",
+    "en": "Obeying the principal's lawful instructions"
+   },
+   {
+    "zh": "以适当的技能和谨慎办事",
+    "en": "Working with proper skill and care"
+   },
+   {
+    "zh": "不泄露主方的机密",
+    "en": "Keeping the principal's secrets"
+   },
+   {
+    "zh": "支付约定的报酬",
+    "en": "Paying the agreed remuneration"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "付报酬是主方对代理员的责任，方向相反。代理员的责任是服从指示、谨慎办事、亲自执行、秉持真诚和交还款项。",
+   "en": "Paying remuneration is what the principal owes the agent, the other way round. An agent must obey, take care, act personally, act in good faith and hand over money received."
+  },
+  "x": [
+   {
+    "zh": "这是责任：合法的指示必须履行。",
+    "en": "This is a duty. Lawful instructions must be carried out."
+   },
+   {
+    "zh": "这是责任：代理员办事要有适当的技能和谨慎。",
+    "en": "This is a duty. An agent must use proper skill and care."
+   },
+   {
+    "zh": "这是责任：保守机密属于真诚原则。",
+    "en": "This is a duty. Keeping secrets is part of good faith."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch05-038",
+  "sec": "5.2",
+  "pg": 117,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "M1"
+  ],
+  "q": {
+   "zh": "何太太把 RM1,150 的续保保费交给代理员。在代理法则下，代理员是替谁收取这笔钱？",
+   "en": "Madam Ho hands the agent RM1,150 as her renewal premium. Under the law of agency, for whom does the agent collect this money?"
+  },
+  "o": [
+   {
+    "zh": "保险公司",
+    "en": "The insurer"
+   },
+   {
+    "zh": "何太太",
+    "en": "Madam Ho"
+   },
+   {
+    "zh": "代理员自己",
+    "en": "The agent personally"
+   },
+   {
+    "zh": "国家银行",
+    "en": "Bank Negara"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "代理员代表主方行事，收到的保费是替保险公司收的，必须交还给公司。",
+   "en": "The agent acts for the principal, so the premium is collected for the insurer and must be handed over to it."
+  },
+  "x": [
+   null,
+   {
+    "zh": "何太太是付款的一方，代理员代表的是保险公司。",
+    "en": "Madam Ho is the one paying. The agent represents the insurer."
+   },
+   {
+    "zh": "代理员的报酬是佣金，保费不是他的钱。",
+    "en": "The agent is paid by commission. The premium is not the agent's money."
+   },
+   {
+    "zh": "国家银行监管行业，不向客户收取保费。",
+    "en": "Bank Negara regulates the industry. It does not collect premiums from customers."
+   }
+  ]
+ },
+ {
+  "id": "ch05-039",
+  "sec": "5.7",
+  "pg": 119,
+  "kind": "case",
+  "level": 3,
+  "past": [
+   "M1",
+   "S1",
+   "S3",
+   "C1"
+  ],
+  "q": {
+   "zh": "一名代理员转到新公司后，编造旧保单的“缺点”，劝客户退掉旧保单，改买新公司的产品。按附表 7，这属于哪一类禁止行为？",
+   "en": "After moving to a new insurer, an agent invents “faults” in customers' old policies and persuades them to drop those policies and buy from the new insurer. Which type of prohibited conduct under Schedule 7 is this?"
+  },
+  "o": [
+   {
+    "zh": "与他人串通操纵产品条款",
+    "en": "Colluding with others to manipulate product terms"
+   },
+   {
+    "zh": "以虚假的说明诱使客户行事",
+    "en": "Inducing customers by false statements"
+   },
+   {
+    "zh": "要求客户为未接受的产品付款",
+    "en": "Demanding payment for a product not accepted"
+   },
+   {
+    "zh": "以一样产品作为另一样的条件",
+    "en": "Making one product a condition for another"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "附表 7 禁止用误导、虚假的说明或比较，诱使客户做某件事。编造缺点来劝人退保改买，正是这一类。",
+   "en": "Schedule 7 bans the use of misleading or false statements or comparisons to induce a customer to act. Inventing faults to make people switch policies is exactly this."
+  },
+  "x": [
+   {
+    "zh": "代理员是独自行事，也没有改动产品条款。",
+    "en": "The agent acted alone and did not alter any product terms."
+   },
+   null,
+   {
+    "zh": "客户是被骗去购买，不是被追讨没接受的产品的款项。",
+    "en": "The customers were tricked into buying. They were not billed for something they had not accepted."
+   },
+   {
+    "zh": "题目没有说买了一样产品才可以得到另一样。",
+    "en": "Nothing suggests they had to buy one product to get another."
+   }
+  ]
+ },
+ {
+  "id": "ch05-040",
+  "sec": "5.1.2",
+  "pg": 115,
+  "kind": "not",
+  "level": 2,
+  "past": [
+   "M1",
+   "S1",
+   "C2"
+  ],
+  "q": {
+   "zh": "下列哪一项**不能**建立主方与代理员的关系？",
+   "en": "Which of these does **NOT** create a relationship of principal and agent?"
+  },
+  "o": [
+   {
+    "zh": "主方与对方签订委任契约",
+    "en": "The principal signs an appointment contract"
+   },
+   {
+    "zh": "主方事后认可对方的越权行为",
+    "en": "The principal later approves an unauthorised act"
+   },
+   {
+    "zh": "对方向客户自称是主方的代表",
+    "en": "Someone simply tells customers they represent the principal"
+   },
+   {
+    "zh": "紧急时对方必须代为作决定",
+    "en": "Someone has to decide for another in an emergency"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "建立代理关系的方式是协议、追认和客观需要。单方面自称代表，主方没有同意或认可，不会产生代理关系。",
+   "en": "Agency arises by agreement, ratification or necessity. Merely claiming to represent someone, without that party's consent or approval, does not create it."
+  },
+  "x": [
+   {
+    "zh": "这是协议代理，也是保险业的实际做法。",
+    "en": "This is agency by agreement, the usual practice in insurance."
+   },
+   {
+    "zh": "这是追认的代理。",
+    "en": "This is agency by ratification."
+   },
+   null,
+   {
+    "zh": "这是客观需要的代理。",
+    "en": "This is agency by necessity."
+   }
+  ]
+ }
+]

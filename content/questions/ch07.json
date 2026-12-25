@@ -1,0 +1,4797 @@
+[
+ {
+  "id": "ch07-001",
+  "sec": "7.1",
+  "pg": 24,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "普通保险的主要目的是什么？",
+   "en": "What is the main purpose of general insurance?"
+  },
+  "o": [
+   {
+    "zh": "在保单到期时给付一笔储蓄金",
+    "en": "To pay out savings when the policy matures"
+   },
+   {
+    "zh": "让保单持有人分享投资的利润",
+    "en": "To let the policyholder share investment profit"
+   },
+   {
+    "zh": "让保单持有人恢复损失前的财务状况",
+    "en": "To restore the policyholder's position before the loss"
+   },
+   {
+    "zh": "为保单持有人退休后提供固定的收入",
+    "en": "To give the policyholder a fixed income in retirement"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "普通保险补偿财务损失，让保单持有人回到损失发生之前的状况。",
+   "en": "General insurance makes good a financial loss and returns the policyholder to the position before it happened."
+  },
+  "x": [
+   {
+    "zh": "到期给付储蓄是人寿保险的特点。",
+    "en": "Paying savings at maturity is a feature of life insurance."
+   },
+   {
+    "zh": "普通保险是补偿损失，不是投资工具。",
+    "en": "General insurance makes good a loss. It is not an investment."
+   },
+   null,
+   {
+    "zh": "退休收入属于人寿保险的范围。",
+    "en": "Retirement income belongs to life insurance."
+   }
+  ],
+  "past": [
+   "B1",
+   "X1"
+  ]
+ },
+ {
+  "id": "ch07-002",
+  "sec": "7.2",
+  "pg": 24,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "阿末的车没有任何有效保险，他仍把车借给希瓦在新山的公路上行驶。按 1987 年陆路交通法令第 90(1) 条，谁的行为不合法？",
+   "en": "Ahmad's car has no valid insurance, yet he lends it to Siva, who drives it on a road in Johor Bahru. Under section 90(1) of the Road Transport Act 1987, whose act is unlawful?"
+  },
+  "o": [
+   {
+    "zh": "阿末和希瓦都不合法",
+    "en": "Both Ahmad's and Siva's"
+   },
+   {
+    "zh": "只有驾车的希瓦",
+    "en": "Only Siva's, as the driver"
+   },
+   {
+    "zh": "只有车主阿末",
+    "en": "Only Ahmad's, as the owner"
+   },
+   {
+    "zh": "两人都合法，因为没有收费",
+    "en": "Neither's, because no fee was charged"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "没有保险时，自己使用车辆不合法，允许别人使用也不合法。",
+   "en": "Without insurance it is unlawful to use the vehicle, and also unlawful to let someone else use it."
+  },
+  "x": [
+   null,
+   {
+    "zh": "条文也包括“允许他人使用”的人，所以车主同样违法。",
+    "en": "The section also covers a person who allows the use, so the owner breaks it too."
+   },
+   {
+    "zh": "实际使用车辆的人也违法，不只是车主。",
+    "en": "The person who actually uses the vehicle also breaks the law, not just the owner."
+   },
+   {
+    "zh": "有没有收费不影响强制投保的要求。",
+    "en": "Whether a fee is charged does not change the duty to insure."
+   }
+  ]
+ },
+ {
+  "id": "ch07-003",
+  "sec": "7.2",
+  "pg": 24,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "没有有效保险就在公路上用车，一经定罪，最高的罚款或监禁期是多少？",
+   "en": "For using a vehicle on the road without valid insurance, what is the maximum fine or jail term on conviction?"
+  },
+  "o": [
+   {
+    "zh": "RM500 或 1 个月",
+    "en": "RM500 or 1 month"
+   },
+   {
+    "zh": "RM1,000 或 3 个月",
+    "en": "RM1,000 or 3 months"
+   },
+   {
+    "zh": "RM2,000 或 6 个月",
+    "en": "RM2,000 or 6 months"
+   },
+   {
+    "zh": "RM5,000 或 12 个月",
+    "en": "RM5,000 or 12 months"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "第 90(2) 条规定罚款不超过 RM1,000，或监禁不超过 3 个月。",
+   "en": "Section 90(2) sets a fine of up to RM1,000 or jail of up to 3 months."
+  },
+  "x": [
+   {
+    "zh": "两个数字都低于法令的上限。",
+    "en": "Both figures are below the limits in the Act."
+   },
+   null,
+   {
+    "zh": "两个数字都是法令上限的两倍。",
+    "en": "Both figures are double the limits in the Act."
+   },
+   {
+    "zh": "12 个月是驾照可被吊销的时间，不是监禁期。",
+    "en": "12 months is how long the licence may be suspended, not the jail term."
+   }
+  ]
+ },
+ {
+  "id": "ch07-004",
+  "sec": "7.2",
+  "pg": 24,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "在 1987 年陆路交通法令下，哪些地方属于“公路”？",
+   "en": "Which of these count as a “road” under the Road Transport Act 1987?"
+  },
+  "st": [
+   {
+    "zh": "公众可以使用的私家路",
+    "en": "A private road the public can use"
+   },
+   {
+    "zh": "不对公众开放的私人车库",
+    "en": "A private garage closed to the public"
+   },
+   {
+    "zh": "兴建中的道路",
+    "en": "A road under construction"
+   },
+   {
+    "zh": "渡轮设施",
+    "en": "Ferry facilities"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II 和 IV",
+    "en": "II and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "关键是公众可以进入使用。可通行的私家路、渡轮设施、兴建中的道路都包括在内。",
+   "en": "The test is public access. Private roads open to the public, ferry facilities and roads under construction are all included."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：渡轮设施也在定义之内。",
+    "en": "This misses IV. Ferry facilities are in the definition too."
+   },
+   {
+    "zh": "II 不对公众开放，而且漏了 I 和 III。",
+    "en": "II is closed to the public, and I and III are missing."
+   },
+   {
+    "zh": "II 不对公众开放，不符合定义。",
+    "en": "II is closed to the public, so it does not fit the definition."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-005",
+  "sec": "7.2.1",
+  "pg": 25,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "在车险的车辆分类中，下列哪一种**不属于**商业车辆？",
+   "en": "In the motor insurance classes, which of these is **NOT** a commercial vehicle?"
+  },
+  "o": [
+   {
+    "zh": "殡仪公司使用的灵车",
+    "en": "A hearse used by an undertaker"
+   },
+   {
+    "zh": "公共出租的士",
+    "en": "A public hire taxi"
+   },
+   {
+    "zh": "有侧车的商用电单车",
+    "en": "A commercial motorcycle with a sidecar"
+   },
+   {
+    "zh": "持 C 级准证的私用载货车",
+    "en": "A private goods vehicle with a C permit"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "商用电单车不论有没有侧车，都归入电单车类。",
+   "en": "A commercial motorcycle, with or without a sidecar, falls in the motorcycle class."
+  },
+  "x": [
+   {
+    "zh": "灵车和救护车是特别种类的车辆，归入商业车辆。",
+    "en": "Hearses and ambulances are special types within commercial vehicles."
+   },
+   {
+    "zh": "公共出租的士列在商业车辆类。",
+    "en": "Public hire taxis are listed as commercial vehicles."
+   },
+   null,
+   {
+    "zh": "运载货物的 C 级准证车辆是商业车辆。",
+    "en": "Goods vehicles with a C permit are commercial vehicles."
+   }
+  ]
+ },
+ {
+  "id": "ch07-006",
+  "sec": "7.2.1",
+  "pg": 25,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "哪些用途符合“私用汽车”的分类？",
+   "en": "Which uses fit the “private car” class?"
+  },
+  "st": [
+   {
+    "zh": "载家人到云顶度假",
+    "en": "Driving the family to Genting for a holiday"
+   },
+   {
+    "zh": "投保人驾车去见自己的生意客户",
+    "en": "The policyholder driving to meet business clients"
+   },
+   {
+    "zh": "收费教人驾车",
+    "en": "Giving paid driving lessons"
+   },
+   {
+    "zh": "运载商品的样本",
+    "en": "Carrying samples of goods"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "家庭游乐和投保人自己的业务都可以。私用汽车不可载货，但样本是例外。教车不包括在内。",
+   "en": "Family leisure and the policyholder's own business are allowed. Goods are not, but samples are an exception. Driving lessons are outside the class."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：样本可以运载，其他货物才不行。",
+    "en": "This misses IV. Samples may be carried; only other goods may not."
+   },
+   null,
+   {
+    "zh": "III 教车被排除在私用汽车之外，而且漏了 I。",
+    "en": "III, driving lessons, is excluded from the class, and I is missing."
+   },
+   {
+    "zh": "III 教车被排除在私用汽车之外。",
+    "en": "III, driving lessons, is excluded from the private car class."
+   }
+  ]
+ },
+ {
+  "id": "ch07-007",
+  "sec": "7.2.2",
+  "pg": 25,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "关于法令保单，下列哪一项说法**不正确**？",
+   "en": "Which statement about the Act policy is **NOT** correct?"
+  },
+  "o": [
+   {
+    "zh": "在马来西亚以独立保单出售",
+    "en": "It is sold as a separate policy in Malaysia"
+   },
+   {
+    "zh": "是法律规定的最低汽车保障",
+    "en": "It is the minimum motor cover required by law"
+   },
+   {
+    "zh": "保障导致他人死伤的法律责任",
+    "en": "It covers legal liability for causing death or injury"
+   },
+   {
+    "zh": "依据陆路交通法令的规定签发",
+    "en": "It is issued under the Road Transport Act"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "在马来西亚，法令保单不单独出售，而是和第三者保险一起提供。",
+   "en": "In Malaysia the Act policy is not sold on its own. It is provided together with third party cover."
+  },
+  "x": [
+   null,
+   {
+    "zh": "这句正确：它是法定的最低保险。",
+    "en": "This is correct. It is the statutory minimum."
+   },
+   {
+    "zh": "这句正确：死亡或受伤的责任就是它的保障内容。",
+    "en": "This is correct. Liability for death or injury is what it covers."
+   },
+   {
+    "zh": "这句正确：“法令”指的就是陆路交通法令。",
+    "en": "This is correct. The “Act” is the Road Transport Act."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-008",
+  "sec": "7.2.2",
+  "pg": 26,
+  "kind": "calc",
+  "level": 1,
+  "q": {
+   "zh": "一辆车的综合保单保费是 RM1,600。如果改买第三者、火灾和盗窃保单，保费是多少？",
+   "en": "The comprehensive premium for a car is RM1,600. What is the premium for a third party, fire and theft policy instead?"
+  },
+  "o": [
+   {
+    "zh": "RM400",
+    "en": "RM400"
+   },
+   {
+    "zh": "RM800",
+    "en": "RM800"
+   },
+   {
+    "zh": "RM1,600",
+    "en": "RM1,600"
+   },
+   {
+    "zh": "RM1,200",
+    "en": "RM1,200"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "保费是综合保单的 75%：RM1,600 x 75% = RM1,200。",
+   "en": "The premium is 75% of the comprehensive premium: RM1,600 x 75% = RM1,200."
+  },
+  "x": [
+   {
+    "zh": "RM400 是 25%，也就是省下的金额。",
+    "en": "RM400 is 25%, which is the amount saved."
+   },
+   {
+    "zh": "RM800 只是 50%。",
+    "en": "RM800 is only 50%."
+   },
+   {
+    "zh": "RM1,600 是综合保单本身的保费。",
+    "en": "RM1,600 is the comprehensive premium itself."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-009",
+  "sec": "7.2.2",
+  "pg": 26,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "林小姐为车子买了第三者、火灾和盗窃保单。她不小心撞上前车，前车的修理费是 RM6,000，自己的车是 RM4,000。不计自付额，保险公司赔多少？",
+   "en": "Ms Lim has a third party, fire and theft policy. She accidentally hits the car in front. Repairs cost RM6,000 for that car and RM4,000 for her own. Ignoring any excess, how much does the insurer pay?"
+  },
+  "o": [
+   {
+    "zh": "RM10,000",
+    "en": "RM10,000"
+   },
+   {
+    "zh": "RM4,000",
+    "en": "RM4,000"
+   },
+   {
+    "zh": "RM6,000",
+    "en": "RM6,000"
+   },
+   {
+    "zh": "RM0",
+    "en": "RM0"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "前车的损坏是第三者财物损失，会赔。自己的车只在火灾或盗窃时才有保障，相撞不赔。",
+   "en": "Damage to the front car is third party property damage, so it is paid. Her own car is covered only for fire or theft, not collision."
+  },
+  "x": [
+   {
+    "zh": "两辆车都赔，要有综合保单才行。",
+    "en": "Paying for both cars would need a comprehensive policy."
+   },
+   {
+    "zh": "RM4,000 是自己车子的碰撞损坏，正是不保的部分。",
+    "en": "RM4,000 is collision damage to her own car, which is the part not covered."
+   },
+   null,
+   {
+    "zh": "这张保单包括第三者的财物损失，所以不是完全不赔。",
+    "en": "The policy includes third party property damage, so something is paid."
+   }
+  ]
+ },
+ {
+  "id": "ch07-010",
+  "sec": "7.2.3",
+  "pg": 26,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "没有加保任何额外利益的私家车综合保单，会赔偿自己车子的哪些损失？",
+   "en": "With no extra benefits added, which losses to the policyholder's own car does a private car comprehensive policy pay for?"
+  },
+  "st": [
+   {
+    "zh": "车身被人恶意划花",
+    "en": "The body is scratched by someone acting maliciously"
+   },
+   {
+    "zh": "停车场水灾浸坏引擎",
+    "en": "The engine is ruined by a flood in the car park"
+   },
+   {
+    "zh": "刹车系统故障导致翻车",
+    "en": "The car overturns because the brakes fail"
+   },
+   {
+    "zh": "车子被偷走",
+    "en": "The car is stolen"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "A 部分包括恶意行为、盗窃，以及机械故障引起的相撞或翻转。洪水是除外条款，要付额外保费才有保障。",
+   "en": "Section A covers malicious acts, theft, and a collision or overturning caused by mechanical failure. Flood is excluded unless extra premium is paid."
+  },
+  "x": [
+   null,
+   {
+    "zh": "II 洪水是除外条款，而且漏了 III。",
+    "en": "II, flood, is excluded, and III is missing."
+   },
+   {
+    "zh": "漏了 IV：盗窃也在 A 部分之内。",
+    "en": "This misses IV. Theft is also in Section A."
+   },
+   {
+    "zh": "II 洪水是除外条款。",
+    "en": "II, flood, is excluded."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-011",
+  "sec": "7.2.3",
+  "pg": 26,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "私家车综合保单 B 部分，对第三者财物损失的任何一项索赔，限额是多少？",
+   "en": "Under Section B of a private car comprehensive policy, what is the limit for any one claim for third party property damage?"
+  },
+  "o": [
+   {
+    "zh": "RM50,000",
+    "en": "RM50,000"
+   },
+   {
+    "zh": "RM1,000,000",
+    "en": "RM1,000,000"
+   },
+   {
+    "zh": "没有限额",
+    "en": "No limit"
+   },
+   {
+    "zh": "RM3,000,000",
+    "en": "RM3,000,000"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "第三者财物损失每项索赔以 RM3,000,000 为限。",
+   "en": "Third party property damage is limited to RM3,000,000 for any one claim."
+  },
+  "x": [
+   {
+    "zh": "RM50,000 是屋主保险公众责任的限额。",
+    "en": "RM50,000 is the public liability limit in a houseowner policy."
+   },
+   {
+    "zh": "RM1,000,000 是雇主责任保险常见的最高保障。",
+    "en": "RM1,000,000 is the usual maximum under employers' liability."
+   },
+   {
+    "zh": "没有限额的是第三者的死亡或人身伤害。",
+    "en": "It is third party death or injury that has no limit."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-012",
+  "sec": "7.2.3",
+  "pg": 26,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "四位车主都有私家车综合保单，都在途中撞坏了自己的车。谁的情况不在主要除外条款之内？",
+   "en": "Four car owners hold private car comprehensive policies, and each damages the car in a crash. Whose situation is outside the main exclusions?"
+  },
+  "o": [
+   {
+    "zh": "在泰国合艾自驾游的陈先生",
+    "en": "Mr Tan, on a driving holiday in Hat Yai, Thailand"
+   },
+   {
+    "zh": "参加寻宝游戏的莎拉",
+    "en": "Sarah, taking part in a treasure hunt"
+   },
+   {
+    "zh": "参加爬山试验的拉惹",
+    "en": "Raja, taking part in a hill climb"
+   },
+   {
+    "zh": "参加耐力试验的李女士",
+    "en": "Madam Lee, taking part in an endurance test"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "汽车运动和竞赛不保，但寻宝游戏特别注明为例外，所以莎拉仍有保障。",
+   "en": "Motor sports and competitions are excluded, but treasure hunts are named as an exception. Sarah is still covered."
+  },
+  "x": [
+   {
+    "zh": "马来西亚、新加坡和汶莱以外的索赔不保。",
+    "en": "Claims outside Malaysia, Singapore and Brunei are excluded."
+   },
+   null,
+   {
+    "zh": "爬山试验是列明的除外用途。",
+    "en": "Hill climbs are a named exclusion."
+   },
+   {
+    "zh": "耐力试验是列明的除外用途。",
+    "en": "Endurance tests are a named exclusion."
+   }
+  ]
+ },
+ {
+  "id": "ch07-013",
+  "sec": "7.2.3",
+  "pg": 27,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "一辆私家车投保 RM50,000，挡风玻璃价值 RM1,000。按汽车关税，同时加保洪水等自然灾害和挡风玻璃，额外保费一共是多少？",
+   "en": "A private car is insured for RM50,000 and its windscreen is worth RM1,000. Under the motor tariff, what is the total extra premium to add both flood and other natural disasters, and windscreen cover?"
+  },
+  "o": [
+   {
+    "zh": "RM250",
+    "en": "RM250"
+   },
+   {
+    "zh": "RM150",
+    "en": "RM150"
+   },
+   {
+    "zh": "RM400",
+    "en": "RM400"
+   },
+   {
+    "zh": "RM45",
+    "en": "RM45"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "自然灾害：RM50,000 x 0.5% = RM250。挡风玻璃：RM1,000 x 15% = RM150。合计 RM400。",
+   "en": "Natural disasters: RM50,000 x 0.5% = RM250. Windscreen: RM1,000 x 15% = RM150. Total RM400."
+  },
+  "x": [
+   {
+    "zh": "RM250 只是自然灾害的部分。",
+    "en": "RM250 is only the natural disasters part."
+   },
+   {
+    "zh": "RM150 只是挡风玻璃的部分。",
+    "en": "RM150 is only the windscreen part."
+   },
+   null,
+   {
+    "zh": "RM45 是把两项最低收费相加，但这里两项都高过最低收费。",
+    "en": "RM45 adds the two minimum charges, but both items here are above the minimum."
+   }
+  ]
+ },
+ {
+  "id": "ch07-014",
+  "sec": "7.2.3",
+  "pg": 27,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "19 岁的法蒂玛持有正式驾照，也是私家车综合保单的指定司机。她在八打灵再也撞上路灯，车子损坏。除了保单自付额，还要承担多少强制性自付额？",
+   "en": "Fatimah is 19, holds a full licence and is a named driver on a private car comprehensive policy. She hits a lamp post in Petaling Jaya and damages the car. On top of the policy excess, how much compulsory excess applies?"
+  },
+  "o": [
+   {
+    "zh": "RM400",
+    "en": "RM400"
+   },
+   {
+    "zh": "RM0",
+    "en": "RM0"
+   },
+   {
+    "zh": "RM50",
+    "en": "RM50"
+   },
+   {
+    "zh": "RM1,000",
+    "en": "RM1,000"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "虽然是指定司机，但她未满 21 岁，所以碰撞索赔要另付 RM400。",
+   "en": "She is a named driver, but she is under 21, so a collision claim carries an extra RM400."
+  },
+  "x": [
+   null,
+   {
+    "zh": "列名为指定司机，不能免除年龄这一项。",
+    "en": "Being named in the policy does not remove the age condition."
+   },
+   {
+    "zh": "RM50 是加保“所有司机”的额外保费。",
+    "en": "RM50 is the extra premium for “all drivers” cover."
+   },
+   {
+    "zh": "RM1,000 是没有保险就用车的最高罚款。",
+    "en": "RM1,000 is the maximum fine for driving without insurance."
+   }
+  ]
+ },
+ {
+  "id": "ch07-015",
+  "sec": "7.2.3",
+  "pg": 27,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "一名没有列在保单上的司机驾驶一辆有综合保单的私家车。发生下列哪一种损失时，**不需要**承担 RM400 强制性自付额？",
+   "en": "A driver not named in the policy is driving a private car with comprehensive cover. For which loss does the RM400 compulsory excess **NOT** apply?"
+  },
+  "o": [
+   {
+    "zh": "车子失控后翻转",
+    "en": "The car skids and overturns"
+   },
+   {
+    "zh": "车子与罗里相撞",
+    "en": "The car collides with a lorry"
+   },
+   {
+    "zh": "高空堕物砸中车顶",
+    "en": "A falling object hits the roof"
+   },
+   {
+    "zh": "车子着火后烧毁",
+    "en": "The car catches fire and burns"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "RM400 用于 A 部分的索赔，但火灾和盗窃除外。",
+   "en": "The RM400 applies to Section A claims, except fire and theft."
+  },
+  "x": [
+   {
+    "zh": "翻转是 A 部分的索赔，要承担 RM400。",
+    "en": "Overturning is a Section A claim, so the RM400 applies."
+   },
+   {
+    "zh": "相撞是 A 部分的索赔，要承担 RM400。",
+    "en": "A collision is a Section A claim, so the RM400 applies."
+   },
+   {
+    "zh": "高空堕物属于 A 部分，而且不是火灾或盗窃。",
+    "en": "A falling object is under Section A and is neither fire nor theft."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-016",
+  "sec": "7.2.3",
+  "pg": 27,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "一家公司名下有一辆私家车，想让所有司机都有保障。按汽车关税，额外保费是多少？",
+   "en": "A company owns a private car and wants cover for all drivers. Under the motor tariff, what is the extra premium?"
+  },
+  "o": [
+   {
+    "zh": "每名司机 RM10",
+    "en": "RM10 per driver"
+   },
+   {
+    "zh": "每辆车 RM50",
+    "en": "RM50 per car"
+   },
+   {
+    "zh": "每辆车 RM7.50",
+    "en": "RM7.50 per car"
+   },
+   {
+    "zh": "第三者保费的 25%",
+    "en": "25% of the third party premium"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "缮发给公司的私家车，“所有司机”利益的额外保费是每辆 RM50。",
+   "en": "For a private car insured in a company's name, the “all drivers” benefit costs RM50 per car."
+  },
+  "x": [
+   {
+    "zh": "RM10 是每增加一名指定司机的收费。",
+    "en": "RM10 is the charge for each extra named driver."
+   },
+   null,
+   {
+    "zh": "RM7.50 是乘客疏忽行为责任的收费。",
+    "en": "RM7.50 is for liability for passengers' negligent acts."
+   },
+   {
+    "zh": "25% 是加保对乘客责任的收费。",
+    "en": "25% is the charge for adding liability to passengers."
+   }
+  ]
+ },
+ {
+  "id": "ch07-017",
+  "sec": "7.2.4",
+  "pg": 28,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "与私家车综合保险相比，商业车辆保险多出哪些除外条款？",
+   "en": "Compared with private car comprehensive cover, which exclusions are extra in commercial vehicle insurance?"
+  },
+  "st": [
+   {
+    "zh": "车辆超载造成的损坏",
+    "en": "Damage from overloading the vehicle"
+   },
+   {
+    "zh": "附属锅炉爆炸造成的损坏",
+    "en": "Damage from explosion of an attached boiler"
+   },
+   {
+    "zh": "洪水造成的损坏",
+    "en": "Flood damage"
+   },
+   {
+    "zh": "参加赛车造成的损坏",
+    "en": "Damage while racing"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "III 和 IV",
+    "en": "III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "多出的两项是超载或受压，以及车辆或附属锅炉爆炸。洪水和赛车在私家车保单里已经不保。",
+   "en": "The two extras are overloading or strain, and explosion of the vehicle or an attached boiler. Flood and racing are already excluded for private cars."
+  },
+  "x": [
+   null,
+   {
+    "zh": "III 洪水在私家车保单里已经是除外条款，不是多出来的。",
+    "en": "III, flood, is already excluded for private cars, so it is not extra."
+   },
+   {
+    "zh": "III 和 IV 两种保单都不保，而且漏了 I 和 II。",
+    "en": "III and IV are excluded in both policies, and I and II are missing."
+   },
+   {
+    "zh": "III 和 IV 两种保单都不保，不算多出来的。",
+    "en": "III and IV are excluded in both policies, so they are not extra."
+   }
+  ]
+ },
+ {
+  "id": "ch07-018",
+  "sec": "7.2.4",
+  "pg": 28,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "对下列哪一位乘客的法律责任，属于强制投保的保障？",
+   "en": "Liability to which of these passengers must be insured by law?"
+  },
+  "o": [
+   {
+    "zh": "坐邻居顺风车去巴刹的林太太",
+    "en": "Mrs Lim, getting a free ride to market from a neighbour"
+   },
+   {
+    "zh": "坐父亲的私家车上学的阿明",
+    "en": "Ah Ming, going to school in his father's car"
+   },
+   {
+    "zh": "付车资乘的士去机场的游客",
+    "en": "A tourist paying for a taxi to the airport"
+   },
+   {
+    "zh": "坐同学的车去海边的大学生",
+    "en": "A student going to the beach in a classmate's car"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "乘客责任一般不强制，但收费载客和因雇用契约而载客是例外。付费的的士乘客属于收费载客。",
+   "en": "Passenger liability is generally not compulsory, except for passengers carried for payment or under a contract of employment. A paying taxi passenger is carried for payment."
+  },
+  "x": [
+   {
+    "zh": "免费顺风车不是收费载客，也没有雇用关系。",
+    "en": "A free ride is not for payment, and there is no employment."
+   },
+   {
+    "zh": "家人搭车不属于两种强制的情况。",
+    "en": "A family member's ride is not one of the two compulsory cases."
+   },
+   null,
+   {
+    "zh": "朋友之间搭车没有收费，也没有雇用契约。",
+    "en": "A ride between friends has no payment and no contract of employment."
+   }
+  ]
+ },
+ {
+  "id": "ch07-019",
+  "sec": "7.2.4",
+  "pg": 28,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "古玛受雇为巴士司机，在怡保载客途中发生车祸，自己的手臂骨折。他本人的伤最适合由哪一类保险保障？",
+   "en": "Kumar is employed as a bus driver. While carrying passengers in Ipoh he has a crash and breaks his arm. Which insurance best fits his own injury?"
+  },
+  "o": [
+   {
+    "zh": "商用车辆保单的第三者责任部分",
+    "en": "The third party section of the commercial vehicle policy"
+   },
+   {
+    "zh": "工伤赔偿或雇主责任保险",
+    "en": "Workmen's compensation or employers' liability insurance"
+   },
+   {
+    "zh": "汽车贸易保险",
+    "en": "Motor trade insurance"
+   },
+   {
+    "zh": "巴士公司的公众责任保险",
+    "en": "The bus company's public liability insurance"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "司机是在受雇期间受伤，应由工伤赔偿或雇主责任保险处理，不是汽车保险。",
+   "en": "The driver was hurt in the course of employment, so workmen's compensation or employers' liability applies, not motor insurance."
+  },
+  "x": [
+   {
+    "zh": "商用车辆保单不包括雇员在受雇期间的死伤。",
+    "en": "The commercial vehicle policy leaves out death or injury to staff in the course of employment."
+   },
+   null,
+   {
+    "zh": "汽车贸易保险给制造、维修和经销汽车的车商。",
+    "en": "Motor trade insurance is for businesses that make, repair or deal in vehicles."
+   },
+   {
+    "zh": "公众责任针对公众人士，不是自己的雇员。",
+    "en": "Public liability is for members of the public, not the firm's own staff."
+   }
+  ]
+ },
+ {
+  "id": "ch07-020",
+  "sec": "7.2.4",
+  "pg": 28,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "汽车贸易保险又称“公路风险”保险。车辆在下列哪一种情况下的损失，**不在**它的保障之内？",
+   "en": "Motor trade insurance is also called “road risks” insurance. In which situation is loss of a vehicle **NOT** covered by it?"
+  },
+  "o": [
+   {
+    "zh": "在指定地理范围内的公路上行驶时",
+    "en": "While on a road inside the stated area"
+   },
+   {
+    "zh": "暂时送往维修的途中",
+    "en": "While being taken temporarily for repair"
+   },
+   {
+    "zh": "停在投保人的营业场所内",
+    "en": "While parked at the policyholder's premises"
+   },
+   {
+    "zh": "交车后停在买家的住家时",
+    "en": "While parked at the buyer's home after delivery"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "它只保三种情况：指定范围内的公路上、暂时送修途中、投保人的营业场所内。买家的住家不在其中。",
+   "en": "It covers three situations only: on the road in the stated area, on the way to repair, and at the policyholder's premises. The buyer's home is not one of them."
+  },
+  "x": [
+   {
+    "zh": "指定地理范围内的公路正是“公路风险”的保障。",
+    "en": "Roads in the stated area are exactly what “road risks” covers."
+   },
+   {
+    "zh": "送修途中也在保障之内。",
+    "en": "The trip to the repairer is covered too."
+   },
+   {
+    "zh": "投保人的营业场所内也在保障之内。",
+    "en": "The policyholder's premises are covered too."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-021",
+  "sec": "7.2.7",
+  "pg": 29,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "小玲有一张普通的私家车综合保单。她想开始用这辆车做电子叫车司机，应该怎样安排保险？",
+   "en": "Xiao Ling has an ordinary private car comprehensive policy. She wants to start driving the car for e-hailing. What should she do about insurance?"
+  },
+  "o": [
+   {
+    "zh": "不用改变，综合保单已包括收费载客",
+    "en": "Nothing, as comprehensive cover already includes paid passengers"
+   },
+   {
+    "zh": "在现有保单上加保电子叫车保险",
+    "en": "Add e-hailing cover to the existing policy"
+   },
+   {
+    "zh": "取消保单，改买汽车贸易保险",
+    "en": "Cancel it and buy motor trade insurance"
+   },
+   {
+    "zh": "取消保单，改买第三者保单",
+    "en": "Cancel it and buy a third party policy"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "私家车保单只限家庭和休闲用途，不包括收费载客。电子叫车保险可以附加在现有的私家车保单上。",
+   "en": "A private car policy is for domestic and leisure use and leaves out carrying people for payment. E-hailing cover can be added to the existing policy."
+  },
+  "x": [
+   {
+    "zh": "私家车保单的用途不包括出租或取酬。",
+    "en": "Private car use does not include hire or reward."
+   },
+   null,
+   {
+    "zh": "汽车贸易保险给制造、维修或经销汽车的车商。",
+    "en": "Motor trade insurance is for businesses that make, repair or deal in vehicles."
+   },
+   {
+    "zh": "单靠第三者保单，仍然没有电子叫车的附加保障。",
+    "en": "A third party policy alone still lacks the e-hailing add-on."
+   }
+  ],
+  "past": [
+   "P1"
+  ]
+ },
+ {
+  "id": "ch07-022",
+  "sec": "7.3.1",
+  "pg": 30,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "没有加保特殊风险的基本火险保单，保障哪三种风险？",
+   "en": "Which three perils does a basic fire policy cover when no special perils are added?"
+  },
+  "o": [
+   {
+    "zh": "火灾、闪电、家用煤气爆炸",
+    "en": "Fire, lightning, explosion of domestic gas"
+   },
+   {
+    "zh": "火灾、洪水、地震",
+    "en": "Fire, flood, earthquake"
+   },
+   {
+    "zh": "火灾、闪电、暴风雨",
+    "en": "Fire, lightning, storm"
+   },
+   {
+    "zh": "火灾、烟熏、水管爆裂",
+    "en": "Fire, smoke damage, burst pipes"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "基本火险只有这三种风险，其他风险要付额外保费加保。",
+   "en": "Basic fire has only these three perils. Others must be added for extra premium."
+  },
+  "x": [
+   null,
+   {
+    "zh": "洪水和地震是要另外加保的特殊风险。",
+    "en": "Flood and earthquake are special perils that must be added."
+   },
+   {
+    "zh": "暴风雨是要另外加保的特殊风险。",
+    "en": "Storm is a special peril that must be added."
+   },
+   {
+    "zh": "烟熏和水管爆裂都是特殊风险。",
+    "en": "Smoke damage and burst pipes are both special perils."
+   }
+  ]
+ },
+ {
+  "id": "ch07-023",
+  "sec": "7.3.1",
+  "pg": 30,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "火险保单可以付额外保费，加保哪些特殊风险？",
+   "en": "Which special perils can be added to a fire policy for extra premium?"
+  },
+  "st": [
+   {
+    "zh": "洪水损坏",
+    "en": "Flood damage"
+   },
+   {
+    "zh": "自动洒水灭火器泄漏",
+    "en": "Sprinkler leakage"
+   },
+   {
+    "zh": "失火时财物被人偷走",
+    "en": "Property stolen while a fire is burning"
+   },
+   {
+    "zh": "飞机造成的损坏",
+    "en": "Aircraft damage"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "洪水、洒水器泄漏和飞机损坏都在特殊风险清单上。失火时的盗窃是除外条款，不在清单上。",
+   "en": "Flood, sprinkler leakage and aircraft damage are on the special perils list. Theft during a fire is an exclusion and is not on the list."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：飞机损坏也在清单上。",
+    "en": "This misses IV. Aircraft damage is on the list too."
+   },
+   {
+    "zh": "III 是除外条款，而且漏了 I 和 IV。",
+    "en": "III is an exclusion, and I and IV are missing."
+   },
+   null,
+   {
+    "zh": "III 是除外条款，不是可加保的特殊风险。",
+    "en": "III is an exclusion, not a special peril that can be added."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-024",
+  "sec": "7.3.1",
+  "pg": 30,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "巴生一家杂货店只有基本火险。邻店的火势蔓延过来，烧毁 RM40,000 的存货；混乱中，有人偷走另外 RM5,000 的存货。假设投保额足够，不计自付额，保险公司赔多少？",
+   "en": "A grocery shop in Klang has basic fire cover only. Fire spreads from next door and destroys RM40,000 of stock. In the confusion someone steals another RM5,000 of stock. If the sum insured is adequate and there is no excess, how much is paid?"
+  },
+  "o": [
+   {
+    "zh": "RM0",
+    "en": "RM0"
+   },
+   {
+    "zh": "RM5,000",
+    "en": "RM5,000"
+   },
+   {
+    "zh": "RM45,000",
+    "en": "RM45,000"
+   },
+   {
+    "zh": "RM40,000",
+    "en": "RM40,000"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "被火烧毁的存货会赔。失火时或失火后被偷的财物是除外条款，不赔。",
+   "en": "Stock destroyed by fire is paid. Property stolen during or after a fire is excluded."
+  },
+  "x": [
+   {
+    "zh": "火灾是基本火险的受保风险，不会完全不赔。",
+    "en": "Fire is a covered peril under basic fire, so something is paid."
+   },
+   {
+    "zh": "RM5,000 是盗窃损失，正是不保的部分。",
+    "en": "RM5,000 is the theft loss, which is the part not covered."
+   },
+   {
+    "zh": "RM45,000 把不保的盗窃损失也算进去了。",
+    "en": "RM45,000 wrongly includes the excluded theft loss."
+   },
+   null
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-025",
+  "sec": "7.3.1",
+  "pg": 30,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "基本火险保单的主要除外条款列出几类不保的财物。下列哪一类**不在**其中？",
+   "en": "The main exclusions of a basic fire policy list several kinds of property. Which of these is **NOT** on that list?"
+  },
+  "o": [
+   {
+    "zh": "别人寄售的货物",
+    "en": "Goods held on consignment"
+   },
+   {
+    "zh": "店里的桌椅和货架",
+    "en": "Shop tables, chairs and shelves"
+   },
+   {
+    "zh": "未镶嵌的宝石",
+    "en": "Unset precious stones"
+   },
+   {
+    "zh": "账簿和支票",
+    "en": "Account books and cheques"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "桌椅和货架是一般的营业财物，不在除外清单上。寄售货物、宝石、账簿和支票都列明不保。",
+   "en": "Tables, chairs and shelves are ordinary business property and are not on the list. Consigned goods, precious stones, account books and cheques are all named as excluded."
+  },
+  "x": [
+   {
+    "zh": "寄托或寄售的货物列明不保。",
+    "en": "Goods held in trust or on consignment are named as excluded."
+   },
+   null,
+   {
+    "zh": "金条和未镶嵌的宝石列明不保。",
+    "en": "Bullion and unset precious stones are named as excluded."
+   },
+   {
+    "zh": "账簿、支票和证券等文件列明不保。",
+    "en": "Account books, cheques and securities are named as excluded."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-026",
+  "sec": "7.3.2",
+  "pg": 31,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "为古董和珠宝买全险保单，投保额通常以什么为基础？",
+   "en": "When antiques and jewellery are insured under an all risks policy, what is the sum insured usually based on?"
+  },
+  "o": [
+   {
+    "zh": "商定价值",
+    "en": "Agreed value"
+   },
+   {
+    "zh": "市价",
+    "en": "Market value"
+   },
+   {
+    "zh": "重置价格",
+    "en": "Replacement price"
+   },
+   {
+    "zh": "第一损失",
+    "en": "First loss"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "这类物品很难按市价或重置价格赔偿，所以事先商定价值。",
+   "en": "Such items are hard to settle at market or replacement price, so a value is agreed beforehand."
+  },
+  "x": [
+   null,
+   {
+    "zh": "贵重收藏品很难确定市价。",
+    "en": "Market value is hard to fix for valuable collectables."
+   },
+   {
+    "zh": "古董和艺术品很难找到相同的来重置。",
+    "en": "Antiques and art are hard to replace with the same thing."
+   },
+   {
+    "zh": "第一损失是盗窃保险的投保基础。",
+    "en": "First loss is a basis used in burglary insurance."
+   }
+  ]
+ },
+ {
+  "id": "ch07-027",
+  "sec": "7.3.2",
+  "pg": 31,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "陈太太为一只古董手表买了全险保单。下列哪一种损失会获得赔偿？",
+   "en": "Mrs Tan insures an antique watch under an all risks policy. Which loss will be paid?"
+  },
+  "o": [
+   {
+    "zh": "被骗子用假支票骗走",
+    "en": "A conman takes it with a fake cheque"
+   },
+   {
+    "zh": "送去清洗时被弄坏",
+    "en": "It is damaged while being cleaned"
+   },
+   {
+    "zh": "入境时被关税局扣留",
+    "en": "Customs detains it at the border"
+   },
+   {
+    "zh": "在商场被扒手偷走",
+    "en": "A pickpocket steals it in a mall"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "全险保单保障意外损失和盗窃，被扒手偷走属于盗窃。",
+   "en": "All risks covers accidental loss and theft. Being pickpocketed is theft."
+  },
+  "x": [
+   {
+    "zh": "以诈骗手段被取走是除外条款。",
+    "en": "Loss through deception is excluded."
+   },
+   {
+    "zh": "清洗或维修过程造成的损坏是除外条款。",
+    "en": "Damage from cleaning or repair is excluded."
+   },
+   {
+    "zh": "被关税局或当局充公、扣留是除外条款。",
+    "en": "Confiscation or detention by customs or other authorities is excluded."
+   },
+   null
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-028",
+  "sec": "7.3.3",
+  "pg": 31,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "一家工厂的全年数字：营业额 RM2,000,000，期初存货 RM250,000，期末存货 RM300,000，期初半成品 RM50,000，期末半成品 RM100,000，无受保营运开销 RM900,000。按业务中断保险的定义，毛利是多少？",
+   "en": "A factory's figures for the year: turnover RM2,000,000, opening stock RM250,000, closing stock RM300,000, opening work in progress RM50,000, closing work in progress RM100,000, uninsured working expenses RM900,000. What is its gross profit as defined in business interruption insurance?"
+  },
+  "o": [
+   {
+    "zh": "RM1,000,000",
+    "en": "RM1,000,000"
+   },
+   {
+    "zh": "RM1,100,000",
+    "en": "RM1,100,000"
+   },
+   {
+    "zh": "RM1,200,000",
+    "en": "RM1,200,000"
+   },
+   {
+    "zh": "RM2,100,000",
+    "en": "RM2,100,000"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "加项：2,000,000 + 300,000 + 100,000 = 2,400,000。减项：250,000 + 50,000 + 900,000 = 1,200,000。毛利 = RM1,200,000。",
+   "en": "Add: 2,000,000 + 300,000 + 100,000 = 2,400,000. Subtract: 250,000 + 50,000 + 900,000 = 1,200,000. Gross profit = RM1,200,000."
+  },
+  "x": [
+   {
+    "zh": "这是把期初和期末的位置对调了。",
+    "en": "This swaps the opening and closing figures."
+   },
+   {
+    "zh": "这只用营业额减开销，漏了存货和半成品。",
+    "en": "This only takes expenses from turnover and leaves out stock and work in progress."
+   },
+   null,
+   {
+    "zh": "这漏减了无受保营运开销。",
+    "en": "This forgets to subtract the uninsured working expenses."
+   }
+  ]
+ },
+ {
+  "id": "ch07-029",
+  "sec": "7.3.3",
+  "pg": 31,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "一家公司的年度毛利是 RM800,000，业务中断保单的赔偿期限选 15 个月。投保额应该是多少？",
+   "en": "A company's annual gross profit is RM800,000 and its business interruption policy has a 15 month indemnity period. What should the sum insured be?"
+  },
+  "o": [
+   {
+    "zh": "RM800,000",
+    "en": "RM800,000"
+   },
+   {
+    "zh": "RM1,000,000",
+    "en": "RM1,000,000"
+   },
+   {
+    "zh": "RM1,200,000",
+    "en": "RM1,200,000"
+   },
+   {
+    "zh": "RM640,000",
+    "en": "RM640,000"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "投保额 = 年度毛利 x 赔偿期限 / 12 = RM800,000 x 15 / 12 = RM1,000,000。",
+   "en": "Sum insured = annual gross profit x indemnity period / 12 = RM800,000 x 15 / 12 = RM1,000,000."
+  },
+  "x": [
+   {
+    "zh": "RM800,000 只够 12 个月。",
+    "en": "RM800,000 is enough for only 12 months."
+   },
+   null,
+   {
+    "zh": "RM1,200,000 是 18 个月的投保额。",
+    "en": "RM1,200,000 is the sum insured for 18 months."
+   },
+   {
+    "zh": "RM640,000 把分数倒转，用了 12 / 15。",
+    "en": "RM640,000 turns the fraction upside down and uses 12 / 15."
+   }
+  ]
+ },
+ {
+  "id": "ch07-030",
+  "sec": "7.3.3",
+  "pg": 31,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "闪电击坏槟城一家工厂的一台机器，修理费 RM5,000。整条生产线因此停了三个星期，毛利少了 RM200,000。业务中断保单针对的是哪一笔损失？",
+   "en": "Lightning damages one machine at a factory in Penang. The repair costs RM5,000, but the whole line stops for three weeks and gross profit falls by RM200,000. Which loss is the business interruption policy meant for?"
+  },
+  "o": [
+   {
+    "zh": "停产少赚的 RM200,000",
+    "en": "The RM200,000 lost while production stopped"
+   },
+   {
+    "zh": "修理机器的 RM5,000",
+    "en": "The RM5,000 machine repair"
+   },
+   {
+    "zh": "两笔损失合计 RM205,000",
+    "en": "Both losses, RM205,000 in all"
+   },
+   {
+    "zh": "两笔都不是，因为机器损坏轻微",
+    "en": "Neither, because the damage was slight"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "业务中断保险赔的是实质损坏直接引起的毛利损失。修理机器是财产损失，由财产类保单处理。",
+   "en": "Business interruption pays the gross profit lost as a direct result of physical damage. The machine repair is property damage, for a property policy."
+  },
+  "x": [
+   null,
+   {
+    "zh": "机器本身的损坏是有形损失，不是利润损失。",
+    "en": "Damage to the machine is a physical loss, not a loss of profit."
+   },
+   {
+    "zh": "修理费不属于这张保单的保障对象。",
+    "en": "The repair cost is not what this policy is for."
+   },
+   {
+    "zh": "损坏轻微也可能令业务严重中断，同样受保。",
+    "en": "Slight damage can still stop a business badly, and it is covered."
+   }
+  ]
+ },
+ {
+  "id": "ch07-031",
+  "sec": "7.3.3",
+  "pg": 32,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "业务中断保险**不赔偿**哪些损失？",
+   "en": "Which losses does business interruption insurance **not pay** for?"
+  },
+  "st": [
+   {
+    "zh": "工厂失火后停产期间的毛利损失",
+    "en": "Gross profit lost while the factory is shut after a fire"
+   },
+   {
+    "zh": "工业行动造成的生产损失",
+    "en": "Production lost through industrial action"
+   },
+   {
+    "zh": "恢复公司声誉的费用",
+    "en": "The cost of restoring the company's reputation"
+   },
+   {
+    "zh": "失去熟练技工",
+    "en": "Loss of skilled workers"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II 和 IV",
+    "en": "II and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "II、III 和 IV 都是列明不保的损失。I 是火灾这类实质损坏引起的毛利损失，正是保单的保障。",
+   "en": "II, III and IV are all named as not covered. I is gross profit lost after physical damage by fire, which is exactly what the policy covers."
+  },
+  "x": [
+   {
+    "zh": "I 是受保的损失，不是除外的。",
+    "en": "I is a covered loss, not an excluded one."
+   },
+   {
+    "zh": "漏了 III：恢复声誉的费用也不赔。",
+    "en": "This misses III. The cost of restoring reputation is not paid either."
+   },
+   null,
+   {
+    "zh": "I 是受保的损失。",
+    "en": "I is a covered loss."
+   }
+  ]
+ },
+ {
+  "id": "ch07-032",
+  "sec": "7.3.4",
+  "pg": 32,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "一张屋主保单的总保额是 RM600,000。房子失火后不能住人，屋主因此收不到屋租。屋租损失最多赔多少？",
+   "en": "A houseowner policy has a total sum insured of RM600,000. After a fire the house cannot be lived in and the owner loses the rent. What is the most that can be paid for loss of rent?"
+  },
+  "o": [
+   {
+    "zh": "RM50,000",
+    "en": "RM50,000"
+   },
+   {
+    "zh": "RM90,000",
+    "en": "RM90,000"
+   },
+   {
+    "zh": "RM200,000",
+    "en": "RM200,000"
+   },
+   {
+    "zh": "RM60,000",
+    "en": "RM60,000"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "屋租损失不超过总保额的 10%：RM600,000 x 10% = RM60,000。",
+   "en": "Loss of rent is limited to 10% of the total sum insured: RM600,000 x 10% = RM60,000."
+  },
+  "x": [
+   {
+    "zh": "RM50,000 是公众责任的限额。",
+    "en": "RM50,000 is the public liability limit."
+   },
+   {
+    "zh": "这用了 15%，那是住户保险暂时搬走财物的限额。",
+    "en": "This uses 15%, the householder limit for property temporarily removed."
+   },
+   {
+    "zh": "这用了三分之一，那是住户保险珠宝的上限。",
+    "en": "This uses one third, the householder cap on jewellery."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-033",
+  "sec": "7.3.4",
+  "pg": 32,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "连日大雨后，山坡土崩压坏莎丽法在安邦的排屋。她只有屋主保险，没有买任何附加保障。保险公司会怎样处理？",
+   "en": "After days of rain, a hillside slips and crushes part of Sharifah's terrace house in Ampang. She has a houseowner policy with no extensions. How will the insurer respond?"
+  },
+  "o": [
+   {
+    "zh": "赔偿，因为洪水是受保的风险",
+    "en": "Pay, because flood is an insured peril"
+   },
+   {
+    "zh": "不赔，因为土崩不是地震或火山引起",
+    "en": "Not pay, because no earthquake or volcano caused the landslip"
+   },
+   {
+    "zh": "赔偿，因为暴风是受保的风险",
+    "en": "Pay, because windstorm is an insured peril"
+   },
+   {
+    "zh": "不赔，因为屋主保险不保障建筑物",
+    "en": "Not pay, because a houseowner policy does not cover buildings"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "屋主保险不保地陷或土崩，除非由地震或火山爆发引起。要有保障，就得另外加保地陷和土崩。",
+   "en": "A houseowner policy excludes subsidence and landslip unless caused by earthquake or volcanic eruption. Cover would need the subsidence and landslip extension."
+  },
+  "x": [
+   {
+    "zh": "洪水保障特别注明不包括土崩造成的损坏。",
+    "en": "The flood cover specifically leaves out landslip damage."
+   },
+   null,
+   {
+    "zh": "损坏由土崩造成，不是暴风。",
+    "en": "The damage came from a landslip, not a windstorm."
+   },
+   {
+    "zh": "屋主保险保的正是建筑物。",
+    "en": "Buildings are exactly what a houseowner policy covers."
+   }
+  ]
+ },
+ {
+  "id": "ch07-034",
+  "sec": "7.3.4",
+  "pg": 32,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "屋主保险的受保财产**不包括**下列哪一项？",
+   "en": "Which of these is **NOT** property insured under a houseowner policy?"
+  },
+  "o": [
+   {
+    "zh": "客厅的沙发和电视机",
+    "en": "The sofa and television in the living room"
+   },
+   {
+    "zh": "房子旁边的车房",
+    "en": "The garage beside the house"
+   },
+   {
+    "zh": "房子的围墙门和篱笆",
+    "en": "The gate and fence of the house"
+   },
+   {
+    "zh": "房子的固定装置和设备",
+    "en": "The fixtures and fittings of the house"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "沙发和电视机是屋内财物，由住户保险保障。屋主保险保的是建筑物和相关装置。",
+   "en": "A sofa and a television are contents, covered by a householder policy. A houseowner policy covers the building and what belongs to it."
+  },
+  "x": [
+   null,
+   {
+    "zh": "车房列在屋主保险的保障之内。",
+    "en": "Garages are included in houseowner cover."
+   },
+   {
+    "zh": "围墙门和篱笆也是受保财产。",
+    "en": "Gates and fences are insured property too."
+   },
+   {
+    "zh": "固定装置和设备属于建筑物的一部分。",
+    "en": "Fixtures and fittings are part of the building."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-035",
+  "sec": "7.3.5",
+  "pg": 33,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "一张住户保单的屋内财物总投保额是 RM16,000。投保人受到受保的致命伤害，两个月后死亡。这一项最多赔多少？",
+   "en": "A householder policy has a total contents sum insured of RM16,000. The policyholder suffers an insured fatal injury and dies two months later. What is the most payable under this item?"
+  },
+  "o": [
+   {
+    "zh": "RM16,000",
+    "en": "RM16,000"
+   },
+   {
+    "zh": "RM10,000",
+    "en": "RM10,000"
+   },
+   {
+    "zh": "RM8,000",
+    "en": "RM8,000"
+   },
+   {
+    "zh": "RM2,400",
+    "en": "RM2,400"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "限额是 RM10,000 或投保额的一半，取较低者。RM16,000 的一半是 RM8,000，比 RM10,000 低。死亡也在 3 个月之内。",
+   "en": "The limit is RM10,000 or half the sum insured, whichever is lower. Half of RM16,000 is RM8,000, which is lower than RM10,000. The death is also within 3 months."
+  },
+  "x": [
+   {
+    "zh": "RM16,000 是全部投保额，超过一半的限制。",
+    "en": "RM16,000 is the full sum insured and breaks the half limit."
+   },
+   {
+    "zh": "RM10,000 比投保额的一半高，要取较低者。",
+    "en": "RM10,000 is higher than half the sum insured, and the lower figure applies."
+   },
+   null,
+   {
+    "zh": "RM2,400 用了 15%，那是暂时搬走财物的限额。",
+    "en": "RM2,400 uses 15%, the limit for property temporarily removed."
+   }
+  ]
+ },
+ {
+  "id": "ch07-036",
+  "sec": "7.3.5",
+  "pg": 32,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "在住户保险中，珠宝首饰、金饰和银器加起来，一般最多可以占屋内财物投保额的多少？",
+   "en": "In householder insurance, the total value of jewellery, gold and silver usually may not exceed what share of the contents sum insured?"
+  },
+  "o": [
+   {
+    "zh": "百分之十",
+    "en": "Ten per cent"
+   },
+   {
+    "zh": "百分之十五",
+    "en": "Fifteen per cent"
+   },
+   {
+    "zh": "二分之一",
+    "en": "One half"
+   },
+   {
+    "zh": "三分之一",
+    "en": "One third"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "珠宝首饰、金饰和银器合计，一般以屋内财物投保额的三分之一为上限。",
+   "en": "Jewellery, gold and silver are usually capped at one third of the total sum insured."
+  },
+  "x": [
+   {
+    "zh": "百分之十是屋主保险屋租损失的限额。",
+    "en": "Ten per cent is the houseowner limit for loss of rent."
+   },
+   {
+    "zh": "百分之十五是暂时搬走或随身财物的限额。",
+    "en": "Fifteen per cent is the limit for property temporarily removed or carried."
+   },
+   {
+    "zh": "二分之一与致命伤害死亡的赔偿有关。",
+    "en": "One half relates to the fatal injury benefit."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-037",
+  "sec": "7.3.5",
+  "pg": 33,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "哪些附加保障是屋主保险和住户保险**两者都可以**加保的？",
+   "en": "Which extensions can be added to **both** houseowner and householder policies?"
+  },
+  "st": [
+   {
+    "zh": "每片超过 RM500 的玻璃",
+    "en": "Glass worth more than RM500 a piece"
+   },
+   {
+    "zh": "地陷和土崩",
+    "en": "Subsidence and landslip"
+   },
+   {
+    "zh": "暴乱、罢工及恶意破坏",
+    "en": "Riot, strike and malicious damage"
+   },
+   {
+    "zh": "提高公众责任的限额",
+    "en": "A higher public liability limit"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "II、III 和 IV 适用于两种保单。贵重玻璃只适用于屋主保险。",
+   "en": "II, III and IV apply to both policies. Expensive glass applies to houseowner policies only."
+  },
+  "x": [
+   {
+    "zh": "I 只适用于屋主保险，而且漏了 III 和 IV。",
+    "en": "I is for houseowner only, and III and IV are missing."
+   },
+   null,
+   {
+    "zh": "I 只适用于屋主保险，而且漏了 II。",
+    "en": "I is for houseowner only, and II is missing."
+   },
+   {
+    "zh": "I 只适用于屋主保险。",
+    "en": "I is for houseowner only."
+   }
+  ]
+ },
+ {
+  "id": "ch07-038",
+  "sec": "7.3.6",
+  "pg": 33,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "蒲种一家家具店有总值 RM1,000,000 的实木衣橱和床架，又大又重，小偷一次搬不完。投保盗窃保险时，哪一种基础最合适？",
+   "en": "A furniture shop in Puchong holds RM1,000,000 of solid wood wardrobes and bed frames, too big and heavy for a thief to clear in one go. Which basis suits its burglary insurance best?"
+  },
+  "o": [
+   {
+    "zh": "第一损失",
+    "en": "First loss"
+   },
+   {
+    "zh": "全部价值",
+    "en": "Full value"
+   },
+   {
+    "zh": "商定价值",
+    "en": "Agreed value"
+   },
+   {
+    "zh": "契约总值",
+    "en": "Total contract value"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "体积大或笨重的财物很难一次被搬完，所以按最高可能损失投保，也就是第一损失。",
+   "en": "Bulky or heavy goods are hard to take all at once, so cover is set at the largest likely loss. That is the first loss basis."
+  },
+  "x": [
+   null,
+   {
+    "zh": "全部价值适合价值高、一次就能搬走的物品。",
+    "en": "Full value suits valuable goods that can be carried off in one trip."
+   },
+   {
+    "zh": "商定价值用于全险保单的贵重物品。",
+    "en": "Agreed value is used for valuables under all risks policies."
+   },
+   {
+    "zh": "契约总值是建筑全险（EAR）的赔偿限额。",
+    "en": "Total contract value is the limit in Erection All Risks (EAR)."
+   }
+  ]
+ },
+ {
+  "id": "ch07-039",
+  "sec": "7.3.6",
+  "pg": 33,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "小偷撬坏芙蓉一家手机店的大门，警报一响就逃走，没有偷到任何东西。修理大门要 RM3,000。店主的盗窃保险会怎样处理？",
+   "en": "Thieves break the door of a phone shop in Seremban but run off when the alarm sounds, taking nothing. The door costs RM3,000 to repair. How does the owner's burglary insurance respond?"
+  },
+  "o": [
+   {
+    "zh": "不赔，因为没有财物被偷",
+    "en": "It pays nothing, because nothing was stolen"
+   },
+   {
+    "zh": "不赔，因为大门不是存货",
+    "en": "It pays nothing, because a door is not stock"
+   },
+   {
+    "zh": "只赔警报器的维修费",
+    "en": "It pays only for servicing the alarm"
+   },
+   {
+    "zh": "赔偿大门的损坏",
+    "en": "It pays for the damage to the door"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "营业场所因破门行窃而受损，就算没有财物被偷，也在保障之内。",
+   "en": "Damage to the business premises from a break-in is covered even if nothing is stolen."
+  },
+  "x": [
+   {
+    "zh": "没有财物被偷，场所的损坏还是会赔。",
+    "en": "Damage to the premises is paid even when nothing is taken."
+   },
+   {
+    "zh": "保障也包括受保的建筑物，不只是存货。",
+    "en": "Cover includes the insured premises, not only the stock."
+   },
+   {
+    "zh": "损坏的是大门，不是警报器。",
+    "en": "It was the door that was damaged, not the alarm."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-040",
+  "sec": "7.3.6",
+  "pg": 33,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "两家店的财物总值相同，都以“第一损失”投保盗窃保险。甲店投保总值的 20%，乙店投保总值的 50%。关于保费，哪一项正确？",
+   "en": "Two shops have property of the same full value and both insure for burglary on a first loss basis. Shop X insures 20% of full value and Shop Y insures 50%. Which statement about premium is correct?"
+  },
+  "o": [
+   {
+    "zh": "甲店付的保费比例较低",
+    "en": "Shop X pays a lower proportion of premium"
+   },
+   {
+    "zh": "两店付的保费比例一样",
+    "en": "Both pay the same proportion of premium"
+   },
+   {
+    "zh": "甲店付的保费比例较高",
+    "en": "Shop X pays a higher proportion of premium"
+   },
+   {
+    "zh": "两店都按全部价值付保费",
+    "en": "Both pay premium on full value"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "第一损失的百分比越低，须付的保费比例越高。所以投保 20% 的甲店，保费比例比投保 50% 的乙店高。",
+   "en": "The lower the first loss percentage, the higher the proportion of premium. So Shop X at 20% pays proportionately more than Shop Y at 50%."
+  },
+  "x": [
+   {
+    "zh": "正好相反：投保百分比较低，保费比例较高。",
+    "en": "It is the other way round. A lower percentage insured carries a higher proportion."
+   },
+   {
+    "zh": "投保的百分比不同，保费比例也不同。",
+    "en": "Different percentages insured carry different proportions."
+   },
+   null,
+   {
+    "zh": "按全部价值投保是另一种投保基础。",
+    "en": "Insuring on full value is a different basis of cover."
+   }
+  ]
+ },
+ {
+  "id": "ch07-041",
+  "sec": "7.4.1",
+  "pg": 34,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "船舶保险只承担四分之三的碰撞责任。余下的四分之一由谁赔偿？",
+   "en": "Hull insurance carries only three quarters of collision liability. Who pays the remaining quarter?"
+  },
+  "o": [
+   {
+    "zh": "马来西亚航空基金",
+    "en": "The Malaysian Aviation Pool"
+   },
+   {
+    "zh": "保赔协会（P&I）",
+    "en": "The P&I Club"
+   },
+   {
+    "zh": "伦敦保险商协会",
+    "en": "The Institute of London Underwriters"
+   },
+   {
+    "zh": "货主的保险公司",
+    "en": "The cargo owner's insurer"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "余下四分之一的碰撞责任由保赔协会给付。",
+   "en": "The other quarter of the collision liability is paid by the P&I Club."
+  },
+  "x": [
+   {
+    "zh": "这个基金共同承保的是航空风险。",
+    "en": "This pool shares aviation risks."
+   },
+   null,
+   {
+    "zh": "这个协会与货物保险的战争和罢工条款有关。",
+    "en": "This body is linked to the war and strikes clauses for cargo."
+   },
+   {
+    "zh": "货主的保险保的是货物，不是船只的碰撞责任。",
+    "en": "The cargo owner's policy covers goods, not a ship's collision liability."
+   }
+  ]
+ },
+ {
+  "id": "ch07-042",
+  "sec": "7.4.1",
+  "pg": 35,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "两艘船相撞。甲船负 60% 责任，本身损失 RM200,000；乙船负 40% 责任，本身损失 RM500,000。两船都有船舶保险和保赔协会保障，投保价值也足够。就碰撞责任，甲船的船舶承保人要付多少？",
+   "en": "Two ships collide. Ship X is 60% to blame and its own loss is RM200,000. Ship Y is 40% to blame and its own loss is RM500,000. Both have hull and P&I cover with adequate insured values. How much does Ship X's hull insurer pay for collision liability?"
+  },
+  "o": [
+   {
+    "zh": "RM225,000",
+    "en": "RM225,000"
+   },
+   {
+    "zh": "RM300,000",
+    "en": "RM300,000"
+   },
+   {
+    "zh": "RM75,000",
+    "en": "RM75,000"
+   },
+   {
+    "zh": "RM60,000",
+    "en": "RM60,000"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "甲船对乙船的责任：60% x RM500,000 = RM300,000。船舶承保人付四分之三：RM225,000。",
+   "en": "Ship X's liability to Ship Y is 60% x RM500,000 = RM300,000. The hull insurer pays three quarters: RM225,000."
+  },
+  "x": [
+   null,
+   {
+    "zh": "RM300,000 是甲船的总责任，还没有乘四分之三。",
+    "en": "RM300,000 is Ship X's total liability, before taking three quarters."
+   },
+   {
+    "zh": "RM75,000 是保赔协会付的四分之一。",
+    "en": "RM75,000 is the quarter paid by the P&I Club."
+   },
+   {
+    "zh": "RM60,000 是乙船的船舶承保人要付的数目。",
+    "en": "RM60,000 is what Ship Y's hull insurer pays."
+   }
+  ]
+ },
+ {
+  "id": "ch07-043",
+  "sec": "7.4.1",
+  "pg": 34,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "保赔协会（P&I）保障哪些风险？",
+   "en": "Which risks does a P&I Club cover?"
+  },
+  "st": [
+   {
+    "zh": "承运人对货主的货物损失责任",
+    "en": "The carrier's liability to cargo owners for lost cargo"
+   },
+   {
+    "zh": "受保船只触礁后的船身修理费",
+    "en": "Repairs to the insured ship's hull after grounding"
+   },
+   {
+    "zh": "环境污染的责任",
+    "en": "Liability for pollution"
+   },
+   {
+    "zh": "战争行为造成的法律责任",
+    "en": "Legal liability arising from acts of war"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "保赔协会保的是海上承保人通常不保的第三者责任，包括货物、污染和战争责任。船身的损坏由船舶保险处理。",
+   "en": "A P&I Club covers third party liabilities that marine insurers usually leave out, including cargo, pollution and war liabilities. Hull damage belongs to hull insurance."
+  },
+  "x": [
+   {
+    "zh": "II 是船身本身的损失，由船舶保险处理。",
+    "en": "II is damage to the ship itself, which is for hull insurance."
+   },
+   {
+    "zh": "II 由船舶保险处理，而且漏了 I 和 IV。",
+    "en": "II is for hull insurance, and I and IV are missing."
+   },
+   {
+    "zh": "II 由船舶保险处理，而且漏了 III。",
+    "en": "II is for hull insurance, and III is missing."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-044",
+  "sec": "7.4.2",
+  "pg": 35,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "货物在海上被海盗抢走。哪一种协会货物条款会保障这种损失？",
+   "en": "Cargo is taken by pirates at sea. Which Institute Cargo Clauses cover this loss?"
+  },
+  "o": [
+   {
+    "zh": "只有条款 C",
+    "en": "Clause C only"
+   },
+   {
+    "zh": "条款 B 和条款 C",
+    "en": "Clauses B and C"
+   },
+   {
+    "zh": "只有条款 A",
+    "en": "Clause A only"
+   },
+   {
+    "zh": "条款 A 和条款 B",
+    "en": "Clauses A and B"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "海盗或盗窃只在条款 A（全险）的保障之内。",
+   "en": "Piracy or theft is covered only under Clause A, which is all risks."
+  },
+  "x": [
+   {
+    "zh": "条款 C 的范围最窄，不保海盗。",
+    "en": "Clause C is the narrowest and does not cover piracy."
+   },
+   {
+    "zh": "条款 B 和条款 C 都不保海盗或盗窃。",
+    "en": "Neither Clause B nor Clause C covers piracy or theft."
+   },
+   null,
+   {
+    "zh": "条款 B 不保海盗或盗窃。",
+    "en": "Clause B does not cover piracy or theft."
+   }
+  ]
+ },
+ {
+  "id": "ch07-045",
+  "sec": "7.4.2",
+  "pg": 35,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "黄先生从巴生港口出口家具，最担心海水进入船舱浸坏货物。他想选范围最窄、但仍会赔这种损失的条款。应该选哪一种？",
+   "en": "Mr Wong exports furniture from Port Klang and worries most about seawater entering the hold and spoiling it. He wants the narrowest clause that still pays for this loss. Which should he choose?"
+  },
+  "o": [
+   {
+    "zh": "协会货物条款 C",
+    "en": "Institute Cargo Clause C"
+   },
+   {
+    "zh": "协会货物条款 B",
+    "en": "Institute Cargo Clause B"
+   },
+   {
+    "zh": "协会货物条款 A",
+    "en": "Institute Cargo Clause A"
+   },
+   {
+    "zh": "协会罢工条款",
+    "en": "Institute Strikes Clauses"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "海水、湖水或河水进入船舱，条款 A 和条款 B 都保，条款 C 不保。两者中条款 B 的范围较窄。",
+   "en": "Sea, lake or river water entering the hold is covered by Clauses A and B but not by Clause C. Of the two, Clause B is narrower."
+  },
+  "x": [
+   {
+    "zh": "条款 C 不保海水进入船舱。",
+    "en": "Clause C does not cover seawater entering the hold."
+   },
+   null,
+   {
+    "zh": "条款 A 会赔，但它是范围最广的全险。",
+    "en": "Clause A would pay, but it is the widest, all risks."
+   },
+   {
+    "zh": "协会罢工条款是附加保障，与进水无关。",
+    "en": "The Institute Strikes Clauses are an add-on and have nothing to do with water."
+   }
+  ]
+ },
+ {
+  "id": "ch07-046",
+  "sec": "7.4.2",
+  "pg": 35,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "哪些风险在协会货物条款 A、B、C 三种条款下**都**受保？",
+   "en": "Which risks are covered under **all three** Institute Cargo Clauses A, B and C?"
+  },
+  "st": [
+   {
+    "zh": "火灾、爆炸",
+    "en": "Fire, explosion"
+   },
+   {
+    "zh": "蓄意损毁或破坏",
+    "en": "Malicious damage"
+   },
+   {
+    "zh": "丢弃货物以减轻船的负担",
+    "en": "Cargo thrown overboard to lighten the ship"
+   },
+   {
+    "zh": "运输工具翻覆或出轨",
+    "en": "Overturning or derailment of the conveyance"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "火灾爆炸、丢弃货物、翻覆出轨，三种条款都保。蓄意损毁只有条款 A 保。",
+   "en": "Fire and explosion, jettison, and overturning or derailment are covered by all three. Malicious damage is covered by Clause A only."
+  },
+  "x": [
+   null,
+   {
+    "zh": "II 只有条款 A 保，而且漏了 III 和 IV。",
+    "en": "II is covered by Clause A only, and III and IV are missing."
+   },
+   {
+    "zh": "II 只有条款 A 保，而且漏了 I。",
+    "en": "II is covered by Clause A only, and I is missing."
+   },
+   {
+    "zh": "II 只有条款 A 保。",
+    "en": "II is covered by Clause A only."
+   }
+  ]
+ },
+ {
+  "id": "ch07-047",
+  "sec": "7.4.2",
+  "pg": 35,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "在哪一种安排下，由卖方支付货物到目的港的保险费？",
+   "en": "Under which arrangement does the seller pay for insurance to the port of destination?"
+  },
+  "o": [
+   {
+    "zh": "船上交货（FOB）",
+    "en": "Free on board (FOB)"
+   },
+   {
+    "zh": "成本加运费（CFR）",
+    "en": "Cost and freight (CFR)"
+   },
+   {
+    "zh": "成本、保险费加运费（CIF）",
+    "en": "Cost, insurance and freight (CIF)"
+   },
+   {
+    "zh": "协会货物条款 A（全险）",
+    "en": "Institute Cargo Clause A (all risks)"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "CIF 中的 I 就是保险费（insurance），由卖方支付。",
+   "en": "The I in CIF stands for insurance, and the seller pays it."
+  },
+  "x": [
+   {
+    "zh": "FOB 下，货物交到船上之后，保险费由买方付。",
+    "en": "Under FOB the buyer pays for insurance once goods are on board."
+   },
+   {
+    "zh": "CFR 下，保险费由买方负责。",
+    "en": "Under CFR the insurance cost is the buyer's."
+   },
+   null,
+   {
+    "zh": "协会货物条款决定保什么风险，不决定由谁付保险费。",
+    "en": "The cargo clauses decide which risks are covered, not who pays the premium."
+   }
+  ]
+ },
+ {
+  "id": "ch07-048",
+  "sec": "7.4.3",
+  "pg": 36,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "航空保险保单可以包括哪些保障？",
+   "en": "Which covers can an aviation policy include?"
+  },
+  "st": [
+   {
+    "zh": "机师遗失执照",
+    "en": "Loss of licence for pilots"
+   },
+   {
+    "zh": "机组人员的个人意外",
+    "en": "Personal accident for the crew"
+   },
+   {
+    "zh": "机主对货主的运输责任",
+    "en": "The aircraft owner's liability to cargo owners"
+   },
+   {
+    "zh": "船只相撞的责任",
+    "en": "Liability for collision between ships"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II 和 IV",
+    "en": "II and IV"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "运输责任、机组人员个人意外和遗失执照都可以包括。船只相撞责任属于船舶保险和保赔协会。",
+   "en": "Carrier's liability, crew personal accident and loss of licence can all be included. Ship collision liability belongs to hull insurance and the P&I Club."
+  },
+  "x": [
+   {
+    "zh": "漏了 III：运输责任也可以包括。",
+    "en": "This misses III. Carrier's liability can also be included."
+   },
+   {
+    "zh": "IV 属于船舶保险，而且漏了 I 和 III。",
+    "en": "IV belongs to hull insurance, and I and III are missing."
+   },
+   {
+    "zh": "IV 属于船舶保险，而且漏了 III。",
+    "en": "IV belongs to hull insurance, and III is missing."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-049",
+  "sec": "7.4.3",
+  "pg": 37,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "1999 年通过、2003 年生效的蒙特利尔公约，规范什么？",
+   "en": "What does the Montreal Convention, adopted in 1999 and in force from 2003, govern?"
+  },
+  "o": [
+   {
+    "zh": "船只相撞时的责任分担",
+    "en": "How blame is shared when ships collide"
+   },
+   {
+    "zh": "国际航班乘客的权利",
+    "en": "The rights of passengers on international flights"
+   },
+   {
+    "zh": "海运货物的保险条款",
+    "en": "The insurance clauses for sea cargo"
+   },
+   {
+    "zh": "外籍工人的工伤赔偿",
+    "en": "Injury compensation for foreign workers"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "这是国际民航组织成员通过的多边条约，规范国际航班乘客的权利。",
+   "en": "It is a multilateral treaty adopted by members of the International Civil Aviation Organization on the rights of international passengers."
+  },
+  "x": [
+   {
+    "zh": "船只相撞按国际海上避碰规则公约处理。",
+    "en": "Ship collisions follow the convention on preventing collisions at sea."
+   },
+   null,
+   {
+    "zh": "海运货物用的是协会货物条款。",
+    "en": "Sea cargo uses the Institute Cargo Clauses."
+   },
+   {
+    "zh": "外籍工人的工伤保障由 SOCSO 的计划处理。",
+    "en": "Injury cover for foreign workers comes from a SOCSO scheme."
+   }
+  ]
+ },
+ {
+  "id": "ch07-050",
+  "sec": "7.4.4",
+  "pg": 37,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "一家公司为从吉隆坡运往关丹的货物买了货物运输保险。下列哪一种损失**不会**获得赔偿？",
+   "en": "A company buys goods in transit insurance for a delivery from Kuala Lumpur to Kuantan. Which loss will **NOT** be paid?"
+  },
+  "o": [
+   {
+    "zh": "公司自己的雇员偷走货物",
+    "en": "The company's own employee steals the goods"
+   },
+   {
+    "zh": "罗里翻覆压坏货物",
+    "en": "The lorry overturns and crushes the goods"
+   },
+   {
+    "zh": "罗里失火烧毁货物",
+    "en": "The lorry catches fire and burns the goods"
+   },
+   {
+    "zh": "卸货时货物被外人偷走",
+    "en": "An outsider steals the goods during unloading"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "投保人的雇员偷窃是主要除外条款之一。途中和装卸时的火灾、意外、失窃都受保。",
+   "en": "Theft by the policyholder's employees is a main exclusion. Fire, accident and theft on the way or while loading and unloading are covered."
+  },
+  "x": [
+   null,
+   {
+    "zh": "运输途中的意外在保障之内。",
+    "en": "An accident on the way is covered."
+   },
+   {
+    "zh": "运输途中的火灾在保障之内。",
+    "en": "Fire on the way is covered."
+   },
+   {
+    "zh": "装卸时的失窃也在保障之内。",
+    "en": "Theft during loading or unloading is covered too."
+   }
+  ]
+ },
+ {
+  "id": "ch07-051",
+  "sec": "7.4.4",
+  "pg": 37,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "货物运输保险通常以什么基础投保？",
+   "en": "On what basis is goods in transit insurance usually arranged?"
+  },
+  "o": [
+   {
+    "zh": "特定风险，按每月计算",
+    "en": "Named perils, month by month"
+   },
+   {
+    "zh": "第一损失，按每年计算",
+    "en": "First loss, year by year"
+   },
+   {
+    "zh": "“全险”，按每年或每趟计算",
+    "en": "“All risks”, by the year or by the trip"
+   },
+   {
+    "zh": "“全险”，按货物的重量计算",
+    "en": "“All risks”, by the weight of the goods"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "它通常提供“全险”保障，可以按每年投保，也可以按每趟运送投保。",
+   "en": "It usually gives “all risks” cover and can be bought for a year or for a single trip."
+  },
+  "x": [
+   {
+    "zh": "通常是“全险”，不是特定风险，也不是按月。",
+    "en": "It is usually “all risks”, not named perils, and not monthly."
+   },
+   {
+    "zh": "第一损失是盗窃保险的投保基础。",
+    "en": "First loss is a basis used in burglary insurance."
+   },
+   null,
+   {
+    "zh": "基础是每年或每趟，不是重量。",
+    "en": "The basis is the year or the trip, not weight."
+   }
+  ]
+ },
+ {
+  "id": "ch07-052",
+  "sec": "7.5",
+  "pg": 38,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "马六甲一家工厂生产的罐头已经交给超市出售。顾客买回家吃了变质的罐头而中毒，向工厂索偿。哪一种责任保险最适用？",
+   "en": "A factory in Malacca has delivered tinned food to a supermarket. A customer takes a tin home, is poisoned by spoiled food and claims against the factory. Which liability insurance fits best?"
+  },
+  "o": [
+   {
+    "zh": "雇主责任保险",
+    "en": "Employers' liability"
+   },
+   {
+    "zh": "公众责任保险",
+    "en": "Public liability"
+   },
+   {
+    "zh": "专业责任保险",
+    "en": "Professional liability"
+   },
+   {
+    "zh": "产品责任保险",
+    "en": "Products liability"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "损害来自货品的缺陷，而且在交付之后发生，属于产品责任。",
+   "en": "The harm came from a defective product after delivery, so it is products liability."
+  },
+  "x": [
+   {
+    "zh": "索偿的是顾客，不是工厂的雇员。",
+    "en": "The claimant is a customer, not the factory's employee."
+   },
+   {
+    "zh": "公众责任针对经营业务时造成的伤害，例如顾客在店里滑倒。",
+    "en": "Public liability is for harm from running the business, such as a customer slipping in the shop."
+   },
+   {
+    "zh": "专业责任针对违反专业职责造成的财务损失。",
+    "en": "Professional liability is for financial loss from breach of professional duty."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-053",
+  "sec": "7.5",
+  "pg": 38,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "四家工厂都有公众责任保险，都因污染被邻居索偿。哪一宗污染在保障之内？",
+   "en": "Four factories have public liability insurance, and neighbours claim against each for pollution. Which case is covered?"
+  },
+  "o": [
+   {
+    "zh": "废水多年来慢慢污染河流",
+    "en": "Waste water slowly fouls a river over years"
+   },
+   {
+    "zh": "油槽意外爆裂，油流入鱼塘",
+    "en": "A tank bursts by accident and oil enters a fish pond"
+   },
+   {
+    "zh": "化学物长期渗入地下水",
+    "en": "Chemicals seep into groundwater over a long time"
+   },
+   {
+    "zh": "废气逐年累积，影响居民健康",
+    "en": "Fumes build up year by year and harm residents"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "公众责任保单的环境风险，只限突发性和意外性的污染。油槽意外爆裂符合这两点。",
+   "en": "Under a public liability policy, environmental risk is limited to sudden and accidental pollution. A tank bursting by accident meets both tests."
+  },
+  "x": [
+   {
+    "zh": "多年来慢慢污染，不是突发。",
+    "en": "Slow pollution over years is not sudden."
+   },
+   null,
+   {
+    "zh": "长期渗漏，不是突发。",
+    "en": "Long-term seepage is not sudden."
+   },
+   {
+    "zh": "逐年累积，不是突发。",
+    "en": "A build-up year by year is not sudden."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-054",
+  "sec": "7.5",
+  "pg": 38,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "专业责任保单通常以什么方式签发？",
+   "en": "On what basis is a professional liability policy usually issued?"
+  },
+  "o": [
+   {
+    "zh": "索赔申报制",
+    "en": "Claims-made"
+   },
+   {
+    "zh": "第一损失制",
+    "en": "First loss"
+   },
+   {
+    "zh": "每趟运送制",
+    "en": "Per trip"
+   },
+   {
+    "zh": "无过错责任制",
+    "en": "No-fault"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "专业责任保单通常以索赔申报制签发。",
+   "en": "Professional liability policies are usually issued on a claims-made basis."
+  },
+  "x": [
+   null,
+   {
+    "zh": "第一损失用于盗窃保险。",
+    "en": "First loss is used in burglary insurance."
+   },
+   {
+    "zh": "每趟运送用于货物运输保险。",
+    "en": "Per trip is used in goods in transit insurance."
+   },
+   {
+    "zh": "无过错责任是工伤赔偿的原则。",
+    "en": "No-fault is the principle of workmen's compensation."
+   }
+  ]
+ },
+ {
+  "id": "ch07-055",
+  "sec": "7.5",
+  "pg": 38,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一家公司的总经理没有仔细审查，就批准一项高风险投资。投资者蒙受财务损失，要他本人赔偿。哪一种保险最适合保障这位总经理？",
+   "en": "A company's general manager approves a high-risk investment without proper checks. Investors suffer financial loss and claim against the manager personally. Which insurance best protects the manager?"
+  },
+  "o": [
+   {
+    "zh": "公众责任保险",
+    "en": "Public liability"
+   },
+   {
+    "zh": "忠诚保证保险",
+    "en": "Fidelity guarantee"
+   },
+   {
+    "zh": "董事与高级职员责任保险",
+    "en": "Directors' and officers' liability"
+   },
+   {
+    "zh": "专业责任保险",
+    "en": "Professional liability"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "总经理是公司的高级职员。这类保单赔偿董事和高级职员因行为不当，例如不谨慎的投资，令第三者财务损失而负的个人责任。",
+   "en": "A general manager is an officer of the company. This policy covers the personal liability of directors and officers when wrongful acts, such as careless investing, cause others financial loss."
+  },
+  "x": [
+   {
+    "zh": "公众责任保的是人身伤害和财物损失，不是纯财务损失。",
+    "en": "Public liability is for injury and property damage, not pure financial loss."
+   },
+   {
+    "zh": "忠诚保证保的是员工不诚实，这里是不谨慎。",
+    "en": "Fidelity guarantee is for staff dishonesty. This was carelessness."
+   },
+   null,
+   {
+    "zh": "专业责任保的是律师、会计师这类专业人士，因违反专业职责而令客户亏损。",
+    "en": "Professional liability is for professionals, such as lawyers and accountants, whose breach of duty costs their clients money."
+   }
+  ]
+ },
+ {
+  "id": "ch07-056",
+  "sec": "7.6",
+  "pg": 38,
+  "kind": "roman",
+  "level": 1,
+  "q": {
+   "zh": "在普通法下，雇主没有提供哪些条件，可以构成对雇员的疏忽？",
+   "en": "Under common law, failing to provide which of these can make an employer negligent towards employees?"
+  },
+  "st": [
+   {
+    "zh": "安全的工作场所",
+    "en": "A safe place of work"
+   },
+   {
+    "zh": "安全的设备和机械",
+    "en": "Safe equipment and machinery"
+   },
+   {
+    "zh": "安全的工作程序和制度",
+    "en": "Safe work procedures and systems"
+   },
+   {
+    "zh": "安全的工作伙伴",
+    "en": "Safe fellow workers"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "III 和 IV",
+    "en": "III and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "场所、设备、程序制度、工作伙伴，四项都是雇主要确保安全的范围。",
+   "en": "Place, equipment, procedures and fellow workers are all things the employer must keep safe."
+  },
+  "x": [
+   {
+    "zh": "漏了 III 和 IV。",
+    "en": "III and IV are missing."
+   },
+   {
+    "zh": "漏了 I 和 II。",
+    "en": "I and II are missing."
+   },
+   {
+    "zh": "漏了 IV：安全的工作伙伴也是雇主的责任。",
+    "en": "This misses IV. Safe fellow workers are also the employer's duty."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-057",
+  "sec": "7.6",
+  "pg": 38,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不是**雇主责任保险的除外情况？",
+   "en": "Which of these is **NOT** an exclusion under employers' liability insurance?"
+  },
+  "o": [
+   {
+    "zh": "在合约中额外答应承担的责任",
+    "en": "Extra liability accepted under a contract"
+   },
+   {
+    "zh": "按 OSHA 出席听证会的辩护费用",
+    "en": "Defence costs at an OSHA hearing"
+   },
+   {
+    "zh": "雇员在马来西亚以外受伤",
+    "en": "An employee's injury outside Malaysia"
+   },
+   {
+    "zh": "雇员患上石棉肺",
+    "en": "An employee developing asbestosis"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "雇主责任保险除了保法律责任，也赔辩护费用，包括按 1994 年职业安全与健康法令（OSHA）出席听证会的费用。其他三项都列明不保。",
+   "en": "Besides legal liability, this insurance pays defence costs, including hearings under the Occupational Safety and Health Act 1994 (OSHA). The other three are named exclusions."
+  },
+  "x": [
+   {
+    "zh": "合约责任是列明的除外情况。",
+    "en": "Contractual liability is a named exclusion."
+   },
+   null,
+   {
+    "zh": "在马来西亚以外因意外或疾病造成的伤害不保。",
+    "en": "Injury from accident or illness outside Malaysia is excluded."
+   },
+   {
+    "zh": "石棉肺是列明的除外情况。",
+    "en": "Asbestosis is a named exclusion."
+   }
+  ]
+ },
+ {
+  "id": "ch07-058",
+  "sec": "7.6.1",
+  "pg": 39,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "与雇主责任保险比较，哪些说法描述的是工伤赔偿保险？",
+   "en": "Compared with employers' liability insurance, which statements describe workmen's compensation insurance?"
+  },
+  "st": [
+   {
+    "zh": "雇员不用证明雇主疏忽",
+    "en": "The employee need not prove the employer's negligence"
+   },
+   {
+    "zh": "医疗费和收入损失按固定制度赔偿",
+    "en": "Medical costs and lost income are paid on a fixed scale"
+   },
+   {
+    "zh": "法庭会考虑雇员的共同过失",
+    "en": "The court considers the employee's contributory negligence"
+   },
+   {
+    "zh": "赔偿包括疼痛和痛苦的一般损害",
+    "en": "Payment includes general damages for pain and suffering"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "工伤赔偿采取无过错责任，利益按固定制度给付。共同过失和一般损害赔偿属于雇主责任的普通法范围。",
+   "en": "Workmen's compensation is no-fault and pays on a fixed scale. Contributory negligence and general damages belong to common law under employers' liability."
+  },
+  "x": [
+   null,
+   {
+    "zh": "III 属于雇主责任，而且漏了 II。",
+    "en": "III belongs to employers' liability, and II is missing."
+   },
+   {
+    "zh": "III 属于雇主责任，而且漏了 I。",
+    "en": "III belongs to employers' liability, and I is missing."
+   },
+   {
+    "zh": "IV 属于雇主责任。",
+    "en": "IV belongs to employers' liability."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-059",
+  "sec": "7.6.1",
+  "pg": 39,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "1952 年工伤赔偿法令的哪一条，规定雇主必须为员工买强制保险？",
+   "en": "Which section of the Workmen's Compensation Act 1952 requires employers to buy compulsory insurance for employees?"
+  },
+  "o": [
+   {
+    "zh": "第 4 条",
+    "en": "Section 4"
+   },
+   {
+    "zh": "第 42 条",
+    "en": "Section 42"
+   },
+   {
+    "zh": "第 26 条",
+    "en": "Section 26"
+   },
+   {
+    "zh": "第 90 条",
+    "en": "Section 90"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "第 26 条规定强制投保，特别针对没有资格向 SOCSO 缴费的员工。",
+   "en": "Section 26 makes insurance compulsory, especially for employees who cannot contribute to SOCSO."
+  },
+  "x": [
+   {
+    "zh": "第 4 条规定雇主要为工伤支付赔偿金和治疗费。",
+    "en": "Section 4 makes the employer pay compensation and treatment for work injuries."
+   },
+   {
+    "zh": "第 42 条属于 1969 年雇员社会保障法令，禁止重复索偿。",
+    "en": "Section 42 is in the Employees' Social Security Act 1969 and bars a second claim."
+   },
+   null,
+   {
+    "zh": "第 90 条属于陆路交通法令，管的是汽车保险。",
+    "en": "Section 90 is in the Road Transport Act and deals with motor insurance."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-060",
+  "sec": "7.6.2",
+  "pg": 39,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "按课本，月薪不超过多少的马来西亚员工，必须向 SOCSO 缴费？",
+   "en": "According to the book, Malaysian employees earning up to what monthly wage must contribute to SOCSO?"
+  },
+  "o": [
+   {
+    "zh": "RM1,000",
+    "en": "RM1,000"
+   },
+   {
+    "zh": "RM4,000",
+    "en": "RM4,000"
+   },
+   {
+    "zh": "RM10,000",
+    "en": "RM10,000"
+   },
+   {
+    "zh": "RM3,000",
+    "en": "RM3,000"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "月薪在 RM3,000 或以下的马来西亚员工，都要向 SOCSO 缴费。",
+   "en": "All Malaysian employees earning up to RM3,000 a month must contribute."
+  },
+  "x": [
+   {
+    "zh": "RM1,000 是没有保险就用车的最高罚款。",
+    "en": "RM1,000 is the maximum fine for driving without insurance."
+   },
+   {
+    "zh": "RM4,000 是外籍工人 EI 计划的受保工资上限。",
+    "en": "RM4,000 is the insured wage cap in the EI scheme for foreign workers."
+   },
+   {
+    "zh": "RM10,000 是住户保险致命伤害赔偿的一个上限。",
+    "en": "RM10,000 is a cap in the householder fatal injury benefit."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-061",
+  "sec": "7.6.2",
+  "pg": 39,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "何先生在莎阿南的工厂受伤，已经领取 SOCSO 的赔偿。他有证据证明雇主疏忽，想再起诉雇主索取额外赔偿。按 1969 年雇员社会保障法令第 42 条，他可以这样做吗？",
+   "en": "Mr Ho was injured at a factory in Shah Alam and has been compensated by SOCSO. He can prove the employer was negligent and wants to sue for more. Under section 42 of the Employees' Social Security Act 1969, can he?"
+  },
+  "o": [
+   {
+    "zh": "可以，因为他能证明雇主疏忽",
+    "en": "Yes, because he can prove negligence"
+   },
+   {
+    "zh": "不可以，因为他已领取 SOCSO 赔偿",
+    "en": "No, because SOCSO has already compensated him"
+   },
+   {
+    "zh": "可以，但只能索取 SOCSO 没赔的医药费",
+    "en": "Yes, but only for medical costs SOCSO did not pay"
+   },
+   {
+    "zh": "不可以，因为雇主没有任何责任",
+    "en": "No, because the employer had no duty at all"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "第 42 条规定，已从 SOCSO 获得赔偿的员工，不能再索取其他赔偿。就算雇主疏忽，也不能起诉要求更多。",
+   "en": "Section 42 says an employee paid by SOCSO cannot claim other compensation. Even with proof of negligence, he cannot sue for more."
+  },
+  "x": [
+   {
+    "zh": "能证明疏忽也不行，第 42 条照样禁止。",
+    "en": "Proof of negligence does not help. Section 42 still bars the claim."
+   },
+   null,
+   {
+    "zh": "条文没有为医药费开例外。",
+    "en": "The section makes no exception for medical expenses."
+   },
+   {
+    "zh": "雇主本来有责任，不能起诉是因为第 42 条。",
+    "en": "The employer did have duties. The bar comes from section 42."
+   }
+  ]
+ },
+ {
+  "id": "ch07-062",
+  "sec": "7.6.2",
+  "pg": 40,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "一名外籍工人的月薪是 RM4,800，已在 SOCSO 的工伤保险（EI）计划下注册。按课本的供款率和工资上限，雇主每月要为他缴多少？",
+   "en": "A foreign worker earning RM4,800 a month is registered under SOCSO's Employment Injury (EI) scheme. Using the book's rate and wage cap, how much must the employer pay each month?"
+  },
+  "o": [
+   {
+    "zh": "RM50",
+    "en": "RM50"
+   },
+   {
+    "zh": "RM60",
+    "en": "RM60"
+   },
+   {
+    "zh": "RM25",
+    "en": "RM25"
+   },
+   {
+    "zh": "RM37.50",
+    "en": "RM37.50"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "受保工资上限是 RM4,000，所以是 RM4,000 x 1.25% = RM50，全部由雇主付。",
+   "en": "Insured wages are capped at RM4,000, so it is RM4,000 x 1.25% = RM50, all paid by the employer."
+  },
+  "x": [
+   null,
+   {
+    "zh": "RM60 用了 RM4,800 来算，忘了 RM4,000 的上限。",
+    "en": "RM60 uses RM4,800 and forgets the RM4,000 cap."
+   },
+   {
+    "zh": "RM25 是对半分担，但外籍工人不用缴费。",
+    "en": "RM25 splits the cost in half, but the foreign worker pays nothing."
+   },
+   {
+    "zh": "RM37.50 误用了 RM3,000 作为上限。",
+    "en": "RM37.50 wrongly uses RM3,000 as the cap."
+   }
+  ]
+ },
+ {
+  "id": "ch07-063",
+  "sec": "7.7.1",
+  "pg": 40,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "个人意外保险的暂时性残废每周津贴，最多给付多少周？",
+   "en": "Under personal accident insurance, for how many weeks at most is the weekly temporary disablement benefit paid?"
+  },
+  "o": [
+   {
+    "zh": "52 周",
+    "en": "52 weeks"
+   },
+   {
+    "zh": "78 周",
+    "en": "78 weeks"
+   },
+   {
+    "zh": "104 周",
+    "en": "104 weeks"
+   },
+   {
+    "zh": "156 周",
+    "en": "156 weeks"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "暂时性残废而不能工作时，每周给付固定津贴，以 104 周为限。",
+   "en": "A fixed weekly benefit is paid while the person cannot work, up to 104 weeks."
+  },
+  "x": [
+   {
+    "zh": "52 周只有上限的一半。",
+    "en": "52 weeks is only half the limit."
+   },
+   {
+    "zh": "78 周短过规定的上限。",
+    "en": "78 weeks is shorter than the limit."
+   },
+   null,
+   {
+    "zh": "156 周超过上限。",
+    "en": "156 weeks is over the limit."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-064",
+  "sec": "7.7.1",
+  "pg": 40,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "莎拉在马来西亚买了个人意外保险。她到东京度假时，过马路被脚踏车撞倒，手臂骨折。保单会怎样处理？",
+   "en": "Sarah bought personal accident insurance in Malaysia. On holiday in Tokyo she is knocked down by a bicycle while crossing the road and breaks her arm. How does the policy respond?"
+  },
+  "o": [
+   {
+    "zh": "不保障，因为当时不在工作",
+    "en": "Not covered, because she was not at work"
+   },
+   {
+    "zh": "不保障，因为意外在国外发生",
+    "en": "Not covered, because it happened abroad"
+   },
+   {
+    "zh": "要先证明对方疏忽才有保障",
+    "en": "Covered only if the cyclist's negligence is proved"
+   },
+   {
+    "zh": "有保障，全球 24 小时都适用",
+    "en": "Covered, as it applies worldwide, 24 hours a day"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "个人意外保险不限工作时间，也不限地点，所以称为“24 小时保障”。",
+   "en": "Personal accident insurance is not limited to working hours or to one country. That is why it is called “24 hour cover”."
+  },
+  "x": [
+   {
+    "zh": "只保工作中的意外，是工伤赔偿的做法。",
+    "en": "Covering only accidents at work is how workmen's compensation operates."
+   },
+   {
+    "zh": "保障适用于全球范围。",
+    "en": "Cover applies worldwide."
+   },
+   {
+    "zh": "个人意外保险不要求证明谁有疏忽。",
+    "en": "Personal accident insurance does not ask who was negligent."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-065",
+  "sec": "7.7.1",
+  "pg": 40,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "哪些情况造成的死亡或残废，**不在**个人意外保险的保障之内？",
+   "en": "Death or disablement from which of these is **outside** personal accident cover?"
+  },
+  "st": [
+   {
+    "zh": "心脏病发作",
+    "en": "A heart attack"
+   },
+   {
+    "zh": "在毒品影响下自杀",
+    "en": "Suicide under the influence of drugs"
+   },
+   {
+    "zh": "职业足球员在比赛中受伤",
+    "en": "A professional footballer hurt in a match"
+   },
+   {
+    "zh": "流产",
+    "en": "Miscarriage"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "疾病、受毒品影响的自杀、专业运动、怀孕和流产都是除外情况。走路时被汽车撞倒这类外来、突发的意外才会赔。",
+   "en": "Illness, suicide under the influence of drugs, professional sport, and pregnancy or miscarriage are all excluded. An external, sudden accident such as being hit by a car is what the policy pays for."
+  },
+  "x": [
+   {
+    "zh": "漏了 III 和 IV。",
+    "en": "This misses III and IV."
+   },
+   {
+    "zh": "漏了 II：受毒品影响的自杀也是除外情况。",
+    "en": "This misses II. Suicide under the influence of drugs is excluded too."
+   },
+   {
+    "zh": "漏了 I 和 IV。",
+    "en": "This misses I and IV."
+   },
+   null
+  ],
+  "past": [
+   "B1",
+   "C1",
+   "S3"
+  ]
+ },
+ {
+  "id": "ch07-066",
+  "sec": "7.7.1",
+  "pg": 40,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "拉曼因意外住院 5 天，实际医药费是 RM3,800。他的个人意外保单有每日住院津贴 RM200，医药费限额是 RM5,000。这两项合计赔多少？",
+   "en": "Rahman is in hospital for 5 days after an accident and his actual medical bill is RM3,800. His personal accident policy pays a hospital allowance of RM200 a day and has a medical expenses limit of RM5,000. How much do these two benefits pay together?"
+  },
+  "o": [
+   {
+    "zh": "RM4,800",
+    "en": "RM4,800"
+   },
+   {
+    "zh": "RM3,800",
+    "en": "RM3,800"
+   },
+   {
+    "zh": "RM6,000",
+    "en": "RM6,000"
+   },
+   {
+    "zh": "RM1,000",
+    "en": "RM1,000"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "住院津贴：RM200 x 5 = RM1,000。医药费按实际花费：RM3,800。合计 RM4,800。",
+   "en": "Hospital allowance: RM200 x 5 = RM1,000. Medical expenses at actual cost: RM3,800. Total RM4,800."
+  },
+  "x": [
+   null,
+   {
+    "zh": "RM3,800 只是医药费，漏了住院津贴。",
+    "en": "RM3,800 is only the medical bill and leaves out the allowance."
+   },
+   {
+    "zh": "RM6,000 用了 RM5,000 限额，但医药费只赔实际花费。",
+    "en": "RM6,000 uses the RM5,000 limit, but medical expenses pay actual cost only."
+   },
+   {
+    "zh": "RM1,000 只是住院津贴，漏了医药费。",
+    "en": "RM1,000 is only the allowance and leaves out the medical bill."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-067",
+  "sec": "7.7.2",
+  "pg": 40,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "在货币保险中，下列哪一项**不算**“货币”？",
+   "en": "In money insurance, which of these does **NOT** count as “money”?"
+  },
+  "o": [
+   {
+    "zh": "支票",
+    "en": "Cheques"
+   },
+   {
+    "zh": "邮票",
+    "en": "Postage stamps"
+   },
+   {
+    "zh": "金项链",
+    "en": "Gold necklaces"
+   },
+   {
+    "zh": "邮政汇票",
+    "en": "Postal orders"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "“货币”包括现款、纸币、支票、邮政汇票、钱币、邮票和印花税。金项链是珠宝首饰，不在其中。",
+   "en": "“Money” includes cash, notes, cheques, postal orders, coins, postage stamps and revenue stamps. A gold necklace is jewellery and is not on the list."
+  },
+  "x": [
+   {
+    "zh": "支票列在“货币”的定义内。",
+    "en": "Cheques are in the definition of money."
+   },
+   {
+    "zh": "邮票列在“货币”的定义内。",
+    "en": "Postage stamps are in the definition of money."
+   },
+   null,
+   {
+    "zh": "邮政汇票列在“货币”的定义内。",
+    "en": "Postal orders are in the definition of money."
+   }
+  ]
+ },
+ {
+  "id": "ch07-068",
+  "sec": "7.7.2",
+  "pg": 40,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "亚罗士打一家超市买了货币保险。下列哪一笔损失会获得赔偿？",
+   "en": "A supermarket in Alor Setar has money insurance. Which loss will be paid?"
+  },
+  "o": [
+   {
+    "zh": "收银员找错钱，少了 RM300",
+    "en": "RM300 short because a cashier gave wrong change"
+   },
+   {
+    "zh": "外币贬值，少了 RM5,000",
+    "en": "RM5,000 lost when foreign currency fell in value"
+   },
+   {
+    "zh": "现款被政府当局充公 RM8,000",
+    "en": "RM8,000 in cash confiscated by the authorities"
+   },
+   {
+    "zh": "授权职员送钱到银行时被抢 RM9,000",
+    "en": "RM9,000 robbed from authorised staff on the way to the bank"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "由授权职员护送，在营业场所与银行之间的途中发生的损失，在保障之内。",
+   "en": "Money carried by authorised staff between the premises and the bank is covered."
+  },
+  "x": [
+   {
+    "zh": "因错误或遗漏造成的不足额不赔。",
+    "en": "Shortages from errors or omissions are not paid."
+   },
+   {
+    "zh": "货币贬值是除外情况。",
+    "en": "Currency devaluation is excluded."
+   },
+   {
+    "zh": "被政府当局充公是除外情况。",
+    "en": "Confiscation by the authorities is excluded."
+   },
+   null
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-069",
+  "sec": "7.7.2",
+  "pg": 41,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "除了失去的金钱，货币保险还会在特定限额内赔偿哪些损失？",
+   "en": "Besides the money lost, which losses does money insurance also pay, up to set limits?"
+  },
+  "st": [
+   {
+    "zh": "修理被强行打开的保险箱",
+    "en": "Repairing a safe that was broken open"
+   },
+   {
+    "zh": "护送现款的人被抢时受伤",
+    "en": "Injury to the person carrying the cash in a robbery"
+   },
+   {
+    "zh": "护送现款的人卷款潜逃",
+    "en": "The person carrying the cash running off with it"
+   },
+   {
+    "zh": "点算错误造成的不足额",
+    "en": "A shortage caused by a counting error"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保险箱维修、护送人受伤、护送人不忠诚，都有特定限额的保障。错误造成的不足额是除外情况。",
+   "en": "Safe repairs, injury to the carrier and dishonesty of the carrier are covered up to limits. Shortages from errors are excluded."
+  },
+  "x": [
+   {
+    "zh": "漏了 III：护送人卷款潜逃有有限的保障。",
+    "en": "This misses III. The carrier running off with the money has limited cover."
+   },
+   null,
+   {
+    "zh": "IV 是除外情况，而且漏了 I。",
+    "en": "IV is excluded, and I is missing."
+   },
+   {
+    "zh": "IV 是除外情况。",
+    "en": "IV is excluded."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch07-070",
+  "sec": "7.7.3",
+  "pg": 41,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "一家公司想用一张忠诚保证保单，保障所有雇员的不诚实行为。应该选哪一种？",
+   "en": "A company wants one fidelity guarantee policy to cover dishonesty by all its employees. Which type should it choose?"
+  },
+  "o": [
+   {
+    "zh": "总括保单",
+    "en": "Blanket policy"
+   },
+   {
+    "zh": "集体保单",
+    "en": "Collective policy"
+   },
+   {
+    "zh": "个人保单",
+    "en": "Individual policy"
+   },
+   {
+    "zh": "机队保单",
+    "en": "Fleet policy"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "总括保单保障公司组织的所有雇员。",
+   "en": "A blanket policy covers all the employees of an organisation."
+  },
+  "x": [
+   null,
+   {
+    "zh": "集体保单只保特定职位的雇员。",
+    "en": "A collective policy covers only employees in specific posts."
+   },
+   {
+    "zh": "个人保单只保指定雇员或特定职位。",
+    "en": "An individual policy covers only a named employee or a specific post."
+   },
+   {
+    "zh": "机队保单保的是航空公司的飞机。",
+    "en": "A fleet policy covers an airline's aircraft."
+   }
+  ]
+ },
+ {
+  "id": "ch07-071",
+  "sec": "7.7.3",
+  "pg": 41,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "一名会计在职期间挪用公司 RM80,000，辞职四个月后才被发现。公司另外少收 RM3,000 利息。忠诚保证保单的保额足够，离职后发现损失的期限是 6 个月。保险公司赔多少？",
+   "en": "While employed, an accountant misuses RM80,000 of company money. It is found four months after the accountant resigns. The company also loses RM3,000 in interest. The fidelity guarantee limit is adequate and allows 6 months after leaving to discover a loss. How much is paid?"
+  },
+  "o": [
+   {
+    "zh": "RM0",
+    "en": "RM0"
+   },
+   {
+    "zh": "RM3,000",
+    "en": "RM3,000"
+   },
+   {
+    "zh": "RM80,000",
+    "en": "RM80,000"
+   },
+   {
+    "zh": "RM83,000",
+    "en": "RM83,000"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "损失在离职后的发现期限内被发现，所以赔 RM80,000。利息是间接的财务损失，不赔。",
+   "en": "The loss was found within the time allowed after leaving, so RM80,000 is paid. Interest is an indirect loss and is not paid."
+  },
+  "x": [
+   {
+    "zh": "四个月在 6 个月的期限之内，所以可以索赔。",
+    "en": "Four months is inside the 6 month limit, so a claim can be made."
+   },
+   {
+    "zh": "RM3,000 是利息，正是不赔的间接损失。",
+    "en": "RM3,000 is the interest, which is the indirect loss that is not paid."
+   },
+   null,
+   {
+    "zh": "RM83,000 把不赔的利息也算进去了。",
+    "en": "RM83,000 wrongly includes the interest."
+   }
+  ]
+ },
+ {
+  "id": "ch07-072",
+  "sec": "7.7.4",
+  "pg": 42,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "一家承包商接下总承包值 RM12,000,000 的工程，并提供履约债券。按通常的限额，承包商无法完成工程时，保险公司最多赔多少？",
+   "en": "A contractor takes on a project worth RM12,000,000 and provides a performance bond. At the usual limit, what is the most the insurer pays if the contractor cannot complete the work?"
+  },
+  "o": [
+   {
+    "zh": "RM60,000",
+    "en": "RM60,000"
+   },
+   {
+    "zh": "RM1,200,000",
+    "en": "RM1,200,000"
+   },
+   {
+    "zh": "RM1,800,000",
+    "en": "RM1,800,000"
+   },
+   {
+    "zh": "RM600,000",
+    "en": "RM600,000"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "通常以总承包值的 5% 为限：RM12,000,000 x 5% = RM600,000。",
+   "en": "The usual limit is 5% of the total contract value: RM12,000,000 x 5% = RM600,000."
+  },
+  "x": [
+   {
+    "zh": "RM60,000 是 0.5%，小数点错了一位。",
+    "en": "RM60,000 is 0.5%, with the decimal point one place out."
+   },
+   {
+    "zh": "RM1,200,000 是 10%，高过通常的限额。",
+    "en": "RM1,200,000 is 10%, above the usual limit."
+   },
+   {
+    "zh": "RM1,800,000 是 15%，高过通常的限额。",
+    "en": "RM1,800,000 is 15%, above the usual limit."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-073",
+  "sec": "7.7.4",
+  "pg": 42,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "关于履约债券，下列哪一项说法**不正确**？",
+   "en": "Which statement about a performance bond is **NOT** correct?"
+  },
+  "o": [
+   {
+    "zh": "保险公司是委托人的保证人",
+    "en": "The insurer stands as surety for the principal"
+   },
+   {
+    "zh": "保险公司会接手把工程建完",
+    "en": "The insurer takes over and finishes the building"
+   },
+   {
+    "zh": "承包商违约才会引起赔偿",
+    "en": "Payment follows a default by the contractor"
+   },
+   {
+    "zh": "赔偿以规定的款项为限",
+    "en": "Payment is limited to the agreed sum"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "承包商无法完成工程时，保险公司提供的是财务赔偿，不是代替承包商施工。",
+   "en": "If the contractor cannot complete the work, the insurer pays money. It does not do the building."
+  },
+  "x": [
+   {
+    "zh": "这句正确：保险公司为委托人或雇主作保证。",
+    "en": "This is correct. The insurer guarantees performance to the principal or employer."
+   },
+   null,
+   {
+    "zh": "这句正确：违约或违反协议才会赔偿。",
+    "en": "This is correct. Payment arises on default or breach of the agreement."
+   },
+   {
+    "zh": "这句正确：赔偿的是协议规定的款项。",
+    "en": "This is correct. What is paid is the sum set in the agreement."
+   }
+  ]
+ },
+ {
+  "id": "ch07-074",
+  "sec": "7.8.1",
+  "pg": 42,
+  "kind": "roman",
+  "level": 1,
+  "q": {
+   "zh": "哪些是可更新的工程保单？",
+   "en": "Which of these are renewable engineering policies?"
+  },
+  "st": [
+   {
+    "zh": "承包商全险（CAR）",
+    "en": "Contractors' All Risks (CAR)"
+   },
+   {
+    "zh": "熔炉或压力设备",
+    "en": "Boiler and pressure plant"
+   },
+   {
+    "zh": "机械故障和盈利损失",
+    "en": "Machinery breakdown and loss of profits"
+   },
+   {
+    "zh": "电子设备",
+    "en": "Electronic equipment"
+   }
+  ],
+  "o": [
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "熔炉或压力设备、机械故障、电子设备是三种最常见的可更新保单。CAR 跟着工程项目签发，不可更新。",
+   "en": "Boiler and pressure plant, machinery breakdown and electronic equipment are the three common renewable policies. CAR is issued for a project and is non-renewable."
+  },
+  "x": [
+   null,
+   {
+    "zh": "I 不可更新，而且漏了 III 和 IV。",
+    "en": "I is non-renewable, and III and IV are missing."
+   },
+   {
+    "zh": "I 不可更新，而且漏了 II。",
+    "en": "I is non-renewable, and II is missing."
+   },
+   {
+    "zh": "I 是不可更新的保单。",
+    "en": "I is a non-renewable policy."
+   }
+  ]
+ },
+ {
+  "id": "ch07-075",
+  "sec": "7.8.1",
+  "pg": 43,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "太平一家米厂的锅炉因长期磨损而突然爆炸，也震裂邻厂的墙。米厂有熔炉或压力设备保单。保险公司会怎样处理？",
+   "en": "A worn boiler at a rice mill in Taiping suddenly explodes and also cracks the wall of the factory next door. The mill has a boiler and pressure plant policy. How does the insurer respond?"
+  },
+  "o": [
+   {
+    "zh": "不赔，因为磨损是除外条款",
+    "en": "Pays nothing, because wear is excluded"
+   },
+   {
+    "zh": "只赔更换磨损零件的费用",
+    "en": "Pays only to replace the worn parts"
+   },
+   {
+    "zh": "赔爆炸损失，也赔对邻厂的责任",
+    "en": "Pays for the explosion and the liability to the neighbour"
+   },
+   {
+    "zh": "不赔，因为爆炸只由火险处理",
+    "en": "Pays nothing, because only fire insurance covers explosion"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "单纯磨损不保，但磨损引起的爆炸或倒塌受保。保单也包括对邻近第三者财物损失的责任。",
+   "en": "Plain wear is excluded, but an explosion or collapse caused by wear is covered. The policy also covers liability for damage to a neighbour's property."
+  },
+  "x": [
+   {
+    "zh": "除外的是磨损本身，磨损引起的爆炸仍然受保。",
+    "en": "Only the wear itself is excluded. An explosion caused by wear is still covered."
+   },
+   {
+    "zh": "磨损零件本身正是不保的部分。",
+    "en": "The worn parts are exactly what is not covered."
+   },
+   null,
+   {
+    "zh": "锅炉爆炸正是熔炉或压力设备保单的主要保障。",
+    "en": "Boiler explosion is the main cover under this policy."
+   }
+  ]
+ },
+ {
+  "id": "ch07-076",
+  "sec": "7.8.1",
+  "pg": 42,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "电子设备保单的哪一部分，保障重新处理丢失数据的费用？",
+   "en": "Which part of an electronic equipment policy covers the cost of restoring lost data?"
+  },
+  "o": [
+   {
+    "zh": "第 1 部分",
+    "en": "Section 1"
+   },
+   {
+    "zh": "第 3 部分",
+    "en": "Section 3"
+   },
+   {
+    "zh": "第三者责任部分",
+    "en": "The third party liability section"
+   },
+   {
+    "zh": "第 2 部分",
+    "en": "Section 2"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "第 2 部分保障外部数据媒介，以及重新处理丢失数据的费用。",
+   "en": "Section 2 covers external data media and the cost of restoring lost data."
+  },
+  "x": [
+   {
+    "zh": "第 1 部分保电脑硬件的物质损失。",
+    "en": "Section 1 covers physical loss of computer hardware."
+   },
+   {
+    "zh": "第 3 部分保工作成本的增加。",
+    "en": "Section 3 covers increased cost of working."
+   },
+   {
+    "zh": "电子设备保单的三个部分不包括第三者责任。",
+    "en": "None of the three sections of this policy is for third party liability."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-077",
+  "sec": "7.8.2",
+  "pg": 44,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "曼绒一座发电厂要安装新的涡轮机，承包商想要从安装到测试期间的保障。哪一种保单最合适？",
+   "en": "A power plant in Manjung is installing new turbines. The contractor wants cover from installation through testing. Which policy fits best?"
+  },
+  "o": [
+   {
+    "zh": "承包商全险（CAR）",
+    "en": "Contractors' All Risks (CAR)"
+   },
+   {
+    "zh": "建筑全险（EAR）",
+    "en": "Erection All Risks (EAR)"
+   },
+   {
+    "zh": "机械故障保险",
+    "en": "Machinery breakdown insurance"
+   },
+   {
+    "zh": "熔炉或压力设备保险",
+    "en": "Boiler and pressure plant insurance"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "EAR 用于机械工程，包括搭建厂房和安装机器，保障从安装开始，经测试和调试，直到移交为止。",
+   "en": "EAR is for mechanical projects, including erecting plant and installing machines. Cover runs from installation through testing and commissioning until handover."
+  },
+  "x": [
+   {
+    "zh": "CAR 主要用于楼房、桥梁和道路等土木工程。",
+    "en": "CAR is mainly for civil works such as buildings, bridges and roads."
+   },
+   null,
+   {
+    "zh": "机械故障保险保的是已在操作或检修中的机器。",
+    "en": "Machinery breakdown is for machines already in use or being overhauled."
+   },
+   {
+    "zh": "这种保单保的是锅炉和压力设备的爆炸或倒塌。",
+    "en": "That policy covers explosion or collapse of boilers and pressure plant."
+   }
+  ]
+ },
+ {
+  "id": "ch07-078",
+  "sec": "7.8.2",
+  "pg": 43,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "承包商全险（CAR）第 1 部分的物质损失，保障哪些项目？",
+   "en": "Which items are covered under Section 1, material damage, of a Contractors' All Risks (CAR) policy?"
+  },
+  "st": [
+   {
+    "zh": "工地上用于工程的材料",
+    "en": "Materials on site for the works"
+   },
+   {
+    "zh": "承包商在工程中使用的机械",
+    "en": "Machinery the contractor uses on the works"
+   },
+   {
+    "zh": "委托人邻近的财产",
+    "en": "The principal's adjacent property"
+   },
+   {
+    "zh": "正在兴建的工程本身",
+    "en": "The contract works being built"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "I 和 IV",
+    "en": "I and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "工程和材料、承包商的厂房机械设备、委托人现有或邻近的财产都受保。获准在公路上使用的车辆才是除外项目。",
+   "en": "The works and materials, the contractor's plant and equipment, and the principal's existing or adjacent property are all covered. Vehicles licensed for road use are what is excluded."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：承包的工程本身是最基本的保障项目。",
+    "en": "This misses IV. The contract works are the most basic item covered."
+   },
+   {
+    "zh": "漏了 II 和 III。",
+    "en": "This misses II and III."
+   },
+   {
+    "zh": "漏了 I：工地上的材料也受保。",
+    "en": "This misses I. Materials on site are covered too."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-079",
+  "sec": "7.8.2",
+  "pg": 44,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不是** CAR 和 EAR 保单的除外项目？",
+   "en": "Which of these is **NOT** excluded under CAR and EAR policies?"
+  },
+  "o": [
+   {
+    "zh": "有缺陷的设计或工艺",
+    "en": "Faulty design or workmanship"
+   },
+   {
+    "zh": "机器的磨损和腐蚀",
+    "en": "Wear and corrosion of machines"
+   },
+   {
+    "zh": "施工意外砸伤路人的责任",
+    "en": "Liability for a passer-by hurt by the works"
+   },
+   {
+    "zh": "董事故意造成的损失",
+    "en": "Loss caused on purpose by a director"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "两种保单的第 2 部分都保障施工时造成第三者受伤的法律责任。其他三项都是主要除外条款。",
+   "en": "Section 2 of both policies covers legal liability for third party injury caused by the works. The other three are main exclusions."
+  },
+  "x": [
+   {
+    "zh": "有缺陷的设计、材料或工艺不保。",
+    "en": "Faulty design, materials or workmanship is excluded."
+   },
+   {
+    "zh": "磨损、腐蚀和变坏不保。",
+    "en": "Wear, corrosion and deterioration are excluded."
+   },
+   null,
+   {
+    "zh": "董事、经理或雇员故意的行为不保。",
+    "en": "Wilful acts of directors, managers or employees are excluded."
+   }
+  ]
+ },
+ {
+  "id": "ch07-080",
+  "sec": "7.8.2",
+  "pg": 44,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "建筑全险（EAR）的保险期限从安装开始，到什么时候结束？",
+   "en": "Cover under an Erection All Risks (EAR) policy starts when installation begins. When does it end?"
+  },
+  "o": [
+   {
+    "zh": "机器安装完毕时",
+    "en": "When the machines are installed"
+   },
+   {
+    "zh": "测试和调试开始时",
+    "en": "When testing and commissioning begin"
+   },
+   {
+    "zh": "委托人付清款项时",
+    "en": "When the principal has paid in full"
+   },
+   {
+    "zh": "工程移交给委托人时",
+    "en": "When the works are handed over"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "保障在测试和调试期间继续有效，直到工程移交给委托人为止。",
+   "en": "Cover continues through testing and commissioning until the works are handed over to the principal."
+  },
+  "x": [
+   {
+    "zh": "安装完毕后还有测试和调试，保障仍然有效。",
+    "en": "Testing and commissioning still follow, and cover continues."
+   },
+   {
+    "zh": "测试和调试期间保障继续有效。",
+    "en": "Cover carries on during testing and commissioning."
+   },
+   {
+    "zh": "期限以移交为准，与付款无关。",
+    "en": "The end point is handover, not payment."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-081",
+  "sec": "7.2.2",
+  "pg": 24,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "古玛驾车撞到一名电单车骑士。骑士受伤，电单车损坏，古玛的车也凹陷。哪一项属于法律要求的最低保障？",
+   "en": "Kumar's car hits a motorcyclist. The rider is hurt, the motorcycle is damaged and Kumar's own car is dented. Which falls within the minimum cover the law requires?"
+  },
+  "o": [
+   {
+    "zh": "修理骑士的电单车",
+    "en": "Repairs to the rider's motorcycle"
+   },
+   {
+    "zh": "修理古玛自己的车",
+    "en": "Repairs to Kumar's own car"
+   },
+   {
+    "zh": "骑士受伤的赔偿责任",
+    "en": "Liability for the rider's injury"
+   },
+   {
+    "zh": "骑士受伤和电单车损坏的责任",
+    "en": "Liability for both the injury and the motorcycle"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "法律只强制承保令他人死亡或受伤的责任。损坏他人财物，要第三者保单才保障。",
+   "en": "The law only requires cover for liability for death or injury to others. Damage to other people's property needs a third party policy."
+  },
+  "x": [
+   {
+    "zh": "电单车是他人的财物，不在法定最低保障之内。",
+    "en": "The motorcycle is someone else's property, which is outside the legal minimum."
+   },
+   {
+    "zh": "自己的车损坏，要综合保单才赔。",
+    "en": "Damage to his own car needs a comprehensive policy."
+   },
+   null,
+   {
+    "zh": "受伤的部分对，但财物损失不属于法定最低保障。",
+    "en": "The injury part is right, but property damage is not in the legal minimum."
+   }
+  ]
+ },
+ {
+  "id": "ch07-082",
+  "sec": "7.1",
+  "pg": 24,
+  "kind": "roman",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "下列哪些说法符合普通保险的特点？",
+   "en": "Which of these statements fit general insurance?"
+  },
+  "st": [
+   {
+    "zh": "契约多数为期一年或更短",
+    "en": "Contracts mostly run for one year or less"
+   },
+   {
+    "zh": "保费因风险的性质和该类业务的经验而不同",
+    "en": "Premiums vary with the nature of the risk and the experience of the class"
+   },
+   {
+    "zh": "保单到期时会给付一笔储蓄",
+    "en": "Savings are paid out when the policy matures"
+   },
+   {
+    "zh": "保险公司须获得 2013 年金融服务法令的授权",
+    "en": "The insurer must be authorised under the Financial Services Act 2013"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "普通保险多是年度或短期契约，保费看风险和类别经验，公司须获授权。它补偿损失，没有储蓄成分。",
+   "en": "General insurance is mostly yearly or short term, is priced on the risk and class experience, and needs authorisation. It makes good a loss and has no savings part."
+  },
+  "x": [
+   null,
+   {
+    "zh": "III 不对，而且漏了 II 和 IV。",
+    "en": "III is wrong, and II and IV are missing."
+   },
+   {
+    "zh": "III 不对，而且漏了 I。",
+    "en": "III is wrong, and I is missing."
+   },
+   {
+    "zh": "III 不对：到期给付储蓄是人寿保险的特点。",
+    "en": "III is wrong. Paying savings at maturity is a feature of life insurance."
+   }
+  ]
+ },
+ {
+  "id": "ch07-083",
+  "sec": "7.2.3",
+  "pg": 26,
+  "kind": "not",
+  "level": 2,
+  "past": [
+   "P1"
+  ],
+  "q": {
+   "zh": "陈先生的私家车综合保单没有加保任何附加利益。按 B 部分，下列哪一项对第三者的责任**不**受保障？",
+   "en": "Mr Tan's private car comprehensive policy has no extra benefits added. Under Section B, which liability to a third party is **NOT** covered?"
+  },
+  "o": [
+   {
+    "zh": "撞伤正在过马路的行人",
+    "en": "Injuring a pedestrian crossing the road"
+   },
+   {
+    "zh": "撞坏停在前面的轿车",
+    "en": "Damaging a car parked in front"
+   },
+   {
+    "zh": "撞倒一间排屋的围墙",
+    "en": "Knocking down the wall of a terrace house"
+   },
+   {
+    "zh": "令付车资的乘客受伤",
+    "en": "Injuring a passenger who paid a fare"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "私家车保单不保障收费载客时乘客的死亡或受伤。",
+   "en": "A private car policy does not cover death or injury of passengers carried for payment."
+  },
+  "x": [
+   {
+    "zh": "这是第三者的人身伤害，B 部分保障，而且没有上限。",
+    "en": "This is injury to a third party. Section B covers it, without limit."
+   },
+   {
+    "zh": "这是第三者的财物损失，在 RM3,000,000 的限额内受保。",
+    "en": "This is third party property damage, covered up to the RM3,000,000 limit."
+   },
+   {
+    "zh": "围墙是他人的财物，在 RM3,000,000 的限额内受保。",
+    "en": "The wall is someone else's property, covered up to the RM3,000,000 limit."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-084",
+  "sec": "7.2.2",
+  "pg": 25,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "P1"
+  ],
+  "q": {
+   "zh": "关于马来西亚的汽车保单，下列哪一项说法正确？",
+   "en": "Which statement about motor policies in Malaysia is correct?"
+  },
+  "o": [
+   {
+    "zh": "第三者保单的保费比综合保单高",
+    "en": "A third party policy costs more than a comprehensive one"
+   },
+   {
+    "zh": "第三者保单也保障他人的财物损失",
+    "en": "A third party policy also covers damage to other people's property"
+   },
+   {
+    "zh": "综合保单主要是为旧车而设计的",
+    "en": "A comprehensive policy is designed mainly for old cars"
+   },
+   {
+    "zh": "第三者保单会赔偿自己车辆的失窃",
+    "en": "A third party policy pays if the policyholder's own car is stolen"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "第三者保单除了保障令他人死伤的责任，也保障他人的财物损失。",
+   "en": "Besides liability for death or injury, a third party policy covers damage to other people's property."
+  },
+  "x": [
+   {
+    "zh": "刚好相反：第三者保单便宜得多。",
+    "en": "It is the reverse. A third party policy is much cheaper."
+   },
+   null,
+   {
+    "zh": "综合保单为新车而设，尤其是还在还贷款的车。",
+    "en": "Comprehensive cover is designed for new cars, especially those still on loan."
+   },
+   {
+    "zh": "自己的车失窃，要有第三者、火灾和盗窃保单或综合保单才赔。",
+    "en": "Theft of one's own car needs a third party, fire and theft policy or a comprehensive one."
+   }
+  ]
+ },
+ {
+  "id": "ch07-085",
+  "sec": "7.3.2",
+  "pg": 31,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "有些全险保单不逐项列出风险。它们怎样界定保障范围？",
+   "en": "Some all risks policies do not list the perils one by one. How is their cover defined?"
+  },
+  "o": [
+   {
+    "zh": "没有被特别排除的意外损失都受保",
+    "en": "Any accidental loss that is not specifically excluded is covered"
+   },
+   {
+    "zh": "任何原因的损失都受保，没有例外",
+    "en": "Loss from any cause at all is covered, with no exceptions"
+   },
+   {
+    "zh": "只保障火灾、闪电和家用煤气爆炸",
+    "en": "Only fire, lightning and explosion of domestic gas are covered"
+   },
+   {
+    "zh": "只保障以暴力闯入造成的盗窃损失",
+    "en": "Only theft after forced and violent entry is covered"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "全险的意思是：意外事故造成的有形损失，只要没有列为除外，就在保障之内。",
+   "en": "All risks means that physical loss from an accidental event is covered unless the policy specifically excludes it."
+  },
+  "x": [
+   null,
+   {
+    "zh": "全险仍有除外条款，例如耗损、暴乱和被当局充公。",
+    "en": "All risks still has exclusions, such as wear, riot and confiscation by the authorities."
+   },
+   {
+    "zh": "这是基本火险的三种风险，范围窄得多。",
+    "en": "These are the three perils of basic fire cover, which is much narrower."
+   },
+   {
+    "zh": "全险也保障其他意外损失，盗窃也不限于暴力闯入。",
+    "en": "All risks also covers other accidental losses, and theft need not involve forced entry."
+   }
+  ]
+ },
+ {
+  "id": "ch07-086",
+  "sec": "7.5",
+  "pg": 37,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "槟城一家五金店的货架倒下，压伤一名正在选购的顾客。顾客向店主索偿。店主应靠哪一种保险应付？",
+   "en": "A shelf falls over in a hardware shop in Penang and injures a customer who is browsing. The customer claims against the owner. Which insurance should the owner rely on?"
+  },
+  "o": [
+   {
+    "zh": "产品责任保险",
+    "en": "Products liability insurance"
+   },
+   {
+    "zh": "雇主责任保险",
+    "en": "Employers' liability insurance"
+   },
+   {
+    "zh": "个人意外保险",
+    "en": "Personal accident insurance"
+   },
+   {
+    "zh": "公众责任保险",
+    "en": "Public liability insurance"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "顾客是公众人士，伤害来自店家经营业务，所以属于公众责任。",
+   "en": "The customer is a member of the public and was hurt by the running of the business, so it is public liability."
+  },
+  "x": [
+   {
+    "zh": "伤害不是来自已售出货品的缺陷。",
+    "en": "The harm did not come from a defect in goods sold."
+   },
+   {
+    "zh": "受伤的是顾客，不是店里的雇员。",
+    "en": "The injured person is a customer, not an employee."
+   },
+   {
+    "zh": "个人意外保险赔给受保人自己，不承担店主对他人的法律责任。",
+    "en": "Personal accident pays for the insured person's own injury, not the owner's legal liability to others."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-087",
+  "sec": "7.2.3",
+  "pg": 27,
+  "kind": "calc",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "一辆旧私家车投保 RM2,600。车主按汽车关税加保洪水等自然灾害，收费是投保额的 0.5%，最低 RM15。额外保费是多少？",
+   "en": "An old private car is insured for RM2,600. Under the motor tariff the owner adds flood and other natural disasters, charged at 0.5% of the sum insured with a minimum of RM15. What is the extra premium?"
+  },
+  "o": [
+   {
+    "zh": "RM13",
+    "en": "RM13"
+   },
+   {
+    "zh": "RM28",
+    "en": "RM28"
+   },
+   {
+    "zh": "RM15",
+    "en": "RM15"
+   },
+   {
+    "zh": "RM130",
+    "en": "RM130"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "RM2,600 x 0.5% = RM13，低过最低收费，所以收 RM15。",
+   "en": "RM2,600 x 0.5% = RM13, which is below the minimum, so RM15 is charged."
+  },
+  "x": [
+   {
+    "zh": "RM13 是按费率算出的数目，但低过最低收费。",
+    "en": "RM13 is what the rate gives, but it is below the minimum."
+   },
+   {
+    "zh": "RM28 把两个数目相加；其实只收较高的一个。",
+    "en": "RM28 adds the two figures. Only the higher one is charged."
+   },
+   null,
+   {
+    "zh": "RM130 是小数点放错，把 0.5% 当成 5%。",
+    "en": "RM130 comes from a misplaced decimal point, using 5% for 0.5%."
+   }
+  ]
+ },
+ {
+  "id": "ch07-088",
+  "sec": "7.7.1",
+  "pg": 40,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B1",
+   "X1"
+  ],
+  "q": {
+   "zh": "何先生只有一张个人意外保单，投保额 RM200,000。他因肺炎住院，两周后在医院逝世。保险公司会怎样处理？",
+   "en": "Mr Ho's only cover is a personal accident policy with a sum insured of RM200,000. He goes into hospital with pneumonia and dies there two weeks later. How will the insurer respond?"
+  },
+  "o": [
+   {
+    "zh": "赔 RM200,000，因为人已经死亡",
+    "en": "Pay RM200,000, because he has died"
+   },
+   {
+    "zh": "不赔，因为死因是疾病",
+    "en": "Pay nothing, because illness caused the death"
+   },
+   {
+    "zh": "赔 104 周的暂时性残废每周津贴",
+    "en": "Pay the weekly temporary disablement benefit for 104 weeks"
+   },
+   {
+    "zh": "不赔，因为他不是在工作时死亡",
+    "en": "Pay nothing, because he did not die at work"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "个人意外保险只保障意外造成的死亡或伤残。疾病引起的死亡不在保障之内。",
+   "en": "Personal accident insurance covers only death or disablement caused by an accident. Death from illness is outside the cover."
+  },
+  "x": [
+   {
+    "zh": "死亡利益只在意外死亡时给付。",
+    "en": "The death benefit is paid only for accidental death."
+   },
+   null,
+   {
+    "zh": "每周津贴是给因意外而暂时不能工作的人。",
+    "en": "The weekly benefit is for someone an accident leaves unable to work for a time."
+   },
+   {
+    "zh": "结果对，理由不对：个人意外保险不限于工作时间。",
+    "en": "The result is right but the reason is wrong. Personal accident cover is not limited to working hours."
+   }
+  ]
+ },
+ {
+  "id": "ch07-089",
+  "sec": "7.4.3",
+  "pg": 37,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "马来西亚航空基金由哪些成员组成？",
+   "en": "Who are the members of the Malaysian Aviation Pool?"
+  },
+  "o": [
+   {
+    "zh": "四家本地保险公司和八家再保险公司",
+    "en": "Four local insurers and eight reinsurers"
+   },
+   {
+    "zh": "十二家本地保险公司，没有再保险公司",
+    "en": "Twelve local insurers and no reinsurers"
+   },
+   {
+    "zh": "八家本地保险公司和四家再保险公司",
+    "en": "Eight local insurers and four reinsurers"
+   },
+   {
+    "zh": "八家外国保险公司和四家本地保险公司",
+    "en": "Eight foreign insurers and four local insurers"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "航空风险一旦出事，损失可以非常庞大，没有一家公司能单独承担，所以由八家本地保险公司和四家再保险公司共同承保。",
+   "en": "One aviation accident can cost so much that no single insurer can carry the risk, so eight local insurers and four reinsurers share it."
+  },
+  "x": [
+   {
+    "zh": "数目倒转了。",
+    "en": "The numbers are the wrong way round."
+   },
+   {
+    "zh": "成员一共十二家，但其中四家是再保险公司。",
+    "en": "There are twelve members, but four of them are reinsurers."
+   },
+   null,
+   {
+    "zh": "八家是本地保险公司，另外四家是再保险公司。",
+    "en": "The eight are local insurers and the other four are reinsurers."
+   }
+  ]
+ },
+ {
+  "id": "ch07-090",
+  "sec": "7.6",
+  "pg": 38,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "雇主责任保险每次事故或每个保险期累计，通常最高保障多少？",
+   "en": "What is the usual maximum cover under employers' liability insurance, per event or in total for the period?"
+  },
+  "o": [
+   {
+    "zh": "RM1,000,000",
+    "en": "RM1,000,000"
+   },
+   {
+    "zh": "RM50,000",
+    "en": "RM50,000"
+   },
+   {
+    "zh": "RM3,000,000",
+    "en": "RM3,000,000"
+   },
+   {
+    "zh": "没有上限",
+    "en": "There is no limit"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "雇主责任保险通常最高保障 RM1,000,000，并受马来西亚的法律和司法管辖。",
+   "en": "Employers' liability usually covers up to RM1,000,000, subject to Malaysian law and courts."
+  },
+  "x": [
+   null,
+   {
+    "zh": "RM50,000 是屋主保险的公众责任限额。",
+    "en": "RM50,000 is the public liability limit under houseowner insurance."
+   },
+   {
+    "zh": "RM3,000,000 是私家车保单对第三者财物损失的限额。",
+    "en": "RM3,000,000 is the third party property damage limit in a private car policy."
+   },
+   {
+    "zh": "这种保险通常设有限额，超出的部分由雇主自己承担。",
+    "en": "This insurance normally has a limit, and the employer bears anything above it."
+   }
+  ]
+ }
+]

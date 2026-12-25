@@ -1,0 +1,2797 @@
+[
+ {
+  "id": "ch04-001",
+  "sec": "4.1",
+  "pg": 100,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "契约与普通约定最根本的分别是什么？",
+   "en": "What is the basic difference between a contract and an ordinary arrangement?"
+  },
+  "o": [
+   {
+    "zh": "法院会承认并执行它",
+    "en": "The courts recognise and enforce it"
+   },
+   {
+    "zh": "它必须由律师起草和见证",
+    "en": "It must be drafted and witnessed by a lawyer"
+   },
+   {
+    "zh": "它只能由两家公司订立",
+    "en": "It can only be made between two companies"
+   },
+   {
+    "zh": "它订立后绝对不能取消",
+    "en": "It can never be cancelled once made"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "契约是有法律约束力的协议，所以法院会承认和执行。保单也是契约。",
+   "en": "A contract is an agreement with legal force, so the courts recognise and enforce it. A policy is a contract too."
+  },
+  "x": [
+   null,
+   {
+    "zh": "契约的要素不包括由律师起草。",
+    "en": "Drafting by a lawyer is not an essential of a contract."
+   },
+   {
+    "zh": "个人也可以订约，例如投保人与保险公司。",
+    "en": "Individuals can contract too, such as a policyholder with an insurer."
+   },
+   {
+    "zh": "契约可以取消，例如受保人不付保费时，公司可以取消保单。",
+    "en": "A contract can be cancelled. An insurer may cancel a policy when the premium is not paid."
+   }
+  ]
+ },
+ {
+  "id": "ch04-002",
+  "sec": "4.1",
+  "pg": 100,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "对同一项保险契约，2013 年金融服务法令附表 9 与 1950 年契约法令的规定互相冲突。应以哪一项为准？",
+   "en": "Schedule 9 of the Financial Services Act 2013 conflicts with the Contracts Act 1950 on an insurance contract. Which one prevails?"
+  },
+  "o": [
+   {
+    "zh": "1950 年契约法令",
+    "en": "The Contracts Act 1950"
+   },
+   {
+    "zh": "保险公司在保单中选定的一项",
+    "en": "Whichever the insurer names in the policy"
+   },
+   {
+    "zh": "金融服务法令附表 9",
+    "en": "Schedule 9 of the Financial Services Act"
+   },
+   {
+    "zh": "投保人在申请时选定的一项",
+    "en": "Whichever the proposer chooses when applying"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "附表 9 第 1(2) 段写明：与 1950 年契约法令不一致时，以附表 9 为准。",
+   "en": "Schedule 9 paragraph 1(2) says that Schedule 9 prevails if it is inconsistent with the Contracts Act 1950."
+  },
+  "x": [
+   {
+    "zh": "它是一般原则，遇到保险的专门规定要让步。",
+    "en": "It holds the general rules, which give way to the special insurance rules."
+   },
+   {
+    "zh": "法律已经规定次序，保险公司不能自选。",
+    "en": "The law sets the order. The insurer cannot choose."
+   },
+   null,
+   {
+    "zh": "投保人也没有权利选择适用哪一项法令。",
+    "en": "The proposer has no right to choose which Act applies either."
+   }
+  ]
+ },
+ {
+  "id": "ch04-003",
+  "sec": "4.1.1",
+  "pg": 100,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "保单的哪一部分介绍契约的双方，并说明投保书和声明是契约的基础？",
+   "en": "Which part of a policy introduces the two parties and says that the proposal and declaration are the basis of the contract?"
+  },
+  "o": [
+   {
+    "zh": "除外责任",
+    "en": "Exclusions"
+   },
+   {
+    "zh": "执行条款",
+    "en": "Operative clause"
+   },
+   {
+    "zh": "见证声明",
+    "en": "Attestation"
+   },
+   {
+    "zh": "序言条款",
+    "en": "Recital clause"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "序言条款写明保险公司和受保人是谁，也说明受保人已提交投保书和声明，并已付或同意付保费。",
+   "en": "The recital clause names the insurer and the insured. It also says the insured has given a proposal and declaration, and has paid or agreed to pay the premium."
+  },
+  "x": [
+   {
+    "zh": "除外责任列出不受保障的风险。",
+    "en": "Exclusions list the risks that are not covered."
+   },
+   {
+    "zh": "执行条款说明什么事件会引发索赔。",
+    "en": "The operative clause says which event triggers a claim."
+   },
+   {
+    "zh": "见证声明是授权人签名的部分。",
+    "en": "The attestation is where an authorised person signs."
+   },
+   null
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch04-004",
+  "sec": "4.1.1",
+  "pg": 101,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "陈美玲翻看自己的人寿保单，读到：“受保人身故时，本公司将支付保险金额。”这句话属于保单的哪一部分？",
+   "en": "Chan Mei Ling reads this in her life policy: “On the death of the life insured, the company will pay the sum insured.” Which part of the policy is this?"
+  },
+  "o": [
+   {
+    "zh": "序言条款",
+    "en": "Recital clause"
+   },
+   {
+    "zh": "执行条款",
+    "en": "Operative clause"
+   },
+   {
+    "zh": "除外责任",
+    "en": "Exclusions"
+   },
+   {
+    "zh": "见证声明",
+    "en": "Attestation"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "执行条款说明什么事件发生时保单会赔付。寿险的事件就是受保人身故。",
+   "en": "The operative clause says which event makes the policy pay. For life cover, that event is the death of the life insured."
+  },
+  "x": [
+   {
+    "zh": "序言条款介绍双方当事人，不说明赔付事件。",
+    "en": "The recital clause introduces the parties, not the event that leads to payment."
+   },
+   null,
+   {
+    "zh": "除外责任说的是什么不赔。",
+    "en": "Exclusions say what is not paid."
+   },
+   {
+    "zh": "见证声明只确认保单真实有效。",
+    "en": "The attestation only confirms that the policy is genuine and valid."
+   }
+  ],
+  "past": [
+   "M1",
+   "B1"
+  ]
+ },
+ {
+  "id": "ch04-005",
+  "sec": "4.1.1",
+  "pg": 101,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "下列哪些资料通常写在保单的附表？",
+   "en": "Which of these details are normally found in the policy schedule?"
+  },
+  "st": [
+   {
+    "zh": "保险金额",
+    "en": "The sum insured"
+   },
+   {
+    "zh": "人寿保险受保人的出生日期",
+    "en": "The date of birth of the insured, for life cover"
+   },
+   {
+    "zh": "保险期限",
+    "en": "The period of insurance"
+   },
+   {
+    "zh": "印花税",
+    "en": "Stamp duty"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "附表放的是个别资料，例如姓名、日期、期限、金额和税。双方的职责和义务不在附表，写在保单条件。",
+   "en": "The schedule holds individual details such as names, dates, the period, amounts and taxes. Duties and obligations are not there. They are in the policy conditions."
+  },
+  "x": [
+   {
+    "zh": "漏了 III：保险期限也写在附表。",
+    "en": "This misses III. The period of insurance is in the schedule too."
+   },
+   {
+    "zh": "漏了 II 和 IV。",
+    "en": "This misses II and IV."
+   },
+   {
+    "zh": "漏了 I：保险金额是附表的资料。",
+    "en": "This misses I. The sum insured is in the schedule."
+   },
+   null
+  ],
+  "past": [
+   "M1",
+   "B1"
+  ]
+ },
+ {
+  "id": "ch04-006",
+  "sec": "4.1.1",
+  "pg": 101,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "黄先生的店铺只买了火灾保单。窃贼撬门偷走 RM15,000 的货物。为什么这份保单通常不会赔偿？",
+   "en": "Mr Wong's shop has only a fire policy. Thieves break in and take RM15,000 of goods. Why will this policy normally not pay?"
+  },
+  "o": [
+   {
+    "zh": "盗窃是有机会获利的投机风险",
+    "en": "Theft is a speculative risk with a chance of gain"
+   },
+   {
+    "zh": "他对自己店里的货物没有保险利益",
+    "en": "He has no insurable interest in his own goods"
+   },
+   {
+    "zh": "盗窃是保单通常排除的基本风险",
+    "en": "Theft is a fundamental risk, which policies normally exclude"
+   },
+   {
+    "zh": "盗窃应由另一种保单承保",
+    "en": "Theft belongs under a different kind of policy"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "有些风险由单独的保单承保更合适。店铺要保障盗窃，应买商业盗窃保单。",
+   "en": "Some risks are better covered by a separate policy. To cover theft, a shop needs a burglary policy."
+  },
+  "x": [
+   {
+    "zh": "盗窃只有损失，没有获利机会。",
+    "en": "Theft brings only loss, with no chance of gain."
+   },
+   {
+    "zh": "货物是他的，被偷会令他亏钱，所以有保险利益。",
+    "en": "The goods are his and he loses money if they are stolen, so he has an interest."
+   },
+   {
+    "zh": "基本风险是战争、恐怖主义和核风险这类灾难，盗窃不是。",
+    "en": "Fundamental risks are disasters such as war, terrorism and nuclear risk. Theft is not one."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch04-007",
+  "sec": "4.1.1",
+  "pg": 101,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "保单为什么通常排除战争、恐怖主义和核风险？",
+   "en": "Why do policies normally exclude war, terrorism and nuclear risks?"
+  },
+  "o": [
+   {
+    "zh": "损失可能是灾难性的",
+    "en": "The losses can be catastrophic"
+   },
+   {
+    "zh": "这些风险只影响一个人",
+    "en": "They affect only one person"
+   },
+   {
+    "zh": "受保人不愿意透露这些风险",
+    "en": "The insured will not disclose them"
+   },
+   {
+    "zh": "这些损失不能用金钱计算",
+    "en": "The losses cannot be measured in money"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "这些是基本风险，可以同时造成极大的损失，所以保单通常把它们排除。",
+   "en": "These are fundamental risks that can cause huge losses at the same time, so policies normally leave them out."
+  },
+  "x": [
+   null,
+   {
+    "zh": "基本风险影响很多人，不是一个人。",
+    "en": "A fundamental risk affects many people, not one."
+   },
+   {
+    "zh": "排除它们是因为后果严重，与透露义务无关。",
+    "en": "They are excluded because of their scale, not because of disclosure."
+   },
+   {
+    "zh": "损失可以用金钱计算，问题是规模太大。",
+    "en": "The losses can be measured in money. The problem is their size."
+   }
+  ]
+ },
+ {
+  "id": "ch04-008",
+  "sec": "4.1.1",
+  "pg": 101,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不是**保单“条件”的例子？",
+   "en": "Which of these is **NOT** an example of a policy condition?"
+  },
+  "o": [
+   {
+    "zh": "出事后要立即通知保险公司",
+    "en": "Telling the insurer at once after a loss"
+   },
+   {
+    "zh": "寿险生效首 12 个月内自杀不受保障",
+    "en": "No cover for suicide in the first 12 months of a life policy"
+   },
+   {
+    "zh": "保险开始的日期和保险期限",
+    "en": "The start date and period of insurance"
+   },
+   {
+    "zh": "客户享有 15 天的冷静期",
+    "en": "The client's 15-day cooling-off period"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "开始日期和期限是个别资料，写在附表。条件说明双方的职责、权利和义务。",
+   "en": "The start date and period are individual details in the schedule. Conditions set out each side's duties, rights and obligations."
+  },
+  "x": [
+   {
+    "zh": "这是条件：先履行它，保险公司才承担责任。",
+    "en": "This is a condition. It must be met before the insurer is liable."
+   },
+   {
+    "zh": "这是条件：它限制保障范围。",
+    "en": "This is a condition. It limits the cover."
+   },
+   null,
+   {
+    "zh": "这是条件：它给客户特别权益。",
+    "en": "This is a condition. It gives the client a special right."
+   }
+  ]
+ },
+ {
+  "id": "ch04-009",
+  "sec": "4.1.1",
+  "pg": 101,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "授权人在保单上签名，作用是什么？",
+   "en": "What does the authorised person's signature on a policy do?"
+  },
+  "o": [
+   {
+    "zh": "确认保单真实有效",
+    "en": "Confirms the policy is genuine and valid"
+   },
+   {
+    "zh": "证明受保人已付清保费",
+    "en": "Proves the insured has paid in full"
+   },
+   {
+    "zh": "列明不受保障的风险",
+    "en": "Lists the risks not covered"
+   },
+   {
+    "zh": "决定保险金额的多少",
+    "en": "Fixes the sum insured"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "签名属于见证声明，表示保单已按法律要求的形式签署。",
+   "en": "The signature belongs to the attestation. It shows the policy was signed in the form the law requires."
+  },
+  "x": [
+   null,
+   {
+    "zh": "签名不是保费收据。",
+    "en": "The signature is not a receipt for the premium."
+   },
+   {
+    "zh": "这是除外责任的作用。",
+    "en": "That is the job of the exclusions."
+   },
+   {
+    "zh": "保险金额写在附表。",
+    "en": "The sum insured is stated in the schedule."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch04-010",
+  "sec": "4.1.2",
+  "pg": 102,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "怡保一间排屋的厨房失火。火没有烧到睡房，但浓烟把睡房的衣柜和床褥熏坏。睡房损失的近因是什么？",
+   "en": "A kitchen fire breaks out in a terrace house in Ipoh. The flames never reach the bedroom, but smoke ruins the wardrobe and mattress there. What is the proximate cause of the bedroom loss?"
+  },
+  "o": [
+   {
+    "zh": "飘进睡房的浓烟",
+    "en": "The smoke that drifted in"
+   },
+   {
+    "zh": "厨房的火灾",
+    "en": "The kitchen fire"
+   },
+   {
+    "zh": "睡房的门没有关好",
+    "en": "The bedroom door left open"
+   },
+   {
+    "zh": "衣柜的材料不耐热",
+    "en": "The wardrobe's poor heat resistance"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "没有火灾就没有浓烟。烟熏是火灾的后续损害，所以近因是火灾。",
+   "en": "Without the fire there would be no smoke. Smoke damage follows from the fire, so the fire is the proximate cause."
+  },
+  "x": [
+   {
+    "zh": "浓烟由火灾产生，不是独立的原因。",
+    "en": "The fire produced the smoke. It is not a separate cause."
+   },
+   null,
+   {
+    "zh": "题目没有这样说，而且门开着本身不会造成损失。",
+    "en": "The facts do not say so, and an open door causes no loss by itself."
+   },
+   {
+    "zh": "材料的好坏不是造成损失的事件。",
+    "en": "The quality of a material is not an event that causes loss."
+   }
+  ]
+ },
+ {
+  "id": "ch04-011",
+  "sec": "4.1.2",
+  "pg": 102,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项保险原则和它的作用配对**错误**？",
+   "en": "Which of these insurance principles is matched with the **WRONG** role?"
+  },
+  "o": [
+   {
+    "zh": "保险利益：防止有人把保险当作投机",
+    "en": "Insurable interest: stops insurance being used to speculate"
+   },
+   {
+    "zh": "近因：决定几份保单怎样分担同一笔赔款",
+    "en": "Proximate cause: decides how several policies share one loss"
+   },
+   {
+    "zh": "代位求偿：让保险公司向过错方追回赔款",
+    "en": "Subrogation: lets the insurer recover its payment from the party at fault"
+   },
+   {
+    "zh": "赔偿：让受保人恢复到损失前的财务状况",
+    "en": "Indemnity: puts the insured back in the financial position before the loss"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "几份保单怎样分担赔款，由分摊原则决定。近因是找出造成损失的最直接原因，再看它是否受保。",
+   "en": "Contribution decides how several policies share a loss. Proximate cause finds the most direct cause of the loss, to see whether it is covered."
+  },
+  "x": [
+   {
+    "zh": "配对正确：投保人必须会因损失而受损，保险才不会变成投机。",
+    "en": "Correct match. The policyholder must stand to lose, so insurance does not become speculation."
+   },
+   null,
+   {
+    "zh": "配对正确：保险公司赔偿后，可以代替受保人向过错方追讨。",
+    "en": "Correct match. After paying, the insurer can pursue the party at fault in the insured's place."
+   },
+   {
+    "zh": "配对正确：保险补偿实际损失，不是用来赚钱的。",
+    "en": "Correct match. Insurance makes good the actual loss and is not a source of profit."
+   }
+  ]
+ },
+ {
+  "id": "ch04-012",
+  "sec": "4.2.1a",
+  "pg": 103,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "订立保险契约时，“献议”通常是怎样提出的？",
+   "en": "When an insurance contract is made, how is the offer normally made?"
+  },
+  "o": [
+   {
+    "zh": "保险公司刊登产品广告",
+    "en": "The insurer advertises a product"
+   },
+   {
+    "zh": "代理员向客户讲解产品",
+    "en": "An agent explains a product to a client"
+   },
+   {
+    "zh": "投保人提交投保申请表格",
+    "en": "The proposer sends in a proposal form"
+   },
+   {
+    "zh": "保险公司缮发正式的保单给客户",
+    "en": "The insurer issues the policy to the client"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "投保人交上填好并签名的表格，就是向保险公司提出献议。",
+   "en": "By sending in a completed and signed form, the proposer makes an offer to the insurer."
+  },
+  "x": [
+   {
+    "zh": "契约由投保人提交申请开始，不是由广告开始。",
+    "en": "The process starts with the proposer's application, not with an advertisement."
+   },
+   {
+    "zh": "讲解产品只是销售，还没有人提出投保。",
+    "en": "Explaining a product is selling. No one has proposed for cover yet."
+   },
+   null,
+   {
+    "zh": "缮发保单是接受献议。",
+    "en": "Issuing the policy is acceptance of the offer."
+   }
+  ]
+ },
+ {
+  "id": "ch04-013",
+  "sec": "4.2.1a",
+  "pg": 103,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "收到投保申请后，保险公司可以怎样回应？",
+   "en": "How may an insurer respond to a proposal?"
+  },
+  "st": [
+   {
+    "zh": "按申请接受风险",
+    "en": "Accept the risk as proposed"
+   },
+   {
+    "zh": "完全拒绝承保",
+    "en": "Decline the risk completely"
+   },
+   {
+    "zh": "提出附带条件的反献议",
+    "en": "Make a counter-offer with conditions"
+   },
+   {
+    "zh": "自行修改条款，不必投保人接受就有约束力",
+    "en": "Change the terms and bind the proposer without their acceptance"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保险公司可以接受、拒绝或提出反献议。修改后的条款要投保人接受，契约才成立。",
+   "en": "The insurer may accept, decline or make a counter-offer. Changed terms need the proposer's acceptance before there is a contract."
+  },
+  "x": [
+   {
+    "zh": "漏了 III：反献议也是可行的回应。",
+    "en": "This misses III. A counter-offer is also open to the insurer."
+   },
+   null,
+   {
+    "zh": "IV 错误，而且漏了 I。",
+    "en": "IV is wrong, and I is missing."
+   },
+   {
+    "zh": "IV 错误：投保人可以拒绝修改后的条款。",
+    "en": "IV is wrong. The proposer may reject the changed terms."
+   }
+  ],
+  "past": [
+   "S2",
+   "S3",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch04-014",
+  "sec": "4.2.1a",
+  "pg": 103,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "拉扎克为工厂投保火险。保险公司回复，要加收 RM500 保费才承保。拉扎克不答应。第二天工厂失火。哪一项说法正确？",
+   "en": "Razak applies for fire cover on his factory. The insurer replies that it will cover him only for RM500 more premium. Razak refuses. The next day the factory burns. Which statement is correct?"
+  },
+  "o": [
+   {
+    "zh": "公司的回复已算接受，所以必须赔偿",
+    "en": "The insurer's reply was an acceptance, so it must pay"
+   },
+   {
+    "zh": "公司的回复是反献议，契约没有成立",
+    "en": "The insurer's reply was a counter-offer, so there is no contract"
+   },
+   {
+    "zh": "拉扎克的申请已算接受，契约已经成立",
+    "en": "Razak's proposal was an acceptance, so there is a contract"
+   },
+   {
+    "zh": "契约已经成立，赔偿时先扣除 RM500",
+    "en": "There is a contract, and RM500 is deducted from the claim"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "修改条款就是反献议。拉扎克拒绝了，双方没有达成协议，保险公司没有承担风险。",
+   "en": "Changing the terms is a counter-offer. Razak rejected it, so there was no agreement and the insurer was never on risk."
+  },
+  "x": [
+   {
+    "zh": "附带新条件的回复不是接受。",
+    "en": "A reply with new terms is not an acceptance."
+   },
+   null,
+   {
+    "zh": "他的申请是献议，不是接受。",
+    "en": "His proposal was an offer, not an acceptance."
+   },
+   {
+    "zh": "没有契约，就没有赔偿可以扣除。",
+    "en": "With no contract there is no claim to deduct from."
+   }
+  ],
+  "past": [
+   "S2",
+   "S3",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch04-015",
+  "sec": "4.2.1a",
+  "pg": 103,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "保险公司通常用什么行动接受投保人的献议？",
+   "en": "How does an insurer normally accept the proposer's offer?"
+  },
+  "o": [
+   {
+    "zh": "缮发保单或临时保险凭证",
+    "en": "It issues a policy or a cover note"
+   },
+   {
+    "zh": "把空白的投保表格交给投保人",
+    "en": "It gives the proposer a blank proposal form"
+   },
+   {
+    "zh": "请代理员再次拜访投保人",
+    "en": "It asks the agent to visit the proposer again"
+   },
+   {
+    "zh": "要求投保人补交医疗报告",
+    "en": "It asks the proposer for a medical report"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "发出保单或临时保险凭证（承保通知书），表示公司同意承保。",
+   "en": "Issuing a policy or a cover note shows that the insurer agrees to give cover."
+  },
+  "x": [
+   null,
+   {
+    "zh": "表格填好交回之前，还没有献议可以接受。",
+    "en": "Until the form is completed and returned, there is no offer to accept."
+   },
+   {
+    "zh": "拜访客户不表示公司同意承保。",
+    "en": "A visit does not show that the insurer agrees to cover."
+   },
+   {
+    "zh": "要求更多资料表示还在评估风险。",
+    "en": "Asking for more information means the risk is still being assessed."
+   }
+  ]
+ },
+ {
+  "id": "ch04-016",
+  "sec": "4.2.1a",
+  "pg": 103,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "下列哪一项**不是**有效保险契约的必要要素？",
+   "en": "Which of these is **NOT** an essential of a valid insurance contract?"
+  },
+  "o": [
+   {
+    "zh": "双方有立约能力",
+    "en": "Both parties have capacity"
+   },
+   {
+    "zh": "献议和接受",
+    "en": "Offer and acceptance"
+   },
+   {
+    "zh": "双方付出报酬",
+    "en": "Consideration from both parties"
+   },
+   {
+    "zh": "由代理员提交申请",
+    "en": "A proposal sent in by an agent"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "投保人可以直接向保险公司申请，不一定要经过代理员。",
+   "en": "A proposer can apply directly to the insurer. An agent is not required."
+  },
+  "x": [
+   {
+    "zh": "立约能力是必要要素。",
+    "en": "Capacity is an essential."
+   },
+   {
+    "zh": "献议和接受是必要要素。",
+    "en": "Offer and acceptance are essential."
+   },
+   {
+    "zh": "报酬是必要要素。",
+    "en": "Consideration is an essential."
+   },
+   null
+  ],
+  "past": [
+   "M1",
+   "T1",
+   "S1",
+   "S2",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch04-017",
+  "sec": "4.2.1a",
+  "pg": 103,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "法院怎样判断一方有没有建立法律关系的意图？",
+   "en": "How does a court decide whether a party meant to create legal relations?"
+  },
+  "o": [
+   {
+    "zh": "看他签约后有没有后悔",
+    "en": "By whether they regretted it afterwards"
+   },
+   {
+    "zh": "看他心里没有说出的想法",
+    "en": "By thoughts they never expressed"
+   },
+   {
+    "zh": "看他的外在行为和言辞",
+    "en": "By their outward acts and words"
+   },
+   {
+    "zh": "看他请了哪一位代理员",
+    "en": "By which agent they used"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "意图要从行动或说过的话看出来，例如投保人提交签了名的表格。",
+   "en": "Intention must show in what a person does or says, such as a proposer sending in a signed form."
+  },
+  "x": [
+   {
+    "zh": "事后的感受不能说明签约时的意图。",
+    "en": "Later feelings do not show the intention at the time."
+   },
+   {
+    "zh": "只藏在心里的想法不能作准。",
+    "en": "Thoughts kept private do not count."
+   },
+   null,
+   {
+    "zh": "由谁代办申请，与意图无关。",
+    "en": "Who handled the application has nothing to do with intention."
+   }
+  ]
+ },
+ {
+  "id": "ch04-018",
+  "sec": "4.2.1a",
+  "pg": 103,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "莎拉以为自己投保的是住院保险，保险公司却以为她要的是个人意外保险。双方后来才发现彼此的理解完全不同。这份契约缺少了什么？",
+   "en": "Sarah thought she was applying for hospital cover. The insurer thought she wanted personal accident cover. They later find that they understood the deal quite differently. What was missing?"
+  },
+  "o": [
+   {
+    "zh": "双方意见一致",
+    "en": "A meeting of minds"
+   },
+   {
+    "zh": "投保人的法定年龄",
+    "en": "The proposer's legal age"
+   },
+   {
+    "zh": "投保人的保险利益",
+    "en": "The proposer's insurable interest"
+   },
+   {
+    "zh": "双方付出的报酬",
+    "en": "Consideration from both sides"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "双方必须对所有条款和基本要素有相同的理解，也就是 consensus ad idem。",
+   "en": "Both sides must understand all the terms and basic elements in the same way. This is consensus ad idem."
+  },
+  "x": [
+   null,
+   {
+    "zh": "题目没有说莎拉未成年。",
+    "en": "Nothing says Sarah is a minor."
+   },
+   {
+    "zh": "每个人对自己的健康和生命都有保险利益。",
+    "en": "Everyone has an insurable interest in their own health and life."
+   },
+   {
+    "zh": "题目没有说保费或承保的承诺有问题。",
+    "en": "Nothing suggests a problem with the premium or the promise of cover."
+   }
+  ],
+  "past": [
+   "S2",
+   "S3",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch04-019",
+  "sec": "4.2.1b",
+  "pg": 103,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "在保险契约中，双方付出的“报酬”分别是什么？",
+   "en": "In an insurance contract, what consideration does each side give?"
+  },
+  "o": [
+   {
+    "zh": "投保人付保费，保险公司承诺赔偿",
+    "en": "The policyholder pays the premium; the insurer promises to indemnify"
+   },
+   {
+    "zh": "投保人填写表格，保险公司付佣金给代理员",
+    "en": "The policyholder fills in the form; the insurer pays the agent's commission"
+   },
+   {
+    "zh": "投保人透露事实，保险公司在保单上签名",
+    "en": "The policyholder discloses facts; the insurer signs the policy"
+   },
+   {
+    "zh": "投保人提出索赔，保险公司退还保费",
+    "en": "The policyholder makes a claim; the insurer refunds the premium"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "保单持有人用保费换取保险公司承保或赔偿的承诺。",
+   "en": "The policyholder gives the premium in exchange for the insurer's promise of cover or indemnity."
+  },
+  "x": [
+   null,
+   {
+    "zh": "佣金是保险公司与代理员之间的事。",
+    "en": "Commission is between the insurer and the agent."
+   },
+   {
+    "zh": "透露事实是至高真诚的责任，签名是见证声明，都不是报酬。",
+    "en": "Disclosure is a duty of utmost good faith and signing is the attestation. Neither is consideration."
+   },
+   {
+    "zh": "索赔是行使权利，不是付出代价。",
+    "en": "Claiming is using a right, not giving something in exchange."
+   }
+  ],
+  "past": [
+   "M1",
+   "S1",
+   "S2"
+  ]
+ },
+ {
+  "id": "ch04-020",
+  "sec": "4.2.1b",
+  "pg": 104,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "在马来西亚，“保障前付款”规定适用于下列哪些保险？",
+   "en": "In Malaysia, which of these classes come under the “cash before cover” rule?"
+  },
+  "st": [
+   {
+    "zh": "海上保险",
+    "en": "Marine"
+   },
+   {
+    "zh": "汽车保险",
+    "en": "Motor"
+   },
+   {
+    "zh": "个人意外保险",
+    "en": "Personal accident"
+   },
+   {
+    "zh": "个人旅行保险",
+    "en": "Personal travel"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "汽车、个人旅行和个人意外保险都要先付保费，公司才承担风险。海上保险的额外保费可以事后才算。",
+   "en": "Motor, personal travel and personal accident need the premium paid before the insurer is on risk. In marine, extra premium can be worked out later."
+  },
+  "x": [
+   {
+    "zh": "I 不适用，而且漏了 III 和 IV。",
+    "en": "I does not apply, and III and IV are missing."
+   },
+   {
+    "zh": "I 不适用，而且漏了 II。",
+    "en": "I does not apply, and II is missing."
+   },
+   null,
+   {
+    "zh": "I 不适用：海上保险的做法较灵活。",
+    "en": "I does not apply. Marine practice is more flexible."
+   }
+  ]
+ },
+ {
+  "id": "ch04-021",
+  "sec": "4.2.1b",
+  "pg": 104,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "格尼申在怡保为汽车投保，保险公司愿意承保。他说下星期才付保费，第二天就撞车。保险公司要承担这次损失吗？",
+   "en": "Mr Ganesan in Ipoh applies for motor cover and the insurer is willing to insure him. He says he will pay the premium next week, and crashes the next day. Must the insurer bear the loss?"
+  },
+  "o": [
+   {
+    "zh": "要，因为他的献议已经被接受",
+    "en": "Yes, because his offer was accepted"
+   },
+   {
+    "zh": "要，因为答应付款等于已经付款",
+    "en": "Yes, because a promise to pay is the same as payment"
+   },
+   {
+    "zh": "不用，因为他还没有实际付保费",
+    "en": "No, because he has not actually paid the premium"
+   },
+   {
+    "zh": "不用，因为汽车保险只保障乘客的损失",
+    "en": "No, because motor cover only protects passengers"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "在马来西亚，汽车保险受“保障前付款”规定管制。没有实际付款，保险公司就没有承担风险。",
+   "en": "In Malaysia motor cover comes under the cash before cover rule. Without actual payment the insurer is not on risk."
+  },
+  "x": [
+   {
+    "zh": "车险单靠接受献议还不够，必须先付保费。",
+    "en": "For motor cover, acceptance alone is not enough. The premium must be paid first."
+   },
+   {
+    "zh": "这是英国法律的看法，不适用于这里的汽车保险。",
+    "en": "That is the English law view. It does not apply to motor cover here."
+   },
+   null,
+   {
+    "zh": "关键是有没有付保费，不是谁受保障。",
+    "en": "The point is whether the premium was paid, not who is protected."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch04-022",
+  "sec": "4.2.1b",
+  "pg": 104,
+  "kind": "direct",
+  "level": 3,
+  "q": {
+   "zh": "在英国法律下，投保人已同意付保费，但还没有实际付款。这对契约有什么影响？",
+   "en": "Under English law, a proposer has agreed to pay the premium but has not yet paid. What is the effect on the contract?"
+  },
+  "o": [
+   {
+    "zh": "契约还没有成立，要付清保费才算有报酬",
+    "en": "There is no contract until the premium is fully paid as consideration"
+   },
+   {
+    "zh": "契约可能已成立，承诺付款也算报酬",
+    "en": "There may be a contract, as a promise to pay is also consideration"
+   },
+   {
+    "zh": "契约只约束投保人，不约束保险公司",
+    "en": "The contract binds the proposer but not the insurer"
+   },
+   {
+    "zh": "契约要等保单寄到才成立",
+    "en": "There is no contract until the policy arrives"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "英国法律把承诺付款和实际付款都看作有效的报酬。不过，公司可以规定收到保费前不承担风险。",
+   "en": "English law treats a promise to pay and actual payment as equally good consideration. The insurer may still say it is not on risk until it is paid."
+  },
+  "x": [
+   {
+    "zh": "英国法律不要求实际付款才有报酬。",
+    "en": "English law does not need actual payment for there to be consideration."
+   },
+   null,
+   {
+    "zh": "有效的契约对双方都有约束力。",
+    "en": "A valid contract binds both sides."
+   },
+   {
+    "zh": "献议被接受，契约就可以成立，不用等保单寄到。",
+    "en": "A contract can arise once the offer is accepted, without waiting for the policy."
+   }
+  ]
+ },
+ {
+  "id": "ch04-023",
+  "sec": "4.2.1c",
+  "pg": 104,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "15 岁的家伟想为自己投保人寿保险。根据 2013 年金融服务法令，哪一项正确？",
+   "en": "Jia Wei, aged 15, wants life cover on his own life. Under the Financial Services Act 2013, which is correct?"
+  },
+  "o": [
+   {
+    "zh": "他可以自己投保，不用任何人同意",
+    "en": "He can apply alone, with no one's consent"
+   },
+   {
+    "zh": "他要等到满 18 岁才可以投保",
+    "en": "He must wait until he is 18"
+   },
+   {
+    "zh": "他只能投保投资连接保险",
+    "en": "He can only buy investment-linked cover"
+   },
+   {
+    "zh": "他需要父母或监护人书面同意",
+    "en": "He needs the written consent of a parent or guardian"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "满 10 岁但未满 16 岁的人，有父母或监护人的书面同意，就可以投保人寿保险。",
+   "en": "A person aged 10 or above but under 16 may buy life cover with the written consent of a parent or guardian."
+  },
+  "x": [
+   {
+    "zh": "满 16 岁才不需要同意。",
+    "en": "Consent is not needed only from age 16."
+   },
+   {
+    "zh": "法令为人寿保险开了例外，不用等到 18 岁。",
+    "en": "The Act makes an exception for life cover, so there is no need to wait until 18."
+   },
+   {
+    "zh": "投资连接保险要满 18 岁。",
+    "en": "Investment-linked cover needs age 18."
+   },
+   null
+  ],
+  "past": [
+   "M1",
+   "S1",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch04-024",
+  "sec": "4.2.1c",
+  "pg": 104,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "关于未成年人与人寿保险，下列哪些说法正确？",
+   "en": "Which statements about minors and life insurance are correct?"
+  },
+  "st": [
+   {
+    "zh": "11 岁的孩子有父母书面同意，可以接受寿险保单的转让",
+    "en": "An 11-year-old with a parent's written consent may take an assignment of a life policy"
+   },
+   {
+    "zh": "9 岁的孩子有父母书面同意，可以为自己投保寿险",
+    "en": "A 9-year-old with a parent's written consent may buy life cover on their own life"
+   },
+   {
+    "zh": "16 岁的少年可以为自己投保寿险，不用书面同意",
+    "en": "A 16-year-old may buy life cover on their own life without written consent"
+   },
+   {
+    "zh": "17 岁的少年可以投保投资连接保险",
+    "en": "A 17-year-old may buy investment-linked cover"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "III 和 IV",
+    "en": "III and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "10 岁起，有书面同意就可以投保或接受转让；16 岁起，投保不用同意；投资连接保险要满 18 岁。",
+   "en": "From 10, written consent allows a minor to buy cover or take an assignment. From 16, buying needs no consent. Investment-linked cover needs age 18."
+  },
+  "x": [
+   null,
+   {
+    "zh": "II 错误：最低年龄是 10 岁；而且漏了 III。",
+    "en": "II is wrong, as the lowest age is 10, and III is missing."
+   },
+   {
+    "zh": "IV 错误：要满 18 岁；而且漏了 I。",
+    "en": "IV is wrong, as the age is 18, and I is missing."
+   },
+   {
+    "zh": "IV 错误：投资连接保险要满 18 岁。",
+    "en": "IV is wrong. Investment-linked cover needs age 18."
+   }
+  ],
+  "past": [
+   "M1",
+   "S1"
+  ]
+ },
+ {
+  "id": "ch04-025",
+  "sec": "4.2.1c",
+  "pg": 104,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "17 岁的努鲁有一份以自己生命投保的寿险保单，想把它转让给表姐。她需要什么？",
+   "en": "Nurul, aged 17, holds a life policy on her own life and wants to assign it to her older cousin. What does she need?"
+  },
+  "o": [
+   {
+    "zh": "父母或监护人的书面同意",
+    "en": "Written consent from a parent or guardian"
+   },
+   {
+    "zh": "不需要什么，因为她已满 16 岁",
+    "en": "Nothing, because she is over 16"
+   },
+   {
+    "zh": "国家银行的书面批准",
+    "en": "Written approval from Bank Negara Malaysia"
+   },
+   {
+    "zh": "表姐的父母的书面同意",
+    "en": "Written consent from the cousin's parents"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "满 16 岁的未成年人可以自己投保寿险，但转让自己的保单仍然要有父母或监护人的书面同意。",
+   "en": "A minor aged 16 or above can buy life cover alone, but still needs a parent's or guardian's written consent to assign their own policy."
+  },
+  "x": [
+   null,
+   {
+    "zh": "满 16 岁只是投保不用同意，转让还是要。",
+    "en": "Being 16 removes the need for consent to buy, not to assign."
+   },
+   {
+    "zh": "法令没有要求国家银行批准这种转让。",
+    "en": "The Act does not ask for Bank Negara's approval of such an assignment."
+   },
+   {
+    "zh": "要同意的是转让人自己的父母或监护人。",
+    "en": "The consent must come from the parent or guardian of the person who assigns."
+   }
+  ]
+ },
+ {
+  "id": "ch04-026",
+  "sec": "4.2.1c",
+  "pg": 104,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "谈到立约能力，下列哪一项通常**不是**签约者要符合的要求？",
+   "en": "On capacity to contract, which of these is normally **NOT** required of a person?"
+  },
+  "o": [
+   {
+    "zh": "达到法定年龄",
+    "en": "Being of legal age"
+   },
+   {
+    "zh": "心智健全",
+    "en": "Being of sound mind"
+   },
+   {
+    "zh": "没有受到胁迫",
+    "en": "Not being under coercion"
+   },
+   {
+    "zh": "有固定的收入",
+    "en": "Having a regular income"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "立约能力看年龄、心智，以及有没有受到胁迫或不当影响，不看收入。",
+   "en": "Capacity looks at age, soundness of mind, and freedom from coercion or undue influence. Income is not part of it."
+  },
+  "x": [
+   {
+    "zh": "这是要求之一。",
+    "en": "This is one of the requirements."
+   },
+   {
+    "zh": "这是要求之一：双方都要心智健全。",
+    "en": "This is one of the requirements for both sides."
+   },
+   {
+    "zh": "这是要求之一：同意必须出于自愿。",
+    "en": "This is one of the requirements. Consent must be free."
+   },
+   null
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch04-027",
+  "sec": "4.2.1c",
+  "pg": 104,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "关于马来西亚保险公司的立约能力，下列哪一项说法**不正确**？",
+   "en": "Which statement about the capacity of a Malaysian insurer is **NOT** correct?"
+  },
+  "o": [
+   {
+    "zh": "它根据 2016 年公司法令成立",
+    "en": "It is formed under the Companies Act 2016"
+   },
+   {
+    "zh": "它与自己的股东是不同的法律主体",
+    "en": "It is a legal person separate from its shareholders"
+   },
+   {
+    "zh": "它的契约要由股东以个人名义签订",
+    "en": "Its shareholders must sign its contracts in their own names"
+   },
+   {
+    "zh": "它还不起债时可能被清盘",
+    "en": "It may be wound up if it cannot pay its debts"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "公司是独立的法人，可以用自己的名义签约，不需要股东以个人名义签订。",
+   "en": "A company is a legal person of its own and can contract in its own name. Its shareholders need not sign in theirs."
+  },
+  "x": [
+   {
+    "zh": "这句正确：它依这项法令注册为公众公司。",
+    "en": "This is correct. It is registered as a public company under this Act."
+   },
+   {
+    "zh": "这句正确：公司与股东在法律上分开。",
+    "en": "This is correct. The company and its shareholders are separate in law."
+   },
+   null,
+   {
+    "zh": "这句正确：所以国家用专门法规来监管它。",
+    "en": "This is correct, which is why special laws regulate insurers."
+   }
+  ]
+ },
+ {
+  "id": "ch04-028",
+  "sec": "4.2.1d",
+  "pg": 105,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "在英国法律下，哪一种保险契约必须以书面订立？",
+   "en": "Under English law, which insurance contract must be in writing?"
+  },
+  "o": [
+   {
+    "zh": "人寿保险",
+    "en": "Life"
+   },
+   {
+    "zh": "火灾保险",
+    "en": "Fire"
+   },
+   {
+    "zh": "旅行保险",
+    "en": "Travel"
+   },
+   {
+    "zh": "海上保险",
+    "en": "Marine"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "英国法律一般接受口头保障，只有海上保险要依 1906 年海上保险法令第 22 条以书面订立。",
+   "en": "English law generally accepts oral cover. Only marine insurance must be in writing, under section 22 of the Marine Insurance Act 1906."
+  },
+  "x": [
+   {
+    "zh": "一般规则适用，不强制书面。",
+    "en": "The general rule applies, so writing is not compulsory."
+   },
+   {
+    "zh": "火险可以先口头给予保障，例如通过电话。",
+    "en": "Fire cover can be given orally first, for example by phone."
+   },
+   {
+    "zh": "旅行保险不是书面规定的例外。",
+    "en": "Travel is not the exception that needs writing."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch04-029",
+  "sec": "4.2.1d",
+  "pg": 105,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "李女士收到人寿保单后第 10 天改变主意，把保单退回。她投保时没有做体检。保险公司应该怎样做？",
+   "en": "Madam Lee changes her mind and returns her life policy on the 10th day after receiving it. She had no medical examination when she applied. What should the insurer do?"
+  },
+  "o": [
+   {
+    "zh": "取消保单，只退还一半保费",
+    "en": "Cancel the policy and refund half the premium"
+   },
+   {
+    "zh": "拒绝取消，因为保单已生效",
+    "en": "Refuse, because the policy is in force"
+   },
+   {
+    "zh": "取消保单，退还全部保费",
+    "en": "Cancel the policy and refund the full premium"
+   },
+   {
+    "zh": "保留保费，改发另一份保单",
+    "en": "Keep the premium and issue another policy"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "第 10 天还在 15 天冷静期内，她有权退回保单，公司要立即退还全部保费。",
+   "en": "Day 10 is within the 15-day cooling-off period. She may return the policy, and the insurer must refund the full premium at once."
+  },
+  "x": [
+   {
+    "zh": "冷静期内退回保单，不是只退一半。",
+    "en": "A return within the period is not limited to a half refund."
+   },
+   {
+    "zh": "冷静期正是让她在收到保单后可以取消。",
+    "en": "The period exists so that she can cancel after receiving the policy."
+   },
+   null,
+   {
+    "zh": "她要取消，公司不能强迫她换保单。",
+    "en": "She wants to cancel. The insurer cannot force another policy on her."
+   }
+  ],
+  "past": [
+   "M1",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch04-030",
+  "sec": "4.2.1d",
+  "pg": 105,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "人寿保险的 15 天冷静期从什么时候开始计算？",
+   "en": "From when does the 15-day cooling-off period for life insurance run?"
+  },
+  "o": [
+   {
+    "zh": "提交投保申请表格",
+    "en": "Sending in the proposal form"
+   },
+   {
+    "zh": "支付第一笔保费",
+    "en": "Paying the first premium"
+   },
+   {
+    "zh": "公司批准申请",
+    "en": "The insurer approving the proposal"
+   },
+   {
+    "zh": "保单递送给投保人",
+    "en": "Delivery of the policy to the policyholder"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "投保人要拿到保单才能细读，所以 15 天从保单递送后算起。",
+   "en": "A policyholder can only read the policy once it arrives, so the 15 days run from its delivery."
+  },
+  "x": [
+   {
+    "zh": "交表格时还没有保单可以看。",
+    "en": "At that point there is no policy to read."
+   },
+   {
+    "zh": "付款日期不是起点。",
+    "en": "The payment date is not the starting point."
+   },
+   {
+    "zh": "批准之后，保单可能还没有送到。",
+    "en": "After approval, the policy may not have arrived yet."
+   },
+   null
+  ],
+  "past": [
+   "M1",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch04-031",
+  "sec": "4.2.1e",
+  "pg": 105,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一份屋主保单保障“暴风损坏”，却没有说明多强的风才算暴风。受保人与保险公司各有说法。法院很可能怎样解释？",
+   "en": "A houseowner policy covers “storm damage” but does not say how strong the wind must be. The insured and the insurer disagree. How will a court most likely read it?"
+  },
+  "o": [
+   {
+    "zh": "采用保险公司的解释，因为它起草保单",
+    "en": "It takes the insurer's meaning, as the insurer drafted the policy"
+   },
+   {
+    "zh": "采用对受保人有利的解释",
+    "en": "It takes the meaning that favours the insured"
+   },
+   {
+    "zh": "宣布整份保单无效，双方都不受约束",
+    "en": "It declares the whole policy void and binding on no one"
+   },
+   {
+    "zh": "要双方各承担一半损失",
+    "en": "It makes each side bear half the loss"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "这是不利解释原则（contra proferentem）：起草的一方本来可以写清楚，所以含糊之处按对受保人有利的意思解释。",
+   "en": "This is contra proferentem. The side that drafted the wording could have made it clear, so doubt is read in favour of the insured."
+  },
+  "x": [
+   {
+    "zh": "正因为由它起草，含糊的后果由它承担。",
+    "en": "Because it drafted the wording, it bears the result of the doubt."
+   },
+   null,
+   {
+    "zh": "一个词不清楚，不会令整份契约无效。",
+    "en": "One unclear word does not make the whole contract void."
+   },
+   {
+    "zh": "法院是解释条款，不是平分损失。",
+    "en": "The court interprets the term. It does not split the loss."
+   }
+  ]
+ },
+ {
+  "id": "ch04-032",
+  "sec": "4.2.1e",
+  "pg": 106,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "在保险契约中，下列哪些是保险公司的责任？",
+   "en": "Under an insurance contract, which of these are duties of the insurer?"
+  },
+  "st": [
+   {
+    "zh": "提供约定的保障",
+    "en": "Providing the agreed cover"
+   },
+   {
+    "zh": "及时报告损失",
+    "en": "Reporting a loss promptly"
+   },
+   {
+    "zh": "调查并支付有效的索赔",
+    "en": "Investigating and paying valid claims"
+   },
+   {
+    "zh": "准确提供保单和索赔的资料",
+    "en": "Giving accurate policy and claim information"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保险公司负责保障、理赔和提供资料。报告损失、付保费和配合理赔是投保人的责任。",
+   "en": "The insurer gives cover, handles claims and provides information. Reporting a loss, paying the premium and cooperating are the policyholder's duties."
+  },
+  "x": [
+   {
+    "zh": "II 是投保人的责任，而且漏了 III 和 IV。",
+    "en": "II is the policyholder's duty, and III and IV are missing."
+   },
+   null,
+   {
+    "zh": "II 是投保人的责任，而且漏了 I。",
+    "en": "II is the policyholder's duty, and I is missing."
+   },
+   {
+    "zh": "II 是投保人的责任。",
+    "en": "II is the policyholder's duty."
+   }
+  ]
+ },
+ {
+  "id": "ch04-033",
+  "sec": "4.2.1e",
+  "pg": 106,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "一宗索赔完全有效，按保单应赔 RM60,000，保险公司却违约拒赔。受保人已付保费 RM1,200。违约赔偿通常以什么为准？",
+   "en": "A claim is fully valid and the policy should pay RM60,000, but the insurer breaks the contract and refuses. The insured has paid RM1,200 in premium. What are damages normally based on?"
+  },
+  "o": [
+   {
+    "zh": "退还已付的 RM1,200",
+    "en": "A refund of the RM1,200 paid"
+   },
+   {
+    "zh": "受保人本应得到的 RM60,000",
+    "en": "The RM60,000 the insured should have received"
+   },
+   {
+    "zh": "RM60,000 的两倍，用来惩罚保险公司",
+    "en": "Twice the RM60,000, to punish the insurer"
+   },
+   {
+    "zh": "保险公司自己认为合理的数目",
+    "en": "Whatever sum the insurer thinks is fair"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "违约赔偿的目的，是让受保人得到契约正常履行时应得的利益，也就是 RM60,000。",
+   "en": "Damages aim to give the insured what they would have had if the contract had been performed, which is RM60,000."
+  },
+  "x": [
+   {
+    "zh": "退保费不能补回受保人应得的赔偿。",
+    "en": "A refund of premium does not make good the claim the insured was owed."
+   },
+   null,
+   {
+    "zh": "赔偿以应得的利益为准，不是用来惩罚。",
+    "en": "Damages equal the benefit lost. They are not a punishment."
+   },
+   {
+    "zh": "金额由契约决定，不由违约的一方决定。",
+    "en": "The contract sets the amount, not the side in breach."
+   }
+  ]
+ },
+ {
+  "id": "ch04-034",
+  "sec": "4.2.2",
+  "pg": 106,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "阿里听说一位陌生富商患重病，就为他投保人寿保险，希望日后领取赔偿。这份契约的法律地位是什么？",
+   "en": "Ali hears that a wealthy stranger is seriously ill and takes out life cover on him, hoping to collect later. What is the legal status of this contract?"
+  },
+  "o": [
+   {
+    "zh": "有效，因为阿里已付保费",
+    "en": "Valid, because Ali has paid the premium"
+   },
+   {
+    "zh": "可撤销，由那位富商决定",
+    "en": "Voidable, at the wealthy man's choice"
+   },
+   {
+    "zh": "无效，因为阿里没有保险利益",
+    "en": "Void, because Ali has no insurable interest"
+   },
+   {
+    "zh": "有效，但要等富商同意才可以索赔",
+    "en": "Valid, but no claim without the man's agreement"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "为别人投保寿险，投保时必须对对方的生命有保险利益。阿里与他没有任何关系，所以契约无效。",
+   "en": "To insure another person's life there must be an insurable interest in it when the policy is taken out. Ali has no link with him, so the contract is void."
+  },
+  "x": [
+   {
+    "zh": "付了保费也补不回欠缺的保险利益。",
+    "en": "Paying the premium does not make up for the missing interest."
+   },
+   {
+    "zh": "缺少保险利益令契约无效，不是可撤销。",
+    "en": "A lack of insurable interest makes it void, not voidable."
+   },
+   null,
+   {
+    "zh": "无效的契约根本不能索赔。",
+    "en": "No claim can be made on a void contract at all."
+   }
+  ],
+  "past": [
+   "S1"
+  ]
+ },
+ {
+  "id": "ch04-035",
+  "sec": "4.2.2",
+  "pg": 107,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "一名代理员威胁要伤害苏先生的家人，逼他签下保险契约。根据 1950 年契约法令第 19 条，哪一项正确？",
+   "en": "An agent threatens to harm Mr Soo's family and forces him to sign an insurance contract. Under section 19 of the Contracts Act 1950, which is correct?"
+  },
+  "o": [
+   {
+    "zh": "契约有效，签了名就不能反悔",
+    "en": "The contract is valid and cannot be undone once signed"
+   },
+   {
+    "zh": "苏先生可以选择撤销契约",
+    "en": "Mr Soo may choose to rescind the contract"
+   },
+   {
+    "zh": "只有保险公司可以撤销契约",
+    "en": "Only the insurer may rescind the contract"
+   },
+   {
+    "zh": "苏先生要先付清保费才可以撤销",
+    "en": "Mr Soo must pay the premium in full before he can rescind"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "同意是因胁迫而产生的，契约可撤销，选择权在被胁迫的一方。",
+   "en": "His consent was forced by coercion, so the contract is voidable, and the choice belongs to the party who was coerced."
+  },
+  "x": [
+   {
+    "zh": "被迫签名不是真正的同意，法律让他撤销。",
+    "en": "A forced signature is not real consent, so the law lets him rescind."
+   },
+   null,
+   {
+    "zh": "第 19 条保护的是被胁迫的一方。",
+    "en": "Section 19 protects the party who was coerced."
+   },
+   {
+    "zh": "撤销权来自胁迫，没有先付清保费的条件。",
+    "en": "The right comes from the coercion. It does not depend on paying first."
+   }
+  ],
+  "past": [
+   "S2"
+  ]
+ },
+ {
+  "id": "ch04-036",
+  "sec": "4.2.2",
+  "pg": 108,
+  "kind": "direct",
+  "level": 3,
+  "q": {
+   "zh": "一份契约具备有效契约的所有要素，但因为超过诉讼时效，不能再依法执行。这种契约叫做什么？",
+   "en": "A contract has every essential of a valid contract, but the time limit for suing has passed and it can no longer be enforced. What is it called?"
+  },
+  "o": [
+   {
+    "zh": "无效契约",
+    "en": "A void contract"
+   },
+   {
+    "zh": "可撤销契约",
+    "en": "A voidable contract"
+   },
+   {
+    "zh": "不可执行的契约",
+    "en": "An unenforceable contract"
+   },
+   {
+    "zh": "单方契约",
+    "en": "A unilateral contract"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "契约的要素齐全，问题在于法律上已不能执行，例如时效已过，所以是不可执行。",
+   "en": "The essentials are all there. The problem is that the law can no longer enforce it, here because time has run out, so it is unenforceable."
+  },
+  "x": [
+   {
+    "zh": "无效契约缺少基本要素，根本不是契约。",
+    "en": "A void contract lacks an essential and is no contract at all."
+   },
+   {
+    "zh": "可撤销契约的问题在胁迫或虚假陈述等，不是时效。",
+    "en": "A voidable contract has a problem such as coercion or misrepresentation, not a time limit."
+   },
+   null,
+   {
+    "zh": "单方说的是谁作出承诺，与能否执行无关。",
+    "en": "Unilateral describes who makes the promise, not whether it can be enforced."
+   }
+  ],
+  "past": [
+   "M1",
+   "T1"
+  ]
+ },
+ {
+  "id": "ch04-037",
+  "sec": "4.2.2",
+  "pg": 107,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "关于无效、可撤销和不可执行的契约，下列哪些说法正确？",
+   "en": "Which statements about void, voidable and unenforceable contracts are correct?"
+  },
+  "st": [
+   {
+    "zh": "无效契约对任何一方都没有约束力",
+    "en": "A void contract binds neither party"
+   },
+   {
+    "zh": "可撤销契约被确认后继续有效",
+    "en": "A voidable contract stays valid once it is affirmed"
+   },
+   {
+    "zh": "可撤销契约从一开始就没有效力",
+    "en": "A voidable contract has no effect from the start"
+   },
+   {
+    "zh": "不可执行的契约可能具备有效契约的所有要素",
+    "en": "An unenforceable contract may have every essential of a valid one"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "可撤销契约在被宣布无效之前一直有效。从来没有效力的是无效契约。",
+   "en": "A voidable contract is valid until it is set aside. The one that never had effect is the void contract."
+  },
+  "x": [
+   null,
+   {
+    "zh": "III 说的是无效契约，而且漏了 II 和 IV。",
+    "en": "III describes a void contract, and II and IV are missing."
+   },
+   {
+    "zh": "III 错误，而且漏了 I。",
+    "en": "III is wrong, and I is missing."
+   },
+   {
+    "zh": "III 错误：可撤销契约在撤销之前有效。",
+    "en": "III is wrong. A voidable contract is valid until rescinded."
+   }
+  ],
+  "past": [
+   "M1",
+   "T1",
+   "S2"
+  ]
+ },
+ {
+  "id": "ch04-038",
+  "sec": "4.2.2",
+  "pg": 107,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "代理员为了争取客户投保，下列哪一项做法**没有**违反 2013 年金融服务法令附表 9 第 11(1) 段？",
+   "en": "An agent wants a client to buy a policy. Which of these does **NOT** breach Schedule 9 paragraph 11(1) of the Financial Services Act 2013?"
+  },
+  "o": [
+   {
+    "zh": "对保障范围作误导性的陈述",
+    "en": "Making a misleading statement about the cover"
+   },
+   {
+    "zh": "以欺诈手段隐瞒重要的除外责任",
+    "en": "Fraudulently hiding an important exclusion"
+   },
+   {
+    "zh": "使用自己编写、未经授权的销售说明",
+    "en": "Using a self-written sales illustration without authority"
+   },
+   {
+    "zh": "使用保险公司授权的销售手册",
+    "en": "Using a sales brochure the insurer has authorised"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "法令禁止的是未经保险公司授权的销售资料。已授权的手册可以使用。",
+   "en": "The Act forbids sales material the insurer has not authorised. An authorised brochure may be used."
+  },
+  "x": [
+   {
+    "zh": "误导性的陈述被禁止，不论是不是欺诈。",
+    "en": "A misleading statement is forbidden, whether fraudulent or not."
+   },
+   {
+    "zh": "以欺诈手段隐瞒重要事实被禁止。",
+    "en": "Fraudulently hiding a material fact is forbidden."
+   },
+   {
+    "zh": "代理员不能使用未经授权的销售说明。",
+    "en": "An agent may not use an unauthorised illustration."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch04-039",
+  "sec": "4.2.3",
+  "pg": 108,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "为什么说人寿保险契约具有“单方”性质？",
+   "en": "Why is a life insurance contract said to be “unilateral”?"
+  },
+  "o": [
+   {
+    "zh": "契约里只有投保人，没有另一方当事人",
+    "en": "The policyholder is the only party to it"
+   },
+   {
+    "zh": "只有保险公司作出有法律约束力的承诺",
+    "en": "Only the insurer makes a legally binding promise"
+   },
+   {
+    "zh": "只有投保人需要遵守至高真诚的原则",
+    "en": "Only the policyholder must act in utmost good faith"
+   },
+   {
+    "zh": "只有保险公司可以从契约中得到好处",
+    "en": "Only the insurer benefits from it"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "投保人付了保费，保险公司就有义务提供保障。作出约束性承诺的只有保险公司。",
+   "en": "Once the premium is paid, the insurer must provide the cover. Only the insurer makes a binding promise."
+  },
+  "x": [
+   {
+    "zh": "契约有两方：投保人和保险公司。",
+    "en": "There are two parties: the policyholder and the insurer."
+   },
+   null,
+   {
+    "zh": "至高真诚约束双方。",
+    "en": "Utmost good faith binds both sides."
+   },
+   {
+    "zh": "投保人也得到好处，就是保险保障。",
+    "en": "The policyholder benefits too, by being covered."
+   }
+  ]
+ },
+ {
+  "id": "ch04-040",
+  "sec": "4.2.3",
+  "pg": 108,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "发现投保人在申请时欺诈，保险公司可能采取哪些行动？",
+   "en": "An insurer finds that a policyholder committed fraud when applying. Which steps may it take?"
+  },
+  "st": [
+   {
+    "zh": "追溯增加保费",
+    "en": "Raise the premium with retrospective effect"
+   },
+   {
+    "zh": "取消保单",
+    "en": "Cancel the policy"
+   },
+   {
+    "zh": "拒绝支付索赔",
+    "en": "Refuse to pay the claim"
+   },
+   {
+    "zh": "对欺诈的一方采取法律行动",
+    "en": "Take legal action against the party who committed the fraud"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "四种行动都可能，实际怎样做要看保单条款和当地法律。",
+   "en": "All four are possible. Which one is used depends on the policy terms and the local law."
+  },
+  "x": [
+   {
+    "zh": "漏了 III 和 IV。",
+    "en": "III and IV are missing."
+   },
+   {
+    "zh": "漏了 I 和 IV。",
+    "en": "I and IV are missing."
+   },
+   {
+    "zh": "漏了 I：保险公司也可能追溯增加保费。",
+    "en": "I is missing. The insurer may also raise the premium with retrospective effect."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch04-041",
+  "sec": "4.3",
+  "pg": 109,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "填写投保申请表格时，下列哪一项做法**不恰当**？",
+   "en": "When filling in a proposal form, which of these is **NOT** good practice?"
+  },
+  "o": [
+   {
+    "zh": "自己觉得不重要的病史就不写",
+    "en": "Leaving out medical history that you feel is unimportant"
+   },
+   {
+    "zh": "提交之前检查资料是否准确完整",
+    "en": "Checking that everything is accurate and complete before sending"
+   },
+   {
+    "zh": "写出可能影响风险评估的个人情况",
+    "en": "Giving personal details that may affect how the risk is assessed"
+   },
+   {
+    "zh": "请代理员解释看不懂的术语",
+    "en": "Asking an agent to explain a term you do not know"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "病史会影响风险评估，应该全面如实地写。不肯定要不要写，就先请教代理员或顾问。",
+   "en": "Medical history affects how the risk is assessed, so give it fully and truthfully. If you are unsure what to include, ask an agent or adviser first."
+  },
+  "x": [
+   null,
+   {
+    "zh": "这样做恰当：可以及时改正错误和遗漏。",
+    "en": "This is good practice. It catches mistakes and gaps in time."
+   },
+   {
+    "zh": "这样做恰当：保险公司要靠这些资料评估风险。",
+    "en": "This is good practice. The insurer needs these facts to assess the risk."
+   },
+   {
+    "zh": "这样做恰当：了解问题后才能准确回答。",
+    "en": "This is good practice. You can only answer well once you understand the question."
+   }
+  ]
+ },
+ {
+  "id": "ch04-042",
+  "sec": "4.4",
+  "pg": 109,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "在保险争议的调解中，调解员的角色是什么？",
+   "en": "In the mediation of an insurance dispute, what is the mediator's role?"
+  },
+  "o": [
+   {
+    "zh": "代表保险公司与受保人谈判",
+    "en": "To negotiate with the insured on the insurer's behalf"
+   },
+   {
+    "zh": "作出一项双方都必须遵守的判决",
+    "en": "To give a judgment both sides must obey"
+   },
+   {
+    "zh": "协助双方找到都能接受的方案",
+    "en": "To help both sides find a solution they can accept"
+   },
+   {
+    "zh": "为受保人在法庭上辩护",
+    "en": "To defend the insured in court"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "调解员是中立的第三方，帮助双方沟通和谈判，由双方自己达成协议。",
+   "en": "The mediator is a neutral third party who helps both sides talk and negotiate until they reach their own agreement."
+  },
+  "x": [
+   {
+    "zh": "调解员必须中立，不代表任何一方。",
+    "en": "A mediator is neutral and represents neither side."
+   },
+   {
+    "zh": "作判决的是法官，调解员只是协助。",
+    "en": "A judge gives judgments. A mediator only assists."
+   },
+   null,
+   {
+    "zh": "辩护是律师的工作，而且调解不在法庭上进行。",
+    "en": "That is a lawyer's job, and mediation is not a court hearing."
+   }
+  ]
+ },
+ {
+  "id": "ch04-043",
+  "sec": "4.4",
+  "pg": 109,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不是**以调解处理保险争议的优势？",
+   "en": "Which of these is **NOT** an advantage of using mediation for an insurance dispute?"
+  },
+  "o": [
+   {
+    "zh": "有助维持双方的长期关系",
+    "en": "It helps keep the long-term relationship"
+   },
+   {
+    "zh": "费用通常比诉讼低",
+    "en": "It usually costs less than going to court"
+   },
+   {
+    "zh": "可以商讨适合双方的方案",
+    "en": "The parties can shape a solution that suits them"
+   },
+   {
+    "zh": "讨论公开，公众可以旁听",
+    "en": "Talks are open for the public to attend"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "调解通常是保密的，双方因此可以坦白表达意见。公开讨论与这项优势相反。",
+   "en": "Mediation is normally confidential, so both sides can speak freely. Open talks would be the opposite."
+  },
+  "x": [
+   {
+    "zh": "这是优势：维护关系。",
+    "en": "This is an advantage: preserving the relationship."
+   },
+   {
+    "zh": "这是优势：手续较少，成本较低。",
+    "en": "This is an advantage: fewer formalities and lower cost."
+   },
+   {
+    "zh": "这是优势：灵活性。",
+    "en": "This is an advantage: flexibility."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch04-044",
+  "sec": "4.5",
+  "pg": 111,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "航班延误符合预先设定的条件，系统就自动赔付，不需要人工处理。这用的是什么？",
+   "en": "A flight delay meets the conditions set in advance, and the system pays by itself with no one handling the claim. What is being used?"
+  },
+  "o": [
+   {
+    "zh": "智能契约",
+    "en": "A smart contract"
+   },
+   {
+    "zh": "电子签名",
+    "en": "An electronic signature"
+   },
+   {
+    "zh": "在线报价",
+    "en": "An online quotation"
+   },
+   {
+    "zh": "网络安全措施",
+    "en": "A cyber security measure"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "智能契约在预先定义的事件发生时自动执行，所以赔付更快、更准确。",
+   "en": "A smart contract runs by itself when a set event happens, so payment is faster and more accurate."
+  },
+  "x": [
+   null,
+   {
+    "zh": "电子签名用来签署文件，不会触发赔付。",
+    "en": "An electronic signature signs a document. It does not trigger payment."
+   },
+   {
+    "zh": "在线报价只提供保费资料。",
+    "en": "An online quotation only gives a price."
+   },
+   {
+    "zh": "网络安全措施保护客户资料，不处理索赔。",
+    "en": "Cyber security protects client data. It does not handle claims."
+   }
+  ]
+ },
+ {
+  "id": "ch04-045",
+  "sec": "4.5",
+  "pg": 110,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "保险契约数码化带来好处，也带来挑战。下列哪些属于挑战？",
+   "en": "Digital insurance contracts bring benefits and challenges. Which of these are challenges?"
+  },
+  "st": [
+   {
+    "zh": "保护敏感的客户数据",
+    "en": "Protecting sensitive client data"
+   },
+   {
+    "zh": "更快缮发保单",
+    "en": "Issuing policies faster"
+   },
+   {
+    "zh": "双方看到相同的契约资料",
+    "en": "Both sides seeing the same contract information"
+   },
+   {
+    "zh": "确保电子契约有法律效力",
+    "en": "Making sure electronic contracts are legally valid"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "I 和 IV",
+    "en": "I and IV"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "数据安全和法律效力是要解决的问题。更快出单和资料透明是数码化的好处。",
+   "en": "Data security and legal validity are issues to solve. Faster issue and shared information are benefits."
+  },
+  "x": [
+   {
+    "zh": "II 是好处，而且漏了 IV。",
+    "en": "II is a benefit, and IV is missing."
+   },
+   {
+    "zh": "II 和 III 都是好处。",
+    "en": "II and III are both benefits."
+   },
+   {
+    "zh": "III 是好处：它提高透明度。",
+    "en": "III is a benefit. It improves transparency."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch04-046",
+  "sec": "4.2.1c",
+  "pg": 104,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "M1"
+  ],
+  "q": {
+   "zh": "在马来西亚，保险公司以什么形式成立？",
+   "en": "In what legal form are insurers set up in Malaysia?"
+  },
+  "o": [
+   {
+    "zh": "个人独资企业",
+    "en": "Sole proprietorship"
+   },
+   {
+    "zh": "公众公司",
+    "en": "Public company"
+   },
+   {
+    "zh": "合伙企业",
+    "en": "Partnership"
+   },
+   {
+    "zh": "注册社团",
+    "en": "Registered society"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保险公司依 2016 年公司法令注册为公众公司，是与股东分开的法人。",
+   "en": "Insurers are registered as public companies under the Companies Act 2016. Each is a legal person separate from its shareholders."
+  },
+  "x": [
+   {
+    "zh": "保险公司是法人公司，不是由一个人独资经营。",
+    "en": "An insurer is an incorporated company, not a business run by one owner."
+   },
+   null,
+   {
+    "zh": "保险公司由股东持有，不是由合伙人组成。",
+    "en": "An insurer has shareholders. It is not made up of partners."
+   },
+   {
+    "zh": "依社团法注册的是 LIAM 这类行业公会。",
+    "en": "It is trade bodies such as LIAM that are registered under the Societies Act."
+   }
+  ]
+ },
+ {
+  "id": "ch04-047",
+  "sec": "4.2.1c",
+  "pg": 104,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "T1",
+   "C1"
+  ],
+  "q": {
+   "zh": "四个人都想用自己的名义为电单车投保。谁通常还没有立约能力？",
+   "en": "Four people each want to insure a motorcycle in their own name. Who would normally still lack the capacity to contract?"
+  },
+  "o": [
+   {
+    "zh": "70 岁、心智健全的退休教师",
+    "en": "A retired teacher aged 70, of sound mind"
+   },
+   {
+    "zh": "19 岁的大学生",
+    "en": "A university student aged 19"
+   },
+   {
+    "zh": "17 岁的中学生",
+    "en": "A secondary school student aged 17"
+   },
+   {
+    "zh": "30 岁、收入不固定的画家",
+    "en": "A painter aged 30 with irregular income"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "在保险中，未满 18 岁就是未成年人。法令给未成年人的例外只限人寿保险，不包括电单车保险。",
+   "en": "In insurance, anyone under 18 is a minor. The exception the law gives minors is for life insurance only, not motorcycle insurance."
+  },
+  "x": [
+   {
+    "zh": "年纪大不影响立约能力，只要心智健全。",
+    "en": "Old age does not remove capacity, as long as the person is of sound mind."
+   },
+   {
+    "zh": "19 岁已经达到法定年龄。",
+    "en": "At 19 a person has already reached legal age."
+   },
+   null,
+   {
+    "zh": "立约能力不看收入是否固定。",
+    "en": "Capacity does not depend on having a steady income."
+   }
+  ]
+ },
+ {
+  "id": "ch04-048",
+  "sec": "4.2.2",
+  "pg": 107,
+  "kind": "case",
+  "level": 3,
+  "past": [
+   "M1",
+   "T1",
+   "S2"
+  ],
+  "q": {
+   "zh": "代理员对保障范围作了误导性的陈述，丽娜因此投保。她发现了真相，但还没有决定怎样做。这份契约目前的地位是什么？",
+   "en": "Lina bought a policy because the agent made a misleading statement about the cover. She has found out but has not yet decided what to do. What is the present status of the contract?"
+  },
+  "o": [
+   {
+    "zh": "无效，当作从来没有存在过",
+    "en": "Void, as if it had never existed"
+   },
+   {
+    "zh": "不可执行，因为已过诉讼时效",
+    "en": "Unenforceable, as the time limit has passed"
+   },
+   {
+    "zh": "已经终止，不需要她作决定",
+    "en": "Already ended, with no decision needed from her"
+   },
+   {
+    "zh": "仍然有效，直到她选择撤销",
+    "en": "Still valid until she chooses to rescind it"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "被误导而订立的契约是可撤销契约。她有权撤销，但在撤销之前契约仍然有效。",
+   "en": "A contract brought about by a misleading statement is voidable. She has the right to rescind, but until she does the contract remains valid."
+  },
+  "x": [
+   {
+    "zh": "撤销之后才当作从来没有存在过，她还没有撤销。",
+    "en": "It is treated as never having existed only after it is rescinded, and she has not done that."
+   },
+   {
+    "zh": "题目没有提到诉讼时效，问题出在误导性的陈述。",
+    "en": "Nothing is said about a time limit. The problem is the misleading statement."
+   },
+   {
+    "zh": "契约不会自动终止，要由她选择。",
+    "en": "The contract does not end by itself. The choice is hers."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch04-049",
+  "sec": "4.1.1",
+  "pg": 101,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "C1",
+   "S3",
+   "B1"
+  ],
+  "q": {
+   "zh": "一份火灾保单把某项风险列为除外责任。受保人愿意多付保费，把它加进保障。保险公司用什么更改保单？",
+   "en": "A fire policy excludes a certain risk. The insured is willing to pay extra premium to have it covered. What does the insurer use to change the policy?"
+  },
+  "o": [
+   {
+    "zh": "批单",
+    "en": "An endorsement"
+   },
+   {
+    "zh": "序言条款",
+    "en": "The recital clause"
+   },
+   {
+    "zh": "投保书",
+    "en": "A proposal form"
+   },
+   {
+    "zh": "见证声明",
+    "en": "The attestation clause"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "付了额外保费后，批单附加在保单上，把原本除外的风险纳入保障。第 2 章比较未受保和除外风险时说法不同，那类题目跟第 2 章。",
+   "en": "Once the extra premium is paid, an endorsement is attached to the policy and brings the excluded risk into cover. Chapter 2 differs when it compares uninsured and excluded perils. For that kind of question, follow chapter 2."
+  },
+  "x": [
+   null,
+   {
+    "zh": "序言条款介绍契约的双方，不用来扩大保障。",
+    "en": "The recital clause introduces the parties. It is not used to widen the cover."
+   },
+   {
+    "zh": "投保书是客户提出献议的文件，不会更改已发出的保单。",
+    "en": "A proposal form is the customer's offer. It does not change a policy already issued."
+   },
+   {
+    "zh": "见证声明只确认保单已经正式签署。",
+    "en": "The attestation clause only confirms that the policy has been duly signed."
+   }
+  ]
+ },
+ {
+  "id": "ch04-050",
+  "sec": "4.1",
+  "pg": 100,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "M1"
+  ],
+  "q": {
+   "zh": "林先生租下一间店面，又聘请了一名店员。要知道这两份契约怎样才算有效，应该看哪一项法令的一般规则？",
+   "en": "Mr Lim rents a shop and hires an assistant. Which Act's general rules decide whether these two contracts are valid?"
+  },
+  "o": [
+   {
+    "zh": "2016 年公司法令",
+    "en": "Companies Act 2016"
+   },
+   {
+    "zh": "1950 年契约法令",
+    "en": "Contracts Act 1950"
+   },
+   {
+    "zh": "2013 年金融服务法令",
+    "en": "Financial Services Act 2013"
+   },
+   {
+    "zh": "1987 年陆路交通法令",
+    "en": "Road Transport Act 1987"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "在马来西亚，租用、就业等大多数契约的形成和效力，都依 1950 年契约法令的一般规则。",
+   "en": "In Malaysia, the formation and validity of most contracts, including hire and employment, follow the general rules of the Contracts Act 1950."
+  },
+  "x": [
+   {
+    "zh": "这项法令管公司的成立和注册。",
+    "en": "This Act deals with forming and registering companies."
+   },
+   null,
+   {
+    "zh": "这项法令对保险契约有专门规定，不管租约和雇约。",
+    "en": "This Act has special rules for insurance contracts, not for renting or employment."
+   },
+   {
+    "zh": "这项法令要求汽车有生效中的保单。",
+    "en": "This Act requires a vehicle to have a policy in force."
+   }
+  ]
+ },
+ {
+  "id": "ch04-051",
+  "sec": "4.1.1",
+  "pg": 100,
+  "kind": "case",
+  "level": 1,
+  "past": [
+   "S1",
+   "S2"
+  ],
+  "q": {
+   "zh": "哈山通过代理员黄小姐，向一家保险公司投保火险，保单已经发出。谁是这份保险契约的当事人？",
+   "en": "Hassan insures against fire with an insurer through its agent, Ms Wong, and the policy has been issued. Who are the parties to this insurance contract?"
+  },
+  "o": [
+   {
+    "zh": "哈山和黄小姐",
+    "en": "Hassan and Ms Wong"
+   },
+   {
+    "zh": "黄小姐和保险公司",
+    "en": "Ms Wong and the insurer"
+   },
+   {
+    "zh": "哈山和保险公司",
+    "en": "Hassan and the insurer"
+   },
+   {
+    "zh": "哈山、黄小姐和保险公司",
+    "en": "Hassan, Ms Wong and the insurer"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "保险契约的当事人是受保人和保险公司，保单的序言条款会写明。代理员只是代表保险公司办事。",
+   "en": "The parties are the insured and the insurer, as the recital clause of the policy states. The agent only acts for the insurer."
+  },
+  "x": [
+   {
+    "zh": "承担风险的是保险公司，不是黄小姐。",
+    "en": "The insurer carries the risk, not Ms Wong."
+   },
+   {
+    "zh": "漏了哈山：他提出投保，也由他付保费。",
+    "en": "This misses Hassan, who made the proposal and pays the premium."
+   },
+   null,
+   {
+    "zh": "代理员促成契约，但自己不是当事人。",
+    "en": "An agent helps bring the contract about but is not a party to it."
+   }
+  ]
+ },
+ {
+  "id": "ch04-052",
+  "sec": "4.2.1e",
+  "pg": 105,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "“不利解释原则”（contra proferentem）对谁不利？为什么？",
+   "en": "Against whom does the contra proferentem rule work, and why?"
+  },
+  "o": [
+   {
+    "zh": "保险公司，因为契约由它起草",
+    "en": "The insurer, because it drafted the contract"
+   },
+   {
+    "zh": "受保人，因为他没有看清楚条款",
+    "en": "The insured, for not reading the terms"
+   },
+   {
+    "zh": "代理员，因为他负责解释条款",
+    "en": "The agent, whose job is to explain the terms"
+   },
+   {
+    "zh": "双方，因为含糊的契约一律无效",
+    "en": "Both sides, as an unclear contract is void"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "契约由保险公司起草，它本来有机会写清楚，所以含糊之处按对受保人有利的意思解释。",
+   "en": "The insurer drafted the contract and could have made it clear, so any doubt is settled in favour of the insured."
+  },
+  "x": [
+   null,
+   {
+    "zh": "含糊的条款通常按对受保人有利的意思解释。",
+    "en": "Unclear terms are normally read in the insured's favour."
+   },
+   {
+    "zh": "代理员不是保险契约的一方，这项原则与他无关。",
+    "en": "The agent is not a party to the insurance contract, so the rule does not concern them."
+   },
+   {
+    "zh": "条款含糊不会令契约无效，只影响怎样解释。",
+    "en": "An unclear term does not make the contract void. It only affects how it is read."
+   }
+  ]
+ }
+]

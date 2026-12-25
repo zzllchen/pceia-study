@@ -1,0 +1,2912 @@
+[
+ {
+  "id": "ch08-001",
+  "sec": "8.1",
+  "pg": 48,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "B1",
+   "M1"
+  ],
+  "q": {
+   "zh": "下列哪一项最能说明“核保”？",
+   "en": "Which of these best describes underwriting?"
+  },
+  "o": [
+   {
+    "zh": "挑选风险、按可保程度分类，并定出合适的保费率",
+    "en": "Choosing risks, grading them by insurability and setting a suitable rate"
+   },
+   {
+    "zh": "调查损失的原因，并决定应该赔给客户多少钱",
+    "en": "Investigating the cause of a loss and deciding how much to pay the client"
+   },
+   {
+    "zh": "招揽准保客、解释产品，并替公司收取保费",
+    "en": "Finding prospects, explaining products and collecting premiums for the insurer"
+   },
+   {
+    "zh": "代客户比较各家公司的保单，并安排投保手续",
+    "en": "Comparing insurers' policies for a client and arranging the cover"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "核保就是挑选和分类风险，再定出合适的保费率。拒绝不合格的风险也包括在内。",
+   "en": "Underwriting means choosing and grading risks, then setting a suitable rate. It includes refusing unacceptable risks."
+  },
+  "x": [
+   null,
+   {
+    "zh": "这是损失发生后的理赔工作。",
+    "en": "That is claims work, done after a loss."
+   },
+   {
+    "zh": "这是代理员的销售工作。",
+    "en": "That is an agent's sales work."
+   },
+   {
+    "zh": "这是经纪人替客户做的工作。",
+    "en": "That is what a broker does for a client."
+   }
+  ]
+ },
+ {
+  "id": "ch08-002",
+  "sec": "8.1",
+  "pg": 48,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "一家保险公司的保费收得太低，理赔经验又越来越差。它最直接面对什么问题？",
+   "en": "An insurer charges too little and its claims experience keeps getting worse. What problem does it face most directly?"
+  },
+  "o": [
+   {
+    "zh": "客户转投竞争对手",
+    "en": "Customers moving to competitors"
+   },
+   {
+    "zh": "市场份额不断缩小",
+    "en": "A shrinking market share"
+   },
+   {
+    "zh": "核保出现亏损",
+    "en": "An underwriting loss"
+   },
+   {
+    "zh": "保单失去法律效力",
+    "en": "Policies losing legal effect"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "保费不足以应付赔款，核保就会亏损；理赔经验恶化时，情况更严重。",
+   "en": "The premium does not cover the claims, so underwriting makes a loss. Worsening claims make it more serious."
+  },
+  "x": [
+   {
+    "zh": "保费太高才会把客户推向对手。",
+    "en": "It is a premium that is too high that drives customers away."
+   },
+   {
+    "zh": "失去市场份额是保费太高的后果。",
+    "en": "Losing market share is the result of charging too much."
+   },
+   null,
+   {
+    "zh": "保费高低不影响保单的法律效力。",
+    "en": "The size of the premium does not affect whether a policy is valid."
+   }
+  ]
+ },
+ {
+  "id": "ch08-003",
+  "sec": "8.2",
+  "pg": 48,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "核保过程有三个步骤。紧接在风险鉴定、评估和选择之后的是哪一步？",
+   "en": "Underwriting has three steps. Which one comes straight after identifying, assessing and selecting the risk?"
+  },
+  "o": [
+   {
+    "zh": "制定保单的保障条款与条规",
+    "en": "Setting the policy cover and conditions"
+   },
+   {
+    "zh": "为保险定价，收取相称的保费",
+    "en": "Pricing the cover and charging a matching premium"
+   },
+   {
+    "zh": "发出更新通知，提醒客户续保",
+    "en": "Sending a notice to remind the client to renew"
+   },
+   {
+    "zh": "委任理赔员，估计损失的金额",
+    "en": "Appointing an adjuster to estimate the loss"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "次序是：看风险、定价钱、写条款。",
+   "en": "The order is: assess the risk, set the price, write the terms."
+  },
+  "x": [
+   {
+    "zh": "制定条款是第三步，也是最后一步。",
+    "en": "Setting the terms is the third and last step."
+   },
+   null,
+   {
+    "zh": "更新通知是保单快到期时的文件，不是核保步骤。",
+    "en": "A renewal notice is sent near expiry. It is not an underwriting step."
+   },
+   {
+    "zh": "估计损失属于理赔，损失发生后才做。",
+    "en": "Estimating a loss is claims work, done after the loss."
+   }
+  ]
+ },
+ {
+  "id": "ch08-004",
+  "sec": "8.2",
+  "pg": 48,
+  "kind": "not",
+  "level": 2,
+  "past": [
+   "B1",
+   "M1"
+  ],
+  "q": {
+   "zh": "保险公司职员艾达今天处理四件事。哪一件**不是**核保工作？",
+   "en": "Aida works for an insurer and handles four tasks today. Which one is **NOT** underwriting work?"
+  },
+  "o": [
+   {
+    "zh": "看过测量师的报告后，决定是否接受一间工厂",
+    "en": "Deciding whether to accept a factory after reading the surveyor's report"
+   },
+   {
+    "zh": "为一份火险算出与风险相称的保费",
+    "en": "Working out a fire premium that matches the risk"
+   },
+   {
+    "zh": "为一份新保单拟定保障条款",
+    "en": "Drafting the cover terms for a new policy"
+   },
+   {
+    "zh": "与修车厂议定一宗车祸索赔的修理费",
+    "en": "Agreeing the repair cost of an accident claim with a workshop"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "议定修理费是在损失发生后处理索赔，属于理赔。核保只包括选择风险、定价和制定条款。",
+   "en": "Agreeing repair costs is claims handling after a loss. Underwriting covers only selecting risks, pricing and setting terms."
+  },
+  "x": [
+   {
+    "zh": "这是第一步：评估和选择风险。",
+    "en": "This is step one: assessing and selecting the risk."
+   },
+   {
+    "zh": "这是第二步：定价。",
+    "en": "This is step two: pricing."
+   },
+   {
+    "zh": "这是第三步：制定保单条款。",
+    "en": "This is step three: setting the policy terms."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-005",
+  "sec": "8.3",
+  "pg": 48,
+  "kind": "case",
+  "level": 1,
+  "q": {
+   "zh": "四个人申请私家车保险。谁最符合保险公司的“首选风险”？",
+   "en": "Four people apply for private car insurance. Who fits the insurer's “preferred risk” best?"
+  },
+  "o": [
+   {
+    "zh": "22 岁单身男子，上个月才考到驾驶执照",
+    "en": "A single man of 22 who got his licence last month"
+   },
+   {
+    "zh": "38 岁已婚男子，经验丰富，索赔记录良好",
+    "en": "A married man of 38, experienced, with a good claims record"
+   },
+   {
+    "zh": "45 岁已婚男子，经验丰富，每天用车收费载客",
+    "en": "A married man of 45, experienced, who carries paying passengers daily"
+   },
+   {
+    "zh": "36 岁已婚男子，经验丰富，过去两年索赔三次",
+    "en": "A married man of 36, experienced, with three claims in two years"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "课本的例子是：有驾驶经验、30 岁以上、已婚，而且索赔记录良好的男司机。",
+   "en": "The book's example is an experienced married male driver over 30 with a good claims record."
+  },
+  "x": [
+   {
+    "zh": "他年轻、未婚，又没有驾驶经验。",
+    "en": "He is young, unmarried and inexperienced."
+   },
+   null,
+   {
+    "zh": "收费载客的车辆属于高风险。",
+    "en": "Vehicles carrying paying passengers are high risk."
+   },
+   {
+    "zh": "两年索赔三次，索赔记录不良好。",
+    "en": "Three claims in two years is not a good record."
+   }
+  ]
+ },
+ {
+  "id": "ch08-006",
+  "sec": "8.3",
+  "pg": 48,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "芙蓉一间家具厂申请火险。木工业的特性使它被视为有危险，但经过评估后，公司仍可能接受。这是哪一类风险？",
+   "en": "A furniture factory in Seremban applies for fire cover. Woodworking makes it look hazardous, but the insurer may still accept it after an assessment. Which kind of risk is it?"
+  },
+  "o": [
+   {
+    "zh": "首选风险",
+    "en": "Preferred risk"
+   },
+   {
+    "zh": "高风险",
+    "en": "High risk"
+   },
+   {
+    "zh": "归因风险",
+    "en": "Attributed risk"
+   },
+   {
+    "zh": "投机风险",
+    "en": "Speculative risk"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "归因风险是因某些特性而被视为有危险的风险，家具和木工业就是火险的例子。评估后可以接受，也可以拒绝。",
+   "en": "An attributed risk is seen as hazardous because of certain features. Furniture and woodworking are the fire example. After assessment it may be accepted or refused."
+  },
+  "x": [
+   {
+    "zh": "首选风险是公司眼中的良好风险，不会被视为有危险。",
+    "en": "A preferred risk is a good one in the insurer's eyes, not a hazardous one."
+   },
+   {
+    "zh": "高风险是公司拒绝接受的风险，例如旅游巴士。",
+    "en": "A high risk is one the insurer declines, such as a tour bus."
+   },
+   null,
+   {
+    "zh": "投机风险有获利机会，火灾没有。",
+    "en": "A speculative risk offers a chance of gain. Fire does not."
+   }
+  ]
+ },
+ {
+  "id": "ch08-007",
+  "sec": "8.3",
+  "pg": 48,
+  "kind": "roman",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "一项归因风险经评估后可以接受。保险公司可以怎样处理？",
+   "en": "After assessment, an attributed risk is found acceptable. What may the insurer do?"
+  },
+  "st": [
+   {
+    "zh": "定出适当的保费",
+    "en": "Set a suitable premium"
+   },
+   {
+    "zh": "定出适当的保单条款",
+    "en": "Set suitable policy terms"
+   },
+   {
+    "zh": "建议改善风险的措施",
+    "en": "Suggest ways to improve the risk"
+   },
+   {
+    "zh": "免去投保人透露重要事实的责任",
+    "en": "Release the proposer from disclosing material facts"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "风险若可接受，公司会定出适当的保费和条款，还可以提出改善建议。投保人的透露责任不会因此消失。",
+   "en": "If the risk is acceptable, the insurer sets a suitable premium and terms and may suggest improvements. The proposer's duty of disclosure remains."
+  },
+  "x": [
+   null,
+   {
+    "zh": "漏了 III：公司也可以建议改善风险。",
+    "en": "This misses III. The insurer may also suggest improvements."
+   },
+   {
+    "zh": "IV 不对，而且漏了 II。",
+    "en": "IV is wrong, and II is missing."
+   },
+   {
+    "zh": "IV 不对：订约前双方都有透露的责任。",
+    "en": "IV is wrong. Both sides must disclose before the contract."
+   }
+  ]
+ },
+ {
+  "id": "ch08-008",
+  "sec": "8.3",
+  "pg": 48,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "C1"
+  ],
+  "q": {
+   "zh": "核保工厂火险时，谁会评估建筑结构、流程和整体管理，为核保员提供资料？",
+   "en": "For a factory fire risk, who assesses the structure, process and overall management so the underwriter has the facts?"
+  },
+  "o": [
+   {
+    "zh": "负责处理索赔的理赔员",
+    "en": "The adjuster who handles claims"
+   },
+   {
+    "zh": "调解纠纷的仲裁员",
+    "en": "The arbitrator who settles disputes"
+   },
+   {
+    "zh": "陆路交通局的官员",
+    "en": "An officer of the Road Transport Department"
+   },
+   {
+    "zh": "风险工程师或测量师",
+    "en": "A risk engineer or surveyor"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "风险工程师或测量师先到场评估，核保员再根据资料决定是否接受。",
+   "en": "A risk engineer or surveyor assesses first. The underwriter then uses those facts to decide."
+  },
+  "x": [
+   {
+    "zh": "理赔员在损失发生后才工作。",
+    "en": "An adjuster works after a loss has happened."
+   },
+   {
+    "zh": "仲裁员处理赔偿纠纷，不评估投保风险。",
+    "en": "An arbitrator deals with disputes, not with risks being proposed."
+   },
+   {
+    "zh": "陆路交通局管理车辆注册和路税，与工厂无关。",
+    "en": "The department handles vehicle registration and road tax, not factories."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-009",
+  "sec": "8.3",
+  "pg": 49,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "在马来西亚，的士和旅游巴士这类高风险车辆的保障，通常怎样承保？",
+   "en": "In Malaysia, how are high-risk vehicles such as taxis and tour buses usually covered?"
+  },
+  "o": [
+   {
+    "zh": "以集合基金的方式承保",
+    "en": "Through an insurance pool"
+   },
+   {
+    "zh": "由一家保险公司单独承保",
+    "en": "By one insurer on its own"
+   },
+   {
+    "zh": "由国家银行设立赔偿基金承保",
+    "en": "By a compensation fund run by Bank Negara"
+   },
+   {
+    "zh": "由 SOCSO 的工伤计划承保",
+    "en": "By SOCSO's employment injury scheme"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "个别保险公司拒绝这类风险，所以由集合基金承保，例如马来西亚车辆保险基金。",
+   "en": "Individual insurers decline these risks, so a pool covers them, such as the Malaysian Motor Insurance Pool."
+  },
+  "x": [
+   null,
+   {
+    "zh": "个别保险公司不愿接受这类风险，才需要集合基金。",
+    "en": "Single insurers decline these risks, which is why a pool is needed."
+   },
+   {
+    "zh": "国家银行是监管机构，不承保风险。",
+    "en": "Bank Negara is the regulator. It does not insure risks."
+   },
+   {
+    "zh": "SOCSO 保障的是雇员，不是车辆的损失和责任。",
+    "en": "SOCSO protects employees. It does not cover vehicle losses or liability."
+   }
+  ],
+  "past": [
+   "C1"
+  ]
+ },
+ {
+  "id": "ch08-010",
+  "sec": "8.3",
+  "pg": 49,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "一辆长途巴士出意外，保险公司可能同时蒙受几种损失，所以它属于高风险。下列哪一项**不是**其中之一？",
+   "en": "One express bus accident can bring an insurer several losses at once, which makes it a high risk. Which of these is **NOT** one of them?"
+  },
+  "o": [
+   {
+    "zh": "巴士本身的损坏",
+    "en": "Damage to the bus itself"
+   },
+   {
+    "zh": "第三者的财物损失",
+    "en": "Loss of third party property"
+   },
+   {
+    "zh": "停驶时少收的车资",
+    "en": "Fares lost while off the road"
+   },
+   {
+    "zh": "对乘客的法律责任",
+    "en": "Legal liability to passengers"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "课本列出三种损失：车辆损坏、第三者财物损失和对乘客的法律责任。少收的车资是巴士公司自己的收入损失，不在其中。",
+   "en": "The book lists three losses: vehicle damage, third party property damage and legal liability to passengers. Lost fares are the bus company's own loss of income and are not on the list."
+  },
+  "x": [
+   {
+    "zh": "车辆损坏是多重损失之一。",
+    "en": "Vehicle damage is one of the multiple losses."
+   },
+   {
+    "zh": "撞毁别人的财物，保险公司也要赔。",
+    "en": "The insurer also pays for other people's damaged property."
+   },
+   null,
+   {
+    "zh": "巴士载客多，乘客责任可以非常庞大。",
+    "en": "A bus carries many people, so passenger liability can be huge."
+   }
+  ]
+ },
+ {
+  "id": "ch08-011",
+  "sec": "8.4",
+  "pg": 49,
+  "kind": "roman",
+  "level": 1,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "下列哪些是总保费的组成部分？",
+   "en": "Which of these are parts of the total premium?"
+  },
+  "st": [
+   {
+    "zh": "风险保费",
+    "en": "Risk premium"
+   },
+   {
+    "zh": "开销、佣金和经纪费",
+    "en": "Expenses, commission and brokerage"
+   },
+   {
+    "zh": "应急或储备金",
+    "en": "Contingency or reserve"
+   },
+   {
+    "zh": "利润率",
+    "en": "Profit margin"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "总保费由这四部分组成：险、销、备、利。",
+   "en": "The total premium is made of these four: risk, expenses, contingency and profit."
+  },
+  "x": [
+   {
+    "zh": "漏了 III 储备金和 IV 利润率。",
+    "en": "This misses III, the reserve, and IV, the profit margin."
+   },
+   {
+    "zh": "漏了 IV：保费也包含利润。",
+    "en": "This misses IV. The premium includes a profit margin."
+   },
+   {
+    "zh": "漏了 I：风险保费是最基本的部分。",
+    "en": "This misses I. The risk premium is the most basic part."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-012",
+  "sec": "8.4",
+  "pg": 49,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "总保费里为什么要包含应急或储备金？",
+   "en": "Why does the total premium include a contingency or reserve?"
+  },
+  "o": [
+   {
+    "zh": "用来支付代理员的佣金",
+    "en": "To pay the agent's commission"
+   },
+   {
+    "zh": "用来应付各种不同的损失",
+    "en": "To meet losses that vary"
+   },
+   {
+    "zh": "用来缴交政府的服务税",
+    "en": "To pay service tax to the government"
+   },
+   {
+    "zh": "用来分给股东作为利润",
+    "en": "To pass on to shareholders as profit"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "实际损失时高时低，储备金就是用来应付这种变化。",
+   "en": "Actual losses go up and down. The reserve is there to absorb that."
+  },
+  "x": [
+   {
+    "zh": "佣金属于“开销、佣金和经纪费”那一部分。",
+    "en": "Commission belongs to the expenses, commission and brokerage part."
+   },
+   null,
+   {
+    "zh": "服务税在算出总保费之后才加。",
+    "en": "Service tax is added after the total premium is worked out."
+   },
+   {
+    "zh": "利润率是另一个独立的部分。",
+    "en": "The profit margin is a separate part."
+   }
+  ]
+ },
+ {
+  "id": "ch08-013",
+  "sec": "8.4",
+  "pg": 49,
+  "kind": "calc",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "一份保单的总保费是 RM1,250（未加税）。其中开销、佣金和经纪费 RM400，储备金 RM100，利润 RM150。风险保费是多少？",
+   "en": "A policy's total premium is RM1,250 before tax. It includes RM400 for expenses, commission and brokerage, a RM100 reserve and RM150 profit. What is the risk premium?"
+  },
+  "o": [
+   {
+    "zh": "RM600",
+    "en": "RM600"
+   },
+   {
+    "zh": "RM700",
+    "en": "RM700"
+   },
+   {
+    "zh": "RM750",
+    "en": "RM750"
+   },
+   {
+    "zh": "RM850",
+    "en": "RM850"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "总保费 = 风险保费 + 开销佣金 + 储备金 + 利润。所以风险保费 = 1,250 - 400 - 100 - 150 = RM600。",
+   "en": "Total premium = risk premium + expenses and commission + reserve + profit. So the risk premium = 1,250 - 400 - 100 - 150 = RM600."
+  },
+  "x": [
+   null,
+   {
+    "zh": "只减了 400 和 150，漏了储备金 RM100。",
+    "en": "Only 400 and 150 were taken off. The RM100 reserve was missed."
+   },
+   {
+    "zh": "只减了 400 和 100，漏了利润 RM150。",
+    "en": "Only 400 and 100 were taken off. The RM150 profit was missed."
+   },
+   {
+    "zh": "只减了 400，漏了储备金和利润。",
+    "en": "Only 400 was taken off. The reserve and the profit were missed."
+   }
+  ]
+ },
+ {
+  "id": "ch08-014",
+  "sec": "8.5",
+  "pg": 49,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "国家银行在什么时候宣布分阶段推行车险和火险的费率自由化？",
+   "en": "When did Bank Negara announce the phased liberalisation of motor and fire rates?"
+  },
+  "o": [
+   {
+    "zh": "1978 年",
+    "en": "1978"
+   },
+   {
+    "zh": "2005 年",
+    "en": "2005"
+   },
+   {
+    "zh": "2016 年 3 月",
+    "en": "March 2016"
+   },
+   {
+    "zh": "2022 年 10 月",
+    "en": "October 2022"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "讨论始于 2010 年代初期，国家银行在 2016 年 3 月正式宣布分阶段推行。",
+   "en": "Talks began in the early 2010s, and Bank Negara announced the phased move in March 2016."
+  },
+  "x": [
+   {
+    "zh": "1978 年是推行车险保费率表的年份。",
+    "en": "1978 is when the motor tariff was introduced."
+   },
+   {
+    "zh": "2005 年起用的是车险电子临时保单。",
+    "en": "2005 is when the electronic motor cover note began."
+   },
+   null,
+   {
+    "zh": "2022 年 10 月是修订版火险保费率表 RFT 2.0 生效的时间。",
+    "en": "October 2022 is when the Revised Fire Tariff, RFT 2.0, took effect."
+   }
+  ]
+ },
+ {
+  "id": "ch08-015",
+  "sec": "8.5",
+  "pg": 49,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "费率自由化后，黄先生和邻居的车型和投保额都相同，但黄先生常常索赔，保费也较高。哪一项解释最合理？",
+   "en": "After liberalisation, Mr Wong and a neighbour have the same car model and sum insured. Mr Wong claims often and pays more. Which explanation fits best?"
+  },
+  "o": [
+   {
+    "zh": "国家银行为每位车主定下不同的保费",
+    "en": "Bank Negara fixes a different premium for each owner"
+   },
+   {
+    "zh": "保险公司不再需要评估投保的风险",
+    "en": "Insurers no longer need to assess the risk"
+   },
+   {
+    "zh": "固定的费率结构仍然完全适用",
+    "en": "The fixed rate structure still applies in full"
+   },
+   {
+    "zh": "保险公司可以按客户的风险状况收费",
+    "en": "Insurers can charge by the customer's risk profile"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "自由化取消了固定的费率结构，保险公司可以按每位客户的风险状况收取相应的保费。",
+   "en": "Liberalisation removed the fixed rate structure, so an insurer can charge each customer according to their risk profile."
+  },
+  "x": [
+   {
+    "zh": "保费由保险公司决定，国家银行不为个别车主定价。",
+    "en": "Insurers set the price. Bank Negara does not price individual owners."
+   },
+   {
+    "zh": "按风险收费，更需要评估风险。",
+    "en": "Charging by risk makes assessment more important, not less."
+   },
+   {
+    "zh": "如果固定费率仍然适用，就不会按个人风险分高低。",
+    "en": "If fixed rates still applied, the premium would not vary with personal risk."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-016",
+  "sec": "8.5",
+  "pg": 49,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "在费率自由化之前，马来西亚车险和火险的保费率有什么特点？",
+   "en": "Before liberalisation, what was true of motor and fire rates in Malaysia?"
+  },
+  "o": [
+   {
+    "zh": "由每家公司自由决定",
+    "en": "Each insurer set them freely"
+   },
+   {
+    "zh": "受监管，采用统一费率",
+    "en": "They were regulated and set by tariff"
+   },
+   {
+    "zh": "由代理员和客户议价",
+    "en": "Agents and clients negotiated them"
+   },
+   {
+    "zh": "按投保人的收入决定",
+    "en": "They depended on the policyholder's income"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "车险和火险的费率原本受监管或统一，各公司按费率表收费。自由化才取消固定的费率结构。",
+   "en": "Motor and fire rates were regulated or uniform, and insurers charged by the tariff. Liberalisation removed that fixed structure."
+  },
+  "x": [
+   {
+    "zh": "各公司能按风险定价，是自由化之后的事。",
+    "en": "Insurers pricing by risk came only after liberalisation."
+   },
+   null,
+   {
+    "zh": "代理员没有权力和客户议定费率。",
+    "en": "Agents had no power to negotiate rates with clients."
+   },
+   {
+    "zh": "费率表看的是车辆或财产的风险，不是收入。",
+    "en": "The tariffs look at the vehicle or property risk, not income."
+   }
+  ]
+ },
+ {
+  "id": "ch08-017",
+  "sec": "8.5",
+  "pg": 49,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "马来西亚**车险**保费率表规定了下列哪些内容？",
+   "en": "Which of these are set out in the Malaysian **motor** tariff?"
+  },
+  "st": [
+   {
+    "zh": "标准保单措辞",
+    "en": "Standard policy wording"
+   },
+   {
+    "zh": "灭火装置（FEA）折扣",
+    "en": "Fire extinguishing appliance (FEA) discount"
+   },
+   {
+    "zh": "无索赔折扣",
+    "en": "No claim discount"
+   },
+   {
+    "zh": "附加利益的相关保费",
+    "en": "Premiums for extra benefits"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "标准措辞、无索赔折扣和附加利益的保费都在车险保费率表内。灭火装置折扣属于火险保费率表。",
+   "en": "Standard wording, no claim discount and premiums for extra benefits are all in the motor tariff. The FEA discount belongs to the fire tariff."
+  },
+  "x": [
+   {
+    "zh": "II 属于火险，而且漏了 III 和 IV。",
+    "en": "II belongs to fire, and III and IV are missing."
+   },
+   {
+    "zh": "II 属于火险，而且漏了 I。",
+    "en": "II belongs to fire, and I is missing."
+   },
+   null,
+   {
+    "zh": "II 灭火装置折扣不在车险保费率表内。",
+    "en": "II, the FEA discount, is not in the motor tariff."
+   }
+  ]
+ },
+ {
+  "id": "ch08-018",
+  "sec": "8.5",
+  "pg": 49,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不是**修订版火险保费率表（RFT）制定的内容？",
+   "en": "Which of these is **NOT** set by the Revised Fire Tariff (RFT)?"
+  },
+  "o": [
+   {
+    "zh": "车主的无索赔折扣",
+    "en": "A car owner's no claim discount"
+   },
+   {
+    "zh": "建筑和城市的分类",
+    "en": "Classes of buildings and towns"
+   },
+   {
+    "zh": "各行业的基本保费率",
+    "en": "Basic rates for each trade"
+   },
+   {
+    "zh": "标准火险保单的保障范围",
+    "en": "Scope of the standard fire policy"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "无索赔折扣由车险保费率表规定。火险保费率表有的是安装灭火装置的折扣。",
+   "en": "No claim discount is in the motor tariff. The fire tariff has a discount for installing fire extinguishing appliances."
+  },
+  "x": [
+   null,
+   {
+    "zh": "建筑和城市分类影响火险费率，由 RFT 制定。",
+    "en": "Building and town classes affect fire rates and are in the RFT."
+   },
+   {
+    "zh": "RFT 按行业及其流程定出基本保费率。",
+    "en": "The RFT sets basic rates by trade and process."
+   },
+   {
+    "zh": "RFT 也规定标准火险保单保什么。",
+    "en": "The RFT also sets what the standard fire policy covers."
+   }
+  ]
+ },
+ {
+  "id": "ch08-019",
+  "sec": "8.6",
+  "pg": 50,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "车险综合保单的首 RM1,000 投保额：不超过 1,400 cc 收 RM273.80，不超过 1,650 cc 收 RM305.50，不超过 2,200 cc 收 RM339.10。之后每 RM1,000 加 RM26。苏先生的 1,500 cc 汽车投保 RM51,000，基本保费是多少？",
+   "en": "Comprehensive motor rates for the first RM1,000 insured: up to 1,400 cc RM273.80, up to 1,650 cc RM305.50, up to 2,200 cc RM339.10. Each further RM1,000 adds RM26. Mr Soo's 1,500 cc car is insured for RM51,000. What is the basic premium?"
+  },
+  "o": [
+   {
+    "zh": "RM1,573.80",
+    "en": "RM1,573.80"
+   },
+   {
+    "zh": "RM1,605.50",
+    "en": "RM1,605.50"
+   },
+   {
+    "zh": "RM1,631.50",
+    "en": "RM1,631.50"
+   },
+   {
+    "zh": "RM1,639.10",
+    "en": "RM1,639.10"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "1,500 cc 属于“不超过 1,650 cc”那一行，首 RM1,000 收 RM305.50。其余 RM50,000 是 50 个千：26 x 50 = 1,300。合计 305.50 + 1,300 = RM1,605.50。",
+   "en": "1,500 cc falls in the row up to 1,650 cc, so the first RM1,000 costs RM305.50. The other RM50,000 is 50 thousands: 26 x 50 = 1,300. Total 305.50 + 1,300 = RM1,605.50."
+  },
+  "x": [
+   {
+    "zh": "用错了 1,400 cc 那一行：273.80 + 1,300。",
+    "en": "This uses the 1,400 cc row by mistake: 273.80 + 1,300."
+   },
+   null,
+   {
+    "zh": "乘了 51 次 RM26，重复计算了首 RM1,000。",
+    "en": "This multiplies RM26 by 51 and counts the first RM1,000 twice."
+   },
+   {
+    "zh": "用错了 2,200 cc 那一行：339.10 + 1,300。",
+    "en": "This uses the 2,200 cc row by mistake: 339.10 + 1,300."
+   }
+  ]
+ },
+ {
+  "id": "ch08-020",
+  "sec": "8.6",
+  "pg": 50,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "一辆车投保 RM60,000，基本保费 RM1,400，没有无索赔折扣。加保罢工暴乱（投保额的 0.30%）、洪水等天灾（投保额的 0.50%）和 RM1,000 挡风镜（挡风镜投保额的 15%）。按课本的 6% 服务税和 RM10 印花税，应付总额是多少？",
+   "en": "A car is insured for RM60,000. The basic premium is RM1,400 with no NCD. Extras: strike and riot (0.30% of the sum insured), flood and similar perils (0.50% of the sum insured) and a RM1,000 windscreen (15% of its sum insured). Using the book's 6% service tax and RM10 stamp duty, what is payable?"
+  },
+  "o": [
+   {
+    "zh": "RM2,002.80",
+    "en": "RM2,002.80"
+   },
+   {
+    "zh": "RM2,151.80",
+    "en": "RM2,151.80"
+   },
+   {
+    "zh": "RM2,162.40",
+    "en": "RM2,162.40"
+   },
+   {
+    "zh": "RM2,161.80",
+    "en": "RM2,161.80"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "罢工暴乱 60,000 x 0.30% = 180；洪水 60,000 x 0.50% = 300；挡风镜 1,000 x 15% = 150。总保费 1,400 + 180 + 300 + 150 = 2,030。服务税 2,030 x 6% = 121.80。加印花税 10，应付 RM2,161.80。",
+   "en": "Strike and riot 60,000 x 0.30% = 180. Flood 60,000 x 0.50% = 300. Windscreen 1,000 x 15% = 150. Total premium 1,400 + 180 + 300 + 150 = 2,030. Service tax 2,030 x 6% = 121.80. Add stamp duty of 10 to get RM2,161.80."
+  },
+  "x": [
+   {
+    "zh": "漏了挡风镜的附加保费 RM150。",
+    "en": "This leaves out the RM150 windscreen charge."
+   },
+   {
+    "zh": "漏了印花税 RM10。",
+    "en": "This leaves out the RM10 stamp duty."
+   },
+   {
+    "zh": "把印花税也算进服务税：2,040 x 1.06。",
+    "en": "This charges service tax on the stamp duty too: 2,040 x 1.06."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-021",
+  "sec": "8.6",
+  "pg": 50,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "一辆 1,300 cc 汽车在费率表的数字是：综合（首 RM1,000）RM273.80，第三者 RM120.60，法令保单 RM109.35。加保“对乘客的法律责任”，要多付多少附加保费？",
+   "en": "For a 1,300 cc car the tariff shows: comprehensive (first RM1,000) RM273.80, third party RM120.60, Act policy RM109.35. What is the extra premium for legal liability to passengers?"
+  },
+  "o": [
+   {
+    "zh": "RM27.34",
+    "en": "RM27.34"
+   },
+   {
+    "zh": "RM68.45",
+    "en": "RM68.45"
+   },
+   {
+    "zh": "RM30.15",
+    "en": "RM30.15"
+   },
+   {
+    "zh": "RM90.45",
+    "en": "RM90.45"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "这项附加保费是第三者保费的 25%：120.60 x 25% = RM30.15。心算可以除以 4。",
+   "en": "This extra is 25% of the third party premium: 120.60 x 25% = RM30.15. In your head, just divide by 4."
+  },
+  "x": [
+   {
+    "zh": "用了法令保单保费 109.35 来算 25%。",
+    "en": "This takes 25% of the Act policy premium, 109.35."
+   },
+   {
+    "zh": "用了综合保费 273.80 来算 25%。",
+    "en": "This takes 25% of the comprehensive figure, 273.80."
+   },
+   null,
+   {
+    "zh": "用了第三者保费的 75%，不是 25%。",
+    "en": "This takes 75% of the third party premium, not 25%."
+   }
+  ]
+ },
+ {
+  "id": "ch08-022",
+  "sec": "8.6",
+  "pg": 50,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "图表 8-1 的车险保费率表除了按汽缸容量分级，还列出哪一种分级标准？",
+   "en": "Table 8-1, the motor rating table, bands vehicles by engine capacity. Which other measure does it list?"
+  },
+  "o": [
+   {
+    "zh": "马达容量的瓦特数",
+    "en": "Motor capacity in watts"
+   },
+   {
+    "zh": "车子的空车重量",
+    "en": "Unladen weight of the car"
+   },
+   {
+    "zh": "车子的座位数量",
+    "en": "Number of seats"
+   },
+   {
+    "zh": "车子的出厂价格",
+    "en": "Factory price of the car"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "表中有一栏是马达容量（瓦特），例如不超过 68,628 瓦特，和不超过 1,400 cc 在同一行。",
+   "en": "One column gives motor capacity in watts. For example, up to 68,628 watts sits in the same row as up to 1,400 cc."
+  },
+  "x": [
+   null,
+   {
+    "zh": "表里没有重量这一栏。",
+    "en": "The table has no column for weight."
+   },
+   {
+    "zh": "表里没有座位数量这一栏。",
+    "en": "The table has no column for seats."
+   },
+   {
+    "zh": "表里没有出厂价格，保费另外按投保额增加。",
+    "en": "Factory price is not listed. The premium rises with the sum insured instead."
+   }
+  ]
+ },
+ {
+  "id": "ch08-023",
+  "sec": "8.7",
+  "pg": 52,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "一家书籍印刷商的店铺属于 1A 类建筑物，基本火险费率 0.190%。投保额：建筑物 RM400,000，存货 RM150,000，办公室设备 RM50,000。基本保费是多少？",
+   "en": "A book printer's shop is a class 1A building with a basic fire rate of 0.190%. Sums insured: building RM400,000, stock RM150,000, office equipment RM50,000. What is the basic premium?"
+  },
+  "o": [
+   {
+    "zh": "RM760",
+    "en": "RM760"
+   },
+   {
+    "zh": "RM1,140",
+    "en": "RM1,140"
+   },
+   {
+    "zh": "RM1,045",
+    "en": "RM1,045"
+   },
+   {
+    "zh": "RM11,400",
+    "en": "RM11,400"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "先加总投保额：400,000 + 150,000 + 50,000 = RM600,000。再乘费率：600,000 x 0.190% = RM1,140，也就是每 RM1,000 收 RM1.90。",
+   "en": "Add up the sums insured first: 400,000 + 150,000 + 50,000 = RM600,000. Then apply the rate: 600,000 x 0.190% = RM1,140, or RM1.90 per RM1,000."
+  },
+  "x": [
+   {
+    "zh": "只算了建筑物的 RM400,000。",
+    "en": "This covers only the RM400,000 building."
+   },
+   null,
+   {
+    "zh": "漏了办公室设备的 RM50,000。",
+    "en": "This leaves out the RM50,000 of office equipment."
+   },
+   {
+    "zh": "小数点错了一位，等于用 1.90% 来算。",
+    "en": "The decimal point is one place out, as if the rate were 1.90%."
+   }
+  ]
+ },
+ {
+  "id": "ch08-024",
+  "sec": "8.7",
+  "pg": 52,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "一间店铺投保火险 RM500,000，基本费率 0.190%。加保暴动、罢工和恶意破坏（0.014%）以及洪水（0.086%），都按总投保额计算。按课本的 6% 服务税和 RM10 印花税，应付保费是多少？",
+   "en": "A shop has RM500,000 of fire cover at a basic rate of 0.190%. It adds riot, strike and malicious damage (0.014%) and flood (0.086%), both on the total sum insured. Using the book's 6% service tax and RM10 stamp duty, what is payable?"
+  },
+  "o": [
+   {
+    "zh": "RM1,547.00",
+    "en": "RM1,547.00"
+   },
+   {
+    "zh": "RM1,537.00",
+    "en": "RM1,537.00"
+   },
+   {
+    "zh": "RM1,547.60",
+    "en": "RM1,547.60"
+   },
+   {
+    "zh": "RM1,091.20",
+    "en": "RM1,091.20"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "基本 500,000 x 0.190% = 950；暴动罢工 500,000 x 0.014% = 70；洪水 500,000 x 0.086% = 430。总保费 1,450。服务税 1,450 x 6% = 87。加印花税 10，应付 RM1,547。捷径：三个费率相加是 0.290%。",
+   "en": "Basic 500,000 x 0.190% = 950. Riot and strike 500,000 x 0.014% = 70. Flood 500,000 x 0.086% = 430. Total premium 1,450. Service tax 1,450 x 6% = 87. Add stamp duty of 10 to get RM1,547. Shortcut: the rates add up to 0.290%."
+  },
+  "x": [
+   null,
+   {
+    "zh": "漏了印花税 RM10。",
+    "en": "This leaves out the RM10 stamp duty."
+   },
+   {
+    "zh": "把印花税也算进服务税：1,460 x 1.06。",
+    "en": "This charges service tax on the stamp duty too: 1,460 x 1.06."
+   },
+   {
+    "zh": "漏了洪水的附加保费 RM430。",
+    "en": "This leaves out the RM430 flood charge."
+   }
+  ]
+ },
+ {
+  "id": "ch08-025",
+  "sec": "8.7",
+  "pg": 52,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "一间工厂的火险投保额：建筑物 RM600,000，存货 RM250,000，电动机械 RM150,000。它加保电器装设条款（B），费率 0.056%。这一项的附加保费是多少？",
+   "en": "A factory's fire sums insured are: building RM600,000, stock RM250,000, electrical machinery RM150,000. It adds the electrical installations clause (B) at 0.056%. What is the extra premium for this item?"
+  },
+  "o": [
+   {
+    "zh": "RM336",
+    "en": "RM336"
+   },
+   {
+    "zh": "RM560",
+    "en": "RM560"
+   },
+   {
+    "zh": "RM84",
+    "en": "RM84"
+   },
+   {
+    "zh": "RM140",
+    "en": "RM140"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "电器装设条款（B）只按电动机械的投保额计算：150,000 x 0.056% = RM84。",
+   "en": "The electrical installations clause (B) is charged only on the electrical machinery: 150,000 x 0.056% = RM84."
+  },
+  "x": [
+   {
+    "zh": "这是按建筑物 RM600,000 计算的结果。",
+    "en": "This is the result of using the RM600,000 building."
+   },
+   {
+    "zh": "这是按全部投保额 RM1,000,000 计算的结果。",
+    "en": "This is the result of using the full RM1,000,000."
+   },
+   null,
+   {
+    "zh": "这是按存货 RM250,000 计算的结果。",
+    "en": "This is the result of using the RM250,000 of stock."
+   }
+  ]
+ },
+ {
+  "id": "ch08-026",
+  "sec": "8.7",
+  "pg": 52,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "一份火险的基本保费是 RM1,200。保险公司因为店里装有灭火装置，给基本保费 10% 折扣，没有加保其他风险。按课本的 6% 服务税和 RM10 印花税，应付多少？",
+   "en": "A fire policy has a basic premium of RM1,200. The shop has fire extinguishing appliances, so the insurer gives 10% off the basic premium. No other perils are added. Using the book's 6% service tax and RM10 stamp duty, what is payable?"
+  },
+  "o": [
+   {
+    "zh": "RM1,282.00",
+    "en": "RM1,282.00"
+   },
+   {
+    "zh": "RM1,144.80",
+    "en": "RM1,144.80"
+   },
+   {
+    "zh": "RM1,155.40",
+    "en": "RM1,155.40"
+   },
+   {
+    "zh": "RM1,154.80",
+    "en": "RM1,154.80"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "先减折扣：1,200 - 120 = 1,080。服务税 1,080 x 6% = 64.80。加印花税 10：1,080 + 64.80 + 10 = RM1,154.80。",
+   "en": "Take off the discount first: 1,200 - 120 = 1,080. Service tax 1,080 x 6% = 64.80. Add stamp duty of 10: 1,080 + 64.80 + 10 = RM1,154.80."
+  },
+  "x": [
+   {
+    "zh": "没有减去 10% 折扣。",
+    "en": "The 10% discount was not taken off."
+   },
+   {
+    "zh": "漏了印花税 RM10。",
+    "en": "This leaves out the RM10 stamp duty."
+   },
+   {
+    "zh": "把印花税也算进服务税：1,090 x 1.06。",
+    "en": "This charges service tax on the stamp duty too: 1,090 x 1.06."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-027",
+  "sec": "8.8",
+  "pg": 52,
+  "kind": "roman",
+  "level": 3,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "陈先生填写**车险**要保书。依图表 8-3，保险公司需要用下列哪些资料来核保和定价？",
+   "en": "Mr Tan fills in a **motor** proposal form. By Table 8-3, which of these does the insurer need for underwriting and pricing?"
+  },
+  "st": [
+   {
+    "zh": "他过去的索赔记录",
+    "en": "His past claims record"
+   },
+   {
+    "zh": "车子有没有改装",
+    "en": "Whether the car has been modified"
+   },
+   {
+    "zh": "首损失投保金额",
+    "en": "The first loss sum insured"
+   },
+   {
+    "zh": "车子用来载客还是载货",
+    "en": "Whether the car carries people or goods"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "索赔历史是车险的费率因子；改装和载客或载货的用途是核保考虑因素。首损失金额属于盗窃保险。",
+   "en": "Claims history is a motor rating factor. Modifications and carrying people or goods are underwriting considerations. First loss belongs to burglary insurance."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：车辆的使用也要考虑。",
+    "en": "This misses IV. The use of the vehicle also matters."
+   },
+   null,
+   {
+    "zh": "III 属于盗窃保险，而且漏了 I。",
+    "en": "III belongs to burglary insurance, and I is missing."
+   },
+   {
+    "zh": "III 不是车险需要的资料。",
+    "en": "III is not needed for motor insurance."
+   }
+  ]
+ },
+ {
+  "id": "ch08-028",
+  "sec": "8.8",
+  "pg": 52,
+  "kind": "direct",
+  "level": 3,
+  "q": {
+   "zh": "按图表 8-3，哪一项列在车险的**费率因子**一栏？",
+   "en": "In Table 8-3, which item is listed as a motor **rating factor**?"
+  },
+  "o": [
+   {
+    "zh": "车主从事的职业",
+    "en": "The owner's occupation"
+   },
+   {
+    "zh": "对车辆的修改",
+    "en": "Modifications to the vehicle"
+   },
+   {
+    "zh": "汽缸容量或吨数",
+    "en": "Engine capacity or tonnage"
+   },
+   {
+    "zh": "载客或载货的用途",
+    "en": "Use for carrying people or goods"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "汽缸容量或吨数直接决定保费，是费率因子。其他三项列在核保考虑因素一栏。",
+   "en": "Engine capacity or tonnage feeds straight into the premium, so it is a rating factor. The other three are listed as underwriting considerations."
+  },
+  "x": [
+   {
+    "zh": "车险里，车主的职业是核保考虑因素；在个人意外保险，职业才是费率因子。",
+    "en": "In motor, the owner's job is a consideration. Occupation is a rating factor in personal accident."
+   },
+   {
+    "zh": "改装帮助判断风险，属于核保考虑因素。",
+    "en": "Modifications help judge the risk, so they are a consideration."
+   },
+   null,
+   {
+    "zh": "车辆的使用属于核保考虑因素。",
+    "en": "The use of the vehicle is an underwriting consideration."
+   }
+  ]
+ },
+ {
+  "id": "ch08-029",
+  "sec": "8.8",
+  "pg": 52,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "莎阿南一间家具厂在厂内喷漆。核保它的火险时，喷漆属于哪一项核保考虑因素？",
+   "en": "A furniture factory in Shah Alam does spray painting on site. Which fire underwriting consideration does this come under?"
+  },
+  "o": [
+   {
+    "zh": "危险过程",
+    "en": "Hazardous process"
+   },
+   {
+    "zh": "赔偿基础",
+    "en": "Basis of indemnity"
+   },
+   {
+    "zh": "位置和地形",
+    "en": "Location and terrain"
+   },
+   {
+    "zh": "投保额是否足够",
+    "en": "Whether the sum insured is enough"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "喷漆是课本列出的危险过程，它提高火灾的机会。存放爆炸品则是危险存储。",
+   "en": "Spray painting is the book's example of a hazardous process that raises the chance of fire. Keeping explosives is hazardous storage."
+  },
+  "x": [
+   null,
+   {
+    "zh": "赔偿基础指按市价还是商定价值赔偿。",
+    "en": "Basis of indemnity means paying on market value or agreed value."
+   },
+   {
+    "zh": "位置和地形看的是山坡或低洼易淹水的地方。",
+    "en": "Location and terrain means hillsides or low ground that floods easily."
+   },
+   {
+    "zh": "这一项看投保额够不够重置，与喷漆无关。",
+    "en": "This is about whether the sum covers reinstatement, not about painting."
+   }
+  ]
+ },
+ {
+  "id": "ch08-030",
+  "sec": "8.8",
+  "pg": 52,
+  "kind": "roman",
+  "level": 3,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "按图表 8-3，下列哪些是**火险**的核保考虑因素？",
+   "en": "In Table 8-3, which of these are **fire** underwriting considerations?"
+  },
+  "st": [
+   {
+    "zh": "场所有没有存放爆炸品",
+    "en": "Whether explosives are stored on the premises"
+   },
+   {
+    "zh": "建筑物的入口和出口点",
+    "en": "The building's entry and exit points"
+   },
+   {
+    "zh": "投保人参加的危险运动",
+    "en": "Dangerous sports the policyholder takes part in"
+   },
+   {
+    "zh": "场所是否在容易淹水的低地",
+    "en": "Whether the premises are on low ground that floods"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I 和 IV",
+    "en": "I and IV"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "危险存储、位置和地形都是火险的考虑因素。入口和出口点属于盗窃保险，危险运动属于个人意外保险。",
+   "en": "Hazardous storage and location or terrain are fire considerations. Entry and exit points belong to burglary, and dangerous sports to personal accident."
+  },
+  "x": [
+   {
+    "zh": "II 属于盗窃保险，而且漏了 IV。",
+    "en": "II belongs to burglary, and IV is missing."
+   },
+   null,
+   {
+    "zh": "II 和 III 都不属于火险。",
+    "en": "Neither II nor III belongs to fire."
+   },
+   {
+    "zh": "II 是盗贼进出的问题，属于盗窃保险。",
+    "en": "II is about how thieves get in and out, so it belongs to burglary."
+   }
+  ]
+ },
+ {
+  "id": "ch08-031",
+  "sec": "8.8",
+  "pg": 52,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "按图表 8-3，下列哪一项**不是**盗窃保险的核保考虑因素？",
+   "en": "In Table 8-3, which of these is **NOT** an underwriting consideration for burglary insurance?"
+  },
+  "o": [
+   {
+    "zh": "货物是否贵重或笨重",
+    "en": "Whether the goods are valuable or bulky"
+   },
+   {
+    "zh": "场所在闹市还是偏远地区",
+    "en": "Whether the premises are in a busy or remote area"
+   },
+   {
+    "zh": "有没有安装防盗警报器",
+    "en": "Whether a burglar alarm is installed"
+   },
+   {
+    "zh": "以首损失还是全部价值投保",
+    "en": "Whether cover is on first loss or full value"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "投保额用首损失金额或全部价值，列在费率因子一栏。货物类型、所在位置和安全设备才是核保考虑因素。",
+   "en": "A first loss or full value sum insured is listed as a rating factor. Type of goods, location and security devices are the underwriting considerations."
+  },
+  "x": [
+   {
+    "zh": "贵重的货物更吸引盗贼，笨重的货物较难搬走。",
+    "en": "Valuable goods attract thieves, and bulky ones are harder to move."
+   },
+   {
+    "zh": "风险所在位置是考虑因素之一。",
+    "en": "The location of the risk is one of the considerations."
+   },
+   {
+    "zh": "安全设备和警报器会降低被盗的机会。",
+    "en": "Security devices and alarms lower the chance of theft."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-032",
+  "sec": "8.8",
+  "pg": 52,
+  "kind": "direct",
+  "level": 3,
+  "q": {
+   "zh": "按图表 8-3，个人意外保险的费率因子是哪一组？",
+   "en": "In Table 8-3, which pair are the rating factors for personal accident insurance?"
+  },
+  "o": [
+   {
+    "zh": "年龄和健康状况",
+    "en": "Age and state of health"
+   },
+   {
+    "zh": "职业和所选的利益",
+    "en": "Occupation and the benefits chosen"
+   },
+   {
+    "zh": "年龄和从事的职业",
+    "en": "Age and occupation"
+   },
+   {
+    "zh": "健康状况和危险运动",
+    "en": "State of health and dangerous sports"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保费按职业和利益计算，利益包括一次过赔偿、每周残废津贴或医药费。年龄、健康和危险运动都是核保考虑因素。",
+   "en": "The premium depends on occupation and benefits, such as a lump sum, weekly disability allowance or medical costs. Age, health and dangerous sports are underwriting considerations."
+  },
+  "x": [
+   {
+    "zh": "两项都是核保考虑因素。",
+    "en": "Both are underwriting considerations."
+   },
+   null,
+   {
+    "zh": "职业是费率因子，但年龄是核保考虑因素。",
+    "en": "Occupation is a rating factor, but age is a consideration."
+   },
+   {
+    "zh": "两项都用来判断要不要接受，属于考虑因素。",
+    "en": "Both help decide whether to accept, so they are considerations."
+   }
+  ]
+ },
+ {
+  "id": "ch08-033",
+  "sec": "8.8",
+  "pg": 53,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "按图表 8-3，下列哪些是承包商全险的**费率因子**？",
+   "en": "In Table 8-3, which of these are **rating factors** for contractors' all risks insurance?"
+  },
+  "st": [
+   {
+    "zh": "工程会不会遇上洪水等自然风险",
+    "en": "Exposure to natural risks such as flood"
+   },
+   {
+    "zh": "保障期限，包括维修期",
+    "en": "The period of cover, including maintenance"
+   },
+   {
+    "zh": "承包商做类似工程的经验",
+    "en": "The contractor's experience of similar work"
+   },
+   {
+    "zh": "物质损失和第三者责任的受保价值",
+    "en": "The insured value of material damage and third party liability"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "受保价值、保障期限和承包商的背景经验是费率因子。曝露于自然风险列在核保考虑因素一栏。",
+   "en": "Insured value, period of cover and the contractor's track record are rating factors. Exposure to natural risks is listed as an underwriting consideration."
+  },
+  "x": [
+   {
+    "zh": "I 是核保考虑因素，而且漏了 III 和 IV。",
+    "en": "I is a consideration, and III and IV are missing."
+   },
+   {
+    "zh": "I 是核保考虑因素，而且漏了 II。",
+    "en": "I is a consideration, and II is missing."
+   },
+   null,
+   {
+    "zh": "I 不是费率因子，是核保考虑因素。",
+    "en": "I is an underwriting consideration, not a rating factor."
+   }
+  ]
+ },
+ {
+  "id": "ch08-034",
+  "sec": "8.9",
+  "pg": 53,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "再保险契约由哪两方订立？",
+   "en": "Who are the two parties to a reinsurance contract?"
+  },
+  "o": [
+   {
+    "zh": "再投保人和再承保人",
+    "en": "The reinsured and the reinsurer"
+   },
+   {
+    "zh": "投保人和再承保人",
+    "en": "The policyholder and the reinsurer"
+   },
+   {
+    "zh": "投保人和保险公司",
+    "en": "The policyholder and the insurer"
+   },
+   {
+    "zh": "保险公司和代理员",
+    "en": "The insurer and the agent"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "再保险是承保人把风险转移给再承保人，这时承保人就是再投保人。",
+   "en": "In reinsurance the insurer passes risk to a reinsurer, so the insurer becomes the reinsured."
+  },
+  "x": [
+   null,
+   {
+    "zh": "投保人不是再保险契约的一方。",
+    "en": "The policyholder is not a party to the reinsurance contract."
+   },
+   {
+    "zh": "这是原来的保险契约，不是再保险。",
+    "en": "That is the original insurance contract, not reinsurance."
+   },
+   {
+    "zh": "这是代理契约。",
+    "en": "That is an agency contract."
+   }
+  ]
+ },
+ {
+  "id": "ch08-035",
+  "sec": "8.9",
+  "pg": 53,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "下列哪些是再保险带给保险公司的益处？",
+   "en": "Which of these are benefits of reinsurance to an insurer?"
+  },
+  "st": [
+   {
+    "zh": "把风险分布到不同地区",
+    "en": "Spreading risk across regions"
+   },
+   {
+    "zh": "有助管理现金流量",
+    "en": "Helping it manage cash flow"
+   },
+   {
+    "zh": "保护它的偿债能力",
+    "en": "Protecting its solvency"
+   },
+   {
+    "zh": "提高它的核保能力",
+    "en": "Raising its underwriting capacity"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "四项都是益处，另外还能稳定财务和营运。不过再保险契约只在再投保人和再承保人之间，保险公司对投保人的责任不变。",
+   "en": "All four are benefits, along with steadier finances and operations. The reinsurance contract is only between reinsured and reinsurer, so the insurer still owes its policyholders."
+  },
+  "x": [
+   {
+    "zh": "漏了 III 和 IV。",
+    "en": "This misses III and IV."
+   },
+   {
+    "zh": "漏了 I：把风险分布到不同地区也是益处。",
+    "en": "This misses I. Spreading risk across regions is a benefit too."
+   },
+   {
+    "zh": "漏了 II：再保险也有助管理现金流量和资产。",
+    "en": "This misses II. Reinsurance also helps manage cash flow and assets."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-036",
+  "sec": "8.9",
+  "pg": 53,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一架客机坠毁，同一家保险公司要同时赔付地面房屋、法律责任和乘客伤亡。再保险在这里的主要作用是什么？",
+   "en": "An airliner crashes. One insurer must pay for houses on the ground, legal liability, and passenger deaths and injuries all at once. What is the main role of reinsurance here?"
+  },
+  "o": [
+   {
+    "zh": "让公司不必再审核每一宗索赔",
+    "en": "To save the insurer from checking each claim"
+   },
+   {
+    "zh": "让乘客家属直接向再承保人索赔",
+    "en": "To let families claim directly from the reinsurer"
+   },
+   {
+    "zh": "减少日后再发生空难的机会",
+    "en": "To lower the chance of another crash"
+   },
+   {
+    "zh": "保护公司免受同一事故的累积损失",
+    "en": "To protect the insurer from accumulated losses in one event"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "一宗灾难可以令几种保险同时索赔。再保险帮助公司承受这种累积损失。",
+   "en": "One disaster can trigger claims under several classes at once. Reinsurance helps the insurer bear that build-up."
+  },
+  "x": [
+   {
+    "zh": "再保险不会取代理赔工作。",
+    "en": "Reinsurance does not replace claims work."
+   },
+   {
+    "zh": "再保险契约不包括乘客家属，他们不是契约的一方。",
+    "en": "The families are not a party to the reinsurance contract."
+   },
+   {
+    "zh": "再保险转移损失的后果，不会降低事故发生的机会。",
+    "en": "Reinsurance moves the cost of a loss. It does not make accidents less likely."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-037",
+  "sec": "8.10.1",
+  "pg": 53,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "要保书的主要用途是什么？",
+   "en": "What is the main purpose of a proposal form?"
+  },
+  "o": [
+   {
+    "zh": "证明保单已经生效",
+    "en": "To prove that the policy is in force"
+   },
+   {
+    "zh": "以问卷收集资料来评估风险",
+    "en": "To gather facts by questionnaire and assess the risk"
+   },
+   {
+    "zh": "通知客户保单快要到期",
+    "en": "To tell the client the policy is about to expire"
+   },
+   {
+    "zh": "在等待保单时提供临时证明",
+    "en": "To give temporary proof while waiting for the policy"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "要保书是保险公司草拟的问卷，核保员根据答案评估风险，有需要时再要求补充资料。",
+   "en": "It is a questionnaire drawn up by the insurer. The underwriter assesses the risk from the answers and may ask for more."
+  },
+  "x": [
+   {
+    "zh": "投保前才填要保书，这时还没有保单。",
+    "en": "It is filled in before cover starts, when there is no policy yet."
+   },
+   null,
+   {
+    "zh": "这是更新通知的用途。",
+    "en": "That is the purpose of a renewal notice."
+   },
+   {
+    "zh": "这是临时保单的用途。",
+    "en": "That is the purpose of a cover note."
+   }
+  ],
+  "past": [
+   "C1"
+  ]
+ },
+ {
+  "id": "ch08-038",
+  "sec": "8.10.1",
+  "pg": 54,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一家公司要从巴生港出口一批橡胶手套，货船很快启航。海上货物保险的核保员通常靠什么资料作决定？",
+   "en": "A company is shipping rubber gloves from Port Klang and the vessel sails soon. What does a marine cargo underwriter usually rely on?"
+  },
+  "o": [
+   {
+    "zh": "客户填妥并签名的要保书",
+    "en": "A proposal form completed and signed by the client"
+   },
+   {
+    "zh": "去年保单的更新通知",
+    "en": "Last year's renewal notice"
+   },
+   {
+    "zh": "发票、发货人收据等单据",
+    "en": "Papers such as invoices and consignor's receipts"
+   },
+   {
+    "zh": "陆路交通局的车辆记录",
+    "en": "Vehicle records from the Road Transport Department"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "海上货物保险不用要保书。发票、订购单、发货人收据等货运单据已经提供所需资料，可以在启航前快速决定。",
+   "en": "Marine cargo uses no proposal form. Invoices, purchase orders and consignor's receipts already give the facts, so a decision can be made before sailing."
+  },
+  "x": [
+   {
+    "zh": "多数险种用要保书，海上货物保险却是例外。",
+    "en": "Most classes use a proposal form, but marine cargo is the exception."
+   },
+   {
+    "zh": "更新通知只说明旧保单几时到期，不说明这批货。",
+    "en": "A renewal notice shows when an old policy expires, not what this cargo is."
+   },
+   null,
+   {
+    "zh": "车辆记录与船运货物无关。",
+    "en": "Vehicle records say nothing about cargo on a ship."
+   }
+  ]
+ },
+ {
+  "id": "ch08-039",
+  "sec": "8.10.2",
+  "pg": 54,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "阿末为店铺投保火险，保单还没签发，但他已经拿到临时保单。第三天店铺失火。哪一项说法正确？",
+   "en": "Ahmad insures his shop against fire. The policy is not yet issued, but he has a cover note. The shop burns on day three. Which statement is right?"
+  },
+  "o": [
+   {
+    "zh": "他没有保障，因为保单还没签发",
+    "en": "He has no cover, because the policy is not issued yet"
+   },
+   {
+    "zh": "他只能取回保费，不能提出索赔",
+    "en": "He can get his premium back but cannot claim"
+   },
+   {
+    "zh": "他有保障，而且不受除外条款限制",
+    "en": "He is covered, free of any exclusions"
+   },
+   {
+    "zh": "他有保障，但受标准条款约束",
+    "en": "He is covered, subject to the standard terms"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "临时保单证明双方已有一份有效的契约，但仍要符合该险种的标准条款、条规和除外条款。",
+   "en": "A cover note proves a valid contract exists, but the standard terms, conditions and exclusions of that class still apply."
+  },
+  "x": [
+   {
+    "zh": "临时保单正是用来在保单签发前确认保障。",
+    "en": "A cover note exists precisely to confirm cover before the policy is issued."
+   },
+   {
+    "zh": "契约已经有效，他可以按条款索赔。",
+    "en": "The contract is valid, so he can claim under its terms."
+   },
+   {
+    "zh": "标准保单的除外条款同样适用。",
+    "en": "The exclusions of the standard policy still apply."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-040",
+  "sec": "8.10.2",
+  "pg": 54,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "关于保险契约的书面要求，下列哪些说法正确？",
+   "en": "Which statements about the need for writing in insurance contracts are right?"
+  },
+  "st": [
+   {
+    "zh": "1906 年海上保险法令第 22 条要求海上保险以书面订立",
+    "en": "Section 22 of the Marine Insurance Act 1906 requires marine insurance to be in writing"
+   },
+   {
+    "zh": "受 1987 年陆路交通法令管制的车险，须有书面文件",
+    "en": "Motor insurance under the Road Transport Act 1987 needs a written document"
+   },
+   {
+    "zh": "保险证书还没递交，车险保单已经有效",
+    "en": "A motor policy is effective even before the certificate is delivered"
+   },
+   {
+    "zh": "临时保单可以不理会标准保单条款",
+    "en": "A cover note may ignore the standard policy terms"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "海上保险和车险都须有书面文件。车险保单要等保险证书以规定形式签发并递交后才有效；临时保单也受标准条款约束。",
+   "en": "Marine and motor insurance both need written documents. A motor policy takes effect only when the certificate is issued in the set form and delivered. A cover note follows the standard terms."
+  },
+  "x": [
+   null,
+   {
+    "zh": "III 不对：证书递交后保单才有效；而且漏了 II。",
+    "en": "III is wrong. The policy takes effect once the certificate is delivered. II is also missing."
+   },
+   {
+    "zh": "III 和 IV 都不对，而且漏了 I。",
+    "en": "III and IV are both wrong, and I is missing."
+   },
+   {
+    "zh": "III 和 IV 都不对。",
+    "en": "III and IV are both wrong."
+   }
+  ]
+ },
+ {
+  "id": "ch08-041",
+  "sec": "8.10.3",
+  "pg": 54,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "拉惹更新了车险，保险公司也把电子临时保单传给了陆路交通局，但他的路税更新没有获批。最可能的原因是什么？",
+   "en": "Raja has renewed his motor insurance and the insurer has sent the electronic cover note to the Road Transport Department, yet his road tax renewal is refused. What is the most likely reason?"
+  },
+  "o": [
+   {
+    "zh": "他没有交出纸本临时保单",
+    "en": "He did not hand in a paper cover note"
+   },
+   {
+    "zh": "他还有传票没有还清",
+    "en": "He still has unpaid summonses"
+   },
+   {
+    "zh": "他没有收到更新通知",
+    "en": "He did not receive a renewal notice"
+   },
+   {
+    "zh": "他的保单没有盖印花税章",
+    "en": "His policy has not been stamped"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保障已经传到陆路交通局，但有未还传票的申请无法获得批准。",
+   "en": "The cover has reached the department, but an application with unpaid summonses will not be approved."
+  },
+  "x": [
+   {
+    "zh": "自 2005 年起，电子系统已经取代纸本的车险临时保单。",
+    "en": "Since 2005 the electronic system has replaced the paper motor cover note."
+   },
+   null,
+   {
+    "zh": "他已经更新了车险，有没有收到通知都不影响。",
+    "en": "He has already renewed, so the notice makes no difference."
+   },
+   {
+    "zh": "盖章关系到保单能否在法庭上作证明文件，与路税申请无关。",
+    "en": "Stamping decides whether a policy can be used as evidence in court. It has nothing to do with road tax."
+   }
+  ]
+ },
+ {
+  "id": "ch08-042",
+  "sec": "8.10.4",
+  "pg": 54,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "库玛取消车险保单后，发现保险证书在搬家时遗失了，无法交还。他应该怎样做？",
+   "en": "Kumar cancels his motor policy, then finds the certificate was lost when he moved house, so he cannot return it. What must he do?"
+  },
+  "o": [
+   {
+    "zh": "等保险公司追问时才说明",
+    "en": "Wait until the insurer asks about it"
+   },
+   {
+    "zh": "付印花税，再申请一张证书",
+    "en": "Pay stamp duty and apply for another certificate"
+   },
+   {
+    "zh": "就证书遗失作出法定声明",
+    "en": "Make a statutory declaration that it is lost"
+   },
+   {
+    "zh": "不用理会，因为保单已取消",
+    "en": "Nothing, because the policy is cancelled"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "取消保单后要在 7 天内交还证书。证书遗失或损毁，就必须作出法定声明，否则即属犯罪。",
+   "en": "The certificate must be returned within 7 days of cancellation. If it is lost or destroyed, a statutory declaration is required. Failing that is an offence."
+  },
+  "x": [
+   {
+    "zh": "法令要他主动处理，拖延可能构成犯罪。",
+    "en": "The law puts the duty on him. Delay may be an offence."
+   },
+   {
+    "zh": "保单已取消，课本没有要求他补领证书。",
+    "en": "The policy is cancelled, and the book asks for no replacement certificate."
+   },
+   null,
+   {
+    "zh": "正因为保单取消了，才有交还证书或作声明的责任。",
+    "en": "The cancellation is exactly what creates the duty to return it or declare."
+   }
+  ]
+ },
+ {
+  "id": "ch08-043",
+  "sec": "8.10.4",
+  "pg": 54,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "关于保险证书，下列哪些说法正确？",
+   "en": "Which statements about certificates of insurance are right?"
+  },
+  "st": [
+   {
+    "zh": "车险证书须按 1987 年陆路交通法令缮发和递交",
+    "en": "A motor certificate must be issued and delivered under the Road Transport Act 1987"
+   },
+   {
+    "zh": "取消车险保单后，有 14 天时间交还证书",
+    "en": "After a motor policy is cancelled, there are 14 days to return the certificate"
+   },
+   {
+    "zh": "取消车险保单后，保单持有人既不交还证书，也不作法定声明，即属犯罪",
+    "en": "After a motor policy is cancelled, a policyholder who neither returns the certificate nor makes a statutory declaration commits an offence"
+   },
+   {
+    "zh": "海上保险交易不使用保险证书",
+    "en": "Certificates are not used in marine insurance"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II 和 IV",
+    "en": "II and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "I 和 III 正确。交还期限是 7 天，不是 14 天；海上开放保险也会使用证书。",
+   "en": "I and III are right. The time limit is 7 days, not 14, and marine open covers do use certificates."
+  },
+  "x": [
+   {
+    "zh": "II 不对：期限是 7 天；而且漏了 III。",
+    "en": "II is wrong, as the limit is 7 days. III is also missing."
+   },
+   null,
+   {
+    "zh": "II 和 IV 都不对。",
+    "en": "II and IV are both wrong."
+   },
+   {
+    "zh": "IV 不对：海上开放保险使用证书。",
+    "en": "IV is wrong. Marine open covers use certificates."
+   }
+  ]
+ },
+ {
+  "id": "ch08-044",
+  "sec": "8.10.5",
+  "pg": 54,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "保单和保险契约是什么关系？",
+   "en": "How does the policy relate to the insurance contract?"
+  },
+  "o": [
+   {
+    "zh": "保单就是保险契约本身",
+    "en": "The policy is the contract itself"
+   },
+   {
+    "zh": "保单只是投保时的申请表",
+    "en": "The policy is only an application form"
+   },
+   {
+    "zh": "保单取代了双方的契约",
+    "en": "The policy replaces the contract"
+   },
+   {
+    "zh": "保单是契约的书面证据",
+    "en": "The policy is written evidence of the contract"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "契约是双方的协议；保单由保险公司草拟，用书面证明这项协议。",
+   "en": "The contract is the agreement between the parties. The policy, drawn up by the insurer, is written proof of it."
+  },
+  "x": [
+   {
+    "zh": "课本明确说明保单不是契约，只是它的证据。",
+    "en": "The book is clear that the policy is not the contract, only evidence of it."
+   },
+   {
+    "zh": "投保时填写的是要保书。",
+    "en": "The form used to apply is the proposal form."
+   },
+   {
+    "zh": "契约继续存在，保单只是证明它。",
+    "en": "The contract still exists. The policy only proves it."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-045",
+  "sec": "8.10.5",
+  "pg": 54,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "一份保单没有按印花税法令盖章，会有什么后果？",
+   "en": "What follows if a policy is not stamped as the Stamp Act requires?"
+  },
+  "o": [
+   {
+    "zh": "不能在法庭上作为证明文件",
+    "en": "It cannot be used as evidence in court"
+   },
+   {
+    "zh": "投保人要重新填写要保书",
+    "en": "The policyholder must fill in a new proposal form"
+   },
+   {
+    "zh": "保单持有人须在 7 天内交还",
+    "en": "The policyholder must return it within 7 days"
+   },
+   {
+    "zh": "保险公司要退还全部保费",
+    "en": "The insurer must refund the whole premium"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "保单必须依印花税法令盖章，才能在法庭上作为证明文件。",
+   "en": "A policy must be stamped under the Stamp Act before it can serve as evidence in court."
+  },
+  "x": [
+   null,
+   {
+    "zh": "要保书用来评估风险，与盖章无关。",
+    "en": "The proposal form is for assessing risk and has nothing to do with stamping."
+   },
+   {
+    "zh": "7 天是取消车险后交还保险证书的期限。",
+    "en": "7 days is the time to return a motor certificate after cancellation."
+   },
+   {
+    "zh": "课本没有说未盖章就要退还保费。",
+    "en": "The book does not require a refund for an unstamped policy."
+   }
+  ]
+ },
+ {
+  "id": "ch08-046",
+  "sec": "8.10.5",
+  "pg": 54,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "哪一类保险受保费率表管制，保险公司有责任采用表中规定的标准保单措辞？",
+   "en": "Which class is under a tariff, so the insurer must use the standard policy wording it sets?"
+  },
+  "o": [
+   {
+    "zh": "盗窃保险",
+    "en": "Burglary insurance"
+   },
+   {
+    "zh": "承包商全险",
+    "en": "Contractors' all risks"
+   },
+   {
+    "zh": "个人意外保险",
+    "en": "Personal accident insurance"
+   },
+   {
+    "zh": "火险",
+    "en": "Fire insurance"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "课本举出的例子是火险和车险，两者都有保费率表和标准保单措辞。",
+   "en": "The book's examples are fire and motor. Both have a tariff and standard policy wording."
+  },
+  "x": [
+   {
+    "zh": "课本只列出车险和火险有保费率表。",
+    "en": "The book lists tariffs only for motor and fire."
+   },
+   {
+    "zh": "课本没有把承包商全险列为受费率表管制。",
+    "en": "The book does not list contractors' all risks as a tariff class."
+   },
+   {
+    "zh": "课本没有把个人意外列为受费率表管制。",
+    "en": "The book does not list personal accident as a tariff class."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-047",
+  "sec": "8.10.6",
+  "pg": 54,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "大部分普通保险契约有效期一年，每年更新。下列哪一种**不是**这样？",
+   "en": "Most general insurance contracts last one year and are renewed annually. Which of these is **NOT** like that?"
+  },
+  "o": [
+   {
+    "zh": "私家车保险",
+    "en": "Private car insurance"
+   },
+   {
+    "zh": "海上货物保险",
+    "en": "Marine cargo insurance"
+   },
+   {
+    "zh": "店铺盗窃保险",
+    "en": "Shop burglary insurance"
+   },
+   {
+    "zh": "店铺火灾保险",
+    "en": "Shop fire insurance"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "课本列出的例外是承包商和建筑全险，以及海上货物保险。",
+   "en": "The exceptions in the book are contractors' and erection all risks, and marine cargo."
+  },
+  "x": [
+   {
+    "zh": "车险一般每年更新。",
+    "en": "Motor cover is normally renewed each year."
+   },
+   null,
+   {
+    "zh": "盗窃保险不在例外之列。",
+    "en": "Burglary is not among the exceptions."
+   },
+   {
+    "zh": "火险不在例外之列。",
+    "en": "Fire is not among the exceptions."
+   }
+  ]
+ },
+ {
+  "id": "ch08-048",
+  "sec": "8.10.6",
+  "pg": 55,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "下列哪一项**不是**课本列出的更新通知内容？",
+   "en": "Which of these is **NOT** among the contents of a renewal notice listed in the book?"
+  },
+  "o": [
+   {
+    "zh": "保单号码",
+    "en": "Policy number"
+   },
+   {
+    "zh": "到期日期",
+    "en": "Expiry date"
+   },
+   {
+    "zh": "过去的索赔记录",
+    "en": "Past claims record"
+   },
+   {
+    "zh": "现有保额及保费",
+    "en": "Current sum insured and premium"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "更新通知载明投保人姓名、保单号码、到期日期、现有保额及保费，没有提到过去的索赔。",
+   "en": "A renewal notice shows the policyholder's name, policy number, expiry date, and current sum insured and premium. Past claims are not mentioned."
+  },
+  "x": [
+   {
+    "zh": "通知会写明是哪一份保单。",
+    "en": "The notice says which policy it is about."
+   },
+   {
+    "zh": "提醒客户到期日，正是通知的目的。",
+    "en": "Reminding the client of the expiry date is the point of the notice."
+   },
+   null,
+   {
+    "zh": "客户可以借此检讨保额是否足够。",
+    "en": "It lets the client check whether the sum insured is enough."
+   }
+  ]
+ },
+ {
+  "id": "ch08-049",
+  "sec": "8.10.6",
+  "pg": 54,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "林女士的火险在 6 月到期，保险公司没有发出更新通知，她也忘了更新。7 月店铺失火。哪一项说法正确？",
+   "en": "Madam Lim's fire policy expired in June. The insurer sent no renewal notice and she forgot to renew. Her shop burns in July. Which statement is right?"
+  },
+  "o": [
+   {
+    "zh": "公司违反了法律，必须照样赔偿",
+    "en": "The insurer broke the law and must still pay"
+   },
+   {
+    "zh": "没有通知，保单就自动延长一年",
+    "en": "With no notice, the policy runs on for a year"
+   },
+   {
+    "zh": "双方都有疏忽，公司要赔一半",
+    "en": "Both were careless, so the insurer pays half"
+   },
+   {
+    "zh": "公司没有法律义务通知她到期",
+    "en": "The insurer had no legal duty to tell her"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "发出更新通知只是留住客户的做法，不是法律义务。保单在 6 月到期又没有更新，7 月就没有保障。",
+   "en": "Sending a renewal notice is a way to keep customers, not a legal duty. The policy expired in June and was not renewed, so there was no cover in July."
+  },
+  "x": [
+   {
+    "zh": "课本说明保险公司没有法律义务发出通知。",
+    "en": "The book says the insurer has no legal duty to notify."
+   },
+   {
+    "zh": "契约有效期一年，必须更新才会继续。",
+    "en": "The contract lasts one year and continues only if renewed."
+   },
+   {
+    "zh": "保单已经到期，没有契约可以按比例赔偿。",
+    "en": "The policy had expired, so there is no contract under which to pay any share."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-050",
+  "sec": "8.10.6",
+  "pg": 55,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "美玲更新火险时，店铺后面已经改为存放油漆和溶剂。她需要告诉保险公司吗？",
+   "en": "When Mei Ling renews her fire policy, the back of her shop is now used to store paint and solvents. Must she tell the insurer?"
+  },
+  "o": [
+   {
+    "zh": "需要，因为更新犹如订立新契约",
+    "en": "Yes, because renewal is like a new contract"
+   },
+   {
+    "zh": "不需要，因为第一次投保时已填要保书",
+    "en": "No, because she filled in a proposal form at the start"
+   },
+   {
+    "zh": "不需要，因为只有公司要守至高真诚",
+    "en": "No, because only the insurer owes utmost good faith"
+   },
+   {
+    "zh": "需要，但可以等到索赔时才说",
+    "en": "Yes, but she can wait until she claims"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "更新时双方都要遵守至高真诚。风险有重要改变，她必须透露，让公司重新评估并调整保费率。",
+   "en": "Both sides owe utmost good faith at renewal. She must disclose the material change so the insurer can reassess the risk and the rate."
+  },
+  "x": [
+   null,
+   {
+    "zh": "当时的答案已经过时，风险改变了就要再透露。",
+    "en": "Those answers are out of date. A changed risk must be disclosed again."
+   },
+   {
+    "zh": "投保人和保险公司双方都要遵守。",
+    "en": "Both the policyholder and the insurer owe it."
+   },
+   {
+    "zh": "必须在更新时透露，公司才可以重新评估。",
+    "en": "She must disclose at renewal so the insurer can reassess."
+   }
+  ]
+ },
+ {
+  "id": "ch08-051",
+  "sec": "8.10.6",
+  "pg": 55,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "更新建筑物保险时，没有按市价或重置价值调整保额，造成保险不足额。索赔时会采用哪一个原则？",
+   "en": "At renewal a building's sum insured is not adjusted to market or reinstatement value, so it is under-insured. Which principle applies to a claim?"
+  },
+  "o": [
+   {
+    "zh": "代位求偿",
+    "en": "Subrogation"
+   },
+   {
+    "zh": "均分",
+    "en": "Average"
+   },
+   {
+    "zh": "近因",
+    "en": "Proximate cause"
+   },
+   {
+    "zh": "保险利益",
+    "en": "Insurable interest"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保险不足额时会采用“均分”原则，投保人要自己承担一部分损失。",
+   "en": "Under-insurance brings in the principle of average, so the policyholder bears part of the loss."
+  },
+  "x": [
+   {
+    "zh": "代位求偿是公司赔偿后，向有责任的第三者追讨。",
+    "en": "Subrogation lets the insurer, after paying, recover from a third party at fault."
+   },
+   null,
+   {
+    "zh": "近因用来找出造成损失的主要原因。",
+    "en": "Proximate cause finds the main cause of a loss."
+   },
+   {
+    "zh": "保险利益看投保人与财产的关系，和保额多少无关。",
+    "en": "Insurable interest is about the link to the property, not the size of the sum insured."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch08-052",
+  "sec": "8.10.7",
+  "pg": 55,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "顺发公司更新盗窃保险，条款和原来的契约完全一样。保险公司通常发出哪一份文件来证实更新？",
+   "en": "Soon Fatt Company renews its burglary policy on exactly the same terms as the original contract. Which document does the insurer usually issue to confirm the renewal?"
+  },
+  "o": [
+   {
+    "zh": "新的保单",
+    "en": "A new policy"
+   },
+   {
+    "zh": "临时保单",
+    "en": "A cover note"
+   },
+   {
+    "zh": "更新证书",
+    "en": "A renewal certificate"
+   },
+   {
+    "zh": "更新通知",
+    "en": "A renewal notice"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "照原来的契约更新，公司通常发出更新证书，所含资料和保单附表相同。",
+   "en": "When cover is renewed on the original terms, the insurer usually issues a renewal certificate with the same details as the policy schedule."
+  },
+  "x": [
+   {
+    "zh": "更新后的条款不同，才需要发出新的保单。",
+    "en": "A new policy is needed only when the renewed terms differ."
+   },
+   {
+    "zh": "临时保单用在等待保单签发的时候。",
+    "en": "A cover note is for the wait before a policy is issued."
+   },
+   null,
+   {
+    "zh": "更新通知在到期前发出，只是提醒，不能证实已经更新。",
+    "en": "A renewal notice goes out before expiry. It is a reminder and does not confirm renewal."
+   }
+  ]
+ },
+ {
+  "id": "ch08-053",
+  "sec": "8.8",
+  "pg": 52,
+  "kind": "not",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "一间店屋投保火险。按图表 8-3，下列哪一项**不是**火险列出的因素？",
+   "en": "A shophouse is to be insured against fire. In Table 8-3, which of these is **NOT** a factor listed for fire insurance?"
+  },
+  "o": [
+   {
+    "zh": "店里的货物是否笨重",
+    "en": "Whether the stock is heavy and bulky"
+   },
+   {
+    "zh": "店里经营的是什么行业",
+    "en": "The trade carried on in the shop"
+   },
+   {
+    "zh": "店屋属于哪一种建筑物",
+    "en": "The type of building it is"
+   },
+   {
+    "zh": "店里装有哪些灭火装置",
+    "en": "The fire appliances installed in the shop"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "货物是否笨重，影响盗贼能不能搬走，是盗窃保险的考虑因素。其余三项都是火险的费率因子。",
+   "en": "Whether goods are heavy and bulky affects how easily a thief can take them, so it belongs to burglary insurance. The other three are fire rating factors."
+  },
+  "x": [
+   null,
+   {
+    "zh": "行业或职业是火险的费率因子。",
+    "en": "Trade or occupation is a fire rating factor."
+   },
+   {
+    "zh": "建筑物种类是火险的费率因子。",
+    "en": "The type of building is a fire rating factor."
+   },
+   {
+    "zh": "所安装的灭火装置是火险的费率因子。",
+    "en": "The fire appliances installed are a fire rating factor."
+   }
+  ]
+ },
+ {
+  "id": "ch08-054",
+  "sec": "8.10.1",
+  "pg": 53,
+  "kind": "not",
+  "level": 2,
+  "past": [
+   "C1"
+  ],
+  "q": {
+   "zh": "核保员要先掌握风险资料，才决定是否承保。下列哪一项**不是**这类资料的来源？",
+   "en": "An underwriter needs facts about a risk before deciding whether to accept it. Which of these is **NOT** a source of such facts?"
+  },
+  "o": [
+   {
+    "zh": "投保人在要保书上的答案",
+    "en": "The proposer's answers on the proposal form"
+   },
+   {
+    "zh": "投保人应要求补充的说明",
+    "en": "Further details the proposer gives on request"
+   },
+   {
+    "zh": "海运货物的发票和订购单",
+    "en": "Invoices and purchase orders for sea cargo"
+   },
+   {
+    "zh": "承保后发出的车辆保险证书",
+    "en": "The motor certificate issued once cover is given"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "车辆保险证书证明已有车险保障，是决定承保之后才发出的。其余三项都在决定之前提供资料。",
+   "en": "A motor certificate proves that cover exists and is issued after the decision to accept. The other three give facts before the decision."
+  },
+  "x": [
+   {
+    "zh": "要保书就是用问卷收集风险资料的文件。",
+    "en": "The proposal form is the questionnaire used to gather facts about the risk."
+   },
+   {
+    "zh": "核保员有需要时，可以要求投保人提供更多资料。",
+    "en": "The underwriter may ask the proposer for more information when needed."
+   },
+   {
+    "zh": "海上货物保险不用要保书，靠货运单据取得资料。",
+    "en": "Marine cargo uses no proposal form and relies on shipping papers for the facts."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-055",
+  "sec": "8.10.2",
+  "pg": 54,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "林小姐的车险获得保险公司接受，保费也已付清，但保险证书还没有签发。按 1987 年陆路交通法令第 91 条第（4）节，她的保单什么时候才有效？",
+   "en": "An insurer accepts Ms Lim's motor insurance and she has paid the premium, but no certificate has been issued. Under section 91(4) of the Road Transport Act 1987, when does her policy take effect?"
+  },
+  "o": [
+   {
+    "zh": "保险公司答应承保的那一刻",
+    "en": "The moment the insurer agreed to cover her"
+   },
+   {
+    "zh": "她全额付清保费的那一刻",
+    "en": "The moment she paid the premium in full"
+   },
+   {
+    "zh": "她到陆路交通局更新路税时",
+    "en": "When she renews the road tax at JPJ"
+   },
+   {
+    "zh": "证书按规定签发并递交给她时",
+    "en": "When the certificate is duly issued and delivered to her"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "第（4）节的意思是，要等保险证书按规定格式签发，并交到保单持有人手上，车险保单才有效。",
+   "en": "Subsection (4) says a motor policy takes effect only when the certificate is issued in the set form and delivered to the policyholder."
+  },
+  "x": [
+   {
+    "zh": "只是答应承保还不够，法令要求签发并递交证书。",
+    "en": "Agreement alone is not enough. The Act requires the certificate to be issued and delivered."
+   },
+   {
+    "zh": "先付保费是另一项规定，不能代替递交证书。",
+    "en": "Paying first is a separate rule and does not replace delivery of the certificate."
+   },
+   {
+    "zh": "更新路税时要出示保险，但这不是保单生效的条件。",
+    "en": "Insurance must be shown to renew road tax, but that is not what makes the policy effective."
+   },
+   null
+  ]
+ }
+]

@@ -1,0 +1,3207 @@
+[
+ {
+  "id": "ch06-001",
+  "sec": "6.1",
+  "pg": 124,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "马来西亚的 MHIT 行业由哪两个机构监管？",
+   "en": "Which two bodies regulate the MHIT industry in Malaysia?"
+  },
+  "o": [
+   {
+    "zh": "国家银行和证券委员会",
+    "en": "Bank Negara Malaysia and the Securities Commission"
+   },
+   {
+    "zh": "国家银行和卫生部",
+    "en": "Bank Negara Malaysia and the Ministry of Health"
+   },
+   {
+    "zh": "卫生部和财政部",
+    "en": "The Ministry of Health and the Ministry of Finance"
+   },
+   {
+    "zh": "卫生部和人力资源部",
+    "en": "The Ministry of Health and the Ministry of Human Resources"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "MHIT 既是保险，也牵涉医疗服务，所以由国家银行和卫生部监管。",
+   "en": "MHIT is both insurance and healthcare, so Bank Negara Malaysia and the Ministry of Health regulate it."
+  },
+  "x": [
+   {
+    "zh": "证券委员会监管资本市场，不是 MHIT。",
+    "en": "The Securities Commission regulates the capital market, not MHIT."
+   },
+   null,
+   {
+    "zh": "漏了国家银行；财政部不是课本所列的监管机构。",
+    "en": "This misses Bank Negara Malaysia. The Ministry of Finance is not named as a regulator."
+   },
+   {
+    "zh": "漏了国家银行；人力资源部管的是劳工事务。",
+    "en": "This misses Bank Negara Malaysia. The Ministry of Human Resources handles labour matters."
+   }
+  ]
+ },
+ {
+  "id": "ch06-002",
+  "sec": "6.1",
+  "pg": 124,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "下列哪些因素推高了医疗服务的使用率和理赔金额？",
+   "en": "Which of these have pushed up the use of medical services and the amount of claims?"
+  },
+  "st": [
+   {
+    "zh": "非传染性疾病增加",
+    "en": "More non-communicable disease"
+   },
+   {
+    "zh": "私人医疗服务增长",
+    "en": "Growth of private healthcare"
+   },
+   {
+    "zh": "医疗通胀不断升级",
+    "en": "Rising medical inflation"
+   },
+   {
+    "zh": "持牌保险公司的数目减少",
+    "en": "Fewer licensed insurers"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "疾病、私人医疗和医疗通胀三项同时上升，令使用率和理赔额增加。",
+   "en": "Illness, private healthcare and medical inflation have all gone up, raising both usage and claims."
+  },
+  "x": [
+   null,
+   {
+    "zh": "漏了 I：非传染性疾病增加也是原因。",
+    "en": "This misses I. More non-communicable disease is also a cause."
+   },
+   {
+    "zh": "IV 不是课本所列的因素，而且漏了 II。",
+    "en": "IV is not one of the factors, and II is missing."
+   },
+   {
+    "zh": "IV 不是课本所列的因素。",
+    "en": "IV is not one of the factors."
+   }
+  ]
+ },
+ {
+  "id": "ch06-003",
+  "sec": "6.1",
+  "pg": 124,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "购买 MHIT 保单的主要作用是什么？",
+   "en": "What is the main purpose of buying an MHIT policy?"
+  },
+  "o": [
+   {
+    "zh": "在受保人死亡时付给家人一笔保险金",
+    "en": "To pay the family a sum when the insured dies"
+   },
+   {
+    "zh": "赔偿因疏忽而令他人受伤的医疗费用",
+    "en": "To pay medical costs of people you injure by negligence"
+   },
+   {
+    "zh": "在退休之后每月提供固定的养老金",
+    "en": "To provide a fixed monthly pension after retirement"
+   },
+   {
+    "zh": "应付因疾病而来的医疗或住院费用",
+    "en": "To meet medical or hospital costs caused by illness"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "MHIT 承保因疾病或体弱而来的医疗、手术或住院费用，减轻财务负担。",
+   "en": "MHIT covers medical, surgical or hospital costs caused by illness or infirmity, easing the financial burden."
+  },
+  "x": [
+   {
+    "zh": "死亡时付保险金是人寿保险的作用。",
+    "en": "Paying a sum on death is what life insurance does."
+   },
+   {
+    "zh": "对他人的法律赔偿属于责任保险。",
+    "en": "Damages owed to others belong to liability insurance."
+   },
+   {
+    "zh": "退休后的定期收入来自年金类产品。",
+    "en": "Regular retirement income comes from annuity products."
+   },
+   null
+  ],
+  "past": [
+   "T1"
+  ]
+ },
+ {
+  "id": "ch06-004",
+  "sec": "6.1.2",
+  "pg": 124,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "修订后的 MHIT 指南引入“免费阅览期”。这段期间至少有多长？",
+   "en": "The revised MHIT guidelines brought in a free-look period. How long is it at least?"
+  },
+  "o": [
+   {
+    "zh": "7 天",
+    "en": "7 days"
+   },
+   {
+    "zh": "10 天",
+    "en": "10 days"
+   },
+   {
+    "zh": "15 天",
+    "en": "15 days"
+   },
+   {
+    "zh": "30 天",
+    "en": "30 days"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "消费者有至少 15 天查看新保单是否适合自己。",
+   "en": "Customers have at least 15 days to check whether the new policy suits them."
+  },
+  "x": [
+   {
+    "zh": "7 天少于规定的最短期间。",
+    "en": "7 days is less than the minimum."
+   },
+   {
+    "zh": "10 天仍然少于规定的最短期间。",
+    "en": "10 days is still less than the minimum."
+   },
+   null,
+   {
+    "zh": "30 天是医疗报销保险的一般等待期。",
+    "en": "30 days is the general waiting period for medical reimbursement."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch06-005",
+  "sec": "6.1.2",
+  "pg": 124,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "修订后的 MHIT 指南怎样改变保单的“额外等待期”？",
+   "en": "How did the revised MHIT guidelines change the additional waiting period?"
+  },
+  "o": [
+   {
+    "zh": "由 12 个月减到 120 天",
+    "en": "Cut from 12 months to 120 days"
+   },
+   {
+    "zh": "由 120 天减到 30 天",
+    "en": "Cut from 120 days to 30 days"
+   },
+   {
+    "zh": "由 24 个月减到 12 个月",
+    "en": "Cut from 24 months to 12 months"
+   },
+   {
+    "zh": "由 60 天减到 30 天",
+    "en": "Cut from 60 days to 30 days"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "额外等待期由 12 个月缩短到 120 天，保单持有人可以较早享用利益。",
+   "en": "It was cut from 12 months to 120 days, so policy owners can use the benefits sooner."
+  },
+  "x": [
+   null,
+   {
+    "zh": "120 天是修订后的期限，不是修订前的。",
+    "en": "120 days is the period after the change, not before it."
+   },
+   {
+    "zh": "12 个月是修订前的期限。",
+    "en": "12 months was the period before the change."
+   },
+   {
+    "zh": "60 天和 30 天是重大疾病保险等待期的数字。",
+    "en": "60 and 30 days are the figures for critical illness waiting periods."
+   }
+  ]
+ },
+ {
+  "id": "ch06-006",
+  "sec": "6.1.2",
+  "pg": 125,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "珊蒂的 MHIT 保单去年索赔两次。保险公司以“曾经索赔”为唯一理由拒绝续保。按修订后的指南，这样做可以吗？",
+   "en": "Shanti claimed twice on her MHIT policy last year. The insurer refuses renewal for one reason only: she has claimed before. Do the revised guidelines allow this?"
+  },
+  "o": [
+   {
+    "zh": "可以，只要提早书面通知她",
+    "en": "Yes, if it gives early written notice"
+   },
+   {
+    "zh": "不可以，以往索赔不能是唯一理由",
+    "en": "No, past claims cannot be the only reason"
+   },
+   {
+    "zh": "可以，索赔两次已超过指南的上限",
+    "en": "Yes, two claims exceed the guideline limit"
+   },
+   {
+    "zh": "不可以，保险公司永远不能拒绝续保",
+    "en": "No, an insurer can never refuse renewal"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "指南禁止只因以往的索赔而拒绝续保，但保险公司仍可考虑其他相关的核保因素。",
+   "en": "The guidelines ban refusal based only on past claims, though other relevant underwriting factors may still be considered."
+  },
+  "x": [
+   {
+    "zh": "书面通知是程序，不能补救不被允许的理由。",
+    "en": "Notice is a procedure. It does not cure a reason that is not allowed."
+   },
+   null,
+   {
+    "zh": "指南没有订下索赔次数的上限。",
+    "en": "The guidelines set no limit on the number of claims."
+   },
+   {
+    "zh": "说得太绝对：有其他相关核保因素时，仍可能不续保。",
+    "en": "Too absolute. Renewal may still be refused for other relevant underwriting factors."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch06-007",
+  "sec": "6.1.2",
+  "pg": 125,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "下列哪些是修订后的 MHIT 指南带来的改进？",
+   "en": "Which of these improvements came with the revised MHIT guidelines?"
+  },
+  "st": [
+   {
+    "zh": "采用更一致的定义，方便比较产品",
+    "en": "More consistent definitions, so products can be compared"
+   },
+   {
+    "zh": "限制共同支付条款",
+    "en": "Limits on co-payment clauses"
+   },
+   {
+    "zh": "对高风险的人可以无限制地加收附加费",
+    "en": "Unlimited loadings on high-risk people"
+   },
+   {
+    "zh": "销售时清楚透露保单的主要特征",
+    "en": "Clear disclosure of key policy features at the point of sale"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "定义统一、限制共同支付、清楚透露都是保护消费者的改进。附加费则要按投资组合的经验缓和。",
+   "en": "Standard definitions, limits on co-payment and clear disclosure all protect consumers. Loadings must be moderated by portfolio experience."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：销售时的透露也是其中一项。",
+    "en": "This misses IV. Disclosure at the point of sale is also included."
+   },
+   {
+    "zh": "III 错误：附加费必须缓和，而且漏了 II。",
+    "en": "III is wrong, as loadings must be moderated, and II is missing."
+   },
+   null,
+   {
+    "zh": "III 错误：不可以无限制地加收附加费。",
+    "en": "III is wrong. Loadings may not be unlimited."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch06-008",
+  "sec": "6.2",
+  "pg": 126,
+  "kind": "roman",
+  "level": 1,
+  "q": {
+   "zh": "下列哪些属于 MHIT 产品？",
+   "en": "Which of these are MHIT products?"
+  },
+  "st": [
+   {
+    "zh": "长期护理保险",
+    "en": "Long-term care insurance"
+   },
+   {
+    "zh": "牙科保险",
+    "en": "Dental insurance"
+   },
+   {
+    "zh": "定期人寿保险",
+    "en": "Term life insurance"
+   },
+   {
+    "zh": "住院收入保险",
+    "en": "Hospital income insurance"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 IV",
+    "en": "I and IV"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "长期护理、牙科和住院收入都在五种 MHIT 产品之内。定期人寿保险赔的是死亡，不是医疗费用。",
+   "en": "Long-term care, dental and hospital income are among the five MHIT products. Term life pays on death, not for medical costs."
+  },
+  "x": [
+   {
+    "zh": "漏了 II：牙科保险也是 MHIT 产品。",
+    "en": "This misses II. Dental insurance is also an MHIT product."
+   },
+   {
+    "zh": "III 是人寿保险，而且漏了 I 和 IV。",
+    "en": "III is life insurance, and I and IV are missing."
+   },
+   {
+    "zh": "III 定期人寿保险不是 MHIT 产品。",
+    "en": "III, term life insurance, is not an MHIT product."
+   },
+   null
+  ],
+  "past": [
+   "T1"
+  ]
+ },
+ {
+  "id": "ch06-009",
+  "sec": "6.2",
+  "pg": 125,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "郭先生因病丧失工作能力。在他不能工作的期间，MHIT 保单每月付给他 RM3,000。这是哪一种赔付形式？",
+   "en": "Mr Kok cannot work because of illness. While he is unable to work, his MHIT policy pays him RM3,000 a month. Which form of benefit is this?"
+  },
+  "o": [
+   {
+    "zh": "定期津贴或收入流",
+    "en": "A regular allowance or income"
+   },
+   {
+    "zh": "医疗费用报销",
+    "en": "Reimbursement of medical costs"
+   },
+   {
+    "zh": "一次性支付投保额",
+    "en": "A lump sum payment"
+   },
+   {
+    "zh": "退还已缴的保费",
+    "en": "A refund of premiums paid"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "在丧失工作能力的特定时期内定期付款，用来补上收入，属于定期津贴或收入流。",
+   "en": "Regular payments over a period of incapacity replace income. That is a regular allowance or income."
+  },
+  "x": [
+   null,
+   {
+    "zh": "报销要看医疗账单，这里每月付固定金额。",
+    "en": "Reimbursement follows medical bills. Here a fixed amount is paid each month."
+   },
+   {
+    "zh": "一次性支付是一笔付清，不是每月付款。",
+    "en": "A lump sum is paid once, not monthly."
+   },
+   {
+    "zh": "这笔钱是保险利益，不是退保费。",
+    "en": "This money is a policy benefit, not a premium refund."
+   }
+  ],
+  "past": [
+   "T1"
+  ]
+ },
+ {
+  "id": "ch06-010",
+  "sec": "6.2.1a",
+  "pg": 127,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "下列都是医疗报销保险常见的不保事项，**除了**哪一项？",
+   "en": "All of these are common exclusions in medical reimbursement insurance **EXCEPT** which one?"
+  },
+  "o": [
+   {
+    "zh": "美容或整形手术",
+    "en": "Cosmetic or plastic surgery"
+   },
+   {
+    "zh": "重症监护病房费用",
+    "en": "Intensive care unit charges"
+   },
+   {
+    "zh": "怀孕和分娩费用",
+    "en": "Pregnancy and childbirth costs"
+   },
+   {
+    "zh": "参加赛车时受伤",
+    "en": "Injury while motor racing"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "重症监护病房（ICU）属于基本承保范围，不是不保事项。",
+   "en": "The intensive care unit (ICU) is part of basic cover, not an exclusion."
+  },
+  "x": [
+   {
+    "zh": "美容或整形手术是常见的不保事项。",
+    "en": "Cosmetic or plastic surgery is a common exclusion."
+   },
+   null,
+   {
+    "zh": "怀孕和分娩的费用是常见的不保事项。",
+    "en": "Pregnancy and childbirth costs are a common exclusion."
+   },
+   {
+    "zh": "赛车等竞速活动造成的伤病是常见的不保事项。",
+    "en": "Injury or illness from racing is a common exclusion."
+   }
+  ]
+ },
+ {
+  "id": "ch06-011",
+  "sec": "6.2.1a",
+  "pg": 126,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "下列哪些属于医疗报销保险的**基本**承保范围？",
+   "en": "Which of these are part of the **basic** cover in medical reimbursement insurance?"
+  },
+  "st": [
+   {
+    "zh": "麻醉师费用",
+    "en": "Anaesthetist's fees"
+   },
+   {
+    "zh": "海外医疗保障",
+    "en": "Overseas medical cover"
+   },
+   {
+    "zh": "住院前诊断检查",
+    "en": "Pre-hospital diagnostic tests"
+   },
+   {
+    "zh": "手术室费用",
+    "en": "Operating theatre charges"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "麻醉师、住院前诊断检查和手术室都在基本承保范围内。海外医疗保障只是有时承保。",
+   "en": "The anaesthetist, pre-hospital tests and operating theatre are all basic cover. Overseas cover is only sometimes included."
+  },
+  "x": [
+   {
+    "zh": "II 只是有时承保，而且漏了 III 和 IV。",
+    "en": "II is only sometimes covered, and III and IV are missing."
+   },
+   {
+    "zh": "II 只是有时承保，而且漏了 I。",
+    "en": "II is only sometimes covered, and I is missing."
+   },
+   null,
+   {
+    "zh": "II 只是有时承保，不属于基本范围。",
+    "en": "II is only sometimes covered. It is not basic cover."
+   }
+  ]
+ },
+ {
+  "id": "ch06-012",
+  "sec": "6.2.1a",
+  "pg": 127,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "林太太的儿子天生心脏有缺陷。她用儿子的医疗报销保单索赔矫正手术费，被拒绝。保险公司最可能引用哪一项不保事项？",
+   "en": "Madam Lim's son was born with a heart defect. She claims for corrective surgery under his medical reimbursement policy and is refused. Which exclusion did the insurer most likely use?"
+  },
+  "o": [
+   {
+    "zh": "美容或整形手术",
+    "en": "Cosmetic or plastic surgery"
+   },
+   {
+    "zh": "怀孕与分娩费用",
+    "en": "Pregnancy and childbirth costs"
+   },
+   {
+    "zh": "竞速活动引致的伤病",
+    "en": "Injury or illness from racing"
+   },
+   {
+    "zh": "先天性异常或缺陷",
+    "en": "Congenital conditions or defects"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "出生时已有的缺陷是先天性缺陷，是医疗报销保险常见的不保事项。",
+   "en": "A defect present at birth is congenital, a common exclusion in medical reimbursement insurance."
+  },
+  "x": [
+   {
+    "zh": "手术是为了矫正心脏，不是为了美容。",
+    "en": "The surgery corrects the heart. It is not cosmetic."
+   },
+   {
+    "zh": "索赔的是儿子的心脏手术，不是母亲的分娩费用。",
+    "en": "The claim is for the son's heart surgery, not the mother's childbirth."
+   },
+   {
+    "zh": "事件与赛车等活动无关。",
+    "en": "Nothing here involves racing."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-013",
+  "sec": "6.2.1a",
+  "pg": 127,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "蔡女士的医疗卡没有终身限额，年度限额是 RM100,000。今年已赔 RM85,000，她再次住院，合格账单是 RM20,000。今年保险公司最多再赔多少？",
+   "en": "Madam Chua's medical card has no lifetime limit and an annual limit of RM100,000. It has already paid RM85,000 this year. She is admitted again and the eligible bill is RM20,000. What is the most it will still pay this year?"
+  },
+  "o": [
+   {
+    "zh": "RM5,000",
+    "en": "RM5,000"
+   },
+   {
+    "zh": "RM15,000",
+    "en": "RM15,000"
+   },
+   {
+    "zh": "RM20,000",
+    "en": "RM20,000"
+   },
+   {
+    "zh": "RM100,000",
+    "en": "RM100,000"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "年度限额还剩 RM100,000 - RM85,000 = RM15,000。没有终身限额，不会取消年度限额。",
+   "en": "The annual limit left is RM100,000 - RM85,000 = RM15,000. Having no lifetime limit does not remove the annual one."
+  },
+  "x": [
+   {
+    "zh": "RM5,000 是她自己要付的部分。",
+    "en": "RM5,000 is the part she must pay herself."
+   },
+   null,
+   {
+    "zh": "全付会令今年总赔款超过年度限额。",
+    "en": "Paying in full would take this year's total over the annual limit."
+   },
+   {
+    "zh": "这是全年的限额，今年已经用了一部分。",
+    "en": "This is the limit for the whole year, and part of it is used."
+   }
+  ],
+  "past": [
+   "T1"
+  ]
+ },
+ {
+  "id": "ch06-014",
+  "sec": "6.2.1a",
+  "pg": 127,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "一张医疗卡“没有终身限额”，是什么意思？",
+   "en": "What does it mean when a medical card has no lifetime limit?"
+  },
+  "o": [
+   {
+    "zh": "一生索赔再多，保障也不会用完",
+    "en": "Cover is never used up by total lifetime claims"
+   },
+   {
+    "zh": "每一年的赔款都没有金额上限",
+    "en": "There is no cap on the amount paid in any year"
+   },
+   {
+    "zh": "保单上所有的不保事项自动取消",
+    "en": "Every exclusion in the policy is removed"
+   },
+   {
+    "zh": "保单持有人一生不必再付保费",
+    "en": "The policy owner never pays premiums again"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "终身限额限制一生的索赔总额。没有这项限额，保障就不会因一生的索赔总额而耗尽。",
+   "en": "A lifetime limit caps total claims over a lifetime. Without it, cover does not run out because of the total claimed."
+  },
+  "x": [
+   null,
+   {
+    "zh": "每年的上限叫年度限额，是另一项限制。",
+    "en": "The yearly cap is the annual limit, which is separate."
+   },
+   {
+    "zh": "不保事项与终身限额无关，仍然适用。",
+    "en": "Exclusions have nothing to do with the lifetime limit and still apply."
+   },
+   {
+    "zh": "要保单继续有效，仍要缴保费。",
+    "en": "Premiums must still be paid to keep the policy in force."
+   }
+  ],
+  "past": [
+   "T1"
+  ]
+ },
+ {
+  "id": "ch06-015",
+  "sec": "6.2.1e",
+  "pg": 128,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "关于医疗卡的报销方式，下列哪一项说法**不正确**？",
+   "en": "Which statement about how medical cards reimburse is **NOT** correct?"
+  },
+  "o": [
+   {
+    "zh": "全额报销计划的保费通常较高",
+    "en": "Full reimbursement plans usually cost more"
+   },
+   {
+    "zh": "共同支付可以是固定金额或百分比",
+    "en": "Co-payment can be a fixed amount or a percentage"
+   },
+   {
+    "zh": "免赔额越高，保费通常也越高",
+    "en": "The higher the deductible, the higher the premium"
+   },
+   {
+    "zh": "共同支付计划的保费通常较低",
+    "en": "Co-payment plans usually cost less"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "免赔额越高，投保人自己承担越多，所以保费通常越低。",
+   "en": "A higher deductible means the insured bears more, so the premium is usually lower."
+  },
+  "x": [
+   {
+    "zh": "这句正确：保险公司承担全部合格费用，保费通常较高。",
+    "en": "This is correct. The insurer bears all eligible costs, so the premium is usually higher."
+   },
+   {
+    "zh": "这句正确：两种计算方式都可以。",
+    "en": "This is correct. Either form may be used."
+   },
+   null,
+   {
+    "zh": "这句正确：投保人分担费用，保费通常较低。",
+    "en": "This is correct. The insured shares the cost, so the premium is usually lower."
+   }
+  ]
+ },
+ {
+  "id": "ch06-016",
+  "sec": "6.2.1e",
+  "pg": 128,
+  "kind": "calc",
+  "level": 1,
+  "q": {
+   "zh": "一张合格的医疗账单是 RM8,000，保单规定共同支付 10%。保险公司付多少？",
+   "en": "An eligible medical bill is RM8,000 and the policy has a 10% co-payment. How much does the insurer pay?"
+  },
+  "o": [
+   {
+    "zh": "RM800",
+    "en": "RM800"
+   },
+   {
+    "zh": "RM6,400",
+    "en": "RM6,400"
+   },
+   {
+    "zh": "RM7,200",
+    "en": "RM7,200"
+   },
+   {
+    "zh": "RM8,000",
+    "en": "RM8,000"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "投保人付 RM8,000 x 10% = RM800，保险公司付其余的 RM7,200。",
+   "en": "The insured pays RM8,000 x 10% = RM800 and the insurer pays the other RM7,200."
+  },
+  "x": [
+   {
+    "zh": "RM800 是投保人自付的部分。",
+    "en": "RM800 is the insured's share."
+   },
+   {
+    "zh": "RM6,400 是按 20% 共同支付算出来的。",
+    "en": "RM6,400 comes from using a 20% co-payment."
+   },
+   null,
+   {
+    "zh": "RM8,000 是全额报销才会付的金额。",
+    "en": "RM8,000 is what a full reimbursement plan would pay."
+   }
+  ]
+ },
+ {
+  "id": "ch06-017",
+  "sec": "6.2.1e",
+  "pg": 128,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "拉吉夫的医疗保单免赔额是 RM3,000，没有共同支付。他的合格账单是 RM12,500，保险公司付多少？",
+   "en": "Rajiv's medical policy has a RM3,000 deductible and no co-payment. His eligible bill is RM12,500. How much does the insurer pay?"
+  },
+  "o": [
+   {
+    "zh": "RM3,000",
+    "en": "RM3,000"
+   },
+   {
+    "zh": "RM9,500",
+    "en": "RM9,500"
+   },
+   {
+    "zh": "RM12,500",
+    "en": "RM12,500"
+   },
+   {
+    "zh": "RM15,500",
+    "en": "RM15,500"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "拉吉夫先付免赔额，保险公司付超出的部分：RM12,500 - RM3,000 = RM9,500。",
+   "en": "Rajiv pays the deductible first and the insurer pays the rest: RM12,500 - RM3,000 = RM9,500."
+  },
+  "x": [
+   {
+    "zh": "RM3,000 是拉吉夫自付的免赔额。",
+    "en": "RM3,000 is the deductible Rajiv pays himself."
+   },
+   null,
+   {
+    "zh": "没有扣除免赔额。",
+    "en": "This leaves out the deductible."
+   },
+   {
+    "zh": "免赔额应该减去，不是加上去。",
+    "en": "The deductible is subtracted, not added."
+   }
+  ]
+ },
+ {
+  "id": "ch06-018",
+  "sec": "6.2.1e",
+  "pg": 128,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "艾达的医疗保单免赔额是 RM2,000。她这次的合格账单只有 RM1,600。保险公司付多少？",
+   "en": "Aida's medical policy has a RM2,000 deductible. Her eligible bill this time is only RM1,600. How much does the insurer pay?"
+  },
+  "o": [
+   {
+    "zh": "RM0",
+    "en": "RM0"
+   },
+   {
+    "zh": "RM400",
+    "en": "RM400"
+   },
+   {
+    "zh": "RM1,600",
+    "en": "RM1,600"
+   },
+   {
+    "zh": "RM2,000",
+    "en": "RM2,000"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "账单还没达到免赔额，保险公司不必付款，RM1,600 全由艾达自付。",
+   "en": "The bill has not reached the deductible, so the insurer pays nothing and Aida pays the whole RM1,600."
+  },
+  "x": [
+   null,
+   {
+    "zh": "RM400 只是账单与免赔额的差距，不是赔款。",
+    "en": "RM400 is only the gap between the bill and the deductible, not a payment."
+   },
+   {
+    "zh": "RM1,600 是艾达自己付的金额。",
+    "en": "RM1,600 is what Aida pays."
+   },
+   {
+    "zh": "免赔额是投保人要先承担的金额，不是保险公司的赔款。",
+    "en": "The deductible is the amount the insured bears first, not what the insurer pays."
+   }
+  ]
+ },
+ {
+  "id": "ch06-019",
+  "sec": "6.2.1e",
+  "pg": 128,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "一张合格账单是 RM10,000。甲计划要共同支付 20%，乙计划的免赔额是 RM3,000。比较投保人自付的金额，哪一项正确？",
+   "en": "An eligible bill is RM10,000. Plan X has a 20% co-payment and plan Y has a RM3,000 deductible. Comparing what the insured pays, which is correct?"
+  },
+  "o": [
+   {
+    "zh": "乙计划少付 RM1,000",
+    "en": "Plan Y costs RM1,000 less"
+   },
+   {
+    "zh": "两个计划自付一样多",
+    "en": "Both plans cost the same"
+   },
+   {
+    "zh": "甲计划少付 RM2,000",
+    "en": "Plan X costs RM2,000 less"
+   },
+   {
+    "zh": "甲计划少付 RM1,000",
+    "en": "Plan X costs RM1,000 less"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "甲计划自付 RM10,000 x 20% = RM2,000，乙计划自付 RM3,000，甲计划少 RM1,000。",
+   "en": "Plan X costs the insured RM10,000 x 20% = RM2,000 and plan Y costs RM3,000, so plan X is RM1,000 less."
+  },
+  "x": [
+   {
+    "zh": "方向相反：乙计划自付较多。",
+    "en": "This is the wrong way round. Plan Y costs more."
+   },
+   {
+    "zh": "一个是 RM2,000，一个是 RM3,000，并不相同。",
+    "en": "One is RM2,000 and the other RM3,000, so they differ."
+   },
+   {
+    "zh": "RM2,000 是甲计划的自付额，不是两者的差额。",
+    "en": "RM2,000 is the share under plan X, not the difference."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-020",
+  "sec": "6.2.1f",
+  "pg": 129,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "医疗报销保险的一般等待期通常是多久？",
+   "en": "How long is the general waiting period in medical reimbursement insurance, usually?"
+  },
+  "o": [
+   {
+    "zh": "15 天",
+    "en": "15 days"
+   },
+   {
+    "zh": "30 天",
+    "en": "30 days"
+   },
+   {
+    "zh": "60 天",
+    "en": "60 days"
+   },
+   {
+    "zh": "120 天",
+    "en": "120 days"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "一般等待期通常是 30 天，意外受伤则不用等。",
+   "en": "The general waiting period is usually 30 days. Accidental injury has no wait."
+  },
+  "x": [
+   {
+    "zh": "15 天是免费阅览期的最短时间。",
+    "en": "15 days is the minimum free-look period."
+   },
+   null,
+   {
+    "zh": "60 天是某些重大疾病延长了的等待期。",
+    "en": "60 days is the extended waiting period for some critical illnesses."
+   },
+   {
+    "zh": "120 天适用于清单上的特定疾病。",
+    "en": "120 days applies to the listed specified illnesses."
+   }
+  ]
+ },
+ {
+  "id": "ch06-021",
+  "sec": "6.2.1f",
+  "pg": 129,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "何先生的医疗报销保单生效第 10 天，他在槟城遇到车祸，受伤住院。等待期会怎样影响这宗索赔？",
+   "en": "On day 10 of his medical reimbursement policy, Mr Ho is hurt in a road accident in Penang and admitted. How does the waiting period affect his claim?"
+  },
+  "o": [
+   {
+    "zh": "没有影响，意外受伤不受等待期限制",
+    "en": "It has no effect, as accidental injury is exempt"
+   },
+   {
+    "zh": "不能索赔，因为 30 天还没过",
+    "en": "No claim, as 30 days have not passed"
+   },
+   {
+    "zh": "只可索赔一半，因为仍在等待期内",
+    "en": "Half can be claimed, as he is still in the period"
+   },
+   {
+    "zh": "要等到 120 天之后才可索赔",
+    "en": "He must wait until after 120 days to claim"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "一般等待期只针对疾病，不适用于意外造成的伤害。",
+   "en": "The general waiting period is for illness. It does not apply to injury caused by an accident."
+  },
+  "x": [
+   null,
+   {
+    "zh": "30 天的限制针对疾病，不针对意外受伤。",
+    "en": "The 30-day limit is for illness, not accidental injury."
+   },
+   {
+    "zh": "课本没有等待期内赔一半的规定。",
+    "en": "There is no rule to pay half during the waiting period."
+   },
+   {
+    "zh": "120 天限制针对特定疾病，车祸受伤不在其内。",
+    "en": "The 120-day limit is for specified illnesses, not road accident injuries."
+   }
+  ]
+ },
+ {
+  "id": "ch06-022",
+  "sec": "6.2.1f",
+  "pg": 129,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "莫哈末的医疗报销保单生效第 75 天，他首次确诊糖尿病并住院。这次住院可以索赔吗？",
+   "en": "On day 75 of his medical reimbursement policy, Mohamad is diagnosed with diabetes for the first time and admitted. Can he claim for this stay?"
+  },
+  "o": [
+   {
+    "zh": "可以，因为 30 天的等待期已经过了",
+    "en": "Yes, because the 30-day waiting period has passed"
+   },
+   {
+    "zh": "可以，因为投保时他还没有确诊",
+    "en": "Yes, because he had no diagnosis when he applied"
+   },
+   {
+    "zh": "不可以，因为特定疾病的 120 天未满",
+    "en": "No, as the 120-day specified illness limit still applies"
+   },
+   {
+    "zh": "不可以，因为糖尿病永远不受保",
+    "en": "No, because diabetes is never covered"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "糖尿病在特定疾病清单上，头 120 天不保。第 75 天仍在期限内。",
+   "en": "Diabetes is on the specified illness list and is not covered in the first 120 days. Day 75 is still inside that period."
+  },
+  "x": [
+   {
+    "zh": "过了 30 天还不够，糖尿病另受 120 天限制。",
+    "en": "Passing 30 days is not enough. Diabetes also has the 120-day limit."
+   },
+   {
+    "zh": "就算是新确诊，特定疾病在头 120 天内也不保。",
+    "en": "Even a new diagnosis of a specified illness is not covered in the first 120 days."
+   },
+   null,
+   {
+    "zh": "限制只是头 120 天，不是永久不保。",
+    "en": "The limit lasts only for the first 120 days. It is not permanent."
+   }
+  ]
+ },
+ {
+  "id": "ch06-023",
+  "sec": "6.2.1f",
+  "pg": 129,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "许小姐的医疗报销保单在生效第 80 天中断，后来恢复。特定疾病的 120 天限制怎样计算？",
+   "en": "Miss Koh's medical reimbursement policy lapses on day 80 and is later reinstated. How is the 120-day limit for specified illnesses counted?"
+  },
+  "o": [
+   {
+    "zh": "恢复后再等剩下的 40 天",
+    "en": "Wait the remaining 40 days after reinstatement"
+   },
+   {
+    "zh": "从最初的生效日继续计算",
+    "en": "Keep counting from the original start date"
+   },
+   {
+    "zh": "恢复后不再受这项限制",
+    "en": "The limit no longer applies after reinstatement"
+   },
+   {
+    "zh": "从恢复之日重新算 120 天",
+    "en": "Count a new 120 days from reinstatement"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "120 天未满就中断，恢复后要从恢复之日开始计算新的 120 天。",
+   "en": "If cover lapses before 120 days are up, a new 120-day period starts from the reinstatement date."
+  },
+  "x": [
+   {
+    "zh": "之前的 80 天不能带过来，要重新开始。",
+    "en": "The earlier 80 days do not carry over. The count starts again."
+   },
+   {
+    "zh": "起算日变成恢复之日，不是最初的生效日。",
+    "en": "The start of the count moves to the reinstatement date, not the original start."
+   },
+   {
+    "zh": "恢复后限制会再次启用，不会取消。",
+    "en": "The limit applies again after reinstatement. It is not removed."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-024",
+  "sec": "6.2.1f",
+  "pg": 129,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "医疗报销保险的“特定疾病”清单包括下列哪些？",
+   "en": "Which of these are on the specified illness list in medical reimbursement insurance?"
+  },
+  "st": [
+   {
+    "zh": "囊肿",
+    "en": "Cysts"
+   },
+   {
+    "zh": "高血压",
+    "en": "High blood pressure"
+   },
+   {
+    "zh": "痔疮",
+    "en": "Haemorrhoids"
+   },
+   {
+    "zh": "胆道结石",
+    "en": "Biliary stones"
+   }
+  ],
+  "o": [
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "四种都在清单上，保单生效头 120 天不保。骨痛热症不在清单上，只受一般等待期限制。",
+   "en": "All four are listed and not covered in the first 120 days. Dengue fever is not on the list and only the general waiting period applies."
+  },
+  "x": [
+   {
+    "zh": "漏了 I：囊肿也在清单上。",
+    "en": "This misses I. Cysts are listed too."
+   },
+   {
+    "zh": "漏了 III 和 IV。",
+    "en": "This misses III and IV."
+   },
+   {
+    "zh": "漏了 II：高血压也在清单上。",
+    "en": "This misses II. High blood pressure is listed too."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-025",
+  "sec": "6.2.1f",
+  "pg": 128,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不是**保单设定等待期的目的？",
+   "en": "Which of these is **NOT** a purpose of a waiting period?"
+  },
+  "o": [
+   {
+    "zh": "防止逆向选择",
+    "en": "To prevent adverse selection"
+   },
+   {
+    "zh": "取代投保时的医疗核保",
+    "en": "To replace medical underwriting"
+   },
+   {
+    "zh": "鼓励人在健康时尽早投保",
+    "en": "To encourage buying early while healthy"
+   },
+   {
+    "zh": "帮助保险公司管理成本",
+    "en": "To help the insurer manage costs"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "等待期的四个目的是防止逆向选择、鼓励尽早购买、管理成本和保持可持续性。申请时仍要核保。",
+   "en": "The four purposes are preventing adverse selection, encouraging early purchase, managing costs and staying sustainable. Applicants are still underwritten."
+  },
+  "x": [
+   {
+    "zh": "这是目的之一：避免有人明知有病才来投保。",
+    "en": "This is one purpose. It deters people who buy only when they know they are ill."
+   },
+   null,
+   {
+    "zh": "这是目的之一：不要等到需要治疗才买。",
+    "en": "This is one purpose. People should not wait until they need treatment."
+   },
+   {
+    "zh": "这是目的之一：平衡保费和索赔。",
+    "en": "This is one purpose. It balances premiums and claims."
+   }
+  ]
+ },
+ {
+  "id": "ch06-026",
+  "sec": "6.2.1g",
+  "pg": 129,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "符先生投保前常有明显的胸痛，但从没看医生，投保时也没提起。保单生效八个月后，他因同一个心脏问题住院。这最可能被当作什么？",
+   "en": "Before buying his policy Mr Foo often had clear chest pain, but he never saw a doctor or mentioned it. Eight months after the policy starts he is admitted for the same heart problem. How is this most likely treated?"
+  },
+  "o": [
+   {
+    "zh": "先天性缺陷",
+    "en": "A congenital defect"
+   },
+   {
+    "zh": "仍在等待期内的疾病",
+    "en": "An illness still in the waiting period"
+   },
+   {
+    "zh": "意外造成的伤害",
+    "en": "An accidental injury"
+   },
+   {
+    "zh": "已有疾病",
+    "en": "A pre-existing condition"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "投保前已有明显的症状，一个理性的人会察觉，所以他被视为有合理了解。看没看医生并不重要。",
+   "en": "He had clear symptoms before the policy, which a reasonable person would notice, so he is taken to have reasonable knowledge. Not seeing a doctor makes no difference."
+  },
+  "x": [
+   {
+    "zh": "没有资料显示问题是出生时就有的。",
+    "en": "Nothing shows the problem was present at birth."
+   },
+   {
+    "zh": "八个月已超过 30 天和 120 天。",
+    "en": "Eight months is past both 30 days and 120 days."
+   },
+   {
+    "zh": "心脏问题是疾病，不是意外受伤。",
+    "en": "A heart problem is an illness, not an accidental injury."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-027",
+  "sec": "6.2.1h",
+  "pg": 130,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "保单对某项手术的内部限额是 RM6,000，手术的实际费用是 RM7,500。保单持有人可能要自己付多少？",
+   "en": "A policy has an inner limit of RM6,000 for a procedure, and the actual cost is RM7,500. How much may the policy owner have to pay?"
+  },
+  "o": [
+   {
+    "zh": "RM0",
+    "en": "RM0"
+   },
+   {
+    "zh": "RM1,500",
+    "en": "RM1,500"
+   },
+   {
+    "zh": "RM6,000",
+    "en": "RM6,000"
+   },
+   {
+    "zh": "RM7,500",
+    "en": "RM7,500"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "内部限额是这项手术的赔付上限，差额 RM7,500 - RM6,000 = RM1,500 可能由保单持有人付。",
+   "en": "The inner limit caps what is paid for the procedure. The policy owner may have to pay the difference: RM7,500 - RM6,000 = RM1,500."
+  },
+  "x": [
+   {
+    "zh": "费用超过了限额，所以会有差额要付。",
+    "en": "The cost is over the limit, so there is a difference to pay."
+   },
+   null,
+   {
+    "zh": "RM6,000 是保险公司最多付的金额。",
+    "en": "RM6,000 is the most the insurer pays."
+   },
+   {
+    "zh": "保险公司仍会付限额以内的部分。",
+    "en": "The insurer still pays up to the limit."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch06-028",
+  "sec": "6.2.1h",
+  "pg": 130,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "判断一项收费是否“合理且惯常”时，**不会**考虑下列哪一项？",
+   "en": "Which of these is **NOT** considered when judging if a charge is reasonable and customary?"
+  },
+  "o": [
+   {
+    "zh": "当地的医疗费用水平",
+    "en": "Medical costs in the area"
+   },
+   {
+    "zh": "手术的复杂程度",
+    "en": "How complex the surgery is"
+   },
+   {
+    "zh": "医疗服务提供者的经验",
+    "en": "The provider's experience"
+   },
+   {
+    "zh": "受保人的年度限额还剩多少",
+    "en": "How much annual limit is left"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "标准看的是地区费用、手术复杂性和提供者的经验。年度限额剩多少只决定最多赔多少，不能说明收费是否合理。",
+   "en": "The test looks at area costs, complexity and the provider's experience. The annual limit left only caps the payment. It does not show whether a charge is reasonable."
+  },
+  "x": [
+   {
+    "zh": "不同地区的医疗费用不同，所以会考虑。",
+    "en": "Costs differ by area, so this is considered."
+   },
+   {
+    "zh": "手术越复杂，合理的收费可以越高。",
+    "en": "A more complex operation can justify a higher charge."
+   },
+   {
+    "zh": "提供者的经验是考虑因素之一。",
+    "en": "The provider's experience is one of the factors."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-029",
+  "sec": "6.2.1h",
+  "pg": 130,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "保单写明，某项利益每次住院最多赔 150 天。这是哪一种成本控制措施？",
+   "en": "A policy says a benefit is paid for at most 150 days per hospital stay. Which cost control is this?"
+  },
+  "o": [
+   {
+    "zh": "内部限额",
+    "en": "Inner limit"
+   },
+   {
+    "zh": "手术程序附表",
+    "en": "Schedule of surgical procedures"
+   },
+   {
+    "zh": "最高赔偿期限",
+    "en": "Maximum benefit period"
+   },
+   {
+    "zh": "经验定价",
+    "en": "Experience rating"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "规定一项利益最长可以赔多久，就是最高赔偿期限。",
+   "en": "Setting the longest time a benefit is paid is a maximum benefit period."
+  },
+  "x": [
+   {
+    "zh": "内部限额限制的是某项手术的金额，不是天数。",
+    "en": "An inner limit caps the amount for a procedure, not the number of days."
+   },
+   {
+    "zh": "附表列出各项手术和它们的最高限额。",
+    "en": "The schedule lists procedures and their maximum limits."
+   },
+   null,
+   {
+    "zh": "经验定价是计算团体保费的方法。",
+    "en": "Experience rating is a way to price group cover."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch06-030",
+  "sec": "6.2.1j",
+  "pg": 131,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "诺拉的 MHIT 保单“保证每年可续保”。她如实申报、按时缴费，最近确诊慢性肾病。保险公司可以拒绝续保吗？",
+   "en": "Nora's MHIT policy is guaranteed yearly renewable. She answered honestly, pays on time, and has just been diagnosed with chronic kidney disease. Can the insurer refuse renewal?"
+  },
+  "o": [
+   {
+    "zh": "不可以，续保由她选择",
+    "en": "No, renewal is her choice"
+   },
+   {
+    "zh": "可以，因为她的风险提高了",
+    "en": "Yes, because her risk has gone up"
+   },
+   {
+    "zh": "可以，只要书面说明理由",
+    "en": "Yes, if it gives written reasons"
+   },
+   {
+    "zh": "要看她能否通过新的体检",
+    "en": "It depends on a new medical check"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "保证续保的保单由保单持有人决定续保。健康变差不在可以终止的情况之内。",
+   "en": "With guaranteed renewal the policy owner decides. Worse health is not one of the events that allow the insurer to stop."
+  },
+  "x": [
+   null,
+   {
+    "zh": "风险提高不是课本所列的终止条件。",
+    "en": "Higher risk is not one of the listed events."
+   },
+   {
+    "zh": "书面理由适用于一般的每年可续保保单。",
+    "en": "Written reasons apply to an ordinary yearly renewable policy."
+   },
+   {
+    "zh": "续保条件里没有重新体检这一项。",
+    "en": "A new medical check is not one of the renewal conditions."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch06-031",
+  "sec": "6.2.1j",
+  "pg": 131,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "保单属于“保证每年可续保”。下列哪一项**不是**保险公司可以终止或拒绝续保的理由？",
+   "en": "A policy is guaranteed yearly renewable. Which of these is **NOT** a ground for the insurer to end it or refuse renewal?"
+  },
+  "o": [
+   {
+    "zh": "申请时欺诈",
+    "en": "Fraud in the application"
+   },
+   {
+    "zh": "宽限期后仍未缴保费",
+    "en": "Premium unpaid after the grace period"
+   },
+   {
+    "zh": "今年索赔次数比去年多",
+    "en": "More claims this year than last year"
+   },
+   {
+    "zh": "总索赔额达到终身限额",
+    "en": "Total claims reach the lifetime limit"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "索赔次数多不在终止条件之内；只有总索赔额达到终身限额才算。",
+   "en": "The number of claims is not a ground. Only reaching the lifetime limit in total claims counts."
+  },
+  "x": [
+   {
+    "zh": "欺诈或歪曲重要事实是可以终止的理由。",
+    "en": "Fraud or misrepresentation of a material fact is a ground."
+   },
+   {
+    "zh": "过了宽限期仍欠保费是可以终止的理由。",
+    "en": "Premium still owed after the grace period is a ground."
+   },
+   null,
+   {
+    "zh": "保障用完后，保单可以终止。",
+    "en": "Once the limit is used up, the policy can end."
+   }
+  ],
+  "past": [
+   "M1",
+   "T1"
+  ]
+ },
+ {
+  "id": "ch06-032",
+  "sec": "6.2.1j",
+  "pg": 131,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "个人购买的“保证每年可续保”MHIT 保单，在下列哪些情况下可以不再续保？",
+   "en": "An individual buys a guaranteed yearly renewable MHIT policy. In which of these cases can renewal stop?"
+  },
+  "st": [
+   {
+    "zh": "保单持有人死亡",
+    "en": "The policy owner dies"
+   },
+   {
+    "zh": "受保子女超过指定的受保年龄",
+    "en": "An insured child passes the age limit"
+   },
+   {
+    "zh": "保单持有人换了工作",
+    "en": "The policy owner changes jobs"
+   },
+   {
+    "zh": "保单转换为延期保险",
+    "en": "The policy is converted to extended insurance"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "死亡、超过受保年龄和转换保单都在终止条件之内。换工作不在其内。",
+   "en": "Death, passing the age limit and conversion are all listed events. Changing jobs is not."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：转换为延期保险也是终止条件。",
+    "en": "This misses IV. Conversion to extended insurance is also a listed event."
+   },
+   {
+    "zh": "III 不是终止条件，而且漏了 II 和 IV。",
+    "en": "III is not a listed event, and II and IV are missing."
+   },
+   {
+    "zh": "III 不是终止条件，而且漏了 IV。",
+    "en": "III is not a listed event, and IV is missing."
+   },
+   null
+  ],
+  "past": [
+   "M1",
+   "T1"
+  ]
+ },
+ {
+  "id": "ch06-033",
+  "sec": "6.2.1j",
+  "pg": 130,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "“每年可续保”的 MHIT 保单到期续保时，保险公司修改了条款。它必须怎样做？",
+   "en": "A yearly renewable MHIT policy comes up for renewal and the insurer has changed the terms. What must it do?"
+  },
+  "o": [
+   {
+    "zh": "退还保单持有人过去一年的保费",
+    "en": "Refund the policy owner's past year of premiums"
+   },
+   {
+    "zh": "通知保单持有人有关修改和原因",
+    "en": "Tell the policy owner the changes and the reasons"
+   },
+   {
+    "zh": "把修改延后到下一个续保年度",
+    "en": "Delay the changes until the next renewal year"
+   },
+   {
+    "zh": "先取得保单持有人的医疗报告",
+    "en": "First get a medical report on the policy owner"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "条款有修改，就要通知保单持有人，并说明修改的原因。",
+   "en": "When terms change, the insurer must notify the policy owner and explain why."
+  },
+  "x": [
+   {
+    "zh": "修改条款不需要退还过去的保费。",
+    "en": "Changing terms does not require a refund of past premiums."
+   },
+   null,
+   {
+    "zh": "课本没有要求延后一年。",
+    "en": "There is no rule to wait a year."
+   },
+   {
+    "zh": "续保通知不以医疗报告为条件。",
+    "en": "The renewal notice does not depend on a medical report."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch06-034",
+  "sec": "6.2.1k",
+  "pg": 131,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "茜蒂的医疗卡提供无现金入院，但她入住的医院没有和保险公司签协议。最可能出现哪一种情况？",
+   "en": "Siti's medical card offers cashless admission, but the hospital she enters has no agreement with the insurer. What is most likely?"
+  },
+  "o": [
+   {
+    "zh": "医院照样直接向保险公司收费",
+    "en": "The hospital still bills the insurer directly"
+   },
+   {
+    "zh": "她的医疗保单会立刻失效",
+    "en": "Her medical policy ends at once"
+   },
+   {
+    "zh": "保险公司必须替她安排转院",
+    "en": "The insurer must move her to another hospital"
+   },
+   {
+    "zh": "她可能要先付费，再申请报销",
+    "en": "She may have to pay first and claim later"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "无现金入院通常只适用于有协议的合作医院。在其他医院，账单没有直接结算的安排。",
+   "en": "Cashless admission usually works only at panel hospitals with an agreement. Elsewhere there is no direct billing."
+  },
+  "x": [
+   {
+    "zh": "没有协议，就没有直接结算的安排。",
+    "en": "Without an agreement, there is no direct settlement."
+   },
+   {
+    "zh": "选择医院不会令保单失效。",
+    "en": "The choice of hospital does not end the policy."
+   },
+   {
+    "zh": "课本没有要求保险公司安排转院。",
+    "en": "Nothing requires the insurer to arrange a transfer."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-035",
+  "sec": "6.2.1l",
+  "pg": 132,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "“医疗通胀”是指什么？",
+   "en": "What does medical inflation mean?"
+  },
+  "o": [
+   {
+    "zh": "医院平均治疗费用每年的增幅",
+    "en": "The yearly rise in average hospital treatment costs"
+   },
+   {
+    "zh": "保单投保额每年自动增加的幅度",
+    "en": "The yearly automatic rise in a policy's sum insured"
+   },
+   {
+    "zh": "全国物价在一年内的整体涨幅",
+    "en": "The overall rise in prices across the country in a year"
+   },
+   {
+    "zh": "保单持有人每年增加的人数",
+    "en": "The yearly rise in the number of policy owners"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "它衡量医院向受保人收取的平均治疗费用，按年计算增长多少。",
+   "en": "It measures how much the average treatment cost charged to insured patients rises year on year."
+  },
+  "x": [
+   null,
+   {
+    "zh": "投保额增加是保单利益的变化，不是治疗费用。",
+    "en": "A rise in sum insured is a change in the benefit, not in treatment costs."
+   },
+   {
+    "zh": "全国物价涨幅是一般通货膨胀。",
+    "en": "The rise in prices across the country is general inflation."
+   },
+   {
+    "zh": "人数增加与治疗费用的涨幅是两回事。",
+    "en": "Growth in numbers is not the same as growth in treatment costs."
+   }
+  ]
+ },
+ {
+  "id": "ch06-036",
+  "sec": "6.2.1l",
+  "pg": 135,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "保单持有人可以用下列哪些做法，帮助降低医疗通胀？",
+   "en": "Which of these can a policy owner do to help lower medical inflation?"
+  },
+  "st": [
+   {
+    "zh": "非紧急手术前，先比较几家医院的费用",
+    "en": "Compare hospital costs before non-urgent surgery"
+   },
+   {
+    "zh": "出院时索取详细账单",
+    "en": "Ask for a detailed bill on discharge"
+   },
+   {
+    "zh": "询问手术能否改为日间手术",
+    "en": "Ask if the operation can be done as day surgery"
+   },
+   {
+    "zh": "问清楚医生建议的检查有没有必要",
+    "en": "Ask whether the tests the doctor suggests are needed"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "比较费用、核对账单、采用日间手术和避免不必要的检查，都能减少开支。病房也应该选计划包括的等级。",
+   "en": "Comparing costs, checking the bill, using day surgery and avoiding unneeded tests all save money. The room should also stay within the plan's class."
+  },
+  "x": [
+   {
+    "zh": "漏了 III 和 IV。",
+    "en": "This misses III and IV."
+   },
+   {
+    "zh": "漏了 I：比较各医院的费用也有帮助。",
+    "en": "This misses I. Comparing hospital costs helps too."
+   },
+   {
+    "zh": "漏了 IV：避免不必要的检查也能减少开支。",
+    "en": "This misses IV. Avoiding unneeded tests also saves money."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-037",
+  "sec": "6.2.1l",
+  "pg": 132,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "关于 MHIT 产品的重新定价，下列哪一项说法**不正确**？",
+   "en": "Which statement about repricing MHIT products is **NOT** correct?"
+  },
+  "o": [
+   {
+    "zh": "必须符合健全的精算原则",
+    "en": "It must follow sound actuarial principles"
+   },
+   {
+    "zh": "保费只按每个人自己的索赔来调整",
+    "en": "Each person's premium follows only their own claims"
+   },
+   {
+    "zh": "应提供选项，例如转换其他计划",
+    "en": "Options such as switching plans should be offered"
+   },
+   {
+    "zh": "人口老龄化是推动因素之一",
+    "en": "An ageing population is one of the drivers"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "MHIT 靠风险分担：把一群人的风险和索赔放在一起，看资金池的平均医疗费用，不是各人算各人的账。",
+   "en": "MHIT relies on risk pooling. The group's risks and claims are put together and the pool's average medical cost counts, not each person's own claims."
+  },
+  "x": [
+   {
+    "zh": "这句正确：重新定价要合乎精算原则和监管要求。",
+    "en": "This is correct. Repricing must meet actuarial principles and regulatory rules."
+   },
+   null,
+   {
+    "zh": "这句正确：客户应有办法应付涨价的影响。",
+    "en": "This is correct. Customers should have ways to manage the increase."
+   },
+   {
+    "zh": "这句正确：医疗成本、慢性病和医疗技术也是推动因素。",
+    "en": "This is correct. Medical costs, chronic illness and technology are drivers too."
+   }
+  ]
+ },
+ {
+  "id": "ch06-038",
+  "sec": "6.2.2a",
+  "pg": 140,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "叶先生的“单次赔付”重大疾病保单，已经为他的癌症付了赔款。两年后他中风。通常结果如何？",
+   "en": "Mr Yap's single pay critical illness policy has paid out for his cancer. Two years later he has a stroke. What usually happens?"
+  },
+  "o": [
+   {
+    "zh": "中风属不同疾病，可再获全额",
+    "en": "A stroke is a different illness, so he is paid in full"
+   },
+   {
+    "zh": "可再获一半投保额",
+    "en": "He is paid half the sum insured"
+   },
+   {
+    "zh": "保单已终止，不能再索赔",
+    "en": "The policy has ended, so he cannot claim"
+   },
+   {
+    "zh": "过了 30 天等待期就可再索赔",
+    "en": "He can claim after a 30-day waiting period"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "单次赔付只赔首次发生的重大疾病，赔后保单通常终止，就算日后患上不同的疾病也不能索赔。",
+   "en": "Single pay covers only the first critical illness. The policy usually ends after paying, even if a different illness follows."
+  },
+  "x": [
+   {
+    "zh": "不同疾病可再索赔，是多次赔付保单的特点。",
+    "en": "Claiming for a different illness is a feature of multiple pay policies."
+   },
+   {
+    "zh": "课本没有第二次赔一半的规定。",
+    "en": "There is no rule to pay half for a second illness."
+   },
+   null,
+   {
+    "zh": "保单已经终止，等待也不能恢复保障。",
+    "en": "The policy has ended. Waiting does not bring cover back."
+   }
+  ]
+ },
+ {
+  "id": "ch06-039",
+  "sec": "6.2.2a",
+  "pg": 141,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "古女士的重大疾病保单允许同一疾病多次索赔，但两次索赔之间须隔 3 年。她在 2023 年 1 月因癌症获赔，2025 年 1 月再次确诊癌症。她现在能索赔吗？",
+   "en": "Madam Koo's critical illness policy allows repeat claims for the same illness, with a 3-year waiting period between claims. She was paid for cancer in January 2023 and is diagnosed with cancer again in January 2025. Can she claim now?"
+  },
+  "o": [
+   {
+    "zh": "不能，两次索赔还没相隔 3 年",
+    "en": "No, 3 years have not passed between claims"
+   },
+   {
+    "zh": "能，每次确诊都可以马上索赔",
+    "en": "Yes, each diagnosis can be claimed at once"
+   },
+   {
+    "zh": "不能，癌症一生只可索赔一次",
+    "en": "No, cancer can be claimed only once in a lifetime"
+   },
+   {
+    "zh": "能，因为早已超过 30 天",
+    "en": "Yes, because 30 days passed long ago"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "同一疾病再次索赔，必须先过保单订明的等待期。这里只过了 2 年，不足 3 年。",
+   "en": "A repeat claim for the same illness must first pass the policy's waiting period. Only 2 years have gone by, not 3."
+  },
+  "x": [
+   null,
+   {
+    "zh": "同一疾病要等保单订明的间隔期过去。",
+    "en": "The same illness must wait until the stated gap has passed."
+   },
+   {
+    "zh": "这份保单允许同一疾病多次索赔。",
+    "en": "This policy allows repeat claims for the same illness."
+   },
+   {
+    "zh": "30 天是保单开始时的等待期，不是两次索赔的间隔。",
+    "en": "30 days is the wait at the start of the policy, not the gap between claims."
+   }
+  ]
+ },
+ {
+  "id": "ch06-040",
+  "sec": "6.2.2a",
+  "pg": 139,
+  "kind": "roman",
+  "level": 1,
+  "q": {
+   "zh": "下列哪些在最常见的重大疾病清单上？",
+   "en": "Which of these are on the list of most common critical illnesses?"
+  },
+  "st": [
+   {
+    "zh": "昏迷",
+    "en": "Coma"
+   },
+   {
+    "zh": "永久失明",
+    "en": "Permanent blindness"
+   },
+   {
+    "zh": "手臂骨折",
+    "en": "A broken arm"
+   },
+   {
+    "zh": "三度烧伤",
+    "en": "Third degree burns"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "昏迷、永久失明和三度烧伤都在清单上。骨折虽然是受伤，但不是清单上的重大疾病。",
+   "en": "Coma, permanent blindness and third degree burns are on the list. A broken arm is an injury but not a listed critical illness."
+  },
+  "x": [
+   {
+    "zh": "III 不在清单上，而且漏了 II 和 IV。",
+    "en": "III is not listed, and II and IV are missing."
+   },
+   null,
+   {
+    "zh": "III 不在清单上，而且漏了 I。",
+    "en": "III is not listed, and I is missing."
+   },
+   {
+    "zh": "III 手臂骨折不在清单上。",
+    "en": "III, a broken arm, is not listed."
+   }
+  ]
+ },
+ {
+  "id": "ch06-041",
+  "sec": "6.2.2c",
+  "pg": 141,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "邱先生的重大疾病保单投保额是 RM120,000，按课本的早期、中期、晚期例子赔付。他植入了心脏起搏器，可获多少？",
+   "en": "Mr Khoo's critical illness policy has a sum insured of RM120,000 and pays by early, intermediate and late stage as in the book's example. He has a heart pacemaker fitted. How much is paid?"
+  },
+  "o": [
+   {
+    "zh": "RM30,000",
+    "en": "RM30,000"
+   },
+   {
+    "zh": "RM60,000",
+    "en": "RM60,000"
+   },
+   {
+    "zh": "RM90,000",
+    "en": "RM90,000"
+   },
+   {
+    "zh": "RM120,000",
+    "en": "RM120,000"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "植入起搏器属早期，赔投保额的 25%：RM120,000 x 25% = RM30,000。",
+   "en": "Fitting a pacemaker is early stage and pays 25%: RM120,000 x 25% = RM30,000."
+  },
+  "x": [
+   null,
+   {
+    "zh": "50% 适用于中期，例如植入除颤器。",
+    "en": "50% is for the intermediate stage, such as fitting a defibrillator."
+   },
+   {
+    "zh": "例子中没有赔 75% 的阶段。",
+    "en": "No stage in the example pays 75%."
+   },
+   {
+    "zh": "全额适用于晚期，例如严重发作导致心力衰竭。",
+    "en": "The full sum is for the late stage, such as a severe attack causing heart failure."
+   }
+  ]
+ },
+ {
+  "id": "ch06-042",
+  "sec": "6.2.2f",
+  "pg": 142,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "重大疾病保险的等待期通常是 30 天。下列哪一项的等待期会延长到 60 天？",
+   "en": "Critical illness insurance usually has a 30-day waiting period. For which of these is it extended to 60 days?"
+  },
+  "o": [
+   {
+    "zh": "终末期肝衰竭",
+    "en": "End-stage liver failure"
+   },
+   {
+    "zh": "运动神经元疾病",
+    "en": "Motor neurone disease"
+   },
+   {
+    "zh": "主要器官或骨髓移植",
+    "en": "Major organ or marrow transplant"
+   },
+   {
+    "zh": "冠状动脉搭桥手术",
+    "en": "Coronary artery bypass surgery"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "60 天适用于癌症、心脏病发作、冠状动脉搭桥、血管成形术等，以及其他严重冠状动脉疾病。",
+   "en": "60 days applies to cancer, heart attack, coronary bypass, angioplasty and similar treatment, and other serious coronary artery disease."
+  },
+  "x": [
+   {
+    "zh": "终末期肝衰竭是重大疾病，但不在 60 天的类别内。",
+    "en": "End-stage liver failure is a critical illness but not in the 60-day group."
+   },
+   {
+    "zh": "运动神经元疾病不在 60 天的类别内。",
+    "en": "Motor neurone disease is not in the 60-day group."
+   },
+   {
+    "zh": "器官或骨髓移植不在 60 天的类别内。",
+    "en": "Organ or marrow transplant is not in the 60-day group."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-043",
+  "sec": "6.2.2f",
+  "pg": 143,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "方先生的重大疾病保单已生效三年，生存期是 30 天。他首次心脏病发作，确诊后第 12 天去世。他另有一份人寿保单。哪一项正确？",
+   "en": "Mr Fong's critical illness policy has run for three years and has a 30-day survival period. He has a first heart attack and dies 12 days after diagnosis. He also has a separate life policy. Which is correct?"
+  },
+  "o": [
+   {
+    "zh": "重大疾病利益照赔，死亡利益不赔",
+    "en": "Critical illness is paid, the death benefit is not"
+   },
+   {
+    "zh": "重大疾病利益不赔，死亡利益可能赔",
+    "en": "Critical illness is not paid, the death benefit may be"
+   },
+   {
+    "zh": "重大疾病利益和死亡利益都不能赔",
+    "en": "Neither the critical illness nor the death benefit is payable"
+   },
+   {
+    "zh": "重大疾病利益赔一半，死亡利益不赔",
+    "en": "Half the critical illness benefit is paid, the death benefit is not"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "他没有活过确诊后的 30 天，所以重大疾病利益不赔。其他人寿保单的死亡利益可能适用。",
+   "en": "He did not live 30 days after diagnosis, so critical illness is not paid. The death benefit under the other life policy may apply."
+  },
+  "x": [
+   {
+    "zh": "未能活过生存期，就不符合重大疾病利益的条件。",
+    "en": "Not living through the survival period means the critical illness benefit is not met."
+   },
+   null,
+   {
+    "zh": "生存期只限制重大疾病利益，不影响另一份人寿保单。",
+    "en": "The survival period limits only critical illness, not the separate life policy."
+   },
+   {
+    "zh": "未过生存期不会改成赔一半。",
+    "en": "Failing the survival period does not lead to a half payment."
+   }
+  ]
+ },
+ {
+  "id": "ch06-044",
+  "sec": "6.2.2f",
+  "pg": 143,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "下列哪些通常属于重大疾病保险的除外责任？",
+   "en": "Which of these are usually excluded from critical illness insurance?"
+  },
+  "st": [
+   {
+    "zh": "自杀未遂造成的伤害",
+    "en": "Injury from attempted suicide"
+   },
+   {
+    "zh": "以付费乘客身份乘搭定期航班时受伤",
+    "en": "Injury as a fare-paying passenger on a scheduled flight"
+   },
+   {
+    "zh": "高空跳伞时受伤",
+    "en": "Injury while skydiving"
+   },
+   {
+    "zh": "因滥用药物而住院",
+    "en": "Hospital stay caused by drug abuse"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "自杀未遂、高空跳伞和滥用药物都不保。航空活动虽然不保，但航空公司固定航线的付费乘客例外。",
+   "en": "Attempted suicide, skydiving and drug abuse are excluded. Flying is excluded too, but not for fare-paying passengers on regular airline routes."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：滥用药物也是除外责任。",
+    "en": "This misses IV. Drug abuse is also excluded."
+   },
+   {
+    "zh": "II 是例外，不属除外责任，而且漏了 I。",
+    "en": "II is an exception, not an exclusion, and I is missing."
+   },
+   null,
+   {
+    "zh": "II 是航空除外责任中的例外。",
+    "en": "II is the exception to the flying exclusion."
+   }
+  ]
+ },
+ {
+  "id": "ch06-045",
+  "sec": "6.2.2i",
+  "pg": 143,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "谢先生的人寿保额是 RM300,000，附有“提前支付”重大疾病计划。他确诊癌症，获赔 RM120,000，几年后去世。死亡赔偿还有多少？",
+   "en": "Mr Cheah has life cover of RM300,000 with an accelerated critical illness plan. He is paid RM120,000 for cancer and dies some years later. How much death benefit is left?"
+  },
+  "o": [
+   {
+    "zh": "RM120,000",
+    "en": "RM120,000"
+   },
+   {
+    "zh": "RM180,000",
+    "en": "RM180,000"
+   },
+   {
+    "zh": "RM300,000",
+    "en": "RM300,000"
+   },
+   {
+    "zh": "RM420,000",
+    "en": "RM420,000"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "提前支付的赔款从整体保额扣除：RM300,000 - RM120,000 = RM180,000。",
+   "en": "An accelerated payment comes out of the total sum: RM300,000 - RM120,000 = RM180,000."
+  },
+  "x": [
+   {
+    "zh": "RM120,000 是已付的重大疾病赔款。",
+    "en": "RM120,000 is the critical illness payment already made."
+   },
+   null,
+   {
+    "zh": "保额不变是非提前支付计划的结果。",
+    "en": "An unchanged sum is the result under a non-accelerated plan."
+   },
+   {
+    "zh": "应该扣除，不是把两笔相加。",
+    "en": "The amount should be subtracted, not added."
+   }
+  ]
+ },
+ {
+  "id": "ch06-046",
+  "sec": "6.2.2i",
+  "pg": 144,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "申请人已有某种疾病。保险公司愿意承保，但收取较高的保费来补偿额外的风险。这种做法叫什么？",
+   "en": "An applicant already has an illness. The insurer agrees to cover it but charges a higher premium for the extra risk. What is this called?"
+  },
+  "o": [
+   {
+    "zh": "附加保费",
+    "en": "Loading"
+   },
+   {
+    "zh": "经验定价",
+    "en": "Experience rating"
+   },
+   {
+    "zh": "重新定价",
+    "en": "Repricing"
+   },
+   {
+    "zh": "风险分担",
+    "en": "Risk pooling"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "用较高的保费承保风险较高的人，就是附加保费。",
+   "en": "Covering a higher-risk person for a higher premium is a loading."
+  },
+  "x": [
+   null,
+   {
+    "zh": "经验定价按团体过去的理赔计算保费。",
+    "en": "Experience rating sets a premium from a group's past claims."
+   },
+   {
+    "zh": "重新定价是调整整个产品的保费，不是针对一名申请人。",
+    "en": "Repricing adjusts premiums for a whole product, not one applicant."
+   },
+   {
+    "zh": "风险分担是把一群人的风险和索赔汇集起来。",
+    "en": "Risk pooling puts the risks and claims of a group together."
+   }
+  ],
+  "past": [
+   "M1",
+   "T1"
+  ]
+ },
+ {
+  "id": "ch06-047",
+  "sec": "6.2.3",
+  "pg": 144,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不是**长期护理保险通常承保的服务？",
+   "en": "Which of these is **NOT** a service long-term care insurance usually covers?"
+  },
+  "o": [
+   {
+    "zh": "在疗养院接受 24 小时护理",
+    "en": "24 hour care in a nursing home"
+   },
+   {
+    "zh": "白天到成人日托中心接受照顾",
+    "en": "Day care for adults at a centre"
+   },
+   {
+    "zh": "短期代替家庭护理人员的暂托护理",
+    "en": "Respite care that relieves a family carer"
+   },
+   {
+    "zh": "住院期间，每天领取现金津贴",
+    "en": "A daily cash benefit while in hospital"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "长期护理保险承担照顾日常生活的费用。住院期间每天给付现金的是住院收入保险。",
+   "en": "Long-term care pays for help with daily living. A daily cash benefit in hospital comes from hospital income insurance."
+  },
+  "x": [
+   {
+    "zh": "疗养院护理是它承保的服务之一。",
+    "en": "Nursing home care is one of the covered services."
+   },
+   {
+    "zh": "成人日间护理是它承保的服务之一。",
+    "en": "Adult day care is one of the covered services."
+   },
+   {
+    "zh": "暂托护理让主要护理人员休息，也可承保。",
+    "en": "Respite care gives the main carer a rest and can be covered."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-048",
+  "sec": "6.2.4",
+  "pg": 145,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "黄女士因承保的疾病住院 7 天，医疗卡已付清 RM9,000 的账单。她另有一份每天付 RM250 的住院收入保单。这份保单会付多少？",
+   "en": "Madam Wong is in hospital for 7 days with a covered illness, and her medical card pays the whole RM9,000 bill. She also has a hospital income policy paying RM250 a day. How much does this policy pay?"
+  },
+  "o": [
+   {
+    "zh": "RM0",
+    "en": "RM0"
+   },
+   {
+    "zh": "RM250",
+    "en": "RM250"
+   },
+   {
+    "zh": "RM1,750",
+    "en": "RM1,750"
+   },
+   {
+    "zh": "RM9,000",
+    "en": "RM9,000"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "RM250 x 7 = RM1,750。住院收入在其他保险利益之外另付，与医疗账单无关。",
+   "en": "RM250 x 7 = RM1,750. Hospital income is paid on top of other benefits and does not depend on the bill."
+  },
+  "x": [
+   {
+    "zh": "医疗卡已付账单，不影响住院收入利益。",
+    "en": "The medical card paying the bill does not affect hospital income."
+   },
+   {
+    "zh": "RM250 只是一天的金额。",
+    "en": "RM250 is the amount for one day only."
+   },
+   null,
+   {
+    "zh": "RM9,000 是医疗账单，由医疗卡支付。",
+    "en": "RM9,000 is the medical bill, paid by the medical card."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch06-049",
+  "sec": "6.2.5",
+  "pg": 145,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "马来西亚的牙科保险计划通常怎样赔付？",
+   "en": "How do dental insurance plans in Malaysia usually pay?"
+  },
+  "o": [
+   {
+    "zh": "牙医每月向保险公司领取津贴",
+    "en": "Dentists get a monthly fee from the insurer"
+   },
+   {
+    "zh": "保单持有人先付费，再索赔",
+    "en": "The policy owner pays first, then claims"
+   },
+   {
+    "zh": "确诊牙病时一次性付投保额",
+    "en": "A lump sum is paid when a dental illness is found"
+   },
+   {
+    "zh": "按住院天数每天付现金",
+    "en": "Cash is paid for each day in hospital"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "牙科计划通常以报销方式运作，保险公司赔部分或某个比例，最高到保单限额。",
+   "en": "Dental plans usually work by reimbursement. The insurer pays part or a percentage, up to the policy limit."
+  },
+  "x": [
+   {
+    "zh": "课本没有保险公司每月付津贴给牙医的安排。",
+    "en": "The book describes no monthly fee to dentists."
+   },
+   null,
+   {
+    "zh": "确诊后一次性付款是重大疾病保险的做法。",
+    "en": "A lump sum on diagnosis is how critical illness cover pays."
+   },
+   {
+    "zh": "按住院天数付款是住院收入保险的做法。",
+    "en": "Paying by days in hospital is how hospital income cover works."
+   }
+  ]
+ },
+ {
+  "id": "ch06-050",
+  "sec": "6.3",
+  "pg": 145,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "关于 MHIT 附加利益，下列哪一项正确？",
+   "en": "Which statement about an MHIT rider is correct?"
+  },
+  "o": [
+   {
+    "zh": "它只能由雇主替员工购买",
+    "en": "Only an employer can buy it for staff"
+   },
+   {
+    "zh": "它没有任何的不保事项",
+    "en": "It has no exclusions at all"
+   },
+   {
+    "zh": "它只保障意外造成的受伤",
+    "en": "It covers only accidental injury"
+   },
+   {
+    "zh": "它附加在基本人寿保单上",
+    "en": "It is attached to a basic life policy"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "附加利益是基本人寿保单或家庭回教保险证书的补充，提供额外利益。独立 MHIT 保单则可以单独存在。",
+   "en": "A rider adds extra benefits to a basic life policy or family takaful certificate. A stand-alone MHIT policy exists on its own."
+  },
+  "x": [
+   {
+    "zh": "个人也可以把它加到自己的人寿保单上。",
+    "en": "Individuals can add one to their own life policy."
+   },
+   {
+    "zh": "附加利益一样有条款和不保事项。",
+    "en": "Riders also have terms and exclusions."
+   },
+   {
+    "zh": "例如重大疾病附加利益保的是疾病。",
+    "en": "A critical illness rider, for example, covers illness."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-051",
+  "sec": "6.4.1",
+  "pg": 146,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "一个协会为会员安排团体 MHIT 保单。协会得到主保单契约，每位受保会员应得到什么？",
+   "en": "An association arranges a group MHIT policy for its members. It receives the master policy. What should each insured member receive?"
+  },
+  "o": [
+   {
+    "zh": "单独的保险证书",
+    "en": "An individual certificate"
+   },
+   {
+    "zh": "主保单契约的正本",
+    "en": "The original master policy"
+   },
+   {
+    "zh": "一份独立的人寿保单",
+    "en": "A separate life policy"
+   },
+   {
+    "zh": "协会签发的会员卡",
+    "en": "A membership card from the association"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "除了向团体保单持有人发主保单契约，保险公司还要给每位受保人单独的保险证书，证明保障。",
+   "en": "Besides the master policy for the group policy owner, the insurer must give each insured an individual certificate as proof of cover."
+  },
+  "x": [
+   null,
+   {
+    "zh": "主保单契约发给团体保单持有人。",
+    "en": "The master policy goes to the group policy owner."
+   },
+   {
+    "zh": "指南没有要求另发人寿保单。",
+    "en": "The guidelines do not require a separate life policy."
+   },
+   {
+    "zh": "会员卡不是保险公司发出的保障证明。",
+    "en": "A membership card is not proof of cover from the insurer."
+   }
+  ],
+  "past": [
+   "T1"
+  ]
+ },
+ {
+  "id": "ch06-052",
+  "sec": "6.4.1",
+  "pg": 146,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "一家公司想替旗下的会员投保团体 MHIT。保险公司明知它经营多层次营销。按指南，保险公司应怎样做？",
+   "en": "A company wants group MHIT cover for its members. The insurer knows it runs a multi-level marketing business. What should the insurer do under the guidelines?"
+  },
+  "o": [
+   {
+    "zh": "加收附加保费之后承保",
+    "en": "Accept it with a loading"
+   },
+   {
+    "zh": "有 75% 会员参加就承保",
+    "en": "Accept it if 75% of members join"
+   },
+   {
+    "zh": "不承保这份团体保单",
+    "en": "Not issue this group policy"
+   },
+   {
+    "zh": "给每位会员发证书就可承保",
+    "en": "Accept it if every member gets a certificate"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "指南禁止保险公司明知投保方从事直销或多层次营销，仍承保它的团体 MHIT 保单。",
+   "en": "The guidelines ban insurers from knowingly covering a direct selling or multi-level marketing business under a group MHIT policy."
+  },
+  "x": [
+   {
+    "zh": "这是禁令，不能用较高的保费来解决。",
+    "en": "This is a ban. A higher premium does not get around it."
+   },
+   {
+    "zh": "75% 是分担型计划的参与率，不能解除禁令。",
+    "en": "75% is the participation rule for contributory plans. It does not lift the ban."
+   },
+   null,
+   {
+    "zh": "发证书是另一项规定，不能解除禁令。",
+    "en": "Issuing certificates is a separate duty. It does not lift the ban."
+   }
+  ]
+ },
+ {
+  "id": "ch06-053",
+  "sec": "6.4.2",
+  "pg": 147,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "团体医疗保险的“经验定价”，是根据什么来计算保费？",
+   "en": "What is the premium based on under experience rating for group medical insurance?"
+  },
+  "o": [
+   {
+    "zh": "保险公司经营业务的年数",
+    "en": "How long the insurer has been in business"
+   },
+   {
+    "zh": "每名员工个别的体检结果",
+    "en": "Each employee's own medical check"
+   },
+   {
+    "zh": "代理员处理团体保单的经验",
+    "en": "The agent's experience with group policies"
+   },
+   {
+    "zh": "该团体过去一段时间的理赔",
+    "en": "The group's own claims over a past period"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "经验定价看该团体过去 12 个月或更长时间的理赔经验，不是套用个人标准费率。",
+   "en": "Experience rating looks at the group's claims over the past 12 months or longer, not standard individual rates."
+  },
+  "x": [
+   {
+    "zh": "这里的“经验”是指理赔经验，不是公司年资。",
+    "en": "Experience here means claims experience, not the insurer's age."
+   },
+   {
+    "zh": "团体保险没有个人风险评估或选择。",
+    "en": "Group cover has no individual risk assessment or selection."
+   },
+   {
+    "zh": "代理员的经验不影响这种计算。",
+    "en": "The agent's experience plays no part in the calculation."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-054",
+  "sec": "6.4.2",
+  "pg": 147,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "巴生一家工厂有 240 名合格员工，打算设立分担型团体医疗计划。至少要有多少名员工参加？",
+   "en": "A factory in Klang has 240 eligible employees and plans a contributory group medical scheme. At least how many must join?"
+  },
+  "o": [
+   {
+    "zh": "120 名",
+    "en": "120"
+   },
+   {
+    "zh": "160 名",
+    "en": "160"
+   },
+   {
+    "zh": "180 名",
+    "en": "180"
+   },
+   {
+    "zh": "240 名",
+    "en": "240"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "分担型计划需要至少 75% 的合格成员：240 x 75% = 180。",
+   "en": "A contributory plan needs at least 75% of eligible members: 240 x 75% = 180."
+  },
+  "x": [
+   {
+    "zh": "120 名只有 50%，不足够。",
+    "en": "120 is only 50%, which is not enough."
+   },
+   {
+    "zh": "160 名约占 67%，仍不足 75%。",
+    "en": "160 is about 67%, still below 75%."
+   },
+   null,
+   {
+    "zh": "全体参加是非分担型计划的特点。",
+    "en": "Everyone joining is a feature of a non-contributory plan."
+   }
+  ]
+ },
+ {
+  "id": "ch06-055",
+  "sec": "6.4.2",
+  "pg": 147,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "关于团体医疗保险，下列哪些说法正确？",
+   "en": "Which statements about group medical insurance are correct?"
+  },
+  "st": [
+   {
+    "zh": "非分担型计划的保费由雇主或团体保单持有人支付",
+    "en": "In a non-contributory plan the employer or group policy owner pays the premium"
+   },
+   {
+    "zh": "非分担型计划保障所有合格成员",
+    "en": "A non-contributory plan covers all eligible members"
+   },
+   {
+    "zh": "只开一张发票给雇主，有助降低管理成本",
+    "en": "One invoice to the employer helps keep admin costs low"
+   },
+   {
+    "zh": "每名员工都要先通过个人风险评估",
+    "en": "Every employee must first pass an individual risk assessment"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "I 和 IV",
+    "en": "I and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "非分担型计划由雇主付费并保障全体合格成员，一张发票也节省成本。团体保险不做个人风险评估。",
+   "en": "The employer pays and all eligible members are covered in a non-contributory plan, and one invoice saves cost. Group cover has no individual risk assessment."
+  },
+  "x": [
+   null,
+   {
+    "zh": "IV 错误，而且漏了 II 和 III。",
+    "en": "IV is wrong, and II and III are missing."
+   },
+   {
+    "zh": "IV 错误，而且漏了 I。",
+    "en": "IV is wrong, and I is missing."
+   },
+   {
+    "zh": "IV 错误：团体保险没有个人风险评估或选择。",
+    "en": "IV is wrong. Group cover has no individual risk assessment or selection."
+   }
+  ]
+ },
+ {
+  "id": "ch06-056",
+  "sec": "6.2.1h",
+  "pg": 130,
+  "kind": "not",
+  "level": 2,
+  "past": [
+   "M1"
+  ],
+  "q": {
+   "zh": "一家保险公司想控制医疗索赔成本，考虑对保单作下列改动。哪一项**不是**成本控制措施？",
+   "en": "An insurer wants to control medical claim costs and is considering these changes to its policy. Which one is **NOT** a cost control measure?"
+  },
+  "o": [
+   {
+    "zh": "为每项手术定出最高赔偿额",
+    "en": "Setting a maximum payment for each procedure"
+   },
+   {
+    "zh": "限定某项利益最长赔多久",
+    "en": "Limiting how long a benefit is paid"
+   },
+   {
+    "zh": "只报销指定时间内的费用",
+    "en": "Reimbursing only costs within a set time"
+   },
+   {
+    "zh": "取消保单原有的终身限额",
+    "en": "Removing the policy's existing lifetime limit"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "取消终身限额会让公司赔得更多，不能控制成本。其余三项分别是内部限额、最高赔偿期限和时间框架。",
+   "en": "Removing the lifetime limit makes the insurer pay more, so it does not control cost. The other three are the inner limit, the maximum benefit period and the time frame."
+  },
+  "x": [
+   {
+    "zh": "这是内部限额，用来限制每项手术的赔偿。",
+    "en": "This is an inner limit, which caps the payment for a procedure."
+   },
+   {
+    "zh": "这是最高赔偿期限，也能控制成本。",
+    "en": "This is a maximum benefit period, which also controls cost."
+   },
+   {
+    "zh": "这是时间框架，用来防止过度索赔。",
+    "en": "This is a time frame, which helps prevent excessive claims."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch06-057",
+  "sec": "6.1.2",
+  "pg": 124,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "M1"
+  ],
+  "q": {
+   "zh": "一家保险公司想推出很便宜的 MHIT 保单，但保障条款达不到指南的要求。它可以这样做吗？",
+   "en": "An insurer wants to launch a very cheap MHIT policy whose terms fall short of what the guidelines require. May it do so?"
+  },
+  "o": [
+   {
+    "zh": "不可以，指南是必须达到的最低标准",
+    "en": "No, the guidelines are minimum standards it must meet"
+   },
+   {
+    "zh": "可以，只要保费随着保障相应调低",
+    "en": "Yes, as long as the premium is lowered to match"
+   },
+   {
+    "zh": "可以，只要客户在投保时书面同意",
+    "en": "Yes, as long as customers agree in writing"
+   },
+   {
+    "zh": "不可以，指南规定各公司收同样保费",
+    "en": "No, the guidelines make all insurers charge the same"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "指南为 MHIT 业者定下最低营运标准，目的是让保单持有人得到足够的保障。便宜不是降低标准的理由。",
+   "en": "The guidelines set minimum operating standards for MHIT insurers so that policy owners are adequately protected. A low price does not excuse lower standards."
+  },
+  "x": [
+   null,
+   {
+    "zh": "调低保费不能换来低过最低标准的保障。",
+    "en": "A lower premium does not allow cover below the minimum standard."
+   },
+   {
+    "zh": "课本没有说客户同意就可以不守指南。",
+    "en": "Nothing in the book lets customer consent set the guidelines aside."
+   },
+   {
+    "zh": "指南定的是营运标准，不是统一的保费。",
+    "en": "The guidelines set operating standards, not one uniform premium."
+   }
+  ]
+ },
+ {
+  "id": "ch06-058",
+  "sec": "6.2.1j",
+  "pg": 130,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "M1"
+  ],
+  "q": {
+   "zh": "拉曼的 MHIT 保单属于一般的“每年可续保”，没有保证续保。到期时，保险公司决定不再续保。下列哪一项正确？",
+   "en": "Rahman's MHIT policy is an ordinary yearly renewable one, with no guarantee of renewal. When it expires, the insurer decides not to renew it. Which is correct?"
+  },
+  "o": [
+   {
+    "zh": "不可以，是否续保只能由拉曼自己决定",
+    "en": "It may not, as renewal is Rahman's choice alone"
+   },
+   {
+    "zh": "可以，但须书面通知他并说明理由",
+    "en": "It may, but must tell him in writing and give reasons"
+   },
+   {
+    "zh": "可以，而且不用通知他或作出解释",
+    "en": "It may, and need not notify him or explain"
+   },
+   {
+    "zh": "不可以，除非他在投保时有欺诈",
+    "en": "It may not, unless he committed fraud when applying"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "一般的每年可续保保单，由保险公司选择是否续保。决定不续保时，要书面通知客户，并说明适当的理由。",
+   "en": "With an ordinary yearly renewable policy, the insurer may choose whether to renew. If it decides not to, it must give written notice with proper reasons."
+  },
+  "x": [
+   {
+    "zh": "由客户决定续保，是“保证每年可续保”保单的特点。",
+    "en": "Renewal at the customer's choice is a feature of guaranteed yearly renewable policies."
+   },
+   null,
+   {
+    "zh": "课本要求书面通知，并附上适当的理由。",
+    "en": "The book requires written notice with proper reasons."
+   },
+   {
+    "zh": "欺诈是终止“保证每年可续保”保单的情况之一，一般保单没有这个限制。",
+    "en": "Fraud is one of the grounds for ending a guaranteed policy. An ordinary one is not limited in this way."
+   }
+  ]
+ },
+ {
+  "id": "ch06-059",
+  "sec": "6.2.2i",
+  "pg": 144,
+  "kind": "roman",
+  "level": 2,
+  "past": [
+   "M1",
+   "T1"
+  ],
+  "q": {
+   "zh": "阿都拉患有糖尿病，想购买重大疾病保单。对这种已有疾病，保险公司可能怎样处理？",
+   "en": "Abdullah has diabetes and applies for a critical illness policy. How may the insurer deal with this pre-existing condition?"
+  },
+  "st": [
+   {
+    "zh": "不承保与糖尿病相关的索赔",
+    "en": "Exclude claims linked to diabetes"
+   },
+   {
+    "zh": "收取较高的保费来承保",
+    "en": "Cover it for a higher premium"
+   },
+   {
+    "zh": "定下等待期，期间没有症状也不需治疗，之后才可能承保",
+    "en": "Set a waiting period, with cover possible later if he has no symptoms and needs no treatment in that time"
+   },
+   {
+    "zh": "承保后取消他的免费阅览期",
+    "en": "Accept him but take away his free-look period"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "风险较高的申请人不一定被拒绝。公司可以排除该疾病、加收保费，或在等待期之后才承保。",
+   "en": "A higher-risk applicant is not always refused. The insurer may exclude the illness, charge more, or cover it only after a waiting period."
+  },
+  "x": [
+   {
+    "zh": "漏了 III：等待期之后才承保也是一种做法。",
+    "en": "This misses III. Cover after a waiting period is also possible."
+   },
+   {
+    "zh": "IV 不对，而且漏了 I。",
+    "en": "IV is wrong, and I is missing."
+   },
+   null,
+   {
+    "zh": "IV 不对：免费阅览期是给消费者的保障，不是处理已有疾病的方法。",
+    "en": "IV is wrong. The free-look period protects consumers and is not a way to handle a pre-existing condition."
+   }
+  ]
+ },
+ {
+  "id": "ch06-060",
+  "sec": "6.4.1",
+  "pg": 146,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一家健身中心想与保险公司协议：会员要买它的美容配套，才可以加入团体医疗保险。按 2005 年的 MHIT 指南，保险公司可以答应吗？",
+   "en": "A gym proposes a deal to an insurer: members must buy its beauty package before they can join the group medical policy. Under the 2005 MHIT guidelines, may the insurer agree?"
+  },
+  "o": [
+   {
+    "zh": "可以，只要每名会员都收到保险证书",
+    "en": "Yes, if every member receives a certificate"
+   },
+   {
+    "zh": "不可以，不得把保险与其他产品挂钩",
+    "en": "No, the cover may not be tied to other products"
+   },
+   {
+    "zh": "可以，因为健身中心是团体保单持有人",
+    "en": "Yes, because the gym is the group policy owner"
+   },
+   {
+    "zh": "不可以，团体医疗保险只限雇主投保",
+    "en": "No, only employers may buy group medical cover"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "指南禁止保险公司与团体保单持有人达成协议，把 MHIT 保障与对方的其他产品或服务挂钩。",
+   "en": "The guidelines bar an insurer from any deal with a group policy owner that ties MHIT cover to the owner's other products or services."
+  },
+  "x": [
+   {
+    "zh": "发保险证书是另一项要求，做了也不能绕过这项禁令。",
+    "en": "Issuing certificates is a separate requirement and does not get around the ban."
+   },
+   null,
+   {
+    "zh": "禁令针对的正是与团体保单持有人的这类协议。",
+    "en": "The ban is aimed at exactly this kind of deal with a group policy owner."
+   },
+   {
+    "zh": "结果对，理由不对：其他团体也可以安排团体保单。",
+    "en": "The result is right but the reason is wrong. Other groups may arrange a group policy too."
+   }
+  ]
+ }
+]

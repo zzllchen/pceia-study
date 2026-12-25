@@ -1,0 +1,149 @@
+{
+  "id": "ch01", "part": "A", "num": 1,
+  "title": {"zh": "保险与风险管理", "en": "Insurance and risk management"},
+  "summary": {"zh": "先认识风险，再认识保险为什么有效。这一章的定义（四种风险、损失因素与危险因素、五种处理方法）会在后面每一章重复出现。", "en": "Understand risk first, then why insurance works. The definitions here (four types of risk, perils and hazards, five ways to handle risk) come back in every later chapter."},
+  "focus": [
+    {"zh": "纯风险与投机风险、基本风险与特殊风险的分别", "en": "Pure or speculative risk, fundamental or particular risk"},
+    {"zh": "损失因素、危险因素、损失三者的关系", "en": "How peril, hazard and loss relate"},
+    {"zh": "四类危险因素：实体、道德、心理、法律", "en": "The four hazards: physical, moral, morale, legal"},
+    {"zh": "风险管理三步骤与五种处理方法", "en": "The three steps of risk management and the five ways to handle risk"},
+    {"zh": "可保风险的七个特征与大数目定律的两个条件", "en": "The seven features of an insurable risk and the two conditions for the law of large numbers"},
+    {"zh": "马来西亚的年份：1908、1963、1984、1996、2009、2013", "en": "Malaysian dates: 1908, 1963, 1984, 1996, 2009, 2013"}
+  ],
+  "sections": [
+    {"id": "1.1", "pg": 23, "title": {"zh": "保险的历史", "en": "History of insurance"}, "blocks": [
+      {"t": "p", "zh": "保险的雏形是“分散”与“分担”。古代中国商人把货物分装在几艘船上，一艘翻了也不会全部损失；巴比伦商人则靠贷款做贸易，货物送到才还钱。", "en": "Insurance began as spreading and sharing. Traders in ancient China split cargo over several boats so one sinking would not ruin them. Babylonian traders borrowed to trade and repaid only when the goods arrived."},
+      {"t": "table", "head": [{"zh": "时间", "en": "When"}, {"zh": "发生什么", "en": "What happened"}], "rows": [
+        [{"zh": "约公元前 1750 年", "en": "About 1750 BC"}, {"zh": "巴比伦的贸易贷款，写进《汉谟拉比法典》", "en": "Babylonian trading loans, recorded in the Code of Hammurabi"}],
+        [{"zh": "14 世纪", "en": "14th century"}, {"zh": "热那亚与威尼斯出现海上保险，是现代保险最早的形式之一", "en": "Marine insurance in Genoa and Venice, one of the earliest forms of modern insurance"}],
+        [{"zh": "1583 年", "en": "1583"}, {"zh": "第一份有记录的寿险保单，受保人是理查·马丁", "en": "First recorded life policy, issued to Richard Martin"}],
+        [{"zh": "1666 年", "en": "1666"}, {"zh": "伦敦大火；尼古拉斯·巴本与 11 位合伙人其后成立第一家火灾保险公司", "en": "Great Fire of London; Nicholas Barbon and 11 partners then set up the first fire insurer"}],
+        [{"zh": "1883 与 1884 年", "en": "1883 and 1884"}, {"zh": "德国立法要求某些工人必须有健康保险", "en": "Germany passed laws requiring health insurance for certain workers"}]
+      ]},
+      {"t": "mnemo", "zh": "顺序记“海、寿、火、健”：海上（14 世纪）、寿险保单（1583）、火险（1666）、健康险（1883）。", "en": "Order: Marine, Life, Fire, Health. 14th century, 1583, 1666, 1883."}
+    ]},
+    {"id": "1.1.6", "pg": 24, "title": {"zh": "马来西亚的保险与回教保险", "en": "Insurance and takaful in Malaysia"}, "blocks": [
+      {"t": "table", "head": [{"zh": "年份", "en": "Year"}, {"zh": "里程碑", "en": "Milestone"}], "rows": [
+        [{"zh": "19 世纪末", "en": "Late 19th century"}, {"zh": "英国人带来保险概念，所以我国保险法源自英国法律", "en": "The British brought in insurance, so our insurance law is rooted in English law"}],
+        [{"zh": "1908", "en": "1908"}, {"zh": "第一家保险公司成立", "en": "First insurance company set up"}],
+        [{"zh": "1963、1996、2013", "en": "1963, 1996, 2013"}, {"zh": "三部主要法令：1963 年保险法令、1996 年保险法令、2013 年金融服务法令", "en": "Three key laws: Insurance Act 1963, Insurance Act 1996, Financial Services Act 2013"}],
+        [{"zh": "1984", "en": "1984"}, {"zh": "推出回教保险", "en": "Takaful introduced"}],
+        [{"zh": "2009", "en": "2009"}, {"zh": "2009 年中央银行法令确认回教法监察理事会（SAC）的专属权力", "en": "The Central Bank of Malaysia Act 2009 confirmed the sole authority of the Shariah Advisory Council (SAC)"}]
+      ]},
+      {"t": "p", "zh": "回教保险建立在互助和分担风险上。参与者捐款到共同基金，谁遭遇损失就从基金赔偿；营运商只是受托人、经理和企业家。", "en": "Takaful is built on mutual help and shared risk. Participants donate to a common fund that pays whoever suffers a loss. The operator acts as trustee, manager and entrepreneur."},
+      {"t": "table", "head": [{"zh": "必须避免", "en": "Must avoid"}, {"zh": "必须遵循", "en": "Must follow"}], "rows": [
+        [{"zh": "Riba（利息）", "en": "Riba (interest)"}, {"zh": "Mudharabah（共享利润和损失）", "en": "Mudharabah (sharing profit and loss)"}],
+        [{"zh": "Gharar（不确定性）", "en": "Gharar (uncertainty)"}, {"zh": "Tabarru’（捐赠）", "en": "Tabarru’ (donation)"}],
+        [{"zh": "Maisir（赌博）", "en": "Maisir (gambling)"}, {"zh": "由 SAC 裁定是否符合伊斯兰教法", "en": "SAC rules on whether it complies with Shariah"}]
+      ]},
+      {"t": "key", "zh": "国家银行（BNM）监管保险和回教保险业务；伊斯兰金融的教法问题以 **SAC 的裁决为准**，法院和仲裁员也必须依据它。", "en": "Bank Negara Malaysia (BNM) supervises insurance and takaful. On Shariah questions in Islamic finance **the SAC's ruling prevails**, and courts and arbitrators must follow it."},
+      {"t": "trap", "zh": "卖普通或人寿保险考 **PCEIA**；卖回教保险考 **TBE**（回教保险基础考试），由马来西亚回教保险协会（MTA）主办。", "en": "To sell general or life insurance you sit **PCEIA**. To sell takaful you sit **TBE** (Takaful Basic Examination), run by the Malaysian Takaful Association (MTA)."}
+    ]},
+    {"id": "1.2.1", "pg": 25, "title": {"zh": "什么是风险", "en": "What risk is"}, "blocks": [
+      {"t": "key", "zh": "风险 = **损失的不确定性**。", "en": "Risk = **uncertainty of loss**."},
+      {"t": "p", "zh": "保险公司可以预测一大群人的预期损失，但实际损失可能与预期不同，这个差距就是风险。", "en": "An insurer can predict the expected loss for a large group, but the actual loss may differ. That gap is the risk."},
+      {"t": "ul", "items": [
+        {"zh": "损失的可能性：例如房子可能被火烧毁", "en": "The chance of loss: a house may burn down"},
+        {"zh": "暴露于危险：例如建筑工人比文员更容易受伤", "en": "Exposure to danger: a construction worker is hurt more often than a clerk"},
+        {"zh": "保险对象：被保的物或人，例如汽车、房屋、生命", "en": "The subject insured: the thing or person covered, such as a car, a house or a life"}
+      ]}
+    ]},
+    {"id": "1.2.2", "pg": 26, "title": {"zh": "风险的四种类型", "en": "Four types of risk"}, "blocks": [
+      {"t": "table", "head": [{"zh": "类型", "en": "Type"}, {"zh": "结果或影响", "en": "Outcome or reach"}, {"zh": "例子", "en": "Examples"}], "rows": [
+        [{"zh": "纯风险", "en": "Pure"}, {"zh": "只有损失或没有损失", "en": "Loss or no loss"}, {"zh": "工厂火灾、车祸受伤", "en": "Factory fire, road injury"}],
+        [{"zh": "投机风险", "en": "Speculative"}, {"zh": "损失、获利或持平", "en": "Loss, gain or break even"}, {"zh": "投资股票、做生意", "en": "Shares, running a business"}],
+        [{"zh": "基本风险", "en": "Fundamental"}, {"zh": "影响很多人或整个社会", "en": "Hits many people or all of society"}, {"zh": "流行病、战争、通货膨胀", "en": "Epidemic, war, inflation"}],
+        [{"zh": "特殊风险", "en": "Particular"}, {"zh": "只影响个人、家庭或小团体", "en": "Hits one person, family or small group"}, {"zh": "死亡、疾病、意外", "en": "Death, illness, accident"}]
+      ]},
+      {"t": "trap", "zh": "两组分类问的是不同问题。“**有没有机会赚钱？**”分出纯与投机；“**影响多少人？**”分出基本与特殊。课本有时把特殊风险写成“特定风险”，意思一样。", "en": "The two pairs ask different questions. **Could you gain?** separates pure from speculative. **How many people are hit?** separates fundamental from particular. The book sometimes calls a particular risk a “specific risk”. The meaning is the same."},
+      {"t": "key", "zh": "保险主要承保 **纯风险**，而且通常是 **特殊风险**。", "en": "Insurance mainly covers **pure** risks, usually **particular** ones."}
+    ]},
+    {"id": "1.2.3", "pg": 26, "title": {"zh": "损失因素、危险因素与损失", "en": "Peril, hazard and loss"}, "blocks": [
+      {"t": "ol", "items": [
+        {"zh": "**危险因素**：让损失更容易发生或更严重的状况，例如地板湿滑", "en": "**Hazard**: a condition that makes a loss more likely or worse, such as a wet floor"},
+        {"zh": "**损失因素**：直接造成损失的事件，例如火灾、盗窃、洪水", "en": "**Peril**: the event that causes the loss, such as fire, theft or flood"},
+        {"zh": "**损失**：经济价值减少或消失", "en": "**Loss**: value is reduced or gone"}
+      ]},
+      {"t": "eg", "zh": "槟城一家店用木材搭建（危险因素），后来失火（损失因素），烧掉 RM80,000 的存货（损失）。", "en": "A shop in Penang is built of timber (hazard). It catches fire (peril) and RM80,000 of stock is destroyed (loss)."},
+      {"t": "table", "head": [{"zh": "危险因素", "en": "Hazard"}, {"zh": "关键", "en": "Key idea"}, {"zh": "寿险例子", "en": "Life example"}, {"zh": "普通保险例子", "en": "General example"}], "rows": [
+        [{"zh": "实体风险", "en": "Physical"}, {"zh": "人或物本身的状况", "en": "The condition of the person or thing itself"}, {"zh": "肥胖、心脏病史", "en": "Obesity, heart disease"}, {"zh": "地板湿滑", "en": "Slippery floor"}],
+        [{"zh": "道德风险", "en": "Moral"}, {"zh": "不诚实", "en": "Dishonesty"}, {"zh": "谎报吸烟习惯", "en": "Lying about smoking"}, {"zh": "故意损坏财产来索赔", "en": "Damaging property to claim"}],
+        [{"zh": "心理风险", "en": "Morale"}, {"zh": "有保险就不小心", "en": "Careless because insured"}, {"zh": "有寿险就去玩极限运动", "en": "Extreme sports because covered"}, {"zh": "不保养房子，反正保险会赔", "en": "Neglecting a house because insurance pays"}],
+        [{"zh": "法律风险", "en": "Legal"}, {"zh": "法律改变或诉讼", "en": "Law changes or lawsuits"}, {"zh": "新法规影响保单条款", "en": "New rules affect policy terms"}, {"zh": "新法规影响索赔过程", "en": "New rules affect claims"}]
+      ]},
+      {"t": "trap", "zh": "道德和心理最容易混淆。**存心骗**是道德风险；**有保险就不在乎**是心理风险。课本前面有一张表把粗心也归入道德；同时有“道德”和“心理”两个选项时，按这个分法选。", "en": "Moral and morale are easy to mix up. **Meaning to cheat** is moral hazard. **Not caring because you are insured** is morale hazard. An earlier table in the book also files carelessness under moral, so when both are offered, use this split."}
+    ]},
+    {"id": "1.2.4", "pg": 27, "title": {"zh": "风险管理步骤与处理方法", "en": "Managing and handling risk"}, "blocks": [
+      {"t": "ol", "items": [
+        {"zh": "**鉴定**：找出威胁，检讨组织结构和运作流程。方法有集思广益、历史数据、风险登记册、风险研讨会", "en": "**Identify**: find the threats and review the organisation and its work processes, using brainstorming, past data, a risk register or workshops"},
+        {"zh": "**分析**：衡量影响和可能性，分为定性（评级）和定量（统计模型）；找出关键资产的弱点，选出可以接受的风险", "en": "**Analyse**: measure impact and likelihood, either qualitative (ratings) or quantitative (statistics); find the weak points of key assets and pick the risks that are acceptable"},
+        {"zh": "**控制**：决定怎样处理不可接受的风险，监视无法控制的风险，并实行应急计划", "en": "**Control**: decide how to handle the risks you cannot accept, watch the ones you cannot control, and put a contingency plan in place"}
+      ]},
+      {"t": "key", "zh": "风险管理是 **持续的过程**，不是做一次就完成。", "en": "Risk management is **continuous**, not a one-off job."},
+      {"t": "table", "head": [{"zh": "处理方法", "en": "Method"}, {"zh": "做什么", "en": "What you do"}, {"zh": "例子", "en": "Example"}], "rows": [
+        [{"zh": "避开", "en": "Avoid"}, {"zh": "不做有风险的事", "en": "Do not do the risky thing"}, {"zh": "停产并召回有缺陷的产品", "en": "Stop production and recall a faulty product"}],
+        [{"zh": "预防", "en": "Prevent"}, {"zh": "降低发生的机会", "en": "Lower the chance"}, {"zh": "在河边的房子外围建墙", "en": "Build a wall around a riverside house"}],
+        [{"zh": "缓解和控制", "en": "Reduce and control"}, {"zh": "减轻损失，尽快恢复", "en": "Limit the damage and recover fast"}, {"zh": "自动喷水灭火系统、耐火材料、灾难恢复计划", "en": "Sprinklers, fire-resistant materials, a recovery plan"}],
+        [{"zh": "保留", "en": "Retain"}, {"zh": "自己承担小损失", "en": "Bear small losses yourself"}, {"zh": "索赔时的自付额或免赔额", "en": "The excess or deductible on a claim"}],
+        [{"zh": "转移", "en": "Transfer"}, {"zh": "让别人承担", "en": "Pass it to someone else"}, {"zh": "买保险；保险公司买再保险", "en": "Buy insurance; insurers buy reinsurance"}]
+      ]},
+      {"t": "mnemo", "zh": "记“避、防、减、留、转”。", "en": "Avoid, Prevent, Reduce, Retain, Transfer: the order runs from staying away to passing it on."}
+    ]},
+    {"id": "1.3", "pg": 29, "title": {"zh": "保险机制", "en": "How insurance works"}, "blocks": [
+      {"t": "ol", "items": [
+        {"zh": "**风险转移**：付保费，把财务风险交给保险公司", "en": "**Risk transfer**: pay a premium and the insurer takes the financial risk"},
+        {"zh": "**共同基金**：同类保费放在一起，用来赔偿少数遭受损失的人", "en": "**Common pool**: premiums of one class go into a fund that pays the few who suffer losses"},
+        {"zh": "**合理保费**：每个人付的保费要反映自己带来的风险", "en": "**Equitable premium**: each person pays according to the risk they bring"}
+      ]},
+      {"t": "p", "zh": "所以木屋的火险保费比混凝土房屋高，吸烟又有心脏病史的人比健康的非吸烟者付更多寿险保费。", "en": "That is why a timber house pays more for fire cover than a concrete one, and a smoker with heart disease pays more for life cover than a healthy non-smoker."},
+      {"t": "trap", "zh": "转移的是 **财务后果**，不是事件本身。买了火险，房子还是可能失火。", "en": "What moves is the **financial result**, not the event. A house with fire cover can still burn."}
+    ]},
+    {"id": "1.4", "pg": 30, "title": {"zh": "可保风险的七个特征", "en": "Seven features of an insurable risk"}, "blocks": [
+      {"t": "ol", "items": [
+        {"zh": "**偶发**：不确定、非故意。磨损、折旧、故意行为都不保", "en": "**Fortuitous**: uncertain and unintended. Wear, depreciation and deliberate acts are out"},
+        {"zh": "**可用金钱衡量**：寿险的赔额在保单开始时就约定", "en": "**Measurable in money**: for life cover the amount is agreed at the start"},
+        {"zh": "**有保险利益**：把保险和赌博分开", "en": "**Insurable interest**: what separates insurance from gambling"},
+        {"zh": "**同质风险**：要有大量相似的风险，才能准确估计保费", "en": "**Homogeneous exposures**: many similar risks, so the premium can be estimated well"},
+        {"zh": "**纯风险**：没有获利的机会", "en": "**Pure risk**: no chance of gain"},
+        {"zh": "**特殊风险**：影响特定的人；自然灾害这类基本风险有时也可保", "en": "**Particular risk**: hits specific people, though some fundamental risks such as natural disasters may be covered"},
+        {"zh": "**不违反公共政策**：非法活动和法律罚款不保", "en": "**Not against public policy**: illegal acts and legal fines are out"}
+      ]},
+      {"t": "key", "zh": "**大数目定律**：相似的风险单位越多，预测的损失越接近实际损失。两个条件：损失 **互相独立**，而且是 **偶然发生**。", "en": "**Law of large numbers**: the more similar units there are, the closer predicted loss gets to actual loss. Two conditions: losses are **independent** of each other and happen **by chance**."},
+      {"t": "eg", "zh": "例外：太空卫星数量少、没有足够的历史数据，但还是有人承保，所以保费率非常高。", "en": "Exception: space satellites are few and have little past data, yet they are insured, at very high rates."},
+      {"t": "trap", "zh": "死亡一定会发生，为什么可保？因为 **发生的时间** 不确定。", "en": "Death is certain, so why is it insurable? Because its **timing** is not."}
+    ]}
+  ],
+  "numbers": [
+    {"n": "1583", "n_en": "1583", "zh": "第一份有记录的寿险保单（理查·马丁）", "en": "First recorded life policy (Richard Martin)", "pg": 23},
+    {"n": "1666", "n_en": "1666", "zh": "伦敦大火，推动火险发展", "en": "Great Fire of London, which led to fire insurance", "pg": 23},
+    {"n": "1908", "n_en": "1908", "zh": "马来西亚第一家保险公司成立", "en": "First insurance company in Malaysia", "pg": 24},
+    {"n": "1984", "n_en": "1984", "zh": "马来西亚推出回教保险", "en": "Takaful introduced in Malaysia", "pg": 24},
+    {"n": "2009", "n_en": "2009", "zh": "中央银行法令确认 SAC 为伊斯兰金融教法的专属权力机构", "en": "Central Bank of Malaysia Act makes the SAC the sole Shariah authority for Islamic finance", "pg": 24},
+    {"n": "2013", "n_en": "2013", "zh": "金融服务法令（FSA）", "en": "Financial Services Act (FSA)", "pg": 24},
+    {"n": "4 种", "n_en": "4 types", "zh": "风险类型：纯、投机、基本、特殊", "en": "Types of risk: pure, speculative, fundamental, particular", "pg": 25},
+    {"n": "3 步", "n_en": "3 steps", "zh": "风险管理：鉴定、分析、控制", "en": "Risk management: identify, analyse, control", "pg": 27},
+    {"n": "7 个", "n_en": "7 features", "zh": "可保风险的特征", "en": "Features of an insurable risk", "pg": 30}
+  ],
+  "cards": [
+    {"f": {"zh": "风险的定义", "en": "Definition of risk"}, "b": {"zh": "损失的不确定性", "en": "Uncertainty of loss"}, "pg": 25},
+    {"f": {"zh": "纯风险", "en": "Pure risk"}, "b": {"zh": "只有损失或没有损失，没有获利机会", "en": "Loss or no loss, with no chance of gain"}, "pg": 26},
+    {"f": {"zh": "投机风险", "en": "Speculative risk"}, "b": {"zh": "可能损失、获利或持平，例如投资股票", "en": "May lose, gain or break even, such as buying shares"}, "pg": 26},
+    {"f": {"zh": "基本风险", "en": "Fundamental risk"}, "b": {"zh": "同时影响很多人或整个社会，例如战争、流行病", "en": "Affects many people or all of society, such as war or an epidemic"}, "pg": 26},
+    {"f": {"zh": "特殊风险", "en": "Particular risk"}, "b": {"zh": "只影响个人、家庭或小团体，例如疾病、意外", "en": "Affects one person, family or small group, such as illness or accident"}, "pg": 26},
+    {"f": {"zh": "损失因素是什么？", "en": "What is a peril?"}, "b": {"zh": "造成损失的事件，例如火灾、盗窃、洪水", "en": "The event that causes a loss, such as fire, theft or flood"}, "pg": 26},
+    {"f": {"zh": "危险因素是什么？", "en": "What is a hazard?"}, "b": {"zh": "增加损失机会或严重程度的状况", "en": "A condition that raises the chance or size of a loss"}, "pg": 26},
+    {"f": {"zh": "道德风险", "en": "Moral hazard"}, "b": {"zh": "不诚实，例如谎报病史、故意损坏财产来索赔", "en": "Dishonesty, such as lying about health or damaging property to claim"}, "pg": 27},
+    {"f": {"zh": "心理风险", "en": "Morale hazard"}, "b": {"zh": "因为有保险就粗心，例如不保养房子", "en": "Carelessness because of insurance, such as neglecting a house"}, "pg": 27},
+    {"f": {"zh": "风险管理三步骤", "en": "Three steps of risk management"}, "b": {"zh": "鉴定、分析、控制", "en": "Identify, analyse, control"}, "pg": 27},
+    {"f": {"zh": "五种风险处理方法", "en": "Five ways to handle risk"}, "b": {"zh": "避开、预防、缓解和控制、保留、转移", "en": "Avoid, prevent, reduce and control, retain, transfer"}, "pg": 28},
+    {"f": {"zh": "自付额属于哪种处理方法？", "en": "An excess is which method?"}, "b": {"zh": "保留", "en": "Retention"}, "pg": 29},
+    {"f": {"zh": "再保险属于哪种处理方法？", "en": "Reinsurance is which method?"}, "b": {"zh": "转移：风险由保险公司转给再保险公司", "en": "Transfer: from the insurer to the reinsurer"}, "pg": 29},
+    {"f": {"zh": "保险机制的三个功能", "en": "Three functions of insurance"}, "b": {"zh": "风险转移、共同基金、合理保费", "en": "Risk transfer, common pool, equitable premium"}, "pg": 29},
+    {"f": {"zh": "大数目定律的两个条件", "en": "Two conditions for the law of large numbers"}, "b": {"zh": "损失互相独立；损失偶然或随机发生", "en": "Losses are independent; losses happen by chance"}, "pg": 31},
+    {"f": {"zh": "什么把保险和赌博分开？", "en": "What separates insurance from gambling?"}, "b": {"zh": "保险利益", "en": "Insurable interest"}, "pg": 31},
+    {"f": {"zh": "回教保险要避免哪三样？", "en": "What three things must takaful avoid?"}, "b": {"zh": "Riba（利息）、Gharar（不确定性）、Maisir（赌博）", "en": "Riba (interest), Gharar (uncertainty), Maisir (gambling)"}, "pg": 24},
+    {"f": {"zh": "Tabarru’ 是什么意思？", "en": "What does Tabarru’ mean?"}, "b": {"zh": "捐赠", "en": "Donation"}, "pg": 24},
+    {"f": {"zh": "卖回教保险要考什么？", "en": "Which exam lets you sell takaful?"}, "b": {"zh": "TBE，由马来西亚回教保险协会（MTA）主办", "en": "TBE, run by the Malaysian Takaful Association (MTA)"}, "pg": 25},
+    {"f": {"zh": "SAC 是什么？", "en": "What is the SAC?"}, "b": {"zh": "国家银行的回教法监察理事会，伊斯兰金融教法的最高权力机构", "en": "BNM's Shariah Advisory Council, the top authority on Shariah in Islamic finance"}, "pg": 24}
+  ]
+}

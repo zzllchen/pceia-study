@@ -1,0 +1,135 @@
+{
+  "id": "ch05", "part": "A", "num": 5,
+  "title": {"zh": "代理法则", "en": "Law of agency"},
+  "summary": {"zh": "代理员替主方（保险公司）办事，所以代理员知道的、说的、做的，法律上常常等于保险公司知道的、说的、做的。这一章讲双方的责任、权力和界限。", "en": "An agent acts for a principal, the insurer. So what the agent knows, says and does often counts in law as the insurer's own. This chapter covers each side's duties, powers and limits."},
+  "focus": [
+    {"zh": "建立代理关系的三种方式，以及本地保险业实际采用的形式", "en": "Three ways to create an agency, and the form used in practice here"},
+    {"zh": "代理员对主方的五项责任，主方对代理员的两项责任", "en": "The agent's five duties and the principal's two duties"},
+    {"zh": "明示、默许、明显三种权力的分别", "en": "Express, implied and apparent authority"},
+    {"zh": "代理员的知识推定为保险公司的知识，以及两个例外", "en": "The agent's knowledge is treated as the insurer's, with two exceptions"},
+    {"zh": "代理终止的七种情况", "en": "Seven ways an agency ends"},
+    {"zh": "FSA 附表 7 的六类禁止商业行为", "en": "The six kinds of prohibited conduct in FSA Schedule 7"}
+  ],
+  "sections": [
+    {"id": "5.1", "pg": 115, "title": {"zh": "代理员是谁", "en": "Who is an agent"}, "blocks": [
+      {"t": "table", "head": [{"zh": "角色", "en": "Role"}, {"zh": "在保险业是谁", "en": "Who it is in insurance"}], "rows": [
+        [{"zh": "主方（委托人）", "en": "Principal"}, {"zh": "保险公司", "en": "The insurer"}],
+        [{"zh": "代理员", "en": "Agent"}, {"zh": "代表保险公司的保险代理员", "en": "The insurance agent acting for the insurer"}],
+        [{"zh": "第三方", "en": "Third party"}, {"zh": "金融消费者", "en": "The financial consumer"}]
+      ]},
+      {"t": "p", "zh": "按 2013 年金融服务法令，只要做到以下 **任何一项** 就是保险代理员：", "en": "Under the Financial Services Act 2013, doing **any one** of these makes someone an insurance agent:"},
+      {"t": "ul", "items": [
+        {"zh": "替保险公司争取投保申请", "en": "Getting proposals for the insurer"},
+        {"zh": "替保险公司洽谈保单", "en": "Negotiating a policy for the insurer"},
+        {"zh": "替保险公司处理投保、更新或延续保单的其他事务", "en": "Doing any other work for the insurer on issuing, renewing or continuing a policy"}
+      ]},
+      {"t": "trap", "zh": "保险代理员代表 **保险公司**；保险经纪人代表 **客户**。替客户向多家公司挑最好的保单，是经纪人的工作。", "en": "An agent represents the **insurer**. A broker represents the **client**. Shopping around many insurers for a client is a broker's job."}
+    ]},
+    {"id": "5.1.1", "pg": 115, "title": {"zh": "代理员知道 = 保险公司知道", "en": "What the agent knows, the insurer knows"}, "blocks": [
+      {"t": "p", "zh": "FSA 第 129 条文附表的第 12 段规定：获授权的代理员在招揽或洽谈保险时，他的 **知识、声明和行为** 都当作保险公司的，就算代理员违反了法令也一样。代理员替主方订约时，主方的身份有没有公开，也会影响契约的结果（第 119 页）。", "en": "Paragraph 12 of the FSA schedule under section 129 says that when an authorised agent solicits or negotiates insurance, the agent's **knowledge, statements and acts** count as the insurer's, even if the agent broke the Act. When an agent contracts for a principal, whether the principal's identity is disclosed also affects the result (page 119)."},
+      {"t": "eg", "zh": "客户告诉代理员自己有糖尿病，代理员没有写进投保书。保险公司不能说“我不知道”，因为代理员已经知道。", "en": "A client tells the agent about his diabetes and the agent leaves it off the form. The insurer cannot say “we did not know”, because the agent knew."},
+      {"t": "key", "zh": "两个例外：① 代理员与投保人 **串通**；② 对方已不再是代理员，而且保险公司已采取 **一切合理措施** 通知保单持有人。", "en": "Two exceptions: (1) agent and policyholder **collude**; (2) the person is no longer an agent and the insurer has taken **all reasonable steps** to tell the policy owner."}
+    ]},
+    {"id": "5.1.2", "pg": 115, "title": {"zh": "建立代理关系的三种方式", "en": "Three ways an agency is created"}, "blocks": [
+      {"t": "table", "head": [{"zh": "方式", "en": "Way"}, {"zh": "怎样形成", "en": "How it arises"}, {"zh": "例子", "en": "Example"}], "rows": [
+        [{"zh": "协议（同意）", "en": "Agreement (consent)"}, {"zh": "主方事先授权", "en": "The principal agrees in advance"}, {"zh": "签代理合约；把信用卡交给近亲用", "en": "Signing an agency contract; lending a relative your credit card"}],
+        [{"zh": "追认", "en": "Ratification"}, {"zh": "代理员先做了，主方 **事后** 认可", "en": "The act comes first and the principal accepts it **afterwards**"}, {"zh": "保险公司事后接受代理员越权的安排", "en": "The insurer later accepts something the agent had no power to do"}],
+        [{"zh": "客观需要", "en": "Necessity"}, {"zh": "情况紧急，主方无法作决定", "en": "Urgent, and the other person cannot decide"}, {"zh": "A 车祸昏迷，B 替他同意动手术", "en": "A is unconscious after a crash and B agrees to surgery for him"}]
+      ]},
+      {"t": "key", "zh": "在马来西亚，所有保险代理都是通过 **明文协议** 建立，也就是签 **书面契约**。", "en": "In Malaysia every insurance agency is created by **express agreement**, in a **written contract**."},
+      {"t": "p", "zh": "代理合约（课本写“代理协议”或“代理契约”）会列明权力、职务、期限、佣金和其他报酬。", "en": "The agency contract sets out powers, duties, duration, commission and other pay."},
+      {"t": "trap", "zh": "看清楚问法。问“**可以通过哪些方式**建立代理关系”，三种都对，课本自测题的标准答案也是三种全选；问“**实际上以什么形式**委托”，答案是书面契约。", "en": "Read the question closely. Asked **in which ways** an agency can arise, all three are right, and the book's own self-test key accepts all three. Asked **what form** is actually used, the answer is a written contract."}
+    ]},
+    {"id": "5.1.3", "pg": 116, "title": {"zh": "代理员的执照考试", "en": "Licensing exams"}, "blocks": [
+      {"t": "ul", "items": [
+        {"zh": "**PCEIA**：保险代理员约前考试，考保险概念、道德、法律监管和代理员职责", "en": "**PCEIA**: Pre-Contract Examination for Insurance Agents, on concepts, ethics, law and agent duties"},
+        {"zh": "**CEILLI**：投资连结人寿保险证书考试，通过后才可销售投资连结产品", "en": "**CEILLI**: Certificate Examination in Investment-Linked Life Insurance, needed to sell investment-linked products"},
+        {"zh": "主办机构是亚洲保险学院（Aii）；要求会更新，代理员有责任自己查明最新规定", "en": "Both are run by the Asian Institute of Insurance (Aii). Rules change, and agents must keep themselves up to date"}
+      ]}
+    ]},
+    {"id": "5.2", "pg": 116, "title": {"zh": "代理员对主方的五项责任", "en": "The agent's five duties"}, "blocks": [
+      {"t": "ol", "items": [
+        {"zh": "**服从** 合法指示；没有明确指示时，可以按市场惯例行事", "en": "**Obey** lawful instructions. With no clear instruction, follow market custom"},
+        {"zh": "运用适当的 **技能和谨慎**，有时对第三方也有责任", "en": "Use due **skill and care**, sometimes owed to third parties too"},
+        {"zh": "**亲自** 执行职务，不可交给副代理员", "en": "Act **in person**, not through a sub-agent"},
+        {"zh": "秉持 **真诚**：不隐瞒、不泄密、不私下收佣金，以主方利益为先", "en": "Act in **good faith**: no hiding facts, leaking secrets or secret commission; the principal comes first"},
+        {"zh": "交 **账**：保存账目，把代收的款项全部交给主方", "en": "**Account**: keep proper accounts and hand over all money collected"}
+      ]},
+      {"t": "trap", "zh": "“亲自执行”有一个例外：**日常文书和行政工作** 可以交给职员。题目若出现“保付代理”（del credere），那是代理员向主方担保第三方会付款，与能不能交给别人做无关。", "en": "There is one exception to acting in person: **routine clerical and administrative work** may go to staff. If a question mentions a “del credere” agent, that is an agent who guarantees to the principal that the third party will pay. It has nothing to do with passing work on."},
+      {"t": "table", "head": [{"zh": "代理员失职，主方可以", "en": "If the agent fails, the principal can"}, {"zh": "适用情况", "en": "When"}], "rows": [
+        [{"zh": "起诉要求赔偿违约损失", "en": "Sue for breach of contract"}, {"zh": "违反代理合约", "en": "The agency contract is broken"}],
+        [{"zh": "起诉侵权", "en": "Sue in tort"}, {"zh": "例如拒绝归还主方的财产", "en": "Such as refusing to return the principal's property"}],
+        [{"zh": "不通知、不赔偿就解雇", "en": "Dismiss without notice or compensation"}, {"zh": "**严重** 违约", "en": "**Serious** breach"}],
+        [{"zh": "撤销契约并拒付佣金", "en": "Cancel the contracts made and refuse commission"}, {"zh": "违约带有 **欺诈**", "en": "The breach is **fraudulent**"}]
+      ]}
+    ]},
+    {"id": "5.3", "pg": 117, "title": {"zh": "主方对代理员的两项责任", "en": "The principal's two duties"}, "blocks": [
+      {"t": "ol", "items": [
+        {"zh": "**付报酬**：按代理合约支付约定的佣金", "en": "**Pay**: the commission agreed in the agency contract"},
+        {"zh": "**赔偿代理员**：代理员在权限范围内合法办事而引起的后果，由主方承担", "en": "**Indemnify**: bear the results of lawful acts the agent does within authority"}
+      ]},
+      {"t": "trap", "zh": "主方 **没有** 义务替代理员挡住市场竞争，也没有法定义务不断提供培训。代理员越权或违法，主方也不必赔偿他。", "en": "The principal has **no** duty to shield agents from competition or to keep training them. Nor must it indemnify an agent who acts outside authority or unlawfully."}
+    ]},
+    {"id": "5.4", "pg": 117, "title": {"zh": "代理员的权力", "en": "The agent's authority"}, "blocks": [
+      {"t": "table", "head": [{"zh": "权力", "en": "Authority"}, {"zh": "怎样得来", "en": "Where it comes from"}, {"zh": "例子", "en": "Example"}], "rows": [
+        [{"zh": "实际：明示", "en": "Actual: express"}, {"zh": "主方口头或书面说明", "en": "Stated by the principal, spoken or written"}, {"zh": "公司电邮授权限时提供保单折扣", "en": "The company emails permission for a limited-time discount"}],
+        [{"zh": "实际：默许", "en": "Actual: implied"}, {"zh": "没有明说，但完成工作 **必须** 或惯常要做", "en": "Not stated, but **needed** or usual for the job"}, {"zh": "获准卖保单，自然可以提供报价和保单资料", "en": "Allowed to sell policies, so also allowed to quote and explain them"}],
+        [{"zh": "明显（表面）", "en": "Apparent"}, {"zh": "其实没有权力，但主方的言行让第三方 **合理相信** 有", "en": "No real power, but the principal's words or acts lead others to **reasonably believe** there is"}, {"zh": "已离职的代理员还出现在公司宣传册上", "en": "A former agent still appears in the company brochure"}]
+      ]},
+      {"t": "key", "zh": "明显权力来自 **主方** 的言行，不是代理员自己吹嘘。一旦成立，主方要负责，就算代理员为了自己而欺诈也一样。", "en": "Apparent authority comes from the **principal's** words or conduct, not the agent's own claims. Once it exists the principal is bound, even if the agent acts fraudulently for himself."},
+      {"t": "p", "zh": "明显权力会在三种情况出现：主方限制了代理员的权限，但第三方不知道；那个人从未受委任，但看起来像代理员；权限已终止，但第三方不知道。", "en": "It arises in three cases: the principal limited the agent's power but the third party does not know; the person was never appointed but looks like an agent; the authority has ended but the third party does not know."},
+      {"t": "trap", "zh": "默许权力又叫 **一般权力或惯例权力**，属于实际权力。别和明显权力混淆：前者真的有权，后者只是看起来有权。", "en": "Implied authority is also called **usual or customary authority**, and it is real. Apparent authority only looks real."},
+      {"t": "p", "zh": "给代理员的指示如果含糊不清，代理员应该要求主方说清楚。", "en": "If instructions are unclear, the agent should ask the principal to explain."}
+    ]},
+    {"id": "5.6", "pg": 119, "title": {"zh": "代理的终止", "en": "How an agency ends"}, "blocks": [
+      {"t": "table", "head": [{"zh": "由双方行为终止", "en": "By act of the parties"}, {"zh": "由法律终止", "en": "By operation of law"}], "rows": [
+        [{"zh": "主方发出撤销通知", "en": "The principal revokes"}, {"zh": "主方或代理员去世", "en": "Either party dies"}],
+        [{"zh": "代理员发出放弃通知", "en": "The agent renounces"}, {"zh": "主方或代理员精神错乱", "en": "Either party becomes insane"}],
+        [{"zh": "双方同意", "en": "Both agree"}, {"zh": "主方或代理员破产", "en": "Either party becomes bankrupt"}],
+        [{"zh": "完成授权的交易，或合约期满", "en": "The job is done, or the term ends"}, {"zh": "法律使代理契约变成不合法", "en": "A law makes the agency illegal"}]
+      ]},
+      {"t": "mnemo", "zh": "撤、弃、完、满、同意，再加“死、疯、破、违法”。", "en": "Revoke, renounce, done, expired, agreed; then death, insanity, bankruptcy, illegality."}
+    ]},
+    {"id": "5.7", "pg": 119, "title": {"zh": "禁止的商业行为", "en": "Prohibited business conduct"}, "blocks": [
+      {"t": "p", "zh": "这份清单在 2013 年金融服务法令 **附表 7**，同时约束保险公司和中介，包括代理员。", "en": "The list is in **Schedule 7** of the Financial Services Act 2013. It binds insurers and intermediaries, including agents."},
+      {"t": "ol", "items": [
+        {"zh": "**误导或欺骗**：歪曲产品的性质、特点、条款或价钱", "en": "**Mislead or deceive** about a product's nature, features, terms or price"},
+        {"zh": "**诱使**：用虚假陈述、不诚实地隐瞒重要事实，或鲁莽的承诺和比较", "en": "**Induce** by false statements, dishonestly hiding material facts, or reckless promises and comparisons"},
+        {"zh": "**施压**：不当压力、骚扰、胁迫或武力", "en": "**Pressure**: undue pressure, harassment, coercion or force"},
+        {"zh": "**强收款**：客户还没接受，就要求他付款，包括威胁起诉", "en": "**Demand payment** for something not accepted, including threatening to sue"},
+        {"zh": "**搭售**：强迫客户买一样产品，才给他另一样", "en": "**Tie-in**: force a client to buy one product to get another"},
+        {"zh": "**串通**：与他人操纵产品的条款或特点", "en": "**Collude** to fix or control a product's terms or features"}
+      ]},
+      {"t": "p", "zh": "例外：经国家银行批准的保费率或保单条款，不算串通。", "en": "Exception: premium rates or policy terms approved by BNM are not collusion."},
+      {"t": "eg", "zh": "银行职员说“不买这份保险，房贷就不批”，这是搭售。", "en": "A bank officer says “no insurance, no home loan”. That is a tie-in."},
+      {"t": "trap", "zh": "泄露主方机密违反代理员的 **真诚责任**，不在附表 7 的六类里；但课本自测题把它也算进“被禁止的行为”，标准答案是以上全部。题目写明“附表 7”就按六类选，只问“被禁止的行为”就把泄密也算进去。", "en": "Leaking the principal's secrets breaks the agent's **duty of good faith** and is not one of the six in Schedule 7. But the book's self-test counts it as prohibited conduct, and its key is all of the above. If the question says “Schedule 7”, use the six. If it only says “prohibited conduct”, include leaking secrets."},
+      {"t": "p", "zh": "这份清单的四个目的：保护消费者、促进公平、培养信任、监管合规。", "en": "The list has four aims: protect consumers, promote fairness, build trust and support compliance."}
+    ]}
+  ],
+  "numbers": [
+    {"n": "附表 7", "n_en": "Schedule 7", "zh": "FSA 2013 列出禁止商业行为的附表", "en": "The FSA 2013 schedule listing prohibited business conduct", "pg": 119},
+    {"n": "第 129 条", "n_en": "Section 129", "zh": "FSA 2013 条文，附表第 12 段把代理员的知识视为保险公司的知识", "en": "FSA 2013 section whose schedule, paragraph 12, treats the agent's knowledge as the insurer's", "pg": 115},
+    {"n": "3 种", "n_en": "3 ways", "zh": "建立代理：协议、追认、客观需要", "en": "Creating an agency: agreement, ratification, necessity", "pg": 115},
+    {"n": "5 项", "n_en": "5 duties", "zh": "代理员对主方：服从、谨慎、亲自、真诚、交账", "en": "Agent to principal: obey, care, in person, good faith, account", "pg": 116},
+    {"n": "2 项", "n_en": "2 duties", "zh": "主方对代理员：付报酬、赔偿", "en": "Principal to agent: pay, indemnify", "pg": 117},
+    {"n": "6 类", "n_en": "6 kinds", "zh": "附表 7 禁止的商业行为", "en": "Prohibited conduct in Schedule 7", "pg": 119}
+  ],
+  "cards": [
+    {"f": {"zh": "保险代理中的“主方”是谁？", "en": "Who is the principal in insurance agency?"}, "b": {"zh": "保险公司", "en": "The insurer"}, "pg": 115},
+    {"f": {"zh": "建立代理关系的三种方式", "en": "Three ways to create an agency"}, "b": {"zh": "协议、追认、客观需要", "en": "Agreement, ratification, necessity"}, "pg": 115},
+    {"f": {"zh": "追认", "en": "Ratification"}, "b": {"zh": "代理员先越权行事，主方事后认可", "en": "The agent acts without power and the principal accepts it afterwards"}, "pg": 116},
+    {"f": {"zh": "客观需要的代理", "en": "Agency of necessity"}, "b": {"zh": "紧急时，因对方无法作决定而代为决定", "en": "Deciding for someone in an emergency because they cannot"}, "pg": 116},
+    {"f": {"zh": "本地保险代理怎样建立？", "en": "How is insurance agency created in Malaysia?"}, "b": {"zh": "明文协议，签书面契约", "en": "By express agreement in a written contract"}, "pg": 116},
+    {"f": {"zh": "代理员的五项责任", "en": "The agent's five duties"}, "b": {"zh": "服从、技能谨慎、亲自、真诚、交账", "en": "Obey, skill and care, in person, good faith, account"}, "pg": 116},
+    {"f": {"zh": "哪些工作可以交给职员？", "en": "What work may be passed to staff?"}, "b": {"zh": "日常文书和行政工作", "en": "Routine clerical and administrative work"}, "pg": 116},
+    {"f": {"zh": "主方的两项责任", "en": "The principal's two duties"}, "b": {"zh": "支付约定报酬；赔偿代理员", "en": "Pay the agreed remuneration; indemnify the agent"}, "pg": 117},
+    {"f": {"zh": "明示的实际权力", "en": "Express actual authority"}, "b": {"zh": "主方口头或书面清楚授予的权力", "en": "Power the principal clearly gives, spoken or written"}, "pg": 118},
+    {"f": {"zh": "默许的实际权力", "en": "Implied actual authority"}, "b": {"zh": "没有明说，但执行工作必需或惯常拥有；又叫惯例权力", "en": "Not stated but needed or usual for the job; also called usual authority"}, "pg": 118},
+    {"f": {"zh": "明显（表面）权力", "en": "Apparent authority"}, "b": {"zh": "没有实权，但主方的言行使第三方合理相信他有", "en": "No real power, but the principal's conduct makes others reasonably believe it"}, "pg": 118},
+    {"f": {"zh": "代理员的知识不算保险公司的，哪两个例外？", "en": "When is the agent's knowledge not the insurer's?"}, "b": {"zh": "代理员与投保人串通；已离任且公司已采取合理措施通知", "en": "Collusion with the client; or no longer an agent and the insurer took reasonable steps to say so"}, "pg": 115},
+    {"f": {"zh": "严重违约时，主方可以怎样处理代理员？", "en": "What can the principal do on serious breach?"}, "b": {"zh": "不通知、不赔偿就解雇", "en": "Dismiss without notice or compensation"}, "pg": 117},
+    {"f": {"zh": "法律使代理终止的情况", "en": "When does the law end an agency?"}, "b": {"zh": "死亡、精神错乱、破产、契约变成不合法", "en": "Death, insanity, bankruptcy, or the agency becoming illegal"}, "pg": 119},
+    {"f": {"zh": "禁止商业行为列在哪里？", "en": "Where is prohibited conduct listed?"}, "b": {"zh": "2013 年金融服务法令附表 7", "en": "Schedule 7 of the Financial Services Act 2013"}, "pg": 119},
+    {"f": {"zh": "不买保险就不批贷款，这是什么？", "en": "“No insurance, no loan” is what?"}, "b": {"zh": "搭售，属于禁止的商业行为", "en": "A tie-in, which is prohibited conduct"}, "pg": 119}
+  ]
+}

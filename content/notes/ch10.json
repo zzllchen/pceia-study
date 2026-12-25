@@ -1,0 +1,319 @@
+{
+  "id": "ch10", "part": "B", "num": 10,
+  "title": {"zh": "普通保险代理员的注册与条例", "en": "Registration and rules for general insurance agents"},
+  "summary": {"zh": "PIAM 用 GIARR 管理普通保险代理员：怎样注册、怎样销售、保费几天内要交、违规会有什么后果。这一章几乎每一节都有数字，考题最爱考期限。", "en": "PIAM uses the GIARR to govern general insurance agents: how to register, how to sell, how fast to hand over premiums, and what happens after a breach. Almost every section has a number, and time limits are the favourite question."},
+  "focus": [
+    {"zh": "期限：7、14、30、60 天，1、3、6、12 个月各用在哪里", "en": "Time limits: where 7, 14, 30 and 60 days and 1, 3, 6 and 12 months each apply"},
+    {"zh": "保费转交：车险 7 个工作日，个人意外和个人旅游 15 个工作日", "en": "Handing over premiums: 7 working days for motor, 15 working days for personal accident and personal travel"},
+    {"zh": "违反车险 CBC 的后果：先吊销 6 个月，再犯就取消注册并禁止 12 个月", "en": "Breaking motor CBC: a 6 month suspension first, then cancellation and a 12 month ban"},
+    {"zh": "注册条件：最多两家主方，证书有效两年，到期前至少 60 天续期", "en": "Registration: at most two principals, a two year certificate, renewal at least 60 days before expiry"},
+    {"zh": "行为准则：第一次接触准保客时，什么该做、什么不该做", "en": "Code of conduct: what to do and not to do when approaching a prospect"},
+    {"zh": "最低保持资格 RM20,000 与 RM50,000；CPD 每年 20 小时", "en": "Minimum maintenance of RM20,000 and RM50,000; 20 CPD hours a year"}
+  ],
+  "sections": [
+    {"id": "10.1", "pg": 68, "title": {"zh": "保险公司间的协议（ICAGIB）", "en": "The agreement between insurers (ICAGIB)"}, "blocks": [
+      {"t": "p", "zh": "1992 年 4 月 24 日，马来西亚普通保险公会（PIAM）的成员签署了保险公司间普通保险业务协议，简称 ICAGIB。成员包括本地的持牌普通保险公司和综合保险公司。", "en": "On 24 April 1992 the members of the General Insurance Association of Malaysia (PIAM) signed the Inter-Company Agreement on General Insurance Business, or ICAGIB. Members include licensed general and composite insurers in Malaysia."},
+      {"t": "ul", "items": [
+        {"zh": "宗旨一：管好从业者的 **行为与活动**", "en": "Aim 1: control the **conduct and activities** of those in the business"},
+        {"zh": "宗旨二：监督普通保险的 **保费率表、佣金和报酬**", "en": "Aim 2: supervise **tariffs, commission and remuneration** in general insurance"}
+      ]},
+      {"t": "trap", "zh": "ICAGIB 是 **保险公司之间** 的协议；GIARR 是给 **中间人和代理员** 遵守的条例。两者都只管普通保险，不管寿险。", "en": "ICAGIB is an agreement **between insurers**. GIARR is the rule book for **intermediaries and agents**. Both deal only with general insurance, not life."}
+    ]},
+    {"id": "10.2", "pg": 68, "title": {"zh": "GIARR：谁是代理员，谁是代理社", "en": "GIARR: who is an agent, what is an agency"}, "blocks": [
+      {"t": "key", "zh": "凡是由 PIAM 成员公司委任来招揽普通保险的中间人，**全部** 都要遵守普通保险代理员的注册与条例（GIARR）。", "en": "**Every** intermediary appointed by a PIAM member to solicit general insurance must follow the General Insurance Agents Registration Regulations (GIARR)."},
+      {"t": "table", "head": [{"zh": "名称", "en": "Term"}, {"zh": "意思", "en": "Meaning"}], "rows": [
+        [{"zh": "注册普通保险代理员", "en": "Registered general insurance agent"}, {"zh": "代表保险公司的个人或团体，是不是法人都可以；可销售、招揽或磋商普通保险，**寿险除外**", "en": "A person or group, incorporated or not, acting for an insurer; may sell, solicit or negotiate general insurance, **but not life**"}],
+        [{"zh": "代理社", "en": "Agency"}, {"zh": "在 **马来西亚** 成立或注册的 **法人团体**", "en": "A **corporate body** set up or registered in **Malaysia**"}]
+      ]},
+      {"t": "p", "zh": "可以算作代理社的有四类：", "en": "Four kinds of body count as an agency:"},
+      {"t": "ul", "items": [
+        {"zh": "按公司法令成立的公司", "en": "Companies formed under the Companies Act"},
+        {"zh": "独资或合伙企业", "en": "Sole proprietorships and partnerships"},
+        {"zh": "已注册的社团、俱乐部、组织或合作社", "en": "Registered societies, clubs, organisations and cooperatives"},
+        {"zh": "联邦或州政府的公共机构", "en": "Public authorities or agencies of the federal or a state government"}
+      ]}
+    ]},
+    {"id": "10.3", "pg": 68, "title": {"zh": "代理员的职能", "en": "What an agent does"}, "blocks": [
+      {"t": "p", "zh": "代理员按委任条款招揽新业务，也要努力保住已有的业务。找新生意时，有三件事一定要做：", "en": "An agent brings in new business under the terms of appointment and works to keep existing business. When looking for new business, three things are required:"},
+      {"t": "ol", "items": [
+        {"zh": "**看需要和能力**：投保人需要什么保障，付不付得起保费", "en": "**Need and means**: what cover the proposer needs and whether they can afford it"},
+        {"zh": "**合理查询**：了解要保的风险，发现不利的情况就告诉 **主方**", "en": "**Reasonable enquiry**: learn about the risk and tell the **principal** about anything adverse"},
+        {"zh": "**填好要保书**：采取合理步骤，让投保人填得完整、正确", "en": "**Proper proposal form**: take reasonable steps so the proposer completes it fully and correctly"}
+      ]},
+      {"t": "eg", "zh": "代理员在芙蓉看店时，发现后巷堆满油漆和溶剂。就算店主说“不用写”，他也要把这件事告诉主方。", "en": "While visiting a shop in Seremban, an agent sees paint and solvent stacked in the back lane. Even if the owner says “no need to mention it”, the agent must tell the principal."}
+    ]},
+    {"id": "10.4", "pg": 68, "title": {"zh": "怎样注册，谁可以豁免", "en": "How to register and who is exempt"}, "blocks": [
+      {"t": "ol", "items": [
+        {"zh": "亲手交表格，或用在线代理注册系统申请", "en": "Apply by hand or through the online agency registration system"},
+        {"zh": "表格要由想投靠的那家 PIAM 成员公司（未来的主方）**批准并签署**", "en": "The PIAM member that will be the principal must **approve and sign** the form"},
+        {"zh": "首席执行员正式签好声明后，主方就能与代理员做生意", "en": "Once the chief executive has formally signed the declaration, the principal may do business with the agent"}
+      ]},
+      {"t": "key", "zh": "同一时间最多代表 **两家** 普通保险公司。增加第二家或更换主方时，可从申请日起获得 **不超过 3 个月** 的临时注册。", "en": "An agent may act for at most **two** general insurers at a time. When adding a second or changing principal, provisional registration of **up to 3 months** runs from the application date."},
+      {"t": "p", "zh": "可以豁免注册程序的有：", "en": "These are exempt from the registration process:"},
+      {"t": "ul", "items": [
+        {"zh": "持牌商业银行和金融公司", "en": "Licensed commercial banks and finance companies"},
+        {"zh": "大马农业银行、国家储蓄银行、中小型企业银行（SME）", "en": "Bank Pertanian Malaysia, Bank Simpanan Nasional and SME Bank"},
+        {"zh": "车辆特许经营权商", "en": "Motor franchise holders"}
+      ]},
+      {"t": "trap", "zh": "不是每个车商都豁免。特许经营权商必须获授 **唯一权利**，在马来西亚进口、销售、分销或制造某个品牌的车。普通二手车商不算。", "en": "Not every car dealer is exempt. A franchise holder has the **sole right** to import, sell, distribute or make a particular brand in Malaysia. An ordinary used car dealer does not."}
+    ]},
+    {"id": "10.5", "pg": 69, "title": {"zh": "最低入职资格", "en": "Minimum entry requirements"}, "blocks": [
+      {"t": "p", "zh": "这项规定从 2003 年 4 月 1 日起生效，学历和考试 **两样都要**。", "en": "In force since 1 April 2003. **Both** the academic and the exam requirement apply."},
+      {"t": "table", "head": [{"zh": "要求", "en": "Requirement"}, {"zh": "标准", "en": "Standard"}, {"zh": "例外", "en": "Exception"}], "rows": [
+        [{"zh": "学历", "en": "Academic"}, {"zh": "至少 SPM、GCE ‘O’ 水平或同等资格", "en": "At least SPM, GCE ‘O’ Level or equivalent"}, {"zh": "情况适当时可以豁免，附带条件或不附带条件", "en": "May be waived in a suitable case, with or without conditions"}],
+        [{"zh": "考试", "en": "Exam"}, {"zh": "通过亚洲保险学院（Aii）的 PCEIA", "en": "Pass the PCEIA of the Asian Institute of Insurance (Aii)"}, {"zh": "已有 GIARR 附录列明的资格", "en": "Already holds a qualification listed in the GIARR appendix"}]
+      ]},
+      {"t": "trap", "zh": "两种例外不要对调：学历靠 **个别豁免**，考试靠 **附录中的资格**。有 SPM 不能代替 PCEIA，通过 PCEIA 也不能自动代替 SPM。", "en": "Keep the two exceptions apart. The academic rule is **waived case by case**. The exam is skipped only with a **listed qualification**. SPM does not replace PCEIA, and PCEIA does not automatically replace SPM."}
+    ]},
+    {"id": "10.6", "pg": 69, "title": {"zh": "注册证书与两年期限", "en": "The certificate and its two year term"}, "blocks": [
+      {"t": "key", "zh": "**没有证书，不能开始营业。** 证书上写了哪家公司，就只能代表哪家公司。", "en": "**No certificate, no business.** An agent may act only for the insurers named on the certificate."},
+      {"t": "table", "head": [{"zh": "问题", "en": "Question"}, {"zh": "答案", "en": "Answer"}], "rows": [
+        [{"zh": "有效多久？", "en": "How long does it last?"}, {"zh": "2 年，除非提早取消", "en": "2 years, unless cancelled earlier"}],
+        [{"zh": "从哪天算起？", "en": "When does it start?"}, {"zh": "由理事会决定", "en": "The Board decides"}],
+        [{"zh": "什么时候续期？", "en": "When to renew?"}, {"zh": "到期前 **至少 60 天** 申请", "en": "Apply **at least 60 days** before expiry"}],
+        [{"zh": "续期的条件？", "en": "What does renewal need?"}, {"zh": "代理关系仍在、符合续期要求、付规定费用", "en": "A continuing agency, the renewal requirements met and the fee paid"}],
+        [{"zh": "申请迟了？", "en": "What if you apply late?"}, {"zh": "上一张签发后两年内仍可补办，要付额外费用，新证书只涵盖两年中 **剩下的时间**", "en": "Still possible within two years of the last certificate, for an extra fee, but it covers only the **time left** in the two years"}],
+        [{"zh": "一直没有取得？", "en": "Never obtained?"}, {"zh": "名字从注册册中删除", "en": "The name is removed from the register"}]
+      ]},
+      {"t": "p", "zh": "不再代表某家公司时，要立刻通知 PIAM 理事会，并申请一张写上新主方的证书。", "en": "On ceasing to act for an insurer, the agent must tell the PIAM Board at once and apply for a certificate naming the new principal."},
+      {"t": "eg", "zh": "证书 6 月 30 日到期。4 月 15 日申请，离到期还有 76 天，合格。6 月 10 日才申请，只剩 20 天，太迟了。", "en": "A certificate expires on 30 June. Applying on 15 April leaves 76 days, which is fine. Applying on 10 June leaves only 20 days, which is too late."}
+    ]},
+    {"id": "10.8", "pg": 69, "title": {"zh": "营业地点的五项要求", "en": "Five requirements for the place of business"}, "blocks": [
+      {"t": "ol", "items": [
+        {"zh": "合适的 **办公室**", "en": "A proper **office**"},
+        {"zh": "当局或市政局发出的有效 **执照**", "en": "A valid **licence** from the authority or local council"},
+        {"zh": "合适的 **招牌**，写明代理员姓名和所代表的公司", "en": "A proper **signboard** showing the agent's name and the insurer represented"},
+        {"zh": "至少一名 **指定负责人**，持有普通保险证书，驻守分行处理日常业务", "en": "At least one **designated person** with a general insurance certificate, stationed at the branch to run daily business"},
+        {"zh": "把发给该处的 **注册证书** 展示出来", "en": "The **certificate of registration** for that office on display"}
+      ]},
+      {"t": "calc", "zh": "招牌字体：代理员姓名的字母，长和宽都至少是保险公司名称的两倍", "en": "Signboard letters: the agent's name must be at least twice the insurer's in both height and width", "steps": [
+        {"zh": "保险公司名称的字母：高 8 厘米，宽 4 厘米", "en": "Insurer's letters: 8 cm high, 4 cm wide"},
+        {"zh": "代理员姓名的字母：高至少 8 × 2 = 16 厘米，宽至少 4 × 2 = 8 厘米", "en": "Agent's letters: at least 8 × 2 = 16 cm high and 4 × 2 = 8 cm wide"},
+        {"zh": "保险公司名称前面还要加上“之代理”的字眼", "en": "The words “agent for” must also come before the insurer's name"}
+      ]},
+      {"t": "key", "zh": "指定负责人离职，要在 **30 天内** 另聘一名。", "en": "If the designated person leaves, a new one must be hired **within 30 days**."},
+      {"t": "trap", "zh": "有超过一个营业地点时，**每一个** 都要注册为“分行办事处”，连主要营业地点也算在内。", "en": "With more than one place of business, **every one** must be registered as a “branch office”, including the main one."}
+    ]},
+    {"id": "10.9", "pg": 70, "title": {"zh": "资料更改的通知", "en": "Notifying changes"}, "blocks": [
+      {"t": "p", "zh": "代理员改名、搬迁，或开始、停止代表某家普通保险公司，都要以 **书面** 通知注册官。", "en": "If an agent changes name or address, or starts or stops acting for a general insurer, the Registrar must be told **in writing**."},
+      {"t": "table", "head": [{"zh": "谁通知", "en": "Who notifies"}, {"zh": "期限", "en": "Time limit"}, {"zh": "备注", "en": "Note"}], "rows": [
+        [{"zh": "代理员", "en": "The agent"}, {"zh": "更改后 **1 个月** 内", "en": "Within **1 month** of the change"}, {"zh": "可以通过主方发出", "en": "May be sent through the principal"}],
+        [{"zh": "会员公司（主方）", "en": "The member company (principal)"}, {"zh": "**14 天** 内", "en": "Within **14 days**"}, {"zh": "代理员的姓名、地址有变，或停止代表它", "en": "When the agent's name or address changes, or the agent stops acting for it"}]
+      ]},
+      {"t": "p", "zh": "注册官会不时更新登记册。理事会可以指示删除已故代理员，或在马来西亚的地址无法找到的代理员，也可以公布这些更改。", "en": "The Registrar keeps the register up to date. The Board may order the removal of agents who have died or whose address in Malaysia cannot be found, and may publish such changes."},
+      {"t": "trap", "zh": "代理员有一个月，公司只有十四天：公司的期限比较短。", "en": "The agent has one month and the insurer only fourteen days: the insurer's limit is shorter."}
+    ]},
+    {"id": "10.10", "pg": 70, "title": {"zh": "利益冲突", "en": "Conflict of interest"}, "blocks": [
+      {"t": "p", "zh": "申请者或代理员有任何其他商业利益，都要以书面申报。能不能继续、附带什么条件、可以多久，**由理事会全权决定**。", "en": "Applicants and agents must declare every other business interest in writing. **The Board has the final say** on whether it may continue, on what conditions and for how long."},
+      {"t": "table", "head": [{"zh": "谁", "en": "Who"}, {"zh": "不可以", "en": "May not"}, {"zh": "例外", "en": "Exception"}], "rows": [
+        [{"zh": "代理员", "en": "An agent"}, {"zh": "未获书面批准，就在其他保险业公司（包括经纪和损失调整）任职、持股或拥有权益", "en": "Work in, own shares in or have an interest in another insurance business (including broking and loss adjusting) without prior written approval"}, {"zh": "该公司的股份已上市", "en": "The company's shares are listed"}],
+        [{"zh": "公司代理机构", "en": "A corporate agency"}, {"zh": "未获书面批准，就聘用另一家公司代理机构的雇员、董事或股东", "en": "Hire an employee, director or shareholder of another corporate agency without prior written approval"}, {"zh": "有关股份已上市", "en": "The shares are listed"}],
+        [{"zh": "公司代理机构的员工、董事、股东", "en": "Its staff, directors and shareholders"}, {"zh": "担任另一家公司代理机构的董事或股东", "en": "Be a director or shareholder of another corporate agency"}, {"zh": "该机构的股票已上市", "en": "That agency's shares are listed"}],
+        [{"zh": "同上", "en": "The same people"}, {"zh": "在为普通保险公司服务的 **呼叫中心** 公司拥有权益", "en": "Have an interest in a **call centre** business serving general insurers"}, {"zh": "书中没有列出例外", "en": "The book gives none"}]
+      ]},
+      {"t": "key", "zh": "前两行可以先拿 **书面批准**；后两行书中没有提到批准。**上市股份** 是前三行的例外，呼叫中心没有例外。债券持有人与股东同样受限制。", "en": "The first two rows allow it with prior **written approval**; for the last two the book mentions no approval. **Listed shares** are the exception in the first three rows, and the call centre rule has none. Bondholders are treated like shareholders."},
+      {"t": "p", "zh": "PIAM 的“理事会”在这一节有时写作“董事会”，考题出现时不要以为是代理社自己的董事会。", "en": "Here the approval comes from the PIAM Board. The Chinese book sometimes uses a different word for it in this section, so do not read it as the agency's own board of directors."}
+    ]},
+    {"id": "10.11", "pg": 71, "title": {"zh": "拒绝或取消注册", "en": "Refusing or cancelling registration"}, "blocks": [
+      {"t": "p", "zh": "名字列在注册记录（本章也叫注册册、登记册）中，就是这个人已注册、已获授权的 **表面证据**。但申请可以被拒绝，证书也可以被取消。", "en": "A name in the register is **prima facie evidence** that the person is registered and authorised. Even so, an application can be refused and a certificate cancelled."},
+      {"t": "ul", "items": [
+        {"zh": "神智不健全", "en": "Unsound mind"},
+        {"zh": "因刑事侵占、刑事背信、欺骗、潜逃、伪造等罪名被定罪，或因欺诈成员公司而被定罪", "en": "Convicted of criminal misappropriation, criminal breach of trust, cheating, absconding, forgery and the like, or of defrauding a member company"},
+        {"zh": "破产或没有能力偿债", "en": "Bankrupt or unable to pay debts"},
+        {"zh": "还欠以前主方的保费或其他款项", "en": "Still owes premiums or other sums to a former principal"},
+        {"zh": "注册已经被终止", "en": "Registration already terminated"},
+        {"zh": "用欺诈或不正确的声明取得注册", "en": "Registered through a fraudulent or incorrect statement"},
+        {"zh": "与自称代表的公司没有有效的代理协议", "en": "No live agency agreement with the insurer they claim to represent"}
+      ]},
+      {"t": "key", "zh": "取消证书或除名之前，理事会要先给 **14 天通知**，让当事人上诉或解释。", "en": "Before cancelling a certificate or removing a name, the Board must give **14 days' notice** so the person can appeal or explain."},
+      {"t": "trap", "zh": "**取消** 是结束注册，要先给 14 天通知。**暂时吊销** 是调查期间的措施，理事会可以在还没有结论时下令。", "en": "**Cancellation** ends the registration and needs 14 days' notice. **Temporary suspension** is a step during an investigation, and the Board may order it before reaching a finding."}
+    ]},
+    {"id": "10.12", "pg": 71, "title": {"zh": "最低保持资格（MMC）", "en": "Minimum maintenance requirement (MMC)"}, "blocks": [
+      {"t": "p", "zh": "代理员要有足够的生意，才能保住注册。目的是培养更专业、更投入的代理员。", "en": "An agent needs enough business to stay registered. The aim is a more professional and committed agency force."},
+      {"t": "table", "head": [{"zh": "年份", "en": "Year"}, {"zh": "实际收到的毛保费至少", "en": "Minimum gross premium actually received"}], "rows": [
+        [{"zh": "第一年和第二年", "en": "Years 1 and 2"}, {"zh": "RM20,000", "en": "RM20,000"}],
+        [{"zh": "第三年及以后", "en": "Year 3 onwards"}, {"zh": "RM50,000", "en": "RM50,000"}]
+      ]},
+      {"t": "key", "zh": "只算 **实际收到** 的毛保费；新生意和续保 **都算**。", "en": "Only gross premium **actually received** counts, and **both** new business and renewals count."},
+      {"t": "calc", "zh": "第三年的代理员：新生意收到 RM21,000，续保收到 RM34,000，另有 RM6,000 还没收到", "en": "An agent in year 3: RM21,000 received from new business, RM34,000 from renewals, and RM6,000 not yet received", "steps": [
+        {"zh": "实际收到：21,000 + 34,000 = RM55,000", "en": "Received: 21,000 + 34,000 = RM55,000"},
+        {"zh": "未收到的 RM6,000 不算", "en": "The unpaid RM6,000 does not count"},
+        {"zh": "55,000 高于 50,000，达标", "en": "55,000 is above 50,000, so the test is met"}
+      ]},
+      {"t": "p", "zh": "要在两年证书的第一年或第二年达标。达不到的话，证书不能更新，12 个月内也不能申请注册。", "en": "The target must be met in the first or second year of the two year certificate. Otherwise the certificate is not renewed and the person cannot apply to register for 12 months."}
+    ]},
+    {"id": "10.13", "pg": 71, "title": {"zh": "行为准则：适用范围与销售", "en": "Code of conduct: who it covers, and selling"}, "blocks": [
+      {"t": "p", "zh": "准则指导代理员以 **至高真诚** 和诚信做普通保险业务。它适用于所有普通保险中介，**注册保险经纪除外**。每位注册代理员都要签署遵守声明书。", "en": "The code guides agents to act with **utmost good faith** and integrity. It covers all general insurance intermediaries **except registered insurance brokers**. Every registered agent signs a declaration to follow it."},
+      {"t": "p", "zh": "客户投诉时，代理员要协助保险公司查明真相，也要告诉客户有什么权利、可以怎样向公司寻求解决。", "en": "When a client complains, the agent must help the insurer find the facts and tell the client about their rights and how to seek redress from the insurer."},
+      {"t": "table", "head": [{"zh": "应该", "en": "Do"}, {"zh": "不应该", "en": "Do not"}], "rows": [
+        [{"zh": "先预约；没有预约的造访，要选准保客方便的时候", "en": "Make an appointment; if there is none, call at a time that suits the prospect"}, {"zh": "说准保客的名字是别人给的（除非对方要求知道，而介绍人也同意公开）", "en": "Say someone else gave you the prospect's name (unless the prospect asks and the referrer agrees to be named)"}],
+        [{"zh": "表明身份、所代表的公司和来访目的", "en": "State who you are, which insurer you represent and why you are there"}, {"zh": "误述保单，或作误导、不公平、有偏见的比较，口头书面都一样", "en": "Misstate a policy or make misleading, unfair or biased comparisons, spoken or written"}],
+        [{"zh": "尽量推荐符合需要和能力的保单", "en": "As far as possible, suggest a policy that fits the need and budget"}, {"zh": "阻止或劝准保客隐瞒重要事实", "en": "Stop or talk a prospect out of disclosing material facts"}],
+        [{"zh": "按自己的能力给建议，需要时请教专家", "en": "Advise within your competence and ask an expert when needed"}, {"zh": "引诱准保客作不实的陈述", "en": "Lead a prospect into making a false statement"}],
+        [{"zh": "资料保密，只用来签发保单", "en": "Keep information confidential and use it only to issue the policy"}, {"zh": "雇别人代自己招揽生意，并付佣金", "en": "Hire others to solicit for you and pay them commission"}]
+      ]},
+      {"t": "trap", "zh": "不能付佣金给别人替自己拉生意，但 **代理社** 可以聘请 **全职员工** 替它招揽。", "en": "You may not pay others commission to bring in business for you, but an **agency** may employ **full-time staff** to solicit for it."},
+      {"t": "mnemo", "zh": "第一次见面记“约、名、司、意”：先预约，说名字，说公司，说来意。", "en": "First contact: Appointment, Name, Insurer, Purpose."}
+    ]},
+    {"id": "10.13b", "pg": 72, "title": {"zh": "行为准则：保障、资料、账目与文件", "en": "Code of conduct: cover, information, accounts and documents"}, "blocks": [
+      {"t": "table", "head": [{"zh": "部分", "en": "Part"}, {"zh": "代理员要做什么", "en": "What the agent must do"}], "rows": [
+        [{"zh": "B 提供保障", "en": "B Providing cover"}, {"zh": "解释重要条款，提醒限制和除外条款；有需要就问核保员；基本保费以外的收费，要说明金额和目的", "en": "Explain key terms and point out limits and exclusions; ask the underwriter when needed; disclose the amount and purpose of any charge on top of the basic premium"}],
+        [{"zh": "C 核保资料", "en": "C Underwriting information"}, {"zh": "让准保单持有人填妥要保书；不影响他的答案；说明隐瞒或错报的后果；把不利情况告诉主方", "en": "See that the proposal form is fully completed; do not influence the answers; explain what non-disclosure or false information leads to; tell the principal about adverse facts"}],
+        [{"zh": "D 账目", "en": "D Accounts"}, {"zh": "记好每笔账，确认收款，**保费与其他款项分开**，按委任规定把钱交给公司", "en": "Keep proper accounts, acknowledge receipts, **keep premium apart from other money**, and pay the insurer as the appointment requires"}],
+        [{"zh": "E 文件", "en": "E Documents"}, {"zh": "不隐瞒任何契约文件，包括批注或折扣带来的退款", "en": "Hide no contract document, including money due back from an endorsement or a discount"}]
+      ]},
+      {"t": "key", "zh": "要保书里的资料，由 **准保单持有人自己负责**。代理员协助，但不能替他选答案。", "en": "The **prospective policyholder is responsible** for what the proposal form says. The agent helps but does not choose the answers."},
+      {"t": "eg", "zh": "保险公司发出批注，应退还客户 RM85。代理员收到后不能不出声，必须让客户知道。", "en": "An endorsement means RM85 is due back to the client. The agent cannot keep quiet about it. The client must be told."},
+      {"t": "trap", "zh": "代理员发出收款确认时，除非获保险公司授权，否则只是 **代表自己**，不是代表公司。", "en": "When an agent acknowledges a payment, it is **on the agent's own behalf** unless the insurer has given authority."}
+    ]},
+    {"id": "10.13c", "pg": 73, "title": {"zh": "行为准则：现有客户与索赔", "en": "Code of conduct: existing clients and claims"}, "blocks": [
+      {"t": "p", "zh": "对现有保单持有人，代理员要遵守主方的准则，保持联系来保住生意，并在客户填索赔表格时给予适当协助。", "en": "With existing policyholders, follow the principal's code, stay in touch to keep the business, and give proper help with claim forms."},
+      {"t": "key", "zh": "客户通知发生意外、可能索赔时，要 **立刻** 通知保险公司，最迟 **3 个工作日** 内。", "en": "When a client reports an accident that may lead to a claim, tell the insurer **at once**, and in any case within **3 working days**."},
+      {"t": "ul", "items": [
+        {"zh": "告诉客户公司有什么索赔要求和相关条款", "en": "Tell the client what the insurer requires and which terms apply"},
+        {"zh": "把客户交来的资料立刻转给公司", "en": "Pass on the client's information to the insurer straight away"}
+      ]},
+      {"t": "trap", "zh": "代理员是 **协助**，不是 **处理**。准则没有给他权力去调查损失、理赔、清算或批准索赔。", "en": "The agent **helps** but does not **handle** the claim. The code gives no power to investigate, adjust, settle or approve it."}
+    ]},
+    {"id": "10.14", "pg": 73, "title": {"zh": "代收保费的转交期限", "en": "Handing over premiums"}, "blocks": [
+      {"t": "p", "zh": "代收的钱要直接交给主方，或以主方名义存入主方指定的银行户口。期限看保险种类：", "en": "Money collected goes straight to the principal, or into the bank account the principal names, in the principal's name. The limit depends on the class:"},
+      {"t": "table", "head": [{"zh": "种类", "en": "Class"}, {"zh": "客户什么时候付", "en": "When the client pays"}, {"zh": "代理员几天内交", "en": "When the agent remits"}], "rows": [
+        [{"zh": "车险（保障前缴费）", "en": "Motor (cash before cover)"}, {"zh": "承保前收取全额", "en": "In full before cover starts"}, {"zh": "**7 个工作日**", "en": "**7 working days**"}],
+        [{"zh": "个人意外、个人旅游（保障前缴费）", "en": "Personal accident, personal travel (cash before cover)"}, {"zh": "承保前收取全额", "en": "In full before cover starts"}, {"zh": "**15 个工作日**", "en": "**15 working days**"}],
+        [{"zh": "其他种类（保费支付保证）", "en": "Other classes (premium warranty)"}, {"zh": "最多赊账 **60 天**，从保单生效日算起，条款须经主方书面批准", "en": "Up to **60 days'** credit from the policy start date, on terms the principal approves in writing"}, {"zh": "收到后 **15 天**", "en": "**15 days** from receipt"}]
+      ]},
+      {"t": "key", "zh": "两种“保障前缴费”都从 **收到保费日或保单生效日** 算起，哪个 **先到** 就用哪个。", "en": "For both cash before cover groups, count from the **date of receipt or the policy start date**, whichever comes **first**."},
+      {"t": "p", "zh": "保费支付保证不适用于：海上货物、海上船舶、债券、承包商全险（CAR）、建筑全险（EAR）。", "en": "The premium warranty does not apply to marine cargo, marine hull, bonds, contractors' all risks (CAR) or erection all risks (EAR)."},
+      {"t": "trap", "zh": "“保障前缴费”（CBC）就是第 4 章说的“保障前付款”，不能赊账。能赊账的是保费支付保证，但要主方 **书面批准**，不是代理员自己说了算。", "en": "Cash before cover (CBC), met in chapter 4, allows no credit. Credit exists only under the premium warranty, and only with the principal's **written approval**, not on the agent's own word."}
+    ]},
+    {"id": "10.15", "pg": 73, "title": {"zh": "违反车险 CBC 的处罚", "en": "Penalties for breaking motor CBC"}, "blocks": [
+      {"t": "ol", "items": [
+        {"zh": "主方监督代理员，在每个两年期内 **每季** 提交季度报告。书中的首个期限是 2005 年 7 月 1 日至 2006 年 12 月 31 日，之后每两年重新开始", "en": "The principal monitors its agents and files a **quarterly** report through each two year period. The book's first period ran from 1 July 2005 to 31 December 2006, then a new one starts every two years"},
+        {"zh": "有代理员不遵守，公司就向 PIAM 理事会报告，也是每季一次", "en": "Agents who do not comply are reported to the PIAM Board, also every quarter"},
+        {"zh": "14 天内发出书面的“吊销事件通知”", "en": "A written notice of suspension event goes out within 14 days"},
+        {"zh": "通知发出 14 天后，代理员被吊销 CBC 业务 **6 个月**，与主方相连的车险电脑系统同时关闭", "en": "14 days after the notice, the agent is suspended from CBC business for **6 months**, and motor systems linked to the principals are shut off together"}
+      ]},
+      {"t": "table", "head": [{"zh": "情况", "en": "Situation"}, {"zh": "后果", "en": "Result"}], "rows": [
+        [{"zh": "车险保费超过 7 个工作日还没交", "en": "Motor premium not remitted within 7 working days"}, {"zh": "不遵守 CBC，不管有一家还是两家主方", "en": "Non-compliance, whether the agent has one principal or two"}],
+        [{"zh": "两年内有 **任何三份** 季度报告不合规，不必连续", "en": "**Any three** quarterly reports in two years show non-compliance, in a row or not"}, {"zh": "构成吊销事件", "en": "A suspension event"}],
+        [{"zh": "只对其中一家主方不合规", "en": "Non-compliance with only one of two principals"}, {"zh": "另一家也有权作相同的吊销；吊销期间不能委任或更换主方", "en": "The other may suspend too; no new or replacement principal during the suspension"}],
+        [{"zh": "吊销期满后，在下一个两年期 **再犯**", "en": "**Another breach** in the next two year period"}, {"zh": "取消注册证书，**12 个月** 不能做任何普通保险业务", "en": "Certificate cancelled and no general insurance business of any kind for **12 months**"}]
+      ]},
+      {"t": "trap", "zh": "第一次：**6 个月，只停 CBC 业务**。再犯：**12 个月，全部普通保险都停**，而且取消证书。", "en": "First time: **6 months, CBC business only**. Again: **12 months, all general insurance**, and the certificate is cancelled."},
+      {"t": "now", "zh": "书中第 10 章末尾的说明指出，从 2021 年 7 月 8 日起，PIAM 已不再因代理员没有遵守 MMC、CBC 或 CPD 而暂停、终止或取消注册。考试仍以书中的罚则为准，例如 CBC 业务吊销 6 个月。", "en": "A note at the end of chapter 10 says that from 8 July 2021 PIAM no longer suspends, ends or cancels registration for failing MMC, CBC or CPD. The exam still follows the penalties in the book, such as the 6 month CBC suspension."}
+    ]},
+    {"id": "10.16", "pg": 74, "title": {"zh": "持续专业发展（CPD）", "en": "Continuing professional development (CPD)"}, "blocks": [
+      {"t": "key", "zh": "从 2005 年 1 月 1 日起，每名注册代理员 **每年至少 20 小时** CPD 培训。", "en": "Since 1 January 2005, every registered agent needs **at least 20 hours of CPD a year**."},
+      {"t": "table", "head": [{"zh": "培训", "en": "Training"}, {"zh": "比例", "en": "Share"}, {"zh": "时数", "en": "Hours"}], "rows": [
+        [{"zh": "技术", "en": "Technical"}, {"zh": "**最低** 60%", "en": "**Minimum** 60%"}, {"zh": "12 小时", "en": "12 hours"}],
+        [{"zh": "非技术", "en": "Non-technical"}, {"zh": "**最高** 40%", "en": "**Maximum** 40%"}, {"zh": "8 小时", "en": "8 hours"}]
+      ]},
+      {"t": "p", "zh": "可以上培训课，也可以完成培训师的评估，例如作业、测试或考试。目标是提高代理队伍的能力和专业水平。", "en": "Credit comes from attending training or passing a trainer's assessment, such as an assignment, test or exam. The aim is to raise the ability and professionalism of the agency force."},
+      {"t": "calc", "zh": "代理员已有 7 小时技术培训、8 小时非技术培训，还欠什么？", "en": "An agent has 7 technical and 8 non-technical hours. What is missing?", "steps": [
+        {"zh": "技术：12 − 7 = 5 小时", "en": "Technical: 12 − 7 = 5 hours"},
+        {"zh": "非技术：8 小时已到上限", "en": "Non-technical: 8 hours is already the maximum"},
+        {"zh": "检查总数：7 + 5 + 8 = 20 小时", "en": "Check the total: 7 + 5 + 8 = 20 hours"}
+      ]},
+      {"t": "trap", "zh": "技术是“最低”，非技术是“最高”。20 小时全部上非技术课，不符合指引。", "en": "Technical is a minimum and non-technical a maximum. Doing all 20 hours in non-technical courses does not meet the guide."}
+    ]},
+    {"id": "10.17", "pg": 74, "title": {"zh": "代理社的受委负责人", "en": "The agency's corporate nominee"}, "blocks": [
+      {"t": "p", "zh": "代理社由一名受委负责人代表，这个人要得到理事会批准，并符合三个条件：", "en": "An agency is represented by one corporate nominee, who must be approved by the Board and meet three conditions:"},
+      {"t": "ul", "items": [
+        {"zh": "是主要高级职员，或理事会书面批准的其他高级职员", "en": "Is the principal officer, or another senior officer approved in writing by the Board"},
+        {"zh": "**全职** 驻守代理社的 **主要办事处**", "en": "Works **full time** at the agency's **main office**"},
+        {"zh": "品格良好，有商业诚信", "en": "Has good character and business integrity"}
+      ]},
+      {"t": "table", "head": [{"zh": "比较", "en": "Compare"}, {"zh": "受委负责人", "en": "Corporate nominee"}, {"zh": "指定负责人", "en": "Designated person"}], "rows": [
+        [{"zh": "作用", "en": "Role"}, {"zh": "代表整家代理社", "en": "Represents the whole agency"}, {"zh": "处理一间办事处的日常业务", "en": "Runs daily business at one office"}],
+        [{"zh": "驻守", "en": "Based at"}, {"zh": "主要办事处", "en": "The main office"}, {"zh": "各分行办事处", "en": "Each branch office"}],
+        [{"zh": "条件", "en": "Condition"}, {"zh": "理事会批准", "en": "Approved by the Board"}, {"zh": "持有普通保险证书", "en": "Holds a general insurance certificate"}],
+        [{"zh": "离职后补人", "en": "Replaced within"}, {"zh": "30 天内", "en": "30 days"}, {"zh": "30 天内", "en": "30 days"}]
+      ]},
+      {"t": "key", "zh": "两种负责人离职，都要在 **30 天内** 补上。", "en": "Whichever of the two leaves, the gap must be filled **within 30 days**."}
+    ]},
+    {"id": "10.18", "pg": 75, "title": {"zh": "违反 GIARR 时的指令", "en": "Orders after a breach of GIARR"}, "blocks": [
+      {"t": "p", "zh": "理事会有理由相信代理员违反 GIARR 时，可以指示他做下列任何一项或全部：", "en": "If the Board has reason to believe an agent has broken the GIARR, it may order any or all of these:"},
+      {"t": "ul", "items": [
+        {"zh": "交出招揽生意时用过的书面声明、插图等材料", "en": "Produce the written statements, illustrations and other material used to solicit business"},
+        {"zh": "就指控提交 **宣誓声明** 或报告", "en": "File a **sworn statement** or report on the allegation"},
+        {"zh": "让授权检查员在 **正常工作时间** 查看账簿和文件，并抄录需要的内容", "en": "Let an authorised inspector check books and documents in **normal working hours** and copy what is needed"}
+      ]},
+      {"t": "key", "zh": "收到书面通知后 **14 天内** 没有照做，就视为已经犯法。", "en": "Failing to comply within **14 days** of the written notice is treated as an offence."},
+      {"t": "mnemo", "zh": "本章的 14 天：公司通知资料更改、取消注册前的通知、吊销事件通知、吊销在通知后开始、遵守理事会指令。", "en": "14 days in this chapter: insurer reports a change, notice before cancellation, suspension event notice, suspension begins after the notice, obeying the Board's order."}
+    ]},
+    {"id": "10.19", "pg": 75, "title": {"zh": "投诉的调查与处分", "en": "Complaints and penalties"}, "blocks": [
+      {"t": "p", "zh": "有人 **书面** 投诉代理员行为不当或不专业，就会展开调查。", "en": "A **written** complaint of misconduct or unprofessional behaviour starts an investigation."},
+      {"t": "table", "head": [{"zh": "情况", "en": "Situation"}, {"zh": "理事会可以做什么", "en": "What the Board may do"}], "rows": [
+        [{"zh": "确信案件成立", "en": "Satisfied that there is a case"}, {"zh": "下令暂停目前的注册证书", "en": "Order the current certificate suspended"}],
+        [{"zh": "代理员属于豁免注册者", "en": "The agent is exempt from registration"}, {"zh": "要求他暂停全部或部分普通保险业务", "en": "Require all or part of the general insurance business to stop for the time being"}],
+        [{"zh": "调查后证实犯错", "en": "Found guilty after investigation"}, {"zh": "取消注册，或拒绝申请", "en": "Cancel the registration or refuse the application"}],
+        [{"zh": "证实犯错，但不值得取消", "en": "Found guilty, but cancellation is not deserved"}, {"zh": "暂停证书、罚款或两者兼施，也可以训诫", "en": "Suspend the certificate, fine, or both, and may also reprimand"}]
+      ]},
+      {"t": "trap", "zh": "犯错不等于一定取消注册。理事会可以选择较轻的处分：**暂停、罚款、训诫**。", "en": "A finding of guilt does not always mean cancellation. The Board can choose something lighter: **suspension, a fine or a reprimand**."}
+    ]},
+    {"id": "10.19b", "pg": 75, "title": {"zh": "上诉", "en": "Appeals"}, "blocks": [
+      {"t": "p", "zh": "被判有罪、被取消注册或申请被拒绝的人，都有权向 **管理委员会** 上诉。", "en": "Anyone found guilty, struck off or refused registration may appeal to the **Management Committee**."},
+      {"t": "ol", "items": [
+        {"zh": "以 **自己的名义**、用 **书面** 提出，内容完整，用语得体", "en": "Appeal in **your own name** and **in writing**, complete and in proper language"},
+        {"zh": "收到命令后 **3 个月** 内，**通过理事会** 提交", "en": "File it **through the Board** within **3 months** of receiving the order"},
+        {"zh": "理事会在 **3 个月** 内，把上诉连同意见和记录转交管理委员会", "en": "The Board passes it on with its comments and records within **3 months**"},
+        {"zh": "管理委员会给上诉人辩护的机会，最迟 **6 个月** 内处理完", "en": "The Management Committee hears the person's defence and must finish within **6 months**"}
+      ]},
+      {"t": "key", "zh": "逾期上诉一般不受理；若理事会认为迟交的理由充足，管理委员会有权决定是否处理。", "en": "Late appeals are normally refused. If the Board finds the reason for the delay good enough, the Management Committee may decide whether to deal with it."},
+      {"t": "trap", "zh": "上诉的 **对象** 是管理委员会，但 **交件** 要经过理事会，不能绕过它。", "en": "The appeal is **decided** by the Management Committee but **submitted** through the Board. You cannot bypass the Board."}
+    ]}
+  ],
+  "numbers": [
+    {"n": "1992 年 4 月 24 日", "n_en": "24 April 1992", "zh": "PIAM 成员签署 ICAGIB", "en": "PIAM members signed ICAGIB", "pg": 68},
+    {"n": "2 家", "n_en": "2 insurers", "zh": "代理员同一时间最多代表的普通保险公司", "en": "Most general insurers an agent may represent at one time", "pg": 68},
+    {"n": "3 个月", "n_en": "3 months", "zh": "临时注册的最长期限，从申请日算起", "en": "Longest provisional registration, from the application date", "pg": 68},
+    {"n": "2003 年 4 月 1 日", "n_en": "1 April 2003", "zh": "最低入职资格生效", "en": "Minimum entry requirements took effect", "pg": 69},
+    {"n": "2 年", "n_en": "2 years", "zh": "注册证书的有效期", "en": "Life of a certificate of registration", "pg": 69},
+    {"n": "60 天", "n_en": "60 days", "zh": "续期：到期前至少这么多天申请", "en": "Renewal: apply at least this long before expiry", "pg": 69},
+    {"n": "2 倍", "n_en": "2 times", "zh": "招牌上代理员姓名的字母与保险公司名称相比，长和宽都至少这么大", "en": "Agent's letters on the signboard against the insurer's, in height and width", "pg": 69},
+    {"n": "30 天", "n_en": "30 days", "zh": "指定负责人或受委负责人离职后，补人的期限", "en": "Time to replace a designated person or corporate nominee who leaves", "pg": 70},
+    {"n": "1 个月", "n_en": "1 month", "zh": "代理员以书面通知注册官资料更改的期限", "en": "Agent's limit to notify the Registrar of a change in writing", "pg": 70},
+    {"n": "14 天", "n_en": "14 days", "zh": "公司通知注册官；取消注册前的通知；吊销事件通知；遵守理事会指令", "en": "Insurer notifies the Registrar; notice before cancellation; suspension event notice; obeying the Board's order", "pg": 71},
+    {"n": "RM20,000", "n_en": "RM20,000", "zh": "第一年和第二年的最低实收毛保费", "en": "Minimum gross premium received in years 1 and 2", "pg": 71},
+    {"n": "RM50,000", "n_en": "RM50,000", "zh": "第三年及以后的最低实收毛保费", "en": "Minimum gross premium received from year 3", "pg": 71},
+    {"n": "3 个工作日", "n_en": "3 working days", "zh": "接到意外通知后，最迟通知保险公司的期限", "en": "Latest time to tell the insurer about a reported accident", "pg": 73},
+    {"n": "7 个工作日", "n_en": "7 working days", "zh": "车险保费交给主方的期限", "en": "Limit for remitting motor premium", "pg": 73},
+    {"n": "15 个工作日", "n_en": "15 working days", "zh": "个人意外和个人旅游保险的保费转交期限", "en": "Limit for remitting personal accident and personal travel premium", "pg": 73},
+    {"n": "60 天 + 15 天", "n_en": "60 days + 15 days", "zh": "保费支付保证：最长赊账期 + 收到后转交的期限", "en": "Premium warranty: longest credit + time to remit after receipt", "pg": 73},
+    {"n": "3 份季度报告", "n_en": "3 quarterly reports", "zh": "两年内达到这个数目不合规，就构成 CBC 吊销事件", "en": "This many showing non-compliance in two years makes a CBC suspension event", "pg": 74},
+    {"n": "6 个月", "n_en": "6 months", "zh": "首次吊销 CBC 业务的期限；也是管理委员会处理上诉的期限（p76）", "en": "First suspension from CBC business; also the Management Committee's limit for an appeal (p76)", "pg": 74},
+    {"n": "12 个月", "n_en": "12 months", "zh": "再次违反 CBC：取消证书并禁止所有普通保险业务", "en": "Second CBC breach: certificate cancelled, no general insurance business at all", "pg": 74},
+    {"n": "20 小时", "n_en": "20 hours", "zh": "每年最低 CPD：技术至少 12，非技术最多 8", "en": "Yearly minimum CPD: at least 12 technical, at most 8 non-technical", "pg": 74},
+    {"n": "3 个月", "n_en": "3 months", "zh": "提出上诉的期限；理事会转交上诉的期限", "en": "Time to file an appeal; time for the Board to pass it on", "pg": 75}
+  ],
+  "cards": [
+    {"f": {"zh": "ICAGIB 是谁之间的协议？", "en": "ICAGIB is an agreement between whom?"}, "b": {"zh": "PIAM 的成员，即持牌普通和综合保险公司，1992 年签署", "en": "PIAM members, the licensed general and composite insurers, signed in 1992"}, "pg": 68},
+    {"f": {"zh": "GIARR 约束谁？", "en": "Who must follow the GIARR?"}, "b": {"zh": "PIAM 成员公司委任来招揽普通保险的所有中间人", "en": "All intermediaries appointed by PIAM members to solicit general insurance"}, "pg": 68},
+    {"f": {"zh": "一名代理员最多代表几家普通保险公司？", "en": "How many general insurers may an agent represent?"}, "b": {"zh": "两家", "en": "Two"}, "pg": 68},
+    {"f": {"zh": "临时注册最长多久？", "en": "How long can provisional registration last?"}, "b": {"zh": "3 个月，从申请日算起", "en": "3 months from the application date"}, "pg": 68},
+    {"f": {"zh": "谁可以豁免注册程序？", "en": "Who is exempt from registration?"}, "b": {"zh": "持牌商业银行和金融公司；大马农业银行、国家储蓄银行、SME 银行；车辆特许经营权商", "en": "Licensed commercial banks and finance companies; Bank Pertanian, BSN, SME Bank; motor franchise holders"}, "pg": 68},
+    {"f": {"zh": "入职的最低学历", "en": "Minimum academic level"}, "b": {"zh": "SPM、GCE ‘O’ 水平或同等资格，情况适当可获豁免", "en": "SPM, GCE ‘O’ Level or equivalent; may be waived in a suitable case"}, "pg": 69},
+    {"f": {"zh": "注册证书有效多久？何时续期？", "en": "Certificate: how long, and when to renew?"}, "b": {"zh": "2 年；到期前至少 60 天申请续期", "en": "2 years; apply at least 60 days before expiry"}, "pg": 69},
+    {"f": {"zh": "招牌上的字体规定", "en": "Signboard lettering rule"}, "b": {"zh": "代理员姓名的字母，长和宽都至少是保险公司名称的两倍", "en": "The agent's letters are at least twice the insurer's in height and width"}, "pg": 69},
+    {"f": {"zh": "指定负责人离职，几天内补人？", "en": "Designated person leaves: replace by when?"}, "b": {"zh": "30 天内", "en": "Within 30 days"}, "pg": 70},
+    {"f": {"zh": "代理员搬迁，谁要在几天内通知？", "en": "Agent moves: who notifies, and by when?"}, "b": {"zh": "代理员 1 个月内，会员公司 14 天内，都以书面通知注册官", "en": "The agent within 1 month, the member company within 14 days, both in writing to the Registrar"}, "pg": 70},
+    {"f": {"zh": "代理员有其他商业利益，怎么办？", "en": "An agent has another business interest. Then what?"}, "b": {"zh": "以书面申报，由理事会全权决定可否继续", "en": "Declare it in writing; the Board alone decides if it may continue"}, "pg": 70},
+    {"f": {"zh": "取消注册前要给多少天通知？", "en": "Notice before cancelling registration?"}, "b": {"zh": "14 天，让当事人上诉或解释", "en": "14 days, so the person can appeal or explain"}, "pg": 71},
+    {"f": {"zh": "最低保持资格：第一、二年", "en": "Minimum maintenance: years 1 and 2"}, "b": {"zh": "实际收到的毛保费至少 RM20,000", "en": "At least RM20,000 of gross premium actually received"}, "pg": 71},
+    {"f": {"zh": "最低保持资格：第三年起", "en": "Minimum maintenance: from year 3"}, "b": {"zh": "实际收到的毛保费至少 RM50,000，新生意和续保都算", "en": "At least RM50,000 of gross premium actually received, new and renewal"}, "pg": 71},
+    {"f": {"zh": "行为准则不包括哪一类中介？", "en": "Which intermediary is outside the code?"}, "b": {"zh": "注册保险经纪", "en": "Registered insurance brokers"}, "pg": 71},
+    {"f": {"zh": "第一次见准保客，要表明什么？", "en": "What do you state when first meeting a prospect?"}, "b": {"zh": "身份、所代表的保险公司、来访目的", "en": "Who you are, the insurer you represent, and the purpose of the visit"}, "pg": 72},
+    {"f": {"zh": "什么时候可以说出介绍人的名字？", "en": "When may you name the referrer?"}, "b": {"zh": "准保客要求知道，而且介绍人同意", "en": "When the prospect asks and the referrer has agreed"}, "pg": 72},
+    {"f": {"zh": "接到意外通知，多久内告诉公司？", "en": "Accident reported: tell the insurer by when?"}, "b": {"zh": "立刻，最迟 3 个工作日内", "en": "At once, and within 3 working days at the latest"}, "pg": 73},
+    {"f": {"zh": "车险保费几天内交给主方？", "en": "Motor premium: remit by when?"}, "b": {"zh": "7 个工作日，从收到日或保单生效日算起，以较早者为准", "en": "7 working days from receipt or policy start, whichever is earlier"}, "pg": 73},
+    {"f": {"zh": "个人意外和个人旅游的保费几天内交？", "en": "Personal accident and travel premium: remit by when?"}, "b": {"zh": "15 个工作日，从收到日或保单生效日算起，以较早者为准", "en": "15 working days from receipt or policy start, whichever is earlier"}, "pg": 73},
+    {"f": {"zh": "保费支付保证最多赊账多久？", "en": "Premium warranty: how much credit?"}, "b": {"zh": "60 天，从保单生效日算起，条款须经主方书面批准", "en": "60 days from the policy start date, on terms the principal approves in writing"}, "pg": 73},
+    {"f": {"zh": "哪五种业务不用保费支付保证？", "en": "Which five classes have no premium warranty?"}, "b": {"zh": "海上货物、海上船舶、债券、承包商全险、建筑全险", "en": "Marine cargo, marine hull, bonds, contractors' all risks, erection all risks"}, "pg": 73},
+    {"f": {"zh": "第一次违反车险 CBC 的吊销期", "en": "First motor CBC suspension"}, "b": {"zh": "6 个月，只停 CBC 业务", "en": "6 months, CBC business only"}, "pg": 74},
+    {"f": {"zh": "吊销期满后再次违反 CBC", "en": "Another CBC breach after the suspension"}, "b": {"zh": "取消注册证书，12 个月不能做任何普通保险业务", "en": "Certificate cancelled, no general insurance business for 12 months"}, "pg": 74},
+    {"f": {"zh": "CPD 每年多少小时？怎样分配？", "en": "CPD hours a year, and the split?"}, "b": {"zh": "20 小时：技术至少 12 小时，非技术最多 8 小时", "en": "20 hours: at least 12 technical, at most 8 non-technical"}, "pg": 74},
+    {"f": {"zh": "受委负责人要在哪里上班？", "en": "Where must the corporate nominee work?"}, "b": {"zh": "全职驻守代理社的主要办事处", "en": "Full time at the agency's main office"}, "pg": 74},
+    {"f": {"zh": "不遵守理事会指令，几天后算犯法？", "en": "Ignoring a Board order: an offence after how long?"}, "b": {"zh": "收到书面通知后 14 天内没有遵守", "en": "When not obeyed within 14 days of the written notice"}, "pg": 75},
+    {"f": {"zh": "向谁上诉？通过谁提交？", "en": "Appeal to whom, and through whom?"}, "b": {"zh": "向管理委员会上诉，通过理事会提交，期限 3 个月", "en": "To the Management Committee, through the Board, within 3 months"}, "pg": 75}
+  ]
+}

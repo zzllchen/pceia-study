@@ -1,0 +1,3882 @@
+[
+ {
+  "id": "ch03-001",
+  "sec": "3.1.1",
+  "pg": 72,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "2013 年金融服务法令（FSA）与 2013 年伊斯兰金融服务法令（IFSA）在哪一天生效？",
+   "en": "On which date did the Financial Services Act 2013 (FSA) and the Islamic Financial Services Act 2013 (IFSA) come into force?"
+  },
+  "o": [
+   {
+    "zh": "2013 年 1 月 1 日",
+    "en": "1 January 2013"
+   },
+   {
+    "zh": "2013 年 6 月 30 日",
+    "en": "30 June 2013"
+   },
+   {
+    "zh": "2013 年 11 月 15 日",
+    "en": "15 November 2013"
+   },
+   {
+    "zh": "2013 年 12 月 31 日",
+    "en": "31 December 2013"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "两部法令在同一天，即 2013 年 6 月 30 日生效。",
+   "en": "Both laws took effect on the same day, 30 June 2013."
+  },
+  "x": [
+   {
+    "zh": "1 月 1 日生效的是 2009 年的风险资本架构。",
+    "en": "It was the risk-based capital framework that began on a 1 January, in 2009."
+   },
+   null,
+   {
+    "zh": "2013 年 11 月生效的是个人数据保护法令。",
+    "en": "November 2013 is when the Personal Data Protection Act came into force."
+   },
+   {
+    "zh": "12 月 31 日是 TIPS 的生效日，年份是 2010。",
+    "en": "31 December is the start date of TIPS, in 2010."
+   }
+  ]
+ },
+ {
+  "id": "ch03-002",
+  "sec": "3.1.1",
+  "pg": 72,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一部法令**不是**由 2013 年金融服务法令（FSA）废除的？",
+   "en": "Which of these laws was **NOT** repealed by the Financial Services Act 2013 (FSA)?"
+  },
+  "o": [
+   {
+    "zh": "1989 年银行和金融机构法令",
+    "en": "Banking and Financial Institutions Act 1989"
+   },
+   {
+    "zh": "1953 年外汇管制法令",
+    "en": "Exchange Control Act 1953"
+   },
+   {
+    "zh": "1984 年回教保险法令",
+    "en": "Takaful Act 1984"
+   },
+   {
+    "zh": "2003 年支付系统法令",
+    "en": "Payment Systems Act 2003"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "1984 年回教保险法令由 IFSA 废除，因为它管的是伊斯兰业务。",
+   "en": "The Takaful Act 1984 was repealed by the IFSA, as it dealt with Islamic business."
+  },
+  "x": [
+   {
+    "zh": "BAFIA 是 FSA 废除的四部法令之一。",
+    "en": "BAFIA is one of the four laws the FSA repealed."
+   },
+   {
+    "zh": "ECA 也在 FSA 废除的名单里。",
+    "en": "The ECA is also on the FSA's list."
+   },
+   null,
+   {
+    "zh": "PSA 也在 FSA 废除的名单里。",
+    "en": "The PSA is also on the FSA's list."
+   }
+  ]
+ },
+ {
+  "id": "ch03-003",
+  "sec": "3.1.1",
+  "pg": 72,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "关于 FSA 与 IFSA，下列哪些说法正确？",
+   "en": "Which statements about the FSA and IFSA are correct?"
+  },
+  "st": [
+   {
+    "zh": "两部法令在同一天生效",
+    "en": "Both came into force on the same day"
+   },
+   {
+    "zh": "支付系统也在它们的监管范围内",
+    "en": "Payment systems are within their scope"
+   },
+   {
+    "zh": "它们只监管保险业，不包括银行",
+    "en": "They cover insurance only, not banks"
+   },
+   {
+    "zh": "它们整合并取代了多部旧法令",
+    "en": "They combined and replaced several older laws"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "新法把银行、保险、支付系统、货币和外汇市场都放进同一个框架，所以 III 错误。",
+   "en": "The new laws put banks, insurance, payment systems and the money and foreign exchange markets in one framework, so III is wrong."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：新法确实取代了多部旧法。",
+    "en": "This misses IV. The new laws did replace several older ones."
+   },
+   {
+    "zh": "III 错误，而且漏了 I。",
+    "en": "III is wrong, and I is missing."
+   },
+   {
+    "zh": "III 错误，而且漏了 IV。",
+    "en": "III is wrong, and IV is missing."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-004",
+  "sec": "3.1.2",
+  "pg": 73,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不是** FSA 与 IFSA 的立法目标？",
+   "en": "Which of these is **NOT** an aim of the FSA and IFSA?"
+  },
+  "o": [
+   {
+    "zh": "机构倒闭时付款给客户",
+    "en": "Paying customers when an institution fails"
+   },
+   {
+    "zh": "提高监管的清晰度和透明度",
+    "en": "Making regulation clearer and more transparent"
+   },
+   {
+    "zh": "让监管机构能及早干预",
+    "en": "Letting the regulator step in early"
+   },
+   {
+    "zh": "加强对消费者的保护",
+    "en": "Strengthening consumer protection"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "机构倒闭时付款给客户是 PIDM 的工作，不是两部法令的六个目标之一。",
+   "en": "Paying customers when an institution fails is PIDM's job. It is not one of the six aims of the two laws."
+  },
+  "x": [
+   null,
+   {
+    "zh": "清晰、透明和有效的管理是目标之一。",
+    "en": "Clear, transparent and effective administration is one of the aims."
+   },
+   {
+    "zh": "有效执法和监督干预是目标之一。",
+    "en": "Effective enforcement and supervisory intervention is one of the aims."
+   },
+   {
+    "zh": "商业行为和消费者保护是目标之一。",
+    "en": "Business conduct and consumer protection is one of the aims."
+   }
+  ]
+ },
+ {
+  "id": "ch03-005",
+  "sec": "3.1.2",
+  "pg": 73,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一家金融中介的业务对整个金融体系风险较高，因此要遵守的规定也比低风险的同业严格。这反映 FSA 与 IFSA 的哪一项目标？",
+   "en": "One financial intermediary's business poses more risk to the financial system, so it faces stricter rules than its lower-risk peers. Which aim of the FSA and IFSA does this show?"
+  },
+  "o": [
+   {
+    "zh": "遵守伊斯兰教法和治理",
+    "en": "Shariah compliance and governance"
+   },
+   {
+    "zh": "差异化的监管要求",
+    "en": "Differentiated regulatory requirements"
+   },
+   {
+    "zh": "信息透露和投诉处理标准",
+    "en": "Standards for disclosure and complaints"
+   },
+   {
+    "zh": "金融控股公司的条款",
+    "en": "Provisions on financial holding companies"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "不同的金融中介活动风险不同，所以按性质和风险制定不同的规定。",
+   "en": "Different activities carry different risks, so the rules are set by their nature and risk."
+  },
+  "x": [
+   {
+    "zh": "题目没有涉及伊斯兰教法。",
+    "en": "The facts say nothing about Shariah."
+   },
+   null,
+   {
+    "zh": "这属于商业行为和消费者保护，与风险高低无关。",
+    "en": "That belongs to business conduct and consumer protection, not levels of risk."
+   },
+   {
+    "zh": "题目讲的是业务风险，不是控股公司。",
+    "en": "The facts are about business risk, not a holding company."
+   }
+  ]
+ },
+ {
+  "id": "ch03-006",
+  "sec": "3.1.3",
+  "pg": 73,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "理赔员必须维持的最低实缴资本是多少？",
+   "en": "What minimum paid-up capital must a loss adjuster maintain?"
+  },
+  "o": [
+   {
+    "zh": "RM500,000",
+    "en": "RM500,000"
+   },
+   {
+    "zh": "RM1,000,000",
+    "en": "RM1,000,000"
+   },
+   {
+    "zh": "RM150,000",
+    "en": "RM150,000"
+   },
+   {
+    "zh": "RM50,000",
+    "en": "RM50,000"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "理赔员须维持 RM150,000，而且不能受亏损影响。",
+   "en": "An adjuster must keep RM150,000, unimpaired by losses."
+  },
+  "x": [
+   {
+    "zh": "RM500,000 是保险经纪人的要求。",
+    "en": "RM500,000 is the requirement for insurance brokers."
+   },
+   {
+    "zh": "书中没有任何类别的要求是 RM1,000,000。",
+    "en": "No category in the book has a RM1,000,000 requirement."
+   },
+   null,
+   {
+    "zh": "这低于理赔员的最低要求。",
+    "en": "This is below the minimum for an adjuster."
+   }
+  ]
+ },
+ {
+  "id": "ch03-007",
+  "sec": "3.1.3",
+  "pg": 73,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一群本地投资者打算在吉隆坡成立专业人寿再保险公司。公司至少需要多少实缴资本？",
+   "en": "A group of local investors plans to set up a professional life reinsurer in Kuala Lumpur. What is the minimum paid-up capital?"
+  },
+  "o": [
+   {
+    "zh": "RM5000 万",
+    "en": "RM50 million"
+   },
+   {
+    "zh": "RM2000 万",
+    "en": "RM20 million"
+   },
+   {
+    "zh": "RM1 亿",
+    "en": "RM100 million"
+   },
+   {
+    "zh": "RM1.5 亿",
+    "en": "RM150 million"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "本地专业人寿再保险公司的要求是 RM5000 万。",
+   "en": "The requirement for a local professional life reinsurer is RM50 million."
+  },
+  "x": [
+   null,
+   {
+    "zh": "RM2000 万适用于外国的专业再保险公司。",
+    "en": "RM20 million applies to foreign professional reinsurers."
+   },
+   {
+    "zh": "RM1 亿适用于直接保险公司和本地专业普通再保险公司。",
+    "en": "RM100 million applies to direct insurers and local professional general reinsurers."
+   },
+   {
+    "zh": "书中没有这一级要求。",
+    "en": "The book has no such level."
+   }
+  ]
+ },
+ {
+  "id": "ch03-008",
+  "sec": "3.1.3",
+  "pg": 73,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "下列哪些公司的最低资本或盈余要求是 RM1 亿？",
+   "en": "Which of these must meet a minimum capital or surplus of RM100 million?"
+  },
+  "st": [
+   {
+    "zh": "本地直接保险公司",
+    "en": "A local direct insurer"
+   },
+   {
+    "zh": "外国专业普通再保险公司",
+    "en": "A foreign professional general reinsurer"
+   },
+   {
+    "zh": "本地专业普通再保险公司",
+    "en": "A local professional general reinsurer"
+   },
+   {
+    "zh": "外国直接保险公司",
+    "en": "A foreign direct insurer"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "直接保险公司不分本地外国，与本地专业普通再保险公司同一级。外国专业再保险公司只需 RM2000 万。",
+   "en": "Direct insurers, local or foreign, share this level with local professional general reinsurers. Foreign professional reinsurers need only RM20 million."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：外国直接保险公司也是同一要求。",
+    "en": "This misses IV. Foreign direct insurers face the same requirement."
+   },
+   {
+    "zh": "II 只需 RM2000 万，而且漏了 III。",
+    "en": "II needs only RM20 million, and III is missing."
+   },
+   {
+    "zh": "II 只需 RM2000 万。",
+    "en": "II needs only RM20 million."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-009",
+  "sec": "3.1.4",
+  "pg": 74,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "国家银行（BNM）在保险业方面的主要监管目标包括哪些？",
+   "en": "Which of these are among Bank Negara Malaysia's (BNM) main regulatory aims for the insurance industry?"
+  },
+  "st": [
+   {
+    "zh": "代表普通保险公司争取行业利益",
+    "en": "Representing the trade interests of general insurers"
+   },
+   {
+    "zh": "保护金融消费者的权益",
+    "en": "Protecting the interests of financial consumers"
+   },
+   {
+    "zh": "监测保险公司的偿付能力",
+    "en": "Monitoring the solvency of insurers"
+   },
+   {
+    "zh": "促进货币和金融稳定",
+    "en": "Promoting monetary and financial stability"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "BNM 是监管机构。代表普通保险公司的是行业协会 PIAM。",
+   "en": "BNM is the regulator. The body that speaks for general insurers is their trade association, PIAM."
+  },
+  "x": [
+   {
+    "zh": "I 是 PIAM 的角色，而且漏了 III 和 IV。",
+    "en": "I is PIAM's role, and III and IV are missing."
+   },
+   null,
+   {
+    "zh": "I 是 PIAM 的角色，而且漏了 II。",
+    "en": "I is PIAM's role, and II is missing."
+   },
+   {
+    "zh": "I 不是监管机构的目标。",
+    "en": "I is not an aim of the regulator."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch03-010",
+  "sec": "3.1.4",
+  "pg": 74,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "国家银行定期评估保险公司的财务实力和风险管理做法。这主要是在履行哪一项职责？",
+   "en": "Bank Negara regularly assesses insurers' financial strength and risk management. Which duty is it mainly carrying out?"
+  },
+  "o": [
+   {
+    "zh": "推广消费者教育计划",
+    "en": "Promoting consumer education"
+   },
+   {
+    "zh": "调解客户与保险公司的争议",
+    "en": "Mediating disputes between customers and insurers"
+   },
+   {
+    "zh": "监测偿付能力和市场行为",
+    "en": "Monitoring solvency and market conduct"
+   },
+   {
+    "zh": "管理保险利益保障制度",
+    "en": "Running the benefits protection system"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "评估财务实力、风险管理和守规情况，正是监测偿付能力和市场行为的做法。",
+   "en": "Checking financial strength, risk management and compliance is how BNM monitors solvency and market conduct."
+  },
+  "x": [
+   {
+    "zh": "教育计划的对象是消费者，不是评估保险公司。",
+    "en": "The education programme is aimed at consumers. It does not assess insurers."
+   },
+   {
+    "zh": "调解争议是 OFS 的工作。",
+    "en": "Mediating disputes is the work of OFS."
+   },
+   null,
+   {
+    "zh": "TIPS 由 PIDM 管理。",
+    "en": "TIPS is run by PIDM."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch03-011",
+  "sec": "3.1.5",
+  "pg": 74,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "保险公司的“以风险为基础的资本架构”在什么时候生效？",
+   "en": "When did the risk-based capital framework for insurers take effect?"
+  },
+  "o": [
+   {
+    "zh": "2005 年 1 月 20 日",
+    "en": "20 January 2005"
+   },
+   {
+    "zh": "2010 年 12 月 31 日",
+    "en": "31 December 2010"
+   },
+   {
+    "zh": "2018 年 12 月 17 日",
+    "en": "17 December 2018"
+   },
+   {
+    "zh": "2009 年 1 月 1 日",
+    "en": "1 January 2009"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "架构于 2009 年 1 月 1 日生效，后来才在 2018 年修订。",
+   "en": "The framework took effect on 1 January 2009 and was revised later, in 2018."
+  },
+  "x": [
+   {
+    "zh": "这是 OFS 开始运作的日期。",
+    "en": "This is when OFS began operating."
+   },
+   {
+    "zh": "这是 TIPS 生效的日期。",
+    "en": "This is when TIPS took effect."
+   },
+   {
+    "zh": "这是架构的修订日期，不是生效日期。",
+    "en": "This is when the framework was revised, not when it began."
+   },
+   null
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch03-012",
+  "sec": "3.1.5",
+  "pg": 75,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "一家普通保险公司的总可用资本是 RM4.2 亿，总资本要求是 RM3 亿。它的资本充足率（CAR）是多少？",
+   "en": "A general insurer has total capital available of RM420 million and total capital required of RM300 million. What is its capital adequacy ratio (CAR)?"
+  },
+  "o": [
+   {
+    "zh": "140%",
+    "en": "140%"
+   },
+   {
+    "zh": "71%",
+    "en": "71%"
+   },
+   {
+    "zh": "40%",
+    "en": "40%"
+   },
+   {
+    "zh": "120%",
+    "en": "120%"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "CAR = 总可用资本 ÷ 总资本要求 × 100% = RM4.2 亿 ÷ RM3 亿 × 100% = 140%。",
+   "en": "CAR = total capital available ÷ total capital required × 100% = 420 ÷ 300 × 100% = 140%."
+  },
+  "x": [
+   null,
+   {
+    "zh": "这是把分子和分母倒转：RM3 亿 ÷ RM4.2 亿。",
+    "en": "This turns the fraction upside down: 300 ÷ 420."
+   },
+   {
+    "zh": "这只算了超出要求的部分：RM1.2 亿 ÷ RM3 亿。",
+    "en": "This counts only the excess over the requirement: 120 ÷ 300."
+   },
+   {
+    "zh": "RM1.2 亿是两者的差额，不是比率。",
+    "en": "RM120 million is the gap between the two, not a ratio."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch03-013",
+  "sec": "3.1.5",
+  "pg": 75,
+  "kind": "calc",
+  "level": 3,
+  "q": {
+   "zh": "一家保险公司的总资本要求是 RM2 亿。要刚好达到国家银行的监管目标资本水平，它的总可用资本应是多少？",
+   "en": "An insurer's total capital required is RM200 million. How much total capital available would just meet Bank Negara's supervisory target capital level?"
+  },
+  "o": [
+   {
+    "zh": "RM2 亿",
+    "en": "RM200 million"
+   },
+   {
+    "zh": "RM1.54 亿",
+    "en": "RM154 million"
+   },
+   {
+    "zh": "RM2.6 亿",
+    "en": "RM260 million"
+   },
+   {
+    "zh": "RM3 亿",
+    "en": "RM300 million"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "监管目标是 130%，所以需要 RM2 亿 × 130% = RM2.6 亿。",
+   "en": "The supervisory target is 130%, so it needs 200 × 130% = RM260 million."
+  },
+  "x": [
+   {
+    "zh": "这样 CAR 只有 100%，低于 130%。",
+    "en": "That gives a CAR of only 100%, below 130%."
+   },
+   {
+    "zh": "这是用 RM2 亿除以 130%，方向错了。",
+    "en": "This divides 200 by 130%, which is the wrong way round."
+   },
+   null,
+   {
+    "zh": "这样 CAR 是 150%，超过了目标，不是刚好达到。",
+    "en": "That gives a CAR of 150%, above the target and not just meeting it."
+   }
+  ]
+ },
+ {
+  "id": "ch03-014",
+  "sec": "3.1.5",
+  "pg": 75,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "某寿险公司把个人目标资本水平定为 160%。今年它的资本充足率是 145%。哪一项说法正确？",
+   "en": "A life insurer sets its individual target capital level at 160%. This year its capital adequacy ratio is 145%. Which statement is correct?"
+  },
+  "o": [
+   {
+    "zh": "两个目标都达到",
+    "en": "It meets both targets"
+   },
+   {
+    "zh": "达到监管目标，但未达个人目标",
+    "en": "It meets the supervisory target but not its own"
+   },
+   {
+    "zh": "达到个人目标，但未达监管目标",
+    "en": "It meets its own target but not the supervisory one"
+   },
+   {
+    "zh": "两个目标都没有达到",
+    "en": "It meets neither target"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "145% 高于监管目标 130%，但低于公司自定的 160%。",
+   "en": "145% is above the supervisory target of 130% but below the insurer's own 160%."
+  },
+  "x": [
+   {
+    "zh": "145% 低于公司自己定的 160%。",
+    "en": "145% is below the insurer's own 160%."
+   },
+   null,
+   {
+    "zh": "正好相反：个人目标比监管目标高。",
+    "en": "It is the other way round. The individual target is the higher one."
+   },
+   {
+    "zh": "145% 已经超过 130% 的监管目标。",
+    "en": "145% is already above the 130% supervisory target."
+   }
+  ]
+ },
+ {
+  "id": "ch03-015",
+  "sec": "3.1.5",
+  "pg": 75,
+  "kind": "not",
+  "level": 3,
+  "q": {
+   "zh": "下列哪一项**不是**以风险为基础的资本架构的原则？",
+   "en": "Which of these is **NOT** a principle of the risk-based capital framework?"
+  },
+  "o": [
+   {
+    "zh": "资本恶化时发出预警信号",
+    "en": "Giving an early warning when capital worsens"
+   },
+   {
+    "zh": "清楚量化审慎缓冲资本",
+    "en": "Measuring prudential buffers explicitly"
+   },
+   {
+    "zh": "与国际惯例接轨",
+    "en": "Moving closer to international practice"
+   },
+   {
+    "zh": "要求各公司采用相同的业务策略",
+    "en": "Making all insurers follow the same strategy"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "架构的做法正好相反：资本足够又守规矩的公司，可以按自己的策略灵活营运。",
+   "en": "The framework does the opposite. Insurers with enough capital and proper safeguards may run their own strategy."
+  },
+  "x": [
+   {
+    "zh": "预警让监管机构能及时行动，是原则之一。",
+    "en": "Early warning lets the regulator act in time. It is one of the principles."
+   },
+   {
+    "zh": "量化缓冲资本可提高透明度，是原则之一。",
+    "en": "Measuring buffers improves transparency. It is one of the principles."
+   },
+   {
+    "zh": "接轨可减少监管套利，是原则之一。",
+    "en": "Alignment cuts regulatory arbitrage. It is one of the principles."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-016",
+  "sec": "3.1.6",
+  "pg": 75,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "2013 年金融服务法令的附表 7 列出什么内容？",
+   "en": "What does Schedule 7 of the Financial Services Act 2013 set out?"
+  },
+  "o": [
+   {
+    "zh": "禁止的商业行为",
+    "en": "Prohibited business conduct"
+   },
+   {
+    "zh": "人寿保单的条款",
+    "en": "Provisions on life policies"
+   },
+   {
+    "zh": "合约前的透露责任",
+    "en": "The pre-contract duty of disclosure"
+   },
+   {
+    "zh": "身故赔偿金的支付",
+    "en": "Payment of policy moneys on death"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "第 124(1) 条配附表 7，列出禁止的商业行为。",
+   "en": "Section 124(1) goes with Schedule 7, which lists prohibited business conduct."
+  },
+  "x": [
+   null,
+   {
+    "zh": "人寿保单的条款在附表 8。",
+    "en": "Provisions on life policies are in Schedule 8."
+   },
+   {
+    "zh": "合约前的透露责任在附表 9。",
+    "en": "The pre-contract duty of disclosure is in Schedule 9."
+   },
+   {
+    "zh": "赔偿金的支付在附表 10。",
+    "en": "Payment of policy moneys is in Schedule 10."
+   }
+  ]
+ },
+ {
+  "id": "ch03-017",
+  "sec": "3.1.6",
+  "pg": 75,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "陈先生为自己投保个人意外保险，后来意外身故。代理员想查 FSA 对这笔赔偿金支付的规定，应看哪一个附表？",
+   "en": "Mr Tan took out personal accident cover on himself and later died in an accident. Which FSA schedule should the agent check for the rules on paying this money?"
+  },
+  "o": [
+   {
+    "zh": "附表 7",
+    "en": "Schedule 7"
+   },
+   {
+    "zh": "附表 8",
+    "en": "Schedule 8"
+   },
+   {
+    "zh": "附表 9",
+    "en": "Schedule 9"
+   },
+   {
+    "zh": "附表 10",
+    "en": "Schedule 10"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "第 130 条和附表 10 规定寿险，以及本人投保的个人意外保单，在保单持有人身故时怎样付款。",
+   "en": "Section 130 and Schedule 10 cover payment on the policy owner's death, for life policies and for personal accident policies taken on one's own life."
+  },
+  "x": [
+   {
+    "zh": "附表 7 是禁止的商业行为。",
+    "en": "Schedule 7 is about prohibited business conduct."
+   },
+   {
+    "zh": "附表 8 是人寿保单的条款。",
+    "en": "Schedule 8 covers provisions on life policies."
+   },
+   {
+    "zh": "附表 9 是透露责任和虚假陈述的补救。",
+    "en": "Schedule 9 covers disclosure and remedies for misrepresentation."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-018",
+  "sec": "3.1.6",
+  "pg": 75,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "下列 FSA 条文与内容的配对，哪些正确？",
+   "en": "Which of these FSA sections are matched with the right subject?"
+  },
+  "st": [
+   {
+    "zh": "第 124(1) 条：人寿保单的条款",
+    "en": "Section 124(1): provisions on life policies"
+   },
+   {
+    "zh": "第 126 条：金融监察员计划",
+    "en": "Section 126: financial ombudsman scheme"
+   },
+   {
+    "zh": "第 129 条：合约前的透露责任",
+    "en": "Section 129: pre-contract duty of disclosure"
+   },
+   {
+    "zh": "第 130 条：禁止的商业行为",
+    "en": "Section 130: prohibited business conduct"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "III 和 IV",
+    "en": "III and IV"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "第 124(1) 条讲禁止的商业行为，第 130 条讲赔偿金的支付，所以 I 和 IV 配错。",
+   "en": "Section 124(1) is about prohibited conduct and section 130 is about paying policy moneys, so I and IV are mismatched."
+  },
+  "x": [
+   {
+    "zh": "I 配错：人寿保单的条款是第 128 条。",
+    "en": "I is wrong. Provisions on life policies are in section 128."
+   },
+   {
+    "zh": "IV 配错，而且漏了 II。",
+    "en": "IV is wrong, and II is missing."
+   },
+   null,
+   {
+    "zh": "IV 配错：禁止的商业行为是第 124(1) 条。",
+    "en": "IV is wrong. Prohibited conduct is section 124(1)."
+   }
+  ]
+ },
+ {
+  "id": "ch03-019",
+  "sec": "3.2",
+  "pg": 76,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "PIDM 的回教保险及保险利益保障制度（TIPS）在什么时候生效？",
+   "en": "When did PIDM's Takaful and Insurance Benefits Protection System (TIPS) come into force?"
+  },
+  "o": [
+   {
+    "zh": "2005 年 1 月 20 日",
+    "en": "20 January 2005"
+   },
+   {
+    "zh": "2010 年 12 月 31 日",
+    "en": "31 December 2010"
+   },
+   {
+    "zh": "2013 年 6 月 30 日",
+    "en": "30 June 2013"
+   },
+   {
+    "zh": "2016 年 10 月 1 日",
+    "en": "1 October 2016"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "PIDM 在 2005 年成立，TIPS 则到 2010 年 12 月 31 日才生效。",
+   "en": "PIDM was set up in 2005, but TIPS came into force only on 31 December 2010."
+  },
+  "x": [
+   {
+    "zh": "这是 OFS 开始运作的日期。",
+    "en": "This is when OFS began operating."
+   },
+   null,
+   {
+    "zh": "这是 FSA 和 IFSA 生效的日期。",
+    "en": "This is when the FSA and IFSA came into force."
+   },
+   {
+    "zh": "这是金融监察员计划推出的日期。",
+    "en": "This is when the Financial Ombudsman Scheme was launched."
+   }
+  ]
+ },
+ {
+  "id": "ch03-020",
+  "sec": "3.2",
+  "pg": 77,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "黄女士买了一份受 TIPS 保障的寿险，问代理员要怎样登记才能得到 PIDM 的保障。正确的回答是什么？",
+   "en": "Madam Wong buys a life policy that is protected under TIPS and asks her agent how to register for PIDM protection. What is the right answer?"
+  },
+  "o": [
+   {
+    "zh": "保障自动生效，不需要申请",
+    "en": "It is automatic, with no application"
+   },
+   {
+    "zh": "要在 14 天内向 PIDM 登记",
+    "en": "She must register with PIDM within 14 days"
+   },
+   {
+    "zh": "要每年向 PIDM 缴付保障费",
+    "en": "She must pay PIDM a yearly fee"
+   },
+   {
+    "zh": "公司倒闭后再申请加入即可",
+    "en": "She can apply once the insurer has failed"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "PIDM 的保障是自动的，保单持有人不需要申请。",
+   "en": "PIDM protection is automatic. A policy owner does not need to apply."
+  },
+  "x": [
+   null,
+   {
+    "zh": "没有登记的要求，也没有 14 天的期限。",
+    "en": "There is no need to register and no 14-day deadline."
+   },
+   {
+    "zh": "书中没有要求客户向 PIDM 付费。",
+    "en": "The book does not require customers to pay PIDM."
+   },
+   {
+    "zh": "保障早已生效，不必等到倒闭才申请。",
+    "en": "Protection is already in place. There is no application after a failure."
+   }
+  ]
+ },
+ {
+  "id": "ch03-021",
+  "sec": "3.2",
+  "pg": 76,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "下列哪些机构必须成为 PIDM 的成员？",
+   "en": "Which of these must be members of PIDM?"
+  },
+  "st": [
+   {
+    "zh": "所有商业银行",
+    "en": "All commercial banks"
+   },
+   {
+    "zh": "所有伊斯兰银行",
+    "en": "All Islamic banks"
+   },
+   {
+    "zh": "持牌保险公司和回教保险营运商",
+    "en": "Licensed insurers and takaful operators"
+   },
+   {
+    "zh": "理赔员公司",
+    "en": "Loss adjusting firms"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "III 和 IV",
+    "en": "III and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "成员机构包括商业银行、伊斯兰银行，以及根据 FSA 和 IFSA 获得执照的保险公司和回教保险营运商。",
+   "en": "Members are commercial banks, Islamic banks, and insurers and takaful operators licensed under the FSA and IFSA."
+  },
+  "x": [
+   {
+    "zh": "漏了 III：保险公司和回教保险营运商也必须加入。",
+    "en": "This misses III. Insurers and takaful operators must join too."
+   },
+   {
+    "zh": "IV 不在成员之列，而且漏了 I 和 II。",
+    "en": "IV is not a member, and I and II are missing."
+   },
+   null,
+   {
+    "zh": "IV 不在成员之列。",
+    "en": "IV is not a member."
+   }
+  ]
+ },
+ {
+  "id": "ch03-022",
+  "sec": "3.2",
+  "pg": 77,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "一家成员保险公司倒闭。下列哪一项**不是** PIDM 保护保单持有人的做法？",
+   "en": "A member insurer fails. Which of these is **NOT** a way PIDM protects its policy owners?"
+  },
+  "o": [
+   {
+    "zh": "把业务转给另一家成员保险公司",
+    "en": "Moving the business to another member insurer"
+   },
+   {
+    "zh": "把业务转给旗下的过渡机构",
+    "en": "Moving the business to its bridge institution"
+   },
+   {
+    "zh": "申请清算公司，再支付受保障的利益",
+    "en": "Winding up the insurer and paying protected benefits"
+   },
+   {
+    "zh": "全额支付所有利益，不设任何上限",
+    "en": "Paying every benefit in full with no limit"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "PIDM 支付的回教保险或保险利益有限额，不是全额无上限。",
+   "en": "The benefits PIDM pays are subject to a limit. They are not paid without a cap."
+  },
+  "x": [
+   {
+    "zh": "这是让保障继续的方式之一。",
+    "en": "This is one way to keep the cover going."
+   },
+   {
+    "zh": "过渡机构也是让保障继续的方式。",
+    "en": "A bridge institution is another way to keep the cover going."
+   },
+   {
+    "zh": "清算后在限额内付款是第二种做法。",
+    "en": "Winding up and paying up to the limit is the second route."
+   },
+   null
+  ],
+  "past": [
+   "M1",
+   "S1"
+  ]
+ },
+ {
+  "id": "ch03-023",
+  "sec": "3.3",
+  "pg": 77,
+  "kind": "case",
+  "level": 1,
+  "q": {
+   "zh": "阿敏参加了消费者教育计划（CEP）的讲座。哪一项结果最符合这个计划的目标？",
+   "en": "Ah Min attends a talk under the Consumer Education Programme (CEP). Which result best fits the programme's aims?"
+  },
+  "o": [
+   {
+    "zh": "获得保费折扣",
+    "en": "Getting a discount on premiums"
+   },
+   {
+    "zh": "懂得选择符合自己需要的产品",
+    "en": "Knowing how to choose a product that suits her"
+   },
+   {
+    "zh": "取得销售保险的执照",
+    "en": "Gaining a licence to sell insurance"
+   },
+   {
+    "zh": "懂得赚取更高的投资回报",
+    "en": "Learning to earn higher investment returns"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "CEP 帮助消费者作出明智决定、选对产品，并了解自己的权利和责任。",
+   "en": "The CEP helps consumers decide wisely, choose suitable products and know their rights and responsibilities."
+  },
+  "x": [
+   {
+    "zh": "CEP 提供的是知识，不是折扣。",
+    "en": "The CEP offers knowledge, not discounts."
+   },
+   null,
+   {
+    "zh": "CEP 的对象是消费者，不是培训代理员。",
+    "en": "The CEP is for consumers. It does not train agents."
+   },
+   {
+    "zh": "提高回报不是 CEP 的目标。",
+    "en": "Higher returns are not an aim of the CEP."
+   }
+  ]
+ },
+ {
+  "id": "ch03-024",
+  "sec": "3.4.1",
+  "pg": 78,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "金融服务提供者（FSP）收到投诉后，必须在多久之内以书面确认？",
+   "en": "After receiving a complaint, how soon must a financial service provider (FSP) acknowledge it in writing?"
+  },
+  "o": [
+   {
+    "zh": "两个工作日",
+    "en": "Two working days"
+   },
+   {
+    "zh": "五个工作日",
+    "en": "Five working days"
+   },
+   {
+    "zh": "两周",
+    "en": "Two weeks"
+   },
+   {
+    "zh": "一个月",
+    "en": "One month"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "书面确认的期限是两个工作日，最终决定的期限才是两周。",
+   "en": "Written acknowledgement is due in two working days. The two-week limit is for the final decision."
+  },
+  "x": [
+   null,
+   {
+    "zh": "书中的规定比这更短。",
+    "en": "The rule in the book is shorter than this."
+   },
+   {
+    "zh": "两周是给最终决定或要求更多信息的期限。",
+    "en": "Two weeks is the limit for a final decision or a request for more information."
+   },
+   {
+    "zh": "书中没有一个月的期限。",
+    "en": "The book has no one-month limit."
+   }
+  ]
+ },
+ {
+  "id": "ch03-025",
+  "sec": "3.4.1",
+  "pg": 78,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "拉朱的投诉较复杂，保险公司要求他补交资料。两周过去了，他没有回应。保险公司下一步必须怎样做？",
+   "en": "Raju's complaint is complex, so the insurer asks him for more documents. Two weeks pass without a reply. What must the insurer do next?"
+  },
+  "o": [
+   {
+    "zh": "立刻结案，不必通知他",
+    "en": "Close the case at once without telling him"
+   },
+   {
+    "zh": "把投诉转交给 OFS 裁决",
+    "en": "Pass the complaint to OFS for a decision"
+   },
+   {
+    "zh": "再给他两周时间回应",
+    "en": "Allow him another two weeks to reply"
+   },
+   {
+    "zh": "按现有资料拒绝他的索赔",
+    "en": "Reject his claim on the papers it has"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "必须先延长两周。之后仍没有回应，才可列为“无进一步行动”，并通知投诉人。",
+   "en": "It must first extend the time by two weeks. Only if there is still no reply may the case be marked “no further action”, and he must be told."
+  },
+  "x": [
+   {
+    "zh": "必须先给延长期，而且结案也要通知他。",
+    "en": "An extension must come first, and he must be told if the case is closed."
+   },
+   {
+    "zh": "投诉人对结果不满意时，才会被建议找 OFS。",
+    "en": "OFS is suggested only when the complainant is unhappy with the outcome."
+   },
+   null,
+   {
+    "zh": "规定是先给他更多时间，不是马上拒绝。",
+    "en": "The rule is to give him more time, not to reject at once."
+   }
+  ]
+ },
+ {
+  "id": "ch03-026",
+  "sec": "3.4.1",
+  "pg": 78,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "消费者准备投诉保险公司。下列哪一项**不符合**书中的基本投诉步骤？",
+   "en": "A consumer is preparing a complaint against an insurer. Which of these does **NOT** follow the basic steps in the book?"
+  },
+  "o": [
+   {
+    "zh": "以书面提出投诉",
+    "en": "Making the complaint in writing"
+   },
+   {
+    "zh": "清楚说明重要信息",
+    "en": "Stating the key facts clearly"
+   },
+   {
+    "zh": "把资料整理成合理次序",
+    "en": "Putting the papers in a sensible order"
+   },
+   {
+    "zh": "把全部原版文件交出去",
+    "en": "Handing over all the original documents"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "最后一步是保存原版文件，所以原件应留在自己手上。",
+   "en": "The last step is to keep the original documents, so the originals should stay with the consumer."
+  },
+  "x": [
+   {
+    "zh": "书面投诉是第一步。",
+    "en": "A written complaint is the starting point."
+   },
+   {
+    "zh": "说明重要信息是其中一步。",
+    "en": "Stating the key facts is one of the steps."
+   },
+   {
+    "zh": "有序整理资料是其中一步。",
+    "en": "Arranging the papers in order is one of the steps."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-027",
+  "sec": "3.4.2",
+  "pg": 79,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "阿里的车被另一辆车撞坏。他向对方的保险公司索赔 RM14,000 的财产损失，但遭拒绝。按教科书的限额，OFS 会怎样处理这宗争议？",
+   "en": "Ali's car is damaged by another driver. He claims RM14,000 for the property damage from that driver's insurer and is refused. Under the limits in the textbook, how will OFS treat this dispute?"
+  },
+  "o": [
+   {
+    "zh": "受理，因为低于 RM250,000",
+    "en": "Accept it, as it is below RM250,000"
+   },
+   {
+    "zh": "不受理，因为超过 RM10,000",
+    "en": "Refuse it, as it is above RM10,000"
+   },
+   {
+    "zh": "受理，因为低于 RM25,000",
+    "en": "Accept it, as it is below RM25,000"
+   },
+   {
+    "zh": "不受理，因为 OFS 不管车险",
+    "en": "Refuse it, as OFS never handles motor cases"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "机动车第三方财产损失的限额是 RM10,000。RM14,000 超过限额，所以不受理。",
+   "en": "The limit for motor third party property damage is RM10,000. RM14,000 is above it, so OFS will not take the case."
+  },
+  "x": [
+   {
+    "zh": "RM250,000 是保险和回教保险索赔的限额，第三方车辆财产损失另有较低的限额。",
+    "en": "RM250,000 is the limit for insurance and takaful claims. Third party motor property damage has its own lower limit."
+   },
+   null,
+   {
+    "zh": "RM25,000 适用于未经授权的交易。",
+    "en": "RM25,000 applies to unauthorised transactions."
+   },
+   {
+    "zh": "OFS 有处理这类争议，只是限额较低。",
+    "en": "OFS does handle such cases, but with a lower limit."
+   }
+  ]
+ },
+ {
+  "id": "ch03-028",
+  "sec": "3.4.2",
+  "pg": 79,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "按教科书，OFS 处理未经授权的网上银行交易争议，金额限制是多少？",
+   "en": "According to the textbook, what is the OFS limit for a dispute over an unauthorised online banking transaction?"
+  },
+  "o": [
+   {
+    "zh": "RM10,000",
+    "en": "RM10,000"
+   },
+   {
+    "zh": "RM100,000",
+    "en": "RM100,000"
+   },
+   {
+    "zh": "RM25,000",
+    "en": "RM25,000"
+   },
+   {
+    "zh": "RM250,000",
+    "en": "RM250,000"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "未经授权的交易，包括网上银行、手机银行、ATM 和支票，限额是 RM25,000。",
+   "en": "Unauthorised transactions, including online banking, mobile banking, ATM and cheques, have a limit of RM25,000."
+  },
+  "x": [
+   {
+    "zh": "RM10,000 是机动车第三方财产损失的限额。",
+    "en": "RM10,000 is the limit for motor third party property damage."
+   },
+   {
+    "zh": "表中没有 RM100,000 这个限额。",
+    "en": "The table has no RM100,000 limit."
+   },
+   null,
+   {
+    "zh": "RM250,000 是其他银行和支付系统争议的限额。",
+    "en": "RM250,000 is the limit for other banking and payment system disputes."
+   }
+  ]
+ },
+ {
+  "id": "ch03-029",
+  "sec": "3.4.2",
+  "pg": 78,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "关于金融服务监察员（OFS），下列哪些说法正确？",
+   "en": "Which statements about the Ombudsman for Financial Services (OFS) are correct?"
+  },
+  "st": [
+   {
+    "zh": "它是国家银行内部的一个部门",
+    "en": "It is a department inside Bank Negara"
+   },
+   {
+    "zh": "它的前身是金融仲裁局",
+    "en": "It was formerly the Financial Mediation Bureau"
+   },
+   {
+    "zh": "金融消费者可以免费使用",
+    "en": "Financial consumers can use it for free"
+   },
+   {
+    "zh": "中小企业也可以使用",
+    "en": "Small and medium enterprises can use it too"
+   }
+  ],
+  "o": [
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "OFS 是独立的非营利组织，营运国家银行批准的金融监察员计划。它不是国家银行的部门。",
+   "en": "OFS is a separate non-profit body that runs the ombudsman scheme approved by Bank Negara. It is not a Bank Negara department."
+  },
+  "x": [
+   null,
+   {
+    "zh": "I 错误，而且漏了 II 和 IV。",
+    "en": "I is wrong, and II and IV are missing."
+   },
+   {
+    "zh": "漏了 IV：金融消费者包括个人和中小企业。",
+    "en": "This misses IV. Financial consumers include individuals and small and medium enterprises."
+   },
+   {
+    "zh": "I 错误：OFS 只是由国家银行批准。",
+    "en": "I is wrong. OFS is only approved by Bank Negara."
+   }
+  ],
+  "past": [
+   "M1",
+   "T1"
+  ]
+ },
+ {
+  "id": "ch03-030",
+  "sec": "3.4.2",
+  "pg": 79,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "监察员对林先生的索赔争议作出最终决定，但林先生不接受。他还可以怎样做？",
+   "en": "The ombudsman issues a final decision on Mr Lim's claim dispute, but he does not accept it. What can he still do?"
+  },
+  "o": [
+   {
+    "zh": "什么都不能做，决定已约束他",
+    "en": "Nothing, as he is already bound"
+   },
+   {
+    "zh": "要求案件经理推翻决定",
+    "en": "Ask the case manager to overturn it"
+   },
+   {
+    "zh": "要求 PIDM 直接付款给他",
+    "en": "Ask PIDM to pay him directly"
+   },
+   {
+    "zh": "通过法院等法律途径索赔",
+    "en": "Claim through the courts or other legal routes"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "决定要投诉人接受后才有约束力。不接受的话，他仍可走其他法律途径。",
+   "en": "The decision binds only once the complainant accepts it. If he does not, other legal routes stay open."
+  },
+  "x": [
+   {
+    "zh": "他没有接受，所以不受约束。",
+    "en": "He did not accept it, so he is not bound."
+   },
+   {
+    "zh": "案件经理在前一个阶段，无权推翻监察员。",
+    "en": "The case manager works at the earlier stage and cannot overrule the ombudsman."
+   },
+   {
+    "zh": "PIDM 处理的是成员机构倒闭，不是索赔争议。",
+    "en": "PIDM deals with failed members, not claim disputes."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-031",
+  "sec": "3.4.2",
+  "pg": 79,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "四位消费者都已收到金融机构的最终决定，并想找 OFS。哪一宗争议属于 OFS 可以处理的范围？",
+   "en": "Four consumers have received final decisions from their financial institutions and want to go to OFS. Which dispute is within its scope?"
+  },
+  "o": [
+   {
+    "zh": "RM180,000 的医疗保险索赔被拒",
+    "en": "A rejected RM180,000 medical insurance claim"
+   },
+   {
+    "zh": "不满保险公司的一般定价",
+    "en": "Unhappiness with an insurer's general pricing"
+   },
+   {
+    "zh": "不满保险公司拒绝承保",
+    "en": "Unhappiness that an insurer declined cover"
+   },
+   {
+    "zh": "要求银行重组 RM300,000 的房屋贷款",
+    "en": "A request to restructure a RM300,000 home loan"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "保险索赔的限额是 RM250,000，RM180,000 在限额之内。其他三宗都列在不受理的名单。",
+   "en": "The limit for insurance claims is RM250,000, and RM180,000 is within it. The other three are on the list OFS will not consider."
+  },
+  "x": [
+   null,
+   {
+    "zh": "一般定价不在受理范围。",
+    "en": "General pricing is outside its scope."
+   },
+   {
+    "zh": "承保决定不在受理范围。",
+    "en": "Underwriting decisions are outside its scope."
+   },
+   {
+    "zh": "贷款重组的申请不在受理范围。",
+    "en": "Requests to restructure loans are outside its scope."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch03-032",
+  "sec": "3.4.3",
+  "pg": 79,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一宗投诉可以交给国家银行（BNM）处理？",
+   "en": "Which of these complaints can be taken to Bank Negara Malaysia (BNM)?"
+  },
+  "o": [
+   {
+    "zh": "汽车维修厂修理的质量差",
+    "en": "Poor work by a car repair workshop"
+   },
+   {
+    "zh": "不满持牌保险公司的投诉决定",
+    "en": "Unhappiness with a licensed insurer's complaint decision"
+   },
+   {
+    "zh": "代理员与委托人的合约纠纷",
+    "en": "An agent's contract dispute with the principal"
+   },
+   {
+    "zh": "已入禀法院的索赔案件",
+    "en": "A claim already filed in court"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "对保险公司的决定不满意，可以向 OFS 或 BNM 投诉，并附上决定函副本。",
+   "en": "Someone unhappy with an insurer's decision may go to OFS or BNM, with a copy of the decision letter."
+  },
+  "x": [
+   {
+    "zh": "BNM 不监管维修厂。",
+    "en": "BNM does not regulate repair workshops."
+   },
+   null,
+   {
+    "zh": "代理员与委托人之间的投诉，BNM 不处理。",
+    "en": "BNM does not handle complaints between an agent and a principal."
+   },
+   {
+    "zh": "已提出法律诉讼的案件，BNM 不处理。",
+    "en": "BNM does not handle cases where legal action has started."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch03-033",
+  "sec": "3.5",
+  "pg": 80,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "按教科书，下列哪些属于 PDPA 列出的**敏感**个人数据？",
+   "en": "According to the textbook, which of these does the PDPA list as **sensitive** personal data?"
+  },
+  "st": [
+   {
+    "zh": "宗教信仰",
+    "en": "Religious beliefs"
+   },
+   {
+    "zh": "手机号码",
+    "en": "Mobile phone number"
+   },
+   {
+    "zh": "精神健康状况",
+    "en": "Mental health condition"
+   },
+   {
+    "zh": "政治观点",
+    "en": "Political opinions"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "敏感数据包括健康、政治观点、宗教信仰和犯罪记录。手机号码没有列入。",
+   "en": "Sensitive data covers health, political opinions, religious beliefs and criminal records. A phone number is not on the list."
+  },
+  "x": [
+   {
+    "zh": "II 不是敏感数据，而且漏了 III 和 IV。",
+    "en": "II is not sensitive data, and III and IV are missing."
+   },
+   {
+    "zh": "II 不是敏感数据，而且漏了 I 和 IV。",
+    "en": "II is not sensitive data, and I and IV are missing."
+   },
+   {
+    "zh": "II 不是敏感数据。",
+    "en": "II is not sensitive data."
+   },
+   null
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch03-034",
+  "sec": "3.5",
+  "pg": 80,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "2010 年个人数据保护法令（PDPA）实际在什么时候生效？",
+   "en": "When did the Personal Data Protection Act 2010 (PDPA) actually come into force?"
+  },
+  "o": [
+   {
+    "zh": "2010 年 12 月",
+    "en": "December 2010"
+   },
+   {
+    "zh": "2013 年 6 月",
+    "en": "June 2013"
+   },
+   {
+    "zh": "2013 年 11 月",
+    "en": "November 2013"
+   },
+   {
+    "zh": "2016 年 10 月",
+    "en": "October 2016"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "法令在 2010 年制定，到 2013 年 11 月才生效。",
+   "en": "The Act dates from 2010 but came into force only in November 2013."
+  },
+  "x": [
+   {
+    "zh": "2010 年 12 月生效的是 TIPS。",
+    "en": "December 2010 is when TIPS came into force."
+   },
+   {
+    "zh": "2013 年 6 月生效的是 FSA 和 IFSA。",
+    "en": "June 2013 is when the FSA and IFSA came into force."
+   },
+   null,
+   {
+    "zh": "2016 年 10 月推出的是金融监察员计划。",
+    "en": "October 2016 is when the Financial Ombudsman Scheme was launched."
+   }
+  ]
+ },
+ {
+  "id": "ch03-035",
+  "sec": "3.5.1",
+  "pg": 81,
+  "kind": "case",
+  "level": 1,
+  "q": {
+   "zh": "一名代理员没有得到客户同意，就把客户的电话号码交给朋友的旅行社做推销。他违反了 PDPA 的哪一项原则？",
+   "en": "Without the customers' consent, an agent gives their phone numbers to a friend's travel agency for marketing. Which PDPA principle does this break?"
+  },
+  "o": [
+   {
+    "zh": "透露",
+    "en": "Disclosure"
+   },
+   {
+    "zh": "保存",
+    "en": "Retention"
+   },
+   {
+    "zh": "获取",
+    "en": "Access"
+   },
+   {
+    "zh": "数据完整性",
+    "en": "Data integrity"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "没有数据主体的同意，不可以把个人数据透露给其他人，或用于其他目的。",
+   "en": "Personal data may not be disclosed to another party or for another purpose without the data subject's consent."
+  },
+  "x": [
+   null,
+   {
+    "zh": "保存原则管的是数据保留多久。",
+    "en": "Retention is about how long data is kept."
+   },
+   {
+    "zh": "获取原则让客户查看和更正自己的数据。",
+    "en": "Access lets customers see and correct their own data."
+   },
+   {
+    "zh": "数据完整性要求资料准确和更新。",
+    "en": "Data integrity requires data to be accurate and up to date."
+   }
+  ]
+ },
+ {
+  "id": "ch03-036",
+  "sec": "3.5.1",
+  "pg": 82,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一家公司办抽奖活动，收集了参加者的资料。活动早已结束，也不再需要这些资料，公司却一直没有删除。它忽略了 PDPA 的哪一项原则？",
+   "en": "A company collects entrants' details for a lucky draw. The event ended long ago and the data is no longer needed, but the company never deletes it. Which PDPA principle has it ignored?"
+  },
+  "o": [
+   {
+    "zh": "获取",
+    "en": "Access"
+   },
+   {
+    "zh": "数据完整性",
+    "en": "Data integrity"
+   },
+   {
+    "zh": "保存",
+    "en": "Retention"
+   },
+   {
+    "zh": "通知和选择",
+    "en": "Notice and choice"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "保存时间不可以超过目的所需。不再需要时，要采取合理步骤销毁或永久删除。",
+   "en": "Data must not be kept longer than the purpose needs. After that, reasonable steps must be taken to destroy or permanently delete it."
+  },
+  "x": [
+   {
+    "zh": "没有参加者要求查看或更正资料。",
+    "en": "No entrant has asked to see or correct data."
+   },
+   {
+    "zh": "问题不是资料不准确，而是留得太久。",
+    "en": "The problem is not wrong data. It was kept too long."
+   },
+   null,
+   {
+    "zh": "通知原则管的是收集和使用前的书面告知。",
+    "en": "The notice principle is about telling people in writing before data is collected or used."
+   }
+  ]
+ },
+ {
+  "id": "ch03-037",
+  "sec": "3.5.1",
+  "pg": 80,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "保险公司要以客户的同意为依据，处理他的病历。这项同意必须是怎样的？",
+   "en": "An insurer relies on a customer's consent to process his medical records. What kind of consent must it be?"
+  },
+  "o": [
+   {
+    "zh": "客户没有反对就可以",
+    "en": "No objection from the customer is enough"
+   },
+   {
+    "zh": "客户已表示明确同意",
+    "en": "The customer has given explicit consent"
+   },
+   {
+    "zh": "与姓名、电话一样，一般同意就够",
+    "en": "General consent is enough, as for a name or phone number"
+   },
+   {
+    "zh": "代理员已书面通知客户就可以",
+    "en": "Written notice from the agent is enough"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "病历是敏感数据。以同意为依据时，必须是数据主体本人的明确同意。",
+   "en": "Medical records are sensitive data. Where consent is the basis, it must be explicit consent from the data subject."
+  },
+  "x": [
+   {
+    "zh": "没有反对不等于明确同意。",
+    "en": "Silence is not explicit consent."
+   },
+   null,
+   {
+    "zh": "病历是敏感数据，要求比一般数据高，一般同意不够。",
+    "en": "Medical records are sensitive data. The standard is higher, so general consent is not enough."
+   },
+   {
+    "zh": "书面通知是另一项原则的要求，不能代替客户的明确同意。",
+    "en": "Written notice is required by another principle. It cannot replace the customer's explicit consent."
+   }
+  ]
+ },
+ {
+  "id": "ch03-038",
+  "sec": "3.5.1",
+  "pg": 81,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "PDPA 的“通知和选择”原则要求，给数据主体的书面通知用什么语言？",
+   "en": "Under the PDPA's notice and choice principle, in which language must the written notice be given?"
+  },
+  "o": [
+   {
+    "zh": "只用英语",
+    "en": "English only"
+   },
+   {
+    "zh": "只用本国语言",
+    "en": "The national language only"
+   },
+   {
+    "zh": "客户选择的任何语言",
+    "en": "Any language the customer picks"
+   },
+   {
+    "zh": "本国语言和英语",
+    "en": "The national language and English"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "通知必须同时以本国语言和英语发出。",
+   "en": "The notice must be issued in both the national language and English."
+  },
+  "x": [
+   {
+    "zh": "还要有本国语言。",
+    "en": "The national language is needed as well."
+   },
+   {
+    "zh": "还要有英语。",
+    "en": "English is needed as well."
+   },
+   {
+    "zh": "语言由规定决定，不是由客户挑选。",
+    "en": "The languages are fixed by the rule, not chosen by the customer."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-039",
+  "sec": "3.5.1",
+  "pg": 82,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "根据“获取”原则，数据主体在哪些情况下有权更正自己的个人数据？",
+   "en": "Under the access principle, when may a data subject have their personal data corrected?"
+  },
+  "st": [
+   {
+    "zh": "数据不准确",
+    "en": "It is inaccurate"
+   },
+   {
+    "zh": "数据不完整",
+    "en": "It is incomplete"
+   },
+   {
+    "zh": "数据有误导性",
+    "en": "It is misleading"
+   },
+   {
+    "zh": "数据已经过时",
+    "en": "It is out of date"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "不准确、不完整、有误导性或不是最新的数据，都可以要求更正。",
+   "en": "Data that is inaccurate, incomplete, misleading or not up to date can all be corrected."
+  },
+  "x": [
+   {
+    "zh": "漏了 III 和 IV。",
+    "en": "This misses III and IV."
+   },
+   {
+    "zh": "漏了 IV：过时的数据也可以更正。",
+    "en": "This misses IV. Outdated data can be corrected too."
+   },
+   {
+    "zh": "漏了 I：不准确的数据当然可以更正。",
+    "en": "This misses I. Inaccurate data can certainly be corrected."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-040",
+  "sec": "3.6.1",
+  "pg": 82,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "马来西亚的反洗黑钱主要法令（AMLA）在哪一天**生效**？",
+   "en": "On which date did Malaysia's main anti-money laundering law (AMLA) **come into force**?"
+  },
+  "o": [
+   {
+    "zh": "2002 年 1 月 15 日",
+    "en": "15 January 2002"
+   },
+   {
+    "zh": "2001 年 7 月 5 日",
+    "en": "5 July 2001"
+   },
+   {
+    "zh": "2001 年 1 月 15 日",
+    "en": "15 January 2001"
+   },
+   {
+    "zh": "2002 年 7 月 5 日",
+    "en": "5 July 2002"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "法令先在 2001 年 7 月 5 日刊登宪报，到 2002 年 1 月 15 日才生效。",
+   "en": "The Act was gazetted on 5 July 2001 and came into force on 15 January 2002."
+  },
+  "x": [
+   null,
+   {
+    "zh": "这是刊登宪报的日期，不是生效日期。",
+    "en": "This is the gazette date, not the date it came into force."
+   },
+   {
+    "zh": "日和月对，年份错了。",
+    "en": "The day and month are right but the year is wrong."
+   },
+   {
+    "zh": "这混合了宪报的日月和生效的年份。",
+    "en": "This mixes the gazette day and month with the year it came into force."
+   }
+  ]
+ },
+ {
+  "id": "ch03-041",
+  "sec": "3.6.1",
+  "pg": 83,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不在** 2020 年国家风险评估（NRA 2020）的五大洗黑钱高威胁犯罪之列？",
+   "en": "Which of these is **NOT** among the five high-threat money laundering crimes in the National Risk Assessment 2020 (NRA 2020)?"
+  },
+  "o": [
+   {
+    "zh": "贪污和贿赂",
+    "en": "Corruption and bribery"
+   },
+   {
+    "zh": "侵犯版权",
+    "en": "Copyright infringement"
+   },
+   {
+    "zh": "走私",
+    "en": "Smuggling"
+   },
+   {
+    "zh": "欺诈",
+    "en": "Fraud"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "五大犯罪是欺诈、非法贩毒、贪污和贿赂、走私、有组织犯罪。",
+   "en": "The five are fraud, drug trafficking, corruption and bribery, smuggling, and organised crime."
+  },
+  "x": [
+   {
+    "zh": "贪污和贿赂在名单上。",
+    "en": "Corruption and bribery is on the list."
+   },
+   null,
+   {
+    "zh": "走私在名单上，包括逃避关税和消费税。",
+    "en": "Smuggling is on the list, including evading customs and excise duties."
+   },
+   {
+    "zh": "欺诈在名单上，包括非法投资计划。",
+    "en": "Fraud is on the list, including illegal investment schemes."
+   }
+  ]
+ },
+ {
+  "id": "ch03-042",
+  "sec": "3.6.1",
+  "pg": 83,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一名工程师每月从自己的合法薪水中拨出 RM500，暗中资助一个恐怖组织。这种行为属于什么？",
+   "en": "Each month an engineer takes RM500 from a lawful salary and secretly gives it to a terrorist group. What is this?"
+  },
+  "o": [
+   {
+    "zh": "合法捐款，因为钱的来源合法",
+    "en": "A lawful gift, as the money is clean"
+   },
+   {
+    "zh": "洗黑钱过程的放置阶段",
+    "en": "The placement stage of money laundering"
+   },
+   {
+    "zh": "恐怖主义融资",
+    "en": "Terrorism financing"
+   },
+   {
+    "zh": "扩散融资",
+    "en": "Proliferation financing"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "向恐怖组织提供资金就是恐怖主义融资，不管钱是合法还是非法得来。",
+   "en": "Funding a terrorist group is terrorism financing, whether the money was earned legally or not."
+  },
+  "x": [
+   {
+    "zh": "来源合法不会使资助恐怖组织变成合法。",
+    "en": "A lawful source does not make funding terrorists lawful."
+   },
+   {
+    "zh": "放置处理的是犯罪所得，这里是合法薪水。",
+    "en": "Placement deals with criminal proceeds. Here the salary is lawful."
+   },
+   null,
+   {
+    "zh": "扩散融资与大规模杀伤性武器有关。",
+    "en": "Proliferation financing is about weapons of mass destruction."
+   }
+  ]
+ },
+ {
+  "id": "ch03-043",
+  "sec": "3.6.1",
+  "pg": 83,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "洗黑钱和恐怖主义融资会给国家带来哪些影响？",
+   "en": "What effects do money laundering and terrorism financing have on a country?"
+  },
+  "st": [
+   {
+    "zh": "犯罪率上升，威胁国家安全",
+    "en": "More crime, which threatens national security"
+   },
+   {
+    "zh": "经商成本增加",
+    "en": "Higher costs of doing business"
+   },
+   {
+    "zh": "经济增长和竞争力受抑制",
+    "en": "Weaker economic growth and competitiveness"
+   },
+   {
+    "zh": "只影响银行业，一般商业的声誉不受损",
+    "en": "Only banks are affected, and other businesses keep their good name"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II 和 IV",
+    "en": "II and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "犯罪率上升、经商成本增加、经济增长受抑制，都是书中列出的影响。商业和金融业的声誉都会受损，所以 IV 错误。",
+   "en": "More crime, higher business costs and weaker growth are all listed in the book. The reputation of both business and finance suffers, so IV is wrong."
+  },
+  "x": [
+   {
+    "zh": "漏了 II：经商成本也会增加。",
+    "en": "This misses II. The cost of doing business also rises."
+   },
+   {
+    "zh": "IV 错误，而且漏了 I 和 III。",
+    "en": "IV is wrong, and I and III are missing."
+   },
+   null,
+   {
+    "zh": "IV 错误：受损的不只是银行业。",
+    "en": "IV is wrong. The harm is not limited to banks."
+   }
+  ]
+ },
+ {
+  "id": "ch03-044",
+  "sec": "3.6.3",
+  "pg": 85,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "为什么单一保费保单特别容易被洗黑钱者利用？",
+   "en": "Why are single premium policies especially attractive to money launderers?"
+  },
+  "o": [
+   {
+    "zh": "客户不必核实身份",
+    "en": "The customer's identity need not be checked"
+   },
+   {
+    "zh": "保费比其他保单便宜",
+    "en": "The premium is cheaper than for other policies"
+   },
+   {
+    "zh": "赔偿金不受法律监管",
+    "en": "The benefits are not regulated by law"
+   },
+   {
+    "zh": "一次交易就能放进大笔资金",
+    "en": "A large sum goes in through one transaction"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "保费一次付清，大笔非法资金可以在单一交易中进入金融体系。",
+   "en": "The premium is paid in one go, so a large illegal sum can enter the financial system in a single transaction."
+  },
+  "x": [
+   {
+    "zh": "所有寿险客户都要核实身份。",
+    "en": "Every life insurance customer must be identified."
+   },
+   {
+    "zh": "吸引洗黑钱者的是金额大，不是便宜。",
+    "en": "The attraction is the large amount, not a low price."
+   },
+   {
+    "zh": "寿险保单同样受法律监管。",
+    "en": "Life policies are regulated by law like any other."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-045",
+  "sec": "3.6.3",
+  "pg": 84,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "某人用非法资金买了保单，之后不断更换受益人，先后加入信托和几家公司，使当局难以追查。这是洗黑钱的哪一个阶段？",
+   "en": "Someone buys a policy with illegal money, then keeps changing the beneficiaries, adding a trust and several companies so the authorities cannot follow the trail. Which stage of money laundering is this?"
+  },
+  "o": [
+   {
+    "zh": "放置",
+    "en": "Placement"
+   },
+   {
+    "zh": "分层",
+    "en": "Layering"
+   },
+   {
+    "zh": "整合",
+    "en": "Integration"
+   },
+   {
+    "zh": "扩散",
+    "en": "Proliferation"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "制造多层复杂的变动来掩盖来源，就是分层。",
+   "en": "Creating many complex changes to hide the source is layering."
+  },
+  "x": [
+   {
+    "zh": "放置只是把钱放进金融系统的第一步。",
+    "en": "Placement is only the first step of getting money into the system."
+   },
+   null,
+   {
+    "zh": "整合是资金以合法面貌回到经济中。",
+    "en": "Integration is when the money returns to the economy looking legal."
+   },
+   {
+    "zh": "扩散与武器有关，不是洗黑钱的阶段。",
+    "en": "Proliferation relates to weapons. It is not a stage of laundering."
+   }
+  ]
+ },
+ {
+  "id": "ch03-046",
+  "sec": "3.6.3",
+  "pg": 85,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "一名罪犯几年前用赃款买了寿险。现在他退保，把保险公司的退保支票存进银行，声称这是正当的保单收益。这最符合洗黑钱的哪一个阶段？",
+   "en": "Years ago a criminal bought life insurance with stolen money. He now surrenders it, banks the insurer's cheque and calls it lawful policy proceeds. Which stage of money laundering fits best?"
+  },
+  "o": [
+   {
+    "zh": "放置",
+    "en": "Placement"
+   },
+   {
+    "zh": "分层",
+    "en": "Layering"
+   },
+   {
+    "zh": "整合",
+    "en": "Integration"
+   },
+   {
+    "zh": "识别",
+    "en": "Identification"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "整合是最后阶段：赃款换成保险公司的支票，以合法资金的样子回到经济中。",
+   "en": "Integration is the last stage. Dirty money has become an insurer's cheque and returns to the economy looking legal."
+  },
+  "x": [
+   {
+    "zh": "放置发生在他当年用赃款买保单的时候。",
+    "en": "Placement took place when he first bought the policy with the stolen money."
+   },
+   {
+    "zh": "分层是制造多重交易来阻碍追查。",
+    "en": "Layering means creating many transactions to block the trail."
+   },
+   null,
+   {
+    "zh": "识别是尽职调查的步骤，不是洗黑钱的阶段。",
+    "en": "Identification is a due diligence step, not a stage of laundering."
+   }
+  ]
+ },
+ {
+  "id": "ch03-047",
+  "sec": "3.6.3",
+  "pg": 84,
+  "kind": "not",
+  "level": 3,
+  "q": {
+   "zh": "按照书中的洗黑钱过程图，下列哪一项**不是**“分层”阶段的例子？",
+   "en": "In the book's diagram of the money laundering process, which of these is **NOT** an example of layering?"
+  },
+  "o": [
+   {
+    "zh": "把现金拆成小额存入",
+    "en": "Splitting cash into small deposits"
+   },
+   {
+    "zh": "多次转让资金",
+    "en": "Transferring money many times"
+   },
+   {
+    "zh": "重复开出发票",
+    "en": "Issuing duplicate invoices"
+   },
+   {
+    "zh": "把资产转售出去",
+    "en": "Reselling assets"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "把交易拆成小额并存入金融机构，是“放置”的例子。",
+   "en": "Splitting transactions into small amounts and depositing them is an example of placement."
+  },
+  "x": [
+   null,
+   {
+    "zh": "多次转让是分层的例子。",
+    "en": "Repeated transfers are an example of layering."
+   },
+   {
+    "zh": "重复开票是分层的例子。",
+    "en": "Duplicate invoicing is an example of layering."
+   },
+   {
+    "zh": "资产转售是分层的例子。",
+    "en": "Reselling assets is an example of layering."
+   }
+  ]
+ },
+ {
+  "id": "ch03-048",
+  "sec": "3.6.4",
+  "pg": 86,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一批出口货物的集装箱编号被改过，运货的船最近换了名字，贸易文件又与资金流动不一致。教科书把这些列为哪一种活动的潜在指标？",
+   "en": "In one export deal the container numbers have been altered, the ship was recently renamed and the trade papers do not match the money flows. The textbook lists these as possible signs of what?"
+  },
+  "o": [
+   {
+    "zh": "恐怖主义融资",
+    "en": "Terrorism financing"
+   },
+   {
+    "zh": "保险索赔欺诈",
+    "en": "Insurance claims fraud"
+   },
+   {
+    "zh": "心理风险",
+    "en": "Morale hazard"
+   },
+   {
+    "zh": "扩散融资",
+    "en": "Proliferation financing"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "这三项都是书中列出的扩散融资指标，关系到大规模杀伤性武器的扩散。",
+   "en": "All three are listed as signs of proliferation financing, which funds the spread of weapons of mass destruction."
+  },
+  "x": [
+   {
+    "zh": "恐怖主义融资的重点是资助恐怖分子或恐怖组织。",
+    "en": "Terrorism financing is about funding terrorists or terrorist groups."
+   },
+   {
+    "zh": "题目没有涉及任何保险索赔。",
+    "en": "No insurance claim is involved."
+   },
+   {
+    "zh": "心理风险是因为有保险而粗心。",
+    "en": "Morale hazard is carelessness because of insurance."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-049",
+  "sec": "3.6.4",
+  "pg": 86,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "在针对性金融制裁（TFS）下，金融机构有哪些义务？",
+   "en": "What must a financial institution do under targeted financial sanctions (TFS)?"
+  },
+  "st": [
+   {
+    "zh": "立即冻结资金",
+    "en": "Freeze the funds at once"
+   },
+   {
+    "zh": "不进行金融交易",
+    "en": "Carry out no financial transactions"
+   },
+   {
+    "zh": "先给客户 30 天取回资金",
+    "en": "Give the customer 30 days to take the money out"
+   },
+   {
+    "zh": "把资金的信息告知监管机构",
+    "en": "Tell the regulator about the funds"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "三项义务是立即冻结、不交易、告知监管机构。让客户取走资金，正好违背冻结的要求。",
+   "en": "The three duties are to freeze at once, make no transactions and inform the regulator. Letting the customer withdraw would defeat the freeze."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：还要告知监管机构。",
+    "en": "This misses IV. The regulator must be told as well."
+   },
+   null,
+   {
+    "zh": "III 错误，而且漏了 I。",
+    "en": "III is wrong, and I is missing."
+   },
+   {
+    "zh": "III 错误：资金要立即冻结。",
+    "en": "III is wrong. The funds must be frozen at once."
+   }
+  ]
+ },
+ {
+  "id": "ch03-050",
+  "sec": "3.6.6",
+  "pg": 87,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "保单关闭或最后一笔交易完成后，保险公司至少要保留客户身份和交易记录多久？",
+   "en": "After a policy is closed or the last transaction is completed, for at least how long must an insurer keep customer identity and transaction records?"
+  },
+  "o": [
+   {
+    "zh": "三年",
+    "en": "Three years"
+   },
+   {
+    "zh": "五年",
+    "en": "Five years"
+   },
+   {
+    "zh": "六年",
+    "en": "Six years"
+   },
+   {
+    "zh": "十年",
+    "en": "Ten years"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "最短保留期是六年。涉及调查或可疑交易时，可能要更久。",
+   "en": "The minimum is six years. It may be longer where there is an investigation or a suspicious transaction."
+  },
+  "x": [
+   {
+    "zh": "三年不足，最短是六年。",
+    "en": "Three years is too short. The minimum is six."
+   },
+   {
+    "zh": "五年仍然比规定少一年。",
+    "en": "Five years is still one year short."
+   },
+   null,
+   {
+    "zh": "十年超过书中规定的最低要求。",
+    "en": "Ten years is more than the minimum in the book."
+   }
+  ]
+ },
+ {
+  "id": "ch03-051",
+  "sec": "3.6.6",
+  "pg": 87,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "下列哪些属于书中列举的高风险客户（HRC），需要加强客户尽职调查？",
+   "en": "Which of these are given in the book as higher-risk customers (HRC) who need enhanced customer due diligence?"
+  },
+  "st": [
+   {
+    "zh": "政治公众人物（PEP）",
+    "en": "A politically exposed person (PEP)"
+   },
+   {
+    "zh": "货币兑换商",
+    "en": "A money changer"
+   },
+   {
+    "zh": "慈善机构",
+    "en": "A charity"
+   },
+   {
+    "zh": "高风险客户的亲属",
+    "en": "A relative of a higher-risk customer"
+   }
+  ],
+  "o": [
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   },
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "四项都在书中的例子里。慈善机构和高风险客户的亲属最容易被忽略。",
+   "en": "All four are among the book's examples. Charities and relatives of higher-risk customers are the easiest to overlook."
+  },
+  "x": [
+   null,
+   {
+    "zh": "漏了 III 和 IV。",
+    "en": "This misses III and IV."
+   },
+   {
+    "zh": "漏了 IV：亲属和亲密伙伴也算在内。",
+    "en": "This misses IV. Relatives and close associates count too."
+   },
+   {
+    "zh": "漏了 I：政治公众人物是典型的例子。",
+    "en": "This misses I. A politically exposed person is the classic example."
+   }
+  ]
+ },
+ {
+  "id": "ch03-052",
+  "sec": "3.6.6",
+  "pg": 87,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一名外籍客户投保寿险时，只能出示上个月已过期的护照。代理员应怎样处理？",
+   "en": "A foreign customer applying for life insurance can only show a passport that expired last month. What should the agent do?"
+  },
+  "o": [
+   {
+    "zh": "接受，因为照片仍然清楚",
+    "en": "Accept it, as the photo is still clear"
+   },
+   {
+    "zh": "不接受，并要求有效的证件",
+    "en": "Decline it and ask for a valid ID"
+   },
+   {
+    "zh": "接受，但要附上电话账单",
+    "en": "Accept it together with a phone bill"
+   },
+   {
+    "zh": "不接受，因为护照不能证明身份",
+    "en": "Decline it, as passports never prove identity"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "过期证件的资料可能已经过时，不能用来核实身份，必须使用有效的证件。",
+   "en": "An expired document may carry outdated details and cannot verify identity. A valid one is needed."
+  },
+  "x": [
+   {
+    "zh": "照片清楚不能弥补证件过期。",
+    "en": "A clear photo does not make up for an expired document."
+   },
+   null,
+   {
+    "zh": "电话账单只用来证明住址。",
+    "en": "A phone bill only proves an address."
+   },
+   {
+    "zh": "有效的护照可以用来核实身份。",
+    "en": "A valid passport can be used to verify identity."
+   }
+  ]
+ },
+ {
+  "id": "ch03-053",
+  "sec": "3.6.6",
+  "pg": 87,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "用来核实客户身份的证件，**不需要**注明下列哪一项？",
+   "en": "Which of these does an identity document used to verify a customer **NOT** need to show?"
+  },
+  "o": [
+   {
+    "zh": "全名",
+    "en": "Full name"
+   },
+   {
+    "zh": "出生日期",
+    "en": "Date of birth"
+   },
+   {
+    "zh": "国籍",
+    "en": "Nationality"
+   },
+   {
+    "zh": "每月收入",
+    "en": "Monthly income"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "证件须注明全名、唯一的号码、出生日期、国籍，并有清晰的照片。收入不在其中。",
+   "en": "The document must show full name, a unique number, date of birth, nationality and a clear photo. Income is not included."
+  },
+  "x": [
+   {
+    "zh": "全名必须注明，有别名也要写上。",
+    "en": "Full name is required, along with any alias."
+   },
+   {
+    "zh": "出生日期必须注明。",
+    "en": "Date of birth is required."
+   },
+   {
+    "zh": "国籍必须注明。",
+    "en": "Nationality is required."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-054",
+  "sec": "3.6.6",
+  "pg": 90,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "下列哪一位客户的情况，最需要考虑提交可疑交易报告？",
+   "en": "Which customer's situation calls most clearly for a suspicious transaction report?"
+  },
+  "o": [
+   {
+    "zh": "阿丽换了工作，更新职业资料",
+    "en": "Ah Lee changes jobs and updates her occupation"
+   },
+   {
+    "zh": "莫汉提名妻子为保单受益人",
+    "en": "Mohan names his wife as the beneficiary"
+   },
+   {
+    "zh": "陈先生多次亏大本退保，又再买新保单",
+    "en": "Mr Chan keeps surrendering at heavy losses and buying again"
+   },
+   {
+    "zh": "西蒂用每月的薪水按时缴付保费",
+    "en": "Siti pays on time from her monthly salary"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "不顾重大损失而频繁退保和再购买，没有经济意义，是书中列出的可疑活动。",
+   "en": "Repeated surrenders at heavy losses followed by new purchases make no economic sense. The book lists this as suspicious."
+  },
+  "x": [
+   {
+    "zh": "更新职业是正常的资料变更。",
+    "en": "Updating an occupation is a normal change of details."
+   },
+   {
+    "zh": "提名配偶是常见的安排。",
+    "en": "Naming a spouse is a common arrangement."
+   },
+   null,
+   {
+    "zh": "保费与收入相符，来源也清楚。",
+    "en": "The premium fits her income and the source is clear."
+   }
+  ]
+ },
+ {
+  "id": "ch03-055",
+  "sec": "3.6.6",
+  "pg": 90,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "保险公司在什么情况下就应提交可疑交易报告？",
+   "en": "At what point should an insurer file a suspicious transaction report?"
+  },
+  "o": [
+   {
+    "zh": "有合理的理由怀疑交易",
+    "en": "When there are reasonable grounds to suspect"
+   },
+   {
+    "zh": "已找到犯罪的确实证据",
+    "en": "Once there is firm proof of a crime"
+   },
+   {
+    "zh": "客户已被法院定罪之后",
+    "en": "After a court has convicted the customer"
+   },
+   {
+    "zh": "客户书面承认洗黑钱之后",
+    "en": "After the customer admits it in writing"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "只要有合理理由怀疑，或交易与客户的资料不相符，就要报告，不必等证据。",
+   "en": "Reasonable grounds for suspicion, or a transaction that does not fit the customer's profile, are enough. Proof is not needed."
+  },
+  "x": [
+   null,
+   {
+    "zh": "调查和取证是执法机构的工作，不用等证据才报告。",
+    "en": "Gathering proof is for the authorities. The report does not wait for it."
+   },
+   {
+    "zh": "等到定罪已经太迟，失去报告的意义。",
+    "en": "Waiting for a conviction is too late and defeats the purpose."
+   },
+   {
+    "zh": "不应向客户查问或透露怀疑。",
+    "en": "The suspicion should not be raised with the customer."
+   }
+  ]
+ },
+ {
+  "id": "ch03-056",
+  "sec": "3.6.7",
+  "pg": 91,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "西蒂出钱为女儿艾莎买寿险。保单在艾莎名下，但任何更改都要先得到西蒂批准。谁是受益所有人？",
+   "en": "Siti pays for a life policy for her daughter Aisha. The policy is in Aisha's name, but Siti must approve every change. Who is the beneficial owner?"
+  },
+  "o": [
+   {
+    "zh": "艾莎，因为保单在她名下",
+    "en": "Aisha, as the policy is in her name"
+   },
+   {
+    "zh": "西蒂，因为她控制这份保单",
+    "en": "Siti, as she controls the policy"
+   },
+   {
+    "zh": "代理员，因为由他处理交易",
+    "en": "The agent, who handles the transactions"
+   },
+   {
+    "zh": "保险公司，因为由它承保",
+    "en": "The insurer, as it provides the cover"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "受益所有人是最终拥有或控制保单的人，看的是控制权，不是名字。",
+   "en": "The beneficial owner is whoever ultimately owns or controls the policy. Control matters, not the name."
+  },
+  "x": [
+   {
+    "zh": "名字在保单上，不等于拥有最终控制权。",
+    "en": "Having one's name on the policy does not mean having final control."
+   },
+   null,
+   {
+    "zh": "代理员只是代表保险公司行事。",
+    "en": "The agent only acts for the insurer."
+   },
+   {
+    "zh": "保险公司是承保人，要负责识别受益所有人。",
+    "en": "The insurer gives the cover and must identify the beneficial owner."
+   }
+  ],
+  "past": [
+   "M1"
+  ]
+ },
+ {
+  "id": "ch03-057",
+  "sec": "3.6.7",
+  "pg": 92,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "高风险客户吴先生靠继承遗产致富。这次他用本月的薪水缴付新保单的保费。这笔薪水在尽职调查中属于什么？",
+   "en": "Mr Goh, a higher-risk customer, became rich through an inheritance. He pays the premium on a new policy from this month's salary. In due diligence terms, what is the salary?"
+  },
+  "o": [
+   {
+    "zh": "财富来源（SOW）",
+    "en": "Source of wealth (SOW)"
+   },
+   {
+    "zh": "受益所有权",
+    "en": "Beneficial ownership"
+   },
+   {
+    "zh": "非金融交易",
+    "en": "A non-financial transaction"
+   },
+   {
+    "zh": "资金来源（SOF）",
+    "en": "Source of funds (SOF)"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "资金来源是用来买这份保单的钱，这里是薪水。遗产解释他的总净资产，属于财富来源。",
+   "en": "Source of funds is the money used for this policy, here the salary. The inheritance explains his total net worth, so it is his source of wealth."
+  },
+  "x": [
+   {
+    "zh": "他的财富来源是遗产，说明总净资产怎样累积。",
+    "en": "His source of wealth is the inheritance, which explains his total net worth."
+   },
+   {
+    "zh": "受益所有权看的是谁控制保单。",
+    "en": "Beneficial ownership is about who controls the policy."
+   },
+   {
+    "zh": "缴付保费是金融交易。",
+    "en": "Paying a premium is a financial transaction."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-058",
+  "sec": "3.6.7",
+  "pg": 92,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "在持续监控中，下列哪些属于**非金融**交易？",
+   "en": "In ongoing monitoring, which of these are **non-financial** transactions?"
+  },
+  "st": [
+   {
+    "zh": "把保单转让给另一方",
+    "en": "Assigning the policy to another party"
+   },
+   {
+    "zh": "更改通讯地址",
+    "en": "Changing the postal address"
+   },
+   {
+    "zh": "提名受益人",
+    "en": "Nominating a beneficiary"
+   },
+   {
+    "zh": "更新职业资料",
+    "en": "Updating occupation details"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "转让、提名和更新个人资料都不涉及收付款项，属于非金融交易。支付保费或赔款才是金融交易。",
+   "en": "Assignment, nomination and updates of personal details move no money, so they are non-financial. Paying premiums or claims is financial."
+  },
+  "x": [
+   {
+    "zh": "漏了 III 和 IV。",
+    "en": "This misses III and IV."
+   },
+   {
+    "zh": "漏了 I：转让保单也是非金融交易。",
+    "en": "This misses I. Assigning the policy is non-financial too."
+   },
+   {
+    "zh": "漏了 II：更改地址是更新个人资料，不涉及金钱。",
+    "en": "This misses II. A change of address updates personal details and moves no money."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-059",
+  "sec": "3.6.7",
+  "pg": 93,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "代理员怀疑一名客户洗黑钱。下列哪一项是他**不应该**做的？",
+   "en": "An agent suspects a customer of money laundering. Which of these should the agent **NOT** do?"
+  },
+  "o": [
+   {
+    "zh": "告诉客户他已被怀疑",
+    "en": "Tell the customer about the suspicion"
+   },
+   {
+    "zh": "立刻向合规官报告",
+    "en": "Report to the compliance officer at once"
+   },
+   {
+    "zh": "说明怀疑的理由和涉及的人",
+    "en": "Give the reasons and the people involved"
+   },
+   {
+    "zh": "按公司内部程序填写报告",
+    "en": "Fill in a report under internal procedures"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "代理员必须保密。告诉客户等于通风报信。",
+   "en": "The agent must keep it confidential. Telling the customer is tipping off."
+  },
+  "x": [
+   null,
+   {
+    "zh": "应立刻向合规官或指定的官员报告。",
+    "en": "The compliance officer or designated officer should be told at once."
+   },
+   {
+    "zh": "报告应包括交易性质、涉及各方和怀疑的原因。",
+    "en": "The report should cover the transaction, the parties and the reasons."
+   },
+   {
+    "zh": "应遵守内部程序，填写可疑活动报告。",
+    "en": "Internal procedures should be followed, with a suspicious activity report."
+   }
+  ]
+ },
+ {
+  "id": "ch03-060",
+  "sec": "3.6.7",
+  "pg": 91,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "在客户尽职调查（CDD）中，“建立业务关系”通常指哪一个时间点？",
+   "en": "In customer due diligence (CDD), when does “establishing a business relationship” usually take place?"
+  },
+  "o": [
+   {
+    "zh": "客户提出索赔时",
+    "en": "When the customer makes a claim"
+   },
+   {
+    "zh": "客户表示想投保或签约时",
+    "en": "When the customer shows interest in buying or signs"
+   },
+   {
+    "zh": "保单满期付款时",
+    "en": "When the policy matures and is paid"
+   },
+   {
+    "zh": "客户更换受益人时",
+    "en": "When the customer changes the beneficiary"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "客户表达购买意愿或签订合约时，业务关系就开始，身份识别也从这里启动。",
+   "en": "The relationship begins when the customer expresses an intention to buy or signs the contract. Identification starts there."
+  },
+  "x": [
+   {
+    "zh": "索赔时，业务关系早已存在。",
+    "en": "By the time of a claim, the relationship already exists."
+   },
+   null,
+   {
+    "zh": "满期是关系的后段，不是开始。",
+    "en": "Maturity comes late in the relationship, not at the start."
+   },
+   {
+    "zh": "更换受益人属于持续监控的内容。",
+    "en": "A change of beneficiary is part of ongoing monitoring."
+   }
+  ]
+ },
+ {
+  "id": "ch03-061",
+  "sec": "3.7",
+  "pg": 94,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "公平对待金融消费者（FTFC）指南中，与弱势消费者待遇有关的具体要求在什么时候生效？",
+   "en": "In the Fair Treatment of Financial Consumers (FTFC) guidelines, when did the specific requirements on vulnerable consumers take effect?"
+  },
+  "o": [
+   {
+    "zh": "2024 年 3 月 27 日",
+    "en": "27 March 2024"
+   },
+   {
+    "zh": "2024 年 4 月 1 日",
+    "en": "1 April 2024"
+   },
+   {
+    "zh": "2025 年 4 月 1 日",
+    "en": "1 April 2025"
+   },
+   {
+    "zh": "2025 年 3 月 27 日",
+    "en": "27 March 2025"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "指南在 2024 年 3 月 27 日生效，弱势消费者和企业文化的具体要求则到 2025 年 4 月 1 日才生效。",
+   "en": "The guidelines took effect on 27 March 2024, but the specific rules on vulnerable consumers and corporate culture began on 1 April 2025."
+  },
+  "x": [
+   {
+    "zh": "这是指南整体生效的日期。",
+    "en": "This is when the guidelines as a whole took effect."
+   },
+   {
+    "zh": "日和月对，年份错了。",
+    "en": "The day and month are right but the year is wrong."
+   },
+   null,
+   {
+    "zh": "这混合了指南的日月和后来的年份。",
+    "en": "This mixes the guidelines' day and month with the later year."
+   }
+  ]
+ },
+ {
+  "id": "ch03-062",
+  "sec": "3.7",
+  "pg": 95,
+  "kind": "case",
+  "level": 1,
+  "q": {
+   "zh": "七十岁的苏伯伯看不懂英文合约。代理员利用这一点，催他当场签约，也没有说清楚高昂的费用。这违反了 FTFC 对弱势消费者的哪一项要求？",
+   "en": "Mr Soo, aged seventy, cannot read the English contract. An agent uses this to rush him into signing on the spot and does not explain the high charges. Which FTFC requirement on vulnerable consumers is broken?"
+  },
+  "o": [
+   {
+    "zh": "监测和评估成效",
+    "en": "Monitoring and evaluating results"
+   },
+   {
+    "zh": "定期报告行为风险",
+    "en": "Regular reporting of conduct risk"
+   },
+   {
+    "zh": "培训和赋权员工",
+    "en": "Training and empowering staff"
+   },
+   {
+    "zh": "禁止掠夺性行为",
+    "en": "No predatory practices"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "利用消费者的弱势来获利，就是掠夺性行为。",
+   "en": "Taking advantage of a consumer's vulnerability is a predatory practice."
+  },
+  "x": [
+   {
+    "zh": "这项要求是检讨公司政策的成效。",
+    "en": "This requirement is about reviewing how well policies work."
+   },
+   {
+    "zh": "报告是机构管理行为风险的步骤，不是这里的重点。",
+    "en": "Reporting is how an institution manages conduct risk. It is not the issue here."
+   },
+   {
+    "zh": "培训是机构要为员工和代理员做的事，这里的问题是占弱者的便宜。",
+    "en": "Training is what the institution must give staff and agents. The issue here is taking advantage of a vulnerable person."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-063",
+  "sec": "3.8",
+  "pg": 96,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "按教科书，马来西亚寿险公会（LIAM）的会员由哪些公司组成？",
+   "en": "According to the textbook, who makes up the membership of the Life Insurance Association of Malaysia (LIAM)?"
+  },
+  "o": [
+   {
+    "zh": "14 家寿险公司和 2 家寿险再保险公司",
+    "en": "14 life insurers and 2 life reinsurers"
+   },
+   {
+    "zh": "19 家寿险公司和 4 家寿险再保险公司",
+    "en": "19 life insurers and 4 life reinsurers"
+   },
+   {
+    "zh": "16 家寿险公司，没有再保险公司",
+    "en": "16 life insurers and no reinsurers"
+   },
+   {
+    "zh": "12 家寿险公司和 4 家寿险再保险公司",
+    "en": "12 life insurers and 4 life reinsurers"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "LIAM 共有 16 名会员：14 家寿险公司，加上 2 家寿险再保险公司。",
+   "en": "LIAM has 16 members: 14 life insurers plus 2 life reinsurers."
+  },
+  "x": [
+   null,
+   {
+    "zh": "19 和 4 是 PIAM 的组成数字。",
+    "en": "19 and 4 are the figures for PIAM."
+   },
+   {
+    "zh": "16 是总数，其中 2 家是再保险公司。",
+    "en": "16 is the total, and 2 of them are reinsurers."
+   },
+   {
+    "zh": "总数对，但分配错了。",
+    "en": "The total is right but the split is wrong."
+   }
+  ],
+  "past": [
+   "C2"
+  ]
+ },
+ {
+  "id": "ch03-064",
+  "sec": "3.8",
+  "pg": 96,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "关于保险业的行业团体，下列哪些说法正确？",
+   "en": "Which statements about the industry bodies are correct?"
+  },
+  "st": [
+   {
+    "zh": "LIAM 按 1966 年社团法注册",
+    "en": "LIAM is registered under the Societies Act 1966"
+   },
+   {
+    "zh": "PIAM 是寿险公司的法定行业协会",
+    "en": "PIAM is the statutory association of life insurers"
+   },
+   {
+    "zh": "PIAM 于 1982 年成立",
+    "en": "PIAM was set up in 1982"
+   },
+   {
+    "zh": "LIAM 负责管理 TIPS",
+    "en": "LIAM runs TIPS"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II 和 IV",
+    "en": "II and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "PIAM 代表普通保险公司，TIPS 由 PIDM 管理，所以 II 和 IV 错误。",
+   "en": "PIAM represents general insurers and TIPS is run by PIDM, so II and IV are wrong."
+  },
+  "x": [
+   {
+    "zh": "II 错误：PIAM 属于普通保险，而且漏了 III。",
+    "en": "II is wrong because PIAM is for general insurers, and III is missing."
+   },
+   null,
+   {
+    "zh": "II 和 IV 都错误。",
+    "en": "II and IV are both wrong."
+   },
+   {
+    "zh": "IV 错误：管理 TIPS 的是 PIDM。",
+    "en": "IV is wrong. PIDM runs TIPS."
+   }
+  ],
+  "past": [
+   "S2"
+  ]
+ },
+ {
+  "id": "ch03-065",
+  "sec": "3.8",
+  "pg": 95,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "注册财务规划师（RFP）必须遵守哪一个机构制定的最佳实践标准和道德规范？",
+   "en": "Whose best practice standards and code of ethics must a Registered Financial Planner (RFP) follow?"
+  },
+  "o": [
+   {
+    "zh": "马来西亚存款保险机构（PIDM）",
+    "en": "Perbadanan Insurans Deposit Malaysia (PIDM)"
+   },
+   {
+    "zh": "金融服务监察员（OFS）",
+    "en": "Ombudsman for Financial Services (OFS)"
+   },
+   {
+    "zh": "马来西亚普通保险公会（PIAM）",
+    "en": "General Insurance Association of Malaysia (PIAM)"
+   },
+   {
+    "zh": "马来西亚财务规划理事会（MFPC）",
+    "en": "Malaysian Financial Planning Council (MFPC)"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "MFPC 是独立机构，负责推动财务规划专业，并为 RFP 和伊斯兰教法 RFP 制定标准。",
+   "en": "MFPC is an independent body that promotes the financial planning profession and sets the standards for RFP and Shariah RFP."
+  },
+  "x": [
+   {
+    "zh": "PIDM 保障存款和保险利益。",
+    "en": "PIDM protects deposits and insurance benefits."
+   },
+   {
+    "zh": "OFS 处理金融消费者的争议。",
+    "en": "OFS resolves financial consumers' disputes."
+   },
+   {
+    "zh": "PIAM 是普通保险公司的行业协会。",
+    "en": "PIAM is the trade association of general insurers."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-066",
+  "sec": "3.1.1",
+  "pg": 72,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "M1",
+   "T1",
+   "S1",
+   "S2",
+   "C1",
+   "C2"
+  ],
+  "q": {
+   "zh": "马来西亚传统保险业的主要法令换过几次。哪一项由旧到新的次序正确？",
+   "en": "Malaysia's main law on conventional insurance has changed over the years. Which sequence, from oldest to current, is correct?"
+  },
+  "o": [
+   {
+    "zh": "1996 年保险法令、1963 年保险法令、2013 年金融服务法令",
+    "en": "Insurance Act 1996, Insurance Act 1963, Financial Services Act 2013"
+   },
+   {
+    "zh": "1963 年保险法令、1996 年保险法令、2013 年伊斯兰金融服务法令",
+    "en": "Insurance Act 1963, Insurance Act 1996, Islamic Financial Services Act 2013"
+   },
+   {
+    "zh": "1963 年保险法令、1996 年保险法令、2013 年金融服务法令",
+    "en": "Insurance Act 1963, Insurance Act 1996, Financial Services Act 2013"
+   },
+   {
+    "zh": "1963 年保险法令、1984 年回教保险法令、2013 年金融服务法令",
+    "en": "Insurance Act 1963, Takaful Act 1984, Financial Services Act 2013"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "1996 年的法令取代了 1963 年的，后来又被 2013 年金融服务法令（FSA）废除。FSA 是现行法令。",
+   "en": "The 1996 Act replaced the 1963 Act and was later repealed by the Financial Services Act 2013 (FSA), which is the current law."
+  },
+  "x": [
+   {
+    "zh": "次序颠倒了：1963 年的法令最早。",
+    "en": "The order is wrong. The 1963 Act came first."
+   },
+   {
+    "zh": "2013 年伊斯兰金融服务法令管的是伊斯兰金融和回教保险，不是传统保险。",
+    "en": "The Islamic Financial Services Act 2013 covers Islamic finance and takaful, not conventional insurance."
+   },
+   null,
+   {
+    "zh": "1984 年的法令管的是回教保险，不是传统保险。",
+    "en": "The 1984 Act dealt with takaful, not conventional insurance."
+   }
+  ]
+ },
+ {
+  "id": "ch03-067",
+  "sec": "3.1.4",
+  "pg": 74,
+  "kind": "case",
+  "level": 1,
+  "past": [
+   "T1",
+   "S2"
+  ],
+  "q": {
+   "zh": "一家普通保险公司的偿付能力正在转弱。哪一个机构有法定权力监管它？",
+   "en": "A general insurer's solvency is weakening. Which body has the legal power to supervise it?"
+  },
+  "o": [
+   {
+    "zh": "马来西亚国家银行（BNM）",
+    "en": "Bank Negara Malaysia (BNM)"
+   },
+   {
+    "zh": "马来西亚普通保险公会（PIAM）",
+    "en": "General Insurance Association of Malaysia (PIAM)"
+   },
+   {
+    "zh": "亚洲保险学院（Aii）",
+    "en": "Asian Institute of Insurance (Aii)"
+   },
+   {
+    "zh": "金融服务监察员（OFS）",
+    "en": "Ombudsman for Financial Services (OFS)"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "法律授权国家银行监管保险业，监测保险公司的偿付能力是它的职责之一。",
+   "en": "The law empowers Bank Negara to regulate the insurance industry, and monitoring insurers' solvency is one of its duties."
+  },
+  "x": [
+   null,
+   {
+    "zh": "PIAM 是普通保险公司的行业协会，不是监管机构。",
+    "en": "PIAM is the trade association of general insurers, not the regulator."
+   },
+   {
+    "zh": "Aii 举办保险考试和培训，不监管保险公司。",
+    "en": "Aii runs insurance examinations and training. It does not supervise insurers."
+   },
+   {
+    "zh": "OFS 解决消费者与金融机构的争议，不监测偿付能力。",
+    "en": "OFS settles disputes between consumers and financial institutions. It does not monitor solvency."
+   }
+  ]
+ },
+ {
+  "id": "ch03-068",
+  "sec": "3.4.2",
+  "pg": 78,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "M1",
+   "T1",
+   "S1",
+   "S2",
+   "C1"
+  ],
+  "q": {
+   "zh": "艾莎的屋主保险索赔 RM38,000 被拒，她已收到保险公司的最终决定。她不想打官司，希望由独立的一方免费处理。她可以找谁？",
+   "en": "Aisha's RM38,000 houseowner claim is refused and she has the insurer's final decision. She does not want to go to court and would like an independent party to handle it for free. Whom can she turn to?"
+  },
+  "o": [
+   {
+    "zh": "马来西亚存款保险机构（PIDM）",
+    "en": "Perbadanan Insurans Deposit Malaysia (PIDM)"
+   },
+   {
+    "zh": "马来西亚普通保险公会（PIAM）",
+    "en": "General Insurance Association of Malaysia (PIAM)"
+   },
+   {
+    "zh": "马来西亚财务规划理事会（MFPC）",
+    "en": "Malaysian Financial Planning Council (MFPC)"
+   },
+   {
+    "zh": "金融服务监察员（OFS）",
+    "en": "Ombudsman for Financial Services (OFS)"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "OFS 在法院之外解决消费者与金融机构的争议，对消费者免费。RM38,000 也没有超过保险索赔的限额。",
+   "en": "OFS settles disputes between consumers and financial institutions outside the courts, free for consumers. RM38,000 is also within its limit for insurance claims."
+  },
+  "x": [
+   {
+    "zh": "PIDM 在成员机构倒闭时保障客户，不处理索赔争议。",
+    "en": "PIDM protects customers when a member institution fails. It does not handle claim disputes."
+   },
+   {
+    "zh": "PIAM 是保险公司的行业协会，不是独立的争议解决渠道。",
+    "en": "PIAM is the insurers' trade association, not an independent dispute channel."
+   },
+   {
+    "zh": "MFPC 推动财务规划专业，不处理索赔争议。",
+    "en": "MFPC promotes the financial planning profession. It does not handle claim disputes."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch03-069",
+  "sec": "3.5",
+  "pg": 80,
+  "kind": "case",
+  "level": 3,
+  "past": [
+   "M1"
+  ],
+  "q": {
+   "zh": "代理员在客户陈先生的投保档案里写下：“此人常迟付保费，不可靠。”按教科书对 PDPA 的说明，这句评语是不是陈先生的个人数据？",
+   "en": "In Mr Tan's insurance file, an agent writes: “Often late with premiums, unreliable.” Going by the textbook's account of the PDPA, is this remark Mr Tan's personal data?"
+  },
+  "o": [
+   {
+    "zh": "不是，因为只是代理员的看法",
+    "en": "No, as it is only the agent's view"
+   },
+   {
+    "zh": "是，因为它是对他的意见表达",
+    "en": "Yes, as it is an opinion about him"
+   },
+   {
+    "zh": "不是，因为没有涉及他的健康",
+    "en": "No, as it does not concern his health"
+   },
+   {
+    "zh": "是，但要等他签名确认才算",
+    "en": "Yes, but only once he signs to confirm it"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "个人数据是在商业交易中与数据主体有关的信息，别人对他表达的意见也包括在内。",
+   "en": "Personal data is information about a data subject in a commercial transaction, and it includes opinions expressed about that person."
+  },
+  "x": [
+   {
+    "zh": "意见也在定义之内，不限于客观事实。",
+    "en": "Opinions fall within the definition. It is not limited to hard facts."
+   },
+   null,
+   {
+    "zh": "健康资料属于敏感数据，个人数据的范围比它更广。",
+    "en": "Health details are sensitive data. Personal data is wider than that."
+   },
+   {
+    "zh": "是不是个人数据，不取决于他有没有签名。",
+    "en": "Whether it is personal data does not depend on his signature."
+   }
+  ]
+ },
+ {
+  "id": "ch03-070",
+  "sec": "3.6.7",
+  "pg": 91,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "M1"
+  ],
+  "q": {
+   "zh": "一家运输公司通过代理员为司机投保团体寿险。做客户尽职调查（CDD）时，必须查清谁的身份？",
+   "en": "A transport company buys group life cover for its drivers through an agent. In customer due diligence (CDD), whose identity must be established?"
+  },
+  "o": [
+   {
+    "zh": "替公司办理这项投保的代理员",
+    "en": "The agent who arranges the cover"
+   },
+   {
+    "zh": "替公司审计账目的会计师",
+    "en": "The accountant who audits the company"
+   },
+   {
+    "zh": "公司，以及最终控制它的人",
+    "en": "The company and whoever ultimately controls it"
+   },
+   {
+    "zh": "替公司转账付保费的银行",
+    "en": "The bank that transfers the premium"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "CDD 的对象是客户和受益所有人。客户是公司时，受益所有人就是最终控制公司的个人。",
+   "en": "CDD is carried out on the customer and the beneficial owner. Where the customer is a company, the beneficial owner is the person who ultimately controls it."
+  },
+  "x": [
+   {
+    "zh": "代理员要执行 CDD，不是被查的对象。",
+    "en": "The agent carries out CDD and is not the one being checked."
+   },
+   {
+    "zh": "会计师不是客户，也没有控制公司。",
+    "en": "The accountant is not the customer and does not control the company."
+   },
+   null,
+   {
+    "zh": "银行只负责转账，不是客户，也不是受益所有人。",
+    "en": "The bank only moves the money. It is neither the customer nor the beneficial owner."
+   }
+  ]
+ },
+ {
+  "id": "ch03-071",
+  "sec": "3.8",
+  "pg": 96,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "S2"
+  ],
+  "q": {
+   "zh": "按教科书，下列哪一个机构与成立年份的配对正确？",
+   "en": "According to the textbook, which body is matched with the correct year it was set up?"
+  },
+  "o": [
+   {
+    "zh": "马来西亚寿险公会（LIAM）：1974 年",
+    "en": "Life Insurance Association of Malaysia (LIAM): 1974"
+   },
+   {
+    "zh": "马来西亚普通保险公会（PIAM）：1974 年",
+    "en": "General Insurance Association of Malaysia (PIAM): 1974"
+   },
+   {
+    "zh": "马来西亚存款保险机构（PIDM）：2010 年",
+    "en": "Perbadanan Insurans Deposit Malaysia (PIDM): 2010"
+   },
+   {
+    "zh": "金融服务监察员（OFS）：1982 年",
+    "en": "Ombudsman for Financial Services (OFS): 1982"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "LIAM 在 1974 年成立，比 PIAM 早八年。",
+   "en": "LIAM was set up in 1974, eight years before PIAM."
+  },
+  "x": [
+   null,
+   {
+    "zh": "PIAM 在 1982 年成立。",
+    "en": "PIAM was set up in 1982."
+   },
+   {
+    "zh": "PIDM 在 2005 年成立，2010 年是 TIPS 生效的年份。",
+    "en": "PIDM was set up in 2005. TIPS took effect in 2010."
+   },
+   {
+    "zh": "OFS 在 2004 年成立，1982 年是 PIAM 的年份。",
+    "en": "OFS was set up in 2004. The year 1982 belongs to PIAM."
+   }
+  ]
+ },
+ {
+  "id": "ch03-072",
+  "sec": "3.8",
+  "pg": 96,
+  "kind": "not",
+  "level": 2,
+  "past": [
+   "S3"
+  ],
+  "q": {
+   "zh": "下列哪一项**不是**马来西亚寿险公会（LIAM）的目标？",
+   "en": "Which of these is **NOT** an objective of the Life Insurance Association of Malaysia (LIAM)?"
+  },
+  "o": [
+   {
+    "zh": "让公众更了解人寿保险",
+    "en": "Helping the public understand life insurance"
+   },
+   {
+    "zh": "监测寿险公司的偿付能力",
+    "en": "Monitoring the solvency of life insurers"
+   },
+   {
+    "zh": "提升寿险业的专业水平",
+    "en": "Raising professional standards in life insurance"
+   },
+   {
+    "zh": "支持监管部门发展寿险业",
+    "en": "Supporting the regulator in developing the industry"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "监测偿付能力是国家银行的职责。LIAM 是行业协会，不是监管机构。",
+   "en": "Monitoring solvency is Bank Negara's duty. LIAM is a trade association, not a regulator."
+  },
+  "x": [
+   {
+    "zh": "提高公众的认识是 LIAM 的目标。",
+    "en": "Raising public understanding is one of LIAM's objectives."
+   },
+   null,
+   {
+    "zh": "提升专业水平和行业形象是 LIAM 的目标。",
+    "en": "Raising professionalism and the industry's image is one of LIAM's objectives."
+   },
+   {
+    "zh": "支持监管部门是 LIAM 的目标。",
+    "en": "Supporting the regulator is one of LIAM's objectives."
+   }
+  ]
+ },
+ {
+  "id": "ch03-073",
+  "sec": "3.2",
+  "pg": 77,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "客户准备购买一份寿险。关于 TIPS，代理员在她购买前应该告诉她什么？",
+   "en": "A customer is about to buy a life policy. What should the agent tell her about TIPS before she buys?"
+  },
+  "o": [
+   {
+    "zh": "这项保障要由她每年办理续期",
+    "en": "She must renew this protection every year"
+   },
+   {
+    "zh": "公司倒闭时，利益会全额照付",
+    "en": "If the insurer fails, benefits are paid in full"
+   },
+   {
+    "zh": "她要先在 PIDM 开设一个户口",
+    "en": "She must first open an account with PIDM"
+   },
+   {
+    "zh": "这份产品的利益是否受 PIDM 保障",
+    "en": "Whether the product's benefits are protected by PIDM"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "代理员应说明保险公司是 PIDM 成员，以及产品的利益是否受 TIPS 保障，让客户购买前作出知情的决定。",
+   "en": "The agent should explain that the insurer is a PIDM member and whether the product's benefits are protected under TIPS, so the customer can make an informed choice."
+  },
+  "x": [
+   {
+    "zh": "PIDM 的保障自动生效，不需要续期。",
+    "en": "PIDM protection is automatic and needs no renewal."
+   },
+   {
+    "zh": "受保障的利益有限额，不是全额无上限。",
+    "en": "Protected benefits are subject to a limit. They are not paid without a cap."
+   },
+   {
+    "zh": "保障自动生效，不需要申请或开户。",
+    "en": "Protection is automatic. No application or account is needed."
+   },
+   null
+  ]
+ }
+]

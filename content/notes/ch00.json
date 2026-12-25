@@ -1,0 +1,1088 @@
+{
+ "id": "ch00",
+ "part": "A",
+ "num": 0,
+ "title": {
+  "zh": "保险的目的和好处",
+  "en": "The purpose and benefits of insurance"
+ },
+ "summary": {
+  "zh": "课本的开篇：人寿保险和普通保险各有什么目的，保险给社会带来哪些好处，以及马来西亚保险市场由谁组成。",
+  "en": "The opening of the book: what life and general insurance are for, how insurance helps society, and who makes up the Malaysian insurance market."
+ },
+ "focus": [
+  {
+   "zh": "人寿保险的四个目的，普通保险的三个目的",
+   "en": "The four purposes of life insurance and the three of general insurance"
+  },
+  {
+   "zh": "保险的七项直接和间接利益",
+   "en": "The seven direct and indirect benefits of insurance"
+  },
+  {
+   "zh": "遗嘱、信托、基金会怎样配合寿险",
+   "en": "How life insurance works with a will, a trust and a foundation"
+  },
+  {
+   "zh": "代理员、经纪人、财务顾问、银行保险职员各代表谁",
+   "en": "Whom agents, brokers, financial advisers and bancassurance staff represent"
+  },
+  {
+   "zh": "谁可以同时经营人寿和普通保险",
+   "en": "Who may carry on both life and general business"
+  }
+ ],
+ "sections": [
+  {
+   "id": "0.1",
+   "pg": 11,
+   "title": {
+    "zh": "人寿保险的四个目的",
+    "en": "The four purposes of life insurance"
+   },
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      {
+       "zh": "目的",
+       "en": "Purpose"
+      },
+      {
+       "zh": "解决什么问题",
+       "en": "What it solves"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "zh": "收入保障",
+        "en": "Income protection"
+       },
+       {
+        "zh": "家里的经济支柱去世、伤残或患病后，家人还有钱生活",
+        "en": "The family can still live after the breadwinner dies, is disabled or falls ill"
+       }
+      ],
+      [
+       {
+        "zh": "教育和退休规划",
+        "en": "Education and retirement planning"
+       },
+       {
+        "zh": "定期缴保费，养成长期储蓄的习惯",
+        "en": "Regular premiums build a long-term saving habit"
+       }
+      ],
+      [
+       {
+        "zh": "遗产规划",
+        "en": "Estate planning"
+       },
+       {
+        "zh": "把财富顺利交给受益人，并提供现金",
+        "en": "Passes wealth to beneficiaries smoothly and provides cash"
+       }
+      ],
+      [
+       {
+        "zh": "业务连续性",
+        "en": "Business continuity"
+       },
+       {
+        "zh": "老板、合伙人或关键员工去世后，生意还能继续",
+        "en": "The business carries on after an owner, partner or key person dies"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "zh": "收入保障包括日常开销，也包括一次过要还的账：未缴所得税、房贷、车贷、私人贷款或透支、医院账单、丧葬费，以及海外资产的遗产税。",
+     "en": "Income protection covers daily living costs, and also the bills due at death: unpaid income tax, home and car loans, personal loans or overdrafts, hospital bills, funeral costs and estate duty on overseas assets."
+    },
+    {
+     "t": "mnemo",
+     "zh": "四个目的记“收、教、产、业”：收入、教育退休、遗产、业务。",
+     "en": "Think I, E, E, B: Income, Education and retirement, Estate, Business."
+    }
+   ]
+  },
+  {
+   "id": "0.1.1",
+   "pg": 12,
+   "title": {
+    "zh": "寿险常见的附加利益",
+    "en": "Common riders on a life policy"
+   },
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      {
+       "zh": "附加利益",
+       "en": "Rider"
+      },
+      {
+       "zh": "什么时候赔",
+       "en": "When it pays"
+      },
+      {
+       "zh": "怎样赔",
+       "en": "How it pays"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "zh": "医院和手术",
+        "en": "Hospital and surgical"
+       },
+       {
+        "zh": "住院或动手术",
+        "en": "Hospital stay or surgery"
+       },
+       {
+        "zh": "医疗费用",
+        "en": "Medical costs"
+       }
+      ],
+      [
+       {
+        "zh": "严重疾病",
+        "en": "Critical illness"
+       },
+       {
+        "zh": "确诊指定的严重疾病，例如癌症、中风",
+        "en": "A listed serious illness is diagnosed, such as cancer or a stroke"
+       },
+       {
+        "zh": "一次性",
+        "en": "One lump sum"
+       }
+      ],
+      [
+       {
+        "zh": "伤残利益",
+        "en": "Disability"
+       },
+       {
+        "zh": "伤残到不能工作赚钱",
+        "en": "Too disabled to work and earn"
+       },
+       {
+        "zh": "定期收入或一次性",
+        "en": "Regular income or a lump sum"
+       }
+      ],
+      [
+       {
+        "zh": "意外死亡和伤残（AD&D）",
+        "en": "Accidental death and dismemberment (AD&D)"
+       },
+       {
+        "zh": "意外死亡，或失去肢体、视力",
+        "en": "Accidental death, or loss of a limb or sight"
+       },
+       {
+        "zh": "在寿险赔偿之外多赔一笔",
+        "en": "An extra sum on top of the life cover"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "trap",
+     "zh": "严重疾病看的是 **确诊**，伤残看的是 **不能工作**，AD&D 看的是 **意外**。先找出事件，再选附加利益。",
+     "en": "Critical illness turns on a **diagnosis**, disability on being **unable to work**, and AD&D on an **accident**. Find the event first, then pick the rider."
+    }
+   ]
+  },
+  {
+   "id": "0.1.3",
+   "pg": 13,
+   "title": {
+    "zh": "寿险与遗产规划",
+    "en": "Life insurance and estate planning"
+   },
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      {
+       "zh": "工具",
+       "en": "Tool"
+      },
+      {
+       "zh": "是什么",
+       "en": "What it is"
+      },
+      {
+       "zh": "寿险怎样帮忙",
+       "en": "How life insurance helps"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "zh": "遗嘱",
+        "en": "Will"
+       },
+       {
+        "zh": "写明死后怎样分配财产的法律文件",
+        "en": "A legal document saying how property is shared out after death"
+       },
+       {
+        "zh": "支付海外资产的遗产税；让分到较少的人得到补足",
+        "en": "Pays estate duty on overseas assets; tops up whoever receives less"
+       }
+      ],
+      [
+       {
+        "zh": "信托",
+        "en": "Trust"
+       },
+       {
+        "zh": "替指定受益人持有资产的法律工具",
+        "en": "A legal arrangement that holds assets for named beneficiaries"
+       },
+       {
+        "zh": "照顾未成年或伤残的家人；保护家族财富",
+        "en": "Looks after minor or disabled family members; protects family wealth"
+       }
+      ],
+      [
+       {
+        "zh": "基金会",
+        "en": "Foundation"
+       },
+       {
+        "zh": "支持慈善事业",
+        "en": "Supports charitable causes"
+       },
+       {
+        "zh": "把基金会定为受益人，赔偿金用来行善",
+        "en": "Naming it as beneficiary funds the charity"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "key",
+     "zh": "“均衡继承”是遗嘱的用法：把保单赔偿指定给 **分到较少遗产** 的受益人。",
+     "en": "Equalising an inheritance goes with a will: the policy money is left to the person who **receives less** of the estate."
+    },
+    {
+     "t": "p",
+     "zh": "安排遗产前，应该先请教法律和财务专业人士。",
+     "en": "Legal and financial professionals should be consulted before arranging an estate."
+    }
+   ]
+  },
+  {
+   "id": "0.1.4",
+   "pg": 14,
+   "title": {
+    "zh": "寿险与业务连续性",
+    "en": "Life insurance and business continuity"
+   },
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      {
+       "zh": "**继任计划**：帮助企业所有权顺利交给指定的继承人",
+       "en": "**Succession**: ownership passes smoothly to the chosen heir"
+      },
+      {
+       "zh": "**企业债务**：负责债务的关键人物去世后，有钱还债",
+       "en": "**Business debt**: money to repay loans when the person answerable for them dies"
+      },
+      {
+       "zh": "**保障关键人员**：请人、培训和弥补利润损失",
+       "en": "**Key person**: hiring, training and making up lost profit"
+      },
+      {
+       "zh": "**业务收购**：合伙人互相持有保单，用赔偿买下已故者的份额",
+       "en": "**Buying a share**: partners hold policies on each other and use the money to buy the late partner’s share"
+      },
+      {
+       "zh": "**留住关键员工**：把寿险当作员工福利",
+       "en": "**Keeping key staff**: life cover as a staff benefit"
+      }
+     ]
+    },
+    {
+     "t": "trap",
+     "zh": "保障关键人员，钱用来 **补公司的损失**；业务收购，钱用来 **买合伙人的份额**。",
+     "en": "With key person cover the money **makes good the company’s loss**. In a buy-out it **pays for the late partner’s share**."
+    }
+   ]
+  },
+  {
+   "id": "0.2",
+   "pg": 15,
+   "title": {
+    "zh": "普通保险的三个目的",
+    "en": "The three purposes of general insurance"
+   },
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      {
+       "zh": "目的",
+       "en": "Purpose"
+      },
+      {
+       "zh": "内容",
+       "en": "What it covers"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "zh": "财务保障",
+        "en": "Financial protection"
+       },
+       {
+        "zh": "财产保险：火灾、天灾、故意破坏、失窃；汽车保险：车辆损坏、失窃和第三方责任",
+        "en": "Property: fire, natural disaster, vandalism, theft. Motor: damage, theft and third-party liability"
+       }
+      ],
+      [
+       {
+        "zh": "风险管理",
+        "en": "Risk management"
+       },
+       {
+        "zh": "把风险转移给保险公司；包括责任保险和职业赔偿保险",
+        "en": "Moves risk to the insurer. Includes liability and professional indemnity cover"
+       }
+      ],
+      [
+       {
+        "zh": "社会及经济的稳定",
+        "en": "Social and economic stability"
+       },
+       {
+        "zh": "帮助个人和企业在突发事件后复原",
+        "en": "Helps people and firms recover after sudden events"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "trap",
+     "zh": "一般疏忽害人受伤或损坏他人财物，靠 **责任保险**；提供专业服务时出错、遗漏或疏忽，靠 **职业赔偿保险**（第 2 章叫职业责任，第 7 章叫专业责任，是同一种保险）。",
+     "en": "Ordinary carelessness that hurts someone or damages their property falls under **liability insurance**. Mistakes, omissions or negligence in a professional service fall under **professional indemnity** (called professional liability in chapters 2 and 7; it is the same cover)."
+    },
+    {
+     "t": "eg",
+     "zh": "会计师报错税，客户被罚款而起诉他：职业赔偿保险。访客在会计楼的湿地板上摔倒：责任保险。",
+     "en": "An accountant files a tax return wrongly and the fined client sues: professional indemnity. A visitor slips on the wet office floor: liability insurance."
+    }
+   ]
+  },
+  {
+   "id": "0.3",
+   "pg": 17,
+   "title": {
+    "zh": "保险的七项利益",
+    "en": "Seven benefits of insurance"
+   },
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      {
+       "zh": "利益",
+       "en": "Benefit"
+      },
+      {
+       "zh": "一句话",
+       "en": "In one line"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "zh": "安心",
+        "en": "Peace of mind"
+       },
+       {
+        "zh": "知道出事有人赔",
+        "en": "Knowing a loss will be paid for"
+       }
+      ],
+      [
+       {
+        "zh": "成本稳定",
+        "en": "Stable costs"
+       },
+       {
+        "zh": "用固定的保费，代替无法预测的损失",
+        "en": "A fixed premium replaces a loss nobody can predict"
+       }
+      ],
+      [
+       {
+        "zh": "损失控制",
+        "en": "Loss control"
+       },
+       {
+        "zh": "勘查员帮助减少损失的次数和严重程度",
+        "en": "Surveyors help cut how often and how badly losses happen"
+       }
+      ],
+      [
+       {
+        "zh": "社会利益",
+        "en": "Social benefit"
+       },
+       {
+        "zh": "企业复原后继续请人和生产",
+        "en": "Firms recover, keep staff and keep producing"
+       }
+      ],
+      [
+       {
+        "zh": "强制储蓄",
+        "en": "Compulsory saving"
+       },
+       {
+        "zh": "定期缴保费，为退休或年老存钱",
+        "en": "Regular premiums build money for retirement or old age"
+       }
+      ],
+      [
+       {
+        "zh": "投资资金",
+        "en": "Investment funds"
+       },
+       {
+        "zh": "保费先收、索赔后付，中间的钱可以投资",
+        "en": "Premiums come in before claims go out, so the money can be invested"
+       }
+      ],
+      [
+       {
+        "zh": "创造就业",
+        "en": "Jobs"
+       },
+       {
+        "zh": "保险公司、经纪公司、理赔、财务顾问和代理员",
+        "en": "Insurers, brokers, adjusters, advisers and agents"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "key",
+     "zh": "保险能给企业成本稳定，是因为它释放了本来要 **留作储备** 的资金，让企业可以投资和扩展。",
+     "en": "Insurance steadies a firm’s costs because it frees money that would otherwise be **held in reserve**, so the firm can invest and grow."
+    },
+    {
+     "t": "p",
+     "zh": "在整个社会层面，保险带来四样东西：社区稳定、经济增长和投资、抗逆力，以及风险共担与社会互助。",
+     "en": "For society as a whole, insurance brings four things: stable communities, growth and investment, resilience, and shared risk with mutual help."
+    },
+    {
+     "t": "trap",
+     "zh": "事前控制 **降低发生的可能性**，例如检查电线；事后控制 **管理已发生的损失**，例如抢救货物。",
+     "en": "Control before the event **lowers the chance** of loss, such as checking the wiring. Control after the event **manages the loss** itself, such as saving goods."
+    },
+    {
+     "t": "eg",
+     "zh": "汽车保险是 **法律强制** 的；建筑工程的保险，通常是 **合约条款** 要求的。",
+     "en": "Motor insurance is **required by law**. Building works insurance is usually **required by the contract**."
+    }
+   ]
+  },
+  {
+   "id": "0.4.1",
+   "pg": 18,
+   "title": {
+    "zh": "行业的数字",
+    "en": "The industry in numbers"
+   },
+   "blocks": [
+    {
+     "t": "p",
+     "zh": "以下是课本列出的数字，截至 2022 或 2023 年。了解大概就够，不必死背。",
+     "en": "These are the book’s figures, up to 2022 or 2023. Know the rough picture rather than every digit."
+    },
+    {
+     "t": "table",
+     "head": [
+      {
+       "zh": "普通保险，2022 年",
+       "en": "General insurance, 2022"
+      },
+      {
+       "zh": "数字",
+       "en": "Figure"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "zh": "直接保费总额",
+        "en": "Direct premiums"
+       },
+       {
+        "zh": "RM194.3 亿，增长 10%",
+        "en": "RM19.43 billion, up 10%"
+       }
+      ],
+      [
+       {
+        "zh": "汽车",
+        "en": "Motor"
+       },
+       {
+        "zh": "46.2%，最大",
+        "en": "46.2%, the largest"
+       }
+      ],
+      [
+       {
+        "zh": "火灾",
+        "en": "Fire"
+       },
+       {
+        "zh": "19.7%",
+        "en": "19.7%"
+       }
+      ],
+      [
+       {
+        "zh": "个人意外",
+        "en": "Personal accident"
+       },
+       {
+        "zh": "7.4%",
+        "en": "7.4%"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      {
+       "zh": "截至年底",
+       "en": "At year end"
+      },
+      {
+       "zh": "2000",
+       "en": "2000"
+      },
+      {
+       "zh": "2023",
+       "en": "2023"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "zh": "直接保险公司",
+        "en": "Direct insurers"
+       },
+       {
+        "zh": "53",
+        "en": "53"
+       },
+       {
+        "zh": "33",
+        "en": "33"
+       }
+      ],
+      [
+       {
+        "zh": "其中综合保险公司",
+        "en": "Of which composite"
+       },
+       {
+        "zh": "10",
+        "en": "10"
+       },
+       {
+        "zh": "0",
+        "en": "0"
+       }
+      ],
+      [
+       {
+        "zh": "专业再保险公司",
+        "en": "Professional reinsurers"
+       },
+       {
+        "zh": "11",
+        "en": "11"
+       },
+       {
+        "zh": "6",
+        "en": "6"
+       }
+      ],
+      [
+       {
+        "zh": "保险经纪",
+        "en": "Brokers"
+       },
+       {
+        "zh": "36",
+        "en": "36"
+       },
+       {
+        "zh": "25",
+        "en": "25"
+       }
+      ],
+      [
+       {
+        "zh": "理赔员",
+        "en": "Adjusters"
+       },
+       {
+        "zh": "41",
+        "en": "41"
+       },
+       {
+        "zh": "54",
+        "en": "54"
+       }
+      ],
+      [
+       {
+        "zh": "注册保险代理员",
+        "en": "Registered agents"
+       },
+       {
+        "zh": "128,608",
+        "en": "128,608"
+       },
+       {
+        "zh": "122,511",
+        "en": "122,511"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "key",
+     "zh": "趋势比数字重要：保险公司 **合并变少**，综合保险公司 **归零**，财务顾问从 2015 年的 21 家增加到 2023 年的 44 家。",
+     "en": "The trend matters more than the digits: insurers **merged and became fewer**, composites **fell to zero**, and financial advisers rose from 21 in 2015 to 44 in 2023."
+    },
+    {
+     "t": "p",
+     "zh": "人寿保险方面：已生效保费从 2018 年的 RM344 亿增加到 2022 年的 RM441 亿。2022 年的新生意保费约 RM120 亿，比 2021 年少，但新生意保额增加了。",
+     "en": "Life insurance: premiums in force rose from RM34.4 billion in 2018 to RM44.1 billion in 2022. New business premiums were about RM12 billion in 2022, lower than in 2021, but new sums insured rose."
+    }
+   ]
+  },
+  {
+   "id": "0.4.2",
+   "pg": 19,
+   "title": {
+    "zh": "保险市场与中介",
+    "en": "The market and its intermediaries"
+   },
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      {
+       "zh": "买方",
+       "en": "Buyers"
+      },
+      {
+       "zh": "中介",
+       "en": "Intermediaries"
+      },
+      {
+       "zh": "卖方",
+       "en": "Sellers"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "zh": "公众、个人、企业机构、组织",
+        "en": "The public, individuals, businesses, organisations"
+       },
+       {
+        "zh": "保险代理员、经纪人、财务顾问代表、银行保险职员、特定团体合作、电话营销",
+        "en": "Agents, brokers, financial adviser representatives, bancassurance staff, affinity groups, telemarketing"
+       },
+       {
+        "zh": "保险公司、Lloyd’s 核保员、再保险公司",
+        "en": "Insurers, Lloyd’s underwriters, reinsurers"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "key",
+     "zh": "2013 年金融服务法令在 **2013 年 6 月 30 日** 生效。持牌保险公司只能经营人寿 **或** 普通保险；只有 **专业再保险公司** 可以两样都做。",
+     "en": "The Financial Services Act 2013 took effect on **30 June 2013**. A licensed insurer may do life **or** general business. Only a **professional reinsurer** may do both."
+    },
+    {
+     "t": "table",
+     "head": [
+      {
+       "zh": "比较",
+       "en": "Compare"
+      },
+      {
+       "zh": "代理员",
+       "en": "Agent"
+      },
+      {
+       "zh": "财务顾问",
+       "en": "Financial adviser"
+      },
+      {
+       "zh": "经纪人",
+       "en": "Broker"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "zh": "代表谁",
+        "en": "Represents"
+       },
+       {
+        "zh": "保险公司",
+        "en": "The insurer"
+       },
+       {
+        "zh": "客户",
+        "en": "The client"
+       },
+       {
+        "zh": "客户",
+        "en": "The client"
+       }
+      ],
+      [
+       {
+        "zh": "由谁批准或注册",
+        "en": "Approved or registered by"
+       },
+       {
+        "zh": "普通险 PIAM；寿险 LIAM",
+        "en": "General: PIAM. Life: LIAM"
+       },
+       {
+        "zh": "国家银行",
+        "en": "Bank Negara Malaysia"
+       },
+       {
+        "zh": "MITBA",
+        "en": "MITBA"
+       }
+      ],
+      [
+       {
+        "zh": "报酬",
+        "en": "Paid by"
+       },
+       {
+        "zh": "佣金",
+        "en": "Commission"
+       },
+       {
+        "zh": "费用及佣金",
+        "en": "Fees and commission"
+       },
+       {
+        "zh": "佣金",
+        "en": "Commission"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      {
+       "zh": "**保险经纪人**：全职专业中介，代表客户，提供建议，并向保险公司争取较好的条款",
+       "en": "**Broker**: a full-time professional who acts for the client, gives advice and negotiates better terms with insurers"
+      },
+      {
+       "zh": "**财务顾问（FA）**：由国家银行发执照，可以分析客户需求、推荐并安排保险，产品来自多家公司",
+       "en": "**Financial adviser (FA)**: licensed by Bank Negara Malaysia to analyse needs, recommend and arrange cover, using products from several insurers"
+      },
+      {
+       "zh": "**财务顾问代表（FAR）**：持有执照，替财务顾问提供咨询服务",
+       "en": "**Financial adviser’s representative (FAR)**: licensed to give advice for a financial adviser"
+      },
+      {
+       "zh": "**银行保险职员**：受雇于银行，代表银行向银行客户销售保险",
+       "en": "**Bancassurance staff**: employed by a bank to sell insurance to its customers"
+      }
+     ]
+    },
+    {
+     "t": "trap",
+     "zh": "三种中介里，只有 **财务顾问** 收“费用及佣金”，另外两种只收佣金。",
+     "en": "Of the three, only the **financial adviser** is paid by fees and commission. The other two earn commission only."
+    }
+   ]
+  },
+  {
+   "id": "0.4.3",
+   "pg": 21,
+   "title": {
+    "zh": "未来的机会",
+    "en": "Looking ahead"
+   },
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      {
+       "zh": "疫情期间（2020 年初至 2021 年）数字渠道的使用迅速增加",
+       "en": "Digital channels grew quickly during the pandemic, from early 2020 to 2021"
+      },
+      {
+       "zh": "汽车险从 **2016 年** 起分阶段自由化：好司机可以付较低的保费，保险公司按风险定价",
+       "en": "Motor insurance has been liberalised in phases since **2016**: careful drivers can pay less and insurers price by risk"
+      },
+      {
+       "zh": "国家银行在 2022 年 1 月发布 **2022 至 2026 年金融部门蓝图**",
+       "en": "In January 2022 BNM issued the **Financial Sector Blueprint 2022 to 2026**"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "zh": "蓝图有五项策略：资助经济转型、改善家庭和企业的财务状况、推进数字化、支持绿色转型、发挥伊斯兰金融的领导优势。",
+     "en": "The blueprint has five thrusts: fund economic transformation, improve the finances of households and businesses, advance digitalisation, support the green transition, and build on leadership in Islamic finance."
+    },
+    {
+     "t": "mnemo",
+     "zh": "五项策略记“转、家、数、绿、伊”。",
+     "en": "Five words: economy, households, digital, green, Islamic."
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "n": "4 个",
+   "n_en": "4 purposes",
+   "zh": "人寿保险的目的：收入、教育退休、遗产、业务",
+   "en": "Life insurance: income, education and retirement, estate, business",
+   "pg": 11
+  },
+  {
+   "n": "3 个",
+   "n_en": "3 purposes",
+   "zh": "普通保险的目的：财务保障、风险管理、社会及经济的稳定",
+   "en": "General insurance: financial protection, risk management, social and economic stability",
+   "pg": 15
+  },
+  {
+   "n": "7 项",
+   "n_en": "7 benefits",
+   "zh": "保险的直接和间接利益",
+   "en": "Direct and indirect benefits of insurance",
+   "pg": 17
+  },
+  {
+   "n": "30.6.2013",
+   "n_en": "30 June 2013",
+   "zh": "2013 年金融服务法令生效",
+   "en": "The Financial Services Act 2013 took effect",
+   "pg": 19
+  },
+  {
+   "n": "46.2%",
+   "n_en": "46.2%",
+   "zh": "汽车险在普通保险的市场占有率（2022 年）",
+   "en": "Motor’s share of general insurance (2022)",
+   "pg": 18
+  },
+  {
+   "n": "0 家",
+   "n_en": "0",
+   "zh": "2023 年的综合保险公司",
+   "en": "Composite insurers in 2023",
+   "pg": 19
+  },
+  {
+   "n": "33 家",
+   "n_en": "33",
+   "zh": "2023 年的直接保险公司：人寿 14，普通 19",
+   "en": "Direct insurers in 2023: 14 life, 19 general",
+   "pg": 19
+  },
+  {
+   "n": "2016 年",
+   "n_en": "2016",
+   "zh": "汽车险开始分阶段自由化",
+   "en": "Phased motor liberalisation began",
+   "pg": 21
+  }
+ ],
+ "cards": [
+  {
+   "f": {
+    "zh": "人寿保险的四个目的",
+    "en": "Four purposes of life insurance"
+   },
+   "b": {
+    "zh": "收入保障、教育和退休、遗产规划、业务连续性",
+    "en": "Income protection, education and retirement, estate planning, business continuity"
+   },
+   "pg": 11
+  },
+  {
+   "f": {
+    "zh": "普通保险的三个目的",
+    "en": "Three purposes of general insurance"
+   },
+   "b": {
+    "zh": "财务保障、风险管理、社会及经济的稳定",
+    "en": "Financial protection, risk management, social and economic stability"
+   },
+   "pg": 15
+  },
+  {
+   "f": {
+    "zh": "严重疾病附加利益怎样赔？",
+    "en": "How does critical illness cover pay?"
+   },
+   "b": {
+    "zh": "确诊指定疾病后，一次性赔偿",
+    "en": "One lump sum once a listed illness is diagnosed"
+   },
+   "pg": 12
+  },
+  {
+   "f": {
+    "zh": "AD&D 是什么？",
+    "en": "What is AD&D?"
+   },
+   "b": {
+    "zh": "意外死亡和伤残的附加利益",
+    "en": "A rider for accidental death and dismemberment"
+   },
+   "pg": 12
+  },
+  {
+   "f": {
+    "zh": "合伙人互相持有寿险，是为了什么？",
+    "en": "Why do partners hold policies on each other?"
+   },
+   "b": {
+    "zh": "用赔偿买下已故合伙人的份额",
+    "en": "To buy the late partner’s share with the payout"
+   },
+   "pg": 14
+  },
+  {
+   "f": {
+    "zh": "专业服务出错被起诉，靠哪种保险？",
+    "en": "Which cover answers a mistake in professional work?"
+   },
+   "b": {
+    "zh": "职业赔偿保险",
+    "en": "Professional indemnity insurance"
+   },
+   "pg": 16
+  },
+  {
+   "f": {
+    "zh": "保险怎样带来成本稳定？",
+    "en": "How does insurance steady costs?"
+   },
+   "b": {
+    "zh": "用固定的保费代替无法预测的损失",
+    "en": "A fixed premium replaces an unpredictable loss"
+   },
+   "pg": 17
+  },
+  {
+   "f": {
+    "zh": "保险公司为什么有大笔资金可投资？",
+    "en": "Why do insurers have large sums to invest?"
+   },
+   "b": {
+    "zh": "保费先收，索赔后付，中间有时间差",
+    "en": "Premiums come in before claims are paid"
+   },
+   "pg": 17
+  },
+  {
+   "f": {
+    "zh": "谁可以同时经营人寿和普通保险？",
+    "en": "Who may do both life and general business?"
+   },
+   "b": {
+    "zh": "只有专业再保险公司",
+    "en": "Only professional reinsurers"
+   },
+   "pg": 19
+  },
+  {
+   "f": {
+    "zh": "经纪人代表谁？",
+    "en": "Whom does a broker represent?"
+   },
+   "b": {
+    "zh": "客户，也就是潜在保单持有人",
+    "en": "The client, the prospective policy owner"
+   },
+   "pg": 20
+  },
+  {
+   "f": {
+    "zh": "财务顾问由谁发执照？",
+    "en": "Who licenses financial advisers?"
+   },
+   "b": {
+    "zh": "马来西亚国家银行",
+    "en": "Bank Negara Malaysia"
+   },
+   "pg": 20
+  },
+  {
+   "f": {
+    "zh": "财务顾问的报酬",
+    "en": "How is a financial adviser paid?"
+   },
+   "b": {
+    "zh": "费用及佣金",
+    "en": "Fees and commission"
+   },
+   "pg": 21
+  },
+  {
+   "f": {
+    "zh": "普通险和寿险代理员各向谁注册？",
+    "en": "Where do general and life agents register?"
+   },
+   "b": {
+    "zh": "普通险 PIAM，寿险 LIAM",
+    "en": "General with PIAM, life with LIAM"
+   },
+   "pg": 21
+  },
+  {
+   "f": {
+    "zh": "银行保险职员代表谁？",
+    "en": "Whom do bancassurance staff represent?"
+   },
+   "b": {
+    "zh": "银行，向银行客户销售保险",
+    "en": "The bank, selling to its customers"
+   },
+   "pg": 20
+  }
+ ]
+}

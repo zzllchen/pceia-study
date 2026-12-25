@@ -1,0 +1,1206 @@
+[
+ {
+  "id": "ch00-001",
+  "sec": "0.1",
+  "pg": 11,
+  "kind": "roman",
+  "level": 1,
+  "q": {
+   "zh": "下列哪些是人寿保险的目的？",
+   "en": "Which of these are purposes of life insurance?"
+  },
+  "st": [
+   {
+    "zh": "保障家属的收入",
+    "en": "Protecting the family’s income"
+   },
+   {
+    "zh": "为子女教育和退休作准备",
+    "en": "Preparing for children’s education and retirement"
+   },
+   {
+    "zh": "协助安排遗产",
+    "en": "Helping with estate planning"
+   },
+   {
+    "zh": "让公司在关键人员去世后继续经营",
+    "en": "Keeping a business going after a key person dies"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "人寿保险有四个目的：收入保障、教育和退休规划、遗产规划、业务连续性。四项说的就是这些。",
+   "en": "Life insurance has four purposes: income protection, education and retirement planning, estate planning and business continuity. The four statements are exactly these."
+  },
+  "x": [
+   {
+    "zh": "漏了 III 和 IV：遗产规划和业务连续性也是寿险的目的。",
+    "en": "This misses III and IV. Estate planning and business continuity are purposes too."
+   },
+   {
+    "zh": "漏了 IV：业务连续性也是寿险的目的。",
+    "en": "This misses IV. Business continuity is a purpose too."
+   },
+   {
+    "zh": "漏了 I：收入保障是寿险的第一个目的。",
+    "en": "This misses I. Income protection is the first purpose."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch00-002",
+  "sec": "0.1",
+  "pg": 11,
+  "kind": "case",
+  "level": 1,
+  "q": {
+   "zh": "丈夫去世后，苏太太靠他的寿险赔偿继续供房子，并应付一家人的日常开销。这最能体现寿险的哪一个目的？",
+   "en": "After her husband dies, Mrs Soo uses his life insurance money to keep paying the mortgage and the family’s daily expenses. Which purpose of life insurance does this show best?"
+  },
+  "o": [
+   {
+    "zh": "收入保障",
+    "en": "Income protection"
+   },
+   {
+    "zh": "业务连续性",
+    "en": "Business continuity"
+   },
+   {
+    "zh": "退休规划",
+    "en": "Retirement planning"
+   },
+   {
+    "zh": "慈善捐献",
+    "en": "Charitable giving"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "家里失去收入来源后，赔偿金替代了原本的收入，让家人维持生活。",
+   "en": "The payout replaces the lost income so the family can keep up its way of life."
+  },
+  "x": [
+   null,
+   {
+    "zh": "这个目的针对企业，例如偿还公司债务。",
+    "en": "That purpose is for businesses, such as repaying company debt."
+   },
+   {
+    "zh": "退休规划是为年老存钱，不是应付家属眼前的开销。",
+    "en": "Retirement planning saves for old age, not for the family’s present needs."
+   },
+   {
+    "zh": "慈善捐献要把基金会定为受益人。",
+    "en": "Giving to charity means naming a foundation as beneficiary."
+   }
+  ]
+ },
+ {
+  "id": "ch00-003",
+  "sec": "0.1.1",
+  "pg": 12,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "寿险附加的严重疾病利益，一般怎样赔偿？",
+   "en": "How does a critical illness rider on a life policy usually pay?"
+  },
+  "o": [
+   {
+    "zh": "住院期间按天数付津贴",
+    "en": "A daily allowance while in hospital"
+   },
+   {
+    "zh": "直到康复为止每月付工资",
+    "en": "A monthly wage until recovery"
+   },
+   {
+    "zh": "确诊指定疾病后付一次性赔偿",
+    "en": "One lump sum when a listed illness is diagnosed"
+   },
+   {
+    "zh": "病人去世后才付给家属",
+    "en": "Payment to the family only after death"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "这项利益看的是诊断结果：确诊癌症、中风等指定疾病，就付一次性赔偿。",
+   "en": "This rider turns on the diagnosis. Once a listed illness such as cancer or a stroke is confirmed, it pays one lump sum."
+  },
+  "x": [
+   {
+    "zh": "按天数付的是住院津贴，不是严重疾病利益。",
+    "en": "Daily payments are a hospital allowance, not critical illness cover."
+   },
+   {
+    "zh": "定期收入是伤残利益可以采用的赔偿方式。",
+    "en": "Regular income is how a disability rider may pay."
+   },
+   null,
+   {
+    "zh": "确诊就赔，不必等到去世。",
+    "en": "It pays on diagnosis, not only on death."
+   }
+  ]
+ },
+ {
+  "id": "ch00-004",
+  "sec": "0.1.1",
+  "pg": 12,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "阿兹曼骑电单车遇上意外，一只眼睛失明，但他仍可照常上班。他的寿险附加了四项利益，哪一项最直接为这次失明赔偿？",
+   "en": "Azman loses the sight of one eye in a motorcycle accident but can still work as usual. His life policy has four riders. Which one pays most directly for the loss of sight?"
+  },
+  "o": [
+   {
+    "zh": "严重疾病利益",
+    "en": "Critical illness"
+   },
+   {
+    "zh": "伤残利益",
+    "en": "Disability"
+   },
+   {
+    "zh": "教育金利益",
+    "en": "Education benefit"
+   },
+   {
+    "zh": "意外死亡和伤残利益",
+    "en": "Accidental death and dismemberment"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "意外造成失去肢体或视力，正是 AD&D 的赔偿范围，不论他能不能继续工作。",
+   "en": "Losing a limb or sight through an accident is what AD&D pays for, whether or not he can still work."
+  },
+  "x": [
+   {
+    "zh": "失明由意外造成，不是确诊某种指定疾病。",
+    "en": "An accident caused it. No listed illness was diagnosed."
+   },
+   {
+    "zh": "这项利益的条件是无法工作赚取收入，但他仍可上班。",
+    "en": "This needs him to be unable to work, but he still can."
+   },
+   {
+    "zh": "教育金是为子女的学费作准备。",
+    "en": "That one prepares for children’s school fees."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch00-005",
+  "sec": "0.1.3",
+  "pg": 13,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "许老先生把店屋留给大儿子，再买一份寿险，指定分到较少遗产的小女儿为受益人。他在做什么？",
+   "en": "Mr Khor leaves his shophouse to his elder son, then buys a life policy naming his younger daughter, who receives less of the estate, as beneficiary. What is he doing?"
+  },
+  "o": [
+   {
+    "zh": "成立慈善基金会",
+    "en": "Setting up a charitable foundation"
+   },
+   {
+    "zh": "均衡子女的继承",
+    "en": "Equalising the inheritance"
+   },
+   {
+    "zh": "支付海外资产的遗产税",
+    "en": "Paying estate tax on overseas assets"
+   },
+   {
+    "zh": "设立信托管理赔偿金",
+    "en": "Setting up a trust to manage the payout"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保单赔偿补足分到较少的一方，让子女得到的份额更平均。",
+   "en": "The policy money tops up the child who gets less, so the shares are more equal."
+  },
+  "x": [
+   {
+    "zh": "受益人是女儿，不是基金会。",
+    "en": "The beneficiary is his daughter, not a foundation."
+   },
+   null,
+   {
+    "zh": "题目没有提到海外资产，也没有提到税务。",
+    "en": "Nothing here mentions overseas assets or tax."
+   },
+   {
+    "zh": "他直接指定女儿为受益人，没有设立信托。",
+    "en": "He names his daughter directly. No trust is set up."
+   }
+  ]
+ },
+ {
+  "id": "ch00-006",
+  "sec": "0.1.3",
+  "pg": 13,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "蒂维雅的孩子只有六岁。她希望自己去世后，寿险赔偿由指定的人按照文件上的规则管理，再分给孩子。哪一种工具最合适？",
+   "en": "Divya’s child is six. If she dies, she wants the life insurance money managed by a named person under written rules and paid out to the child. Which tool suits her best?"
+  },
+  "o": [
+   {
+    "zh": "慈善基金会",
+    "en": "A charitable foundation"
+   },
+   {
+    "zh": "继任计划",
+    "en": "A succession plan"
+   },
+   {
+    "zh": "信托",
+    "en": "A trust"
+   },
+   {
+    "zh": "合伙协议",
+    "en": "A partnership agreement"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "信托替指定的受益人持有资产，适合照顾未成年或伤残的家人。",
+   "en": "A trust holds assets for named beneficiaries and suits minor or disabled family members."
+  },
+  "x": [
+   {
+    "zh": "基金会是为慈善用途而设，不是照顾自己的孩子。",
+    "en": "A foundation serves charity, not her own child."
+   },
+   {
+    "zh": "继任计划处理的是企业所有权的交接。",
+    "en": "A succession plan passes on ownership of a business."
+   },
+   null,
+   {
+    "zh": "合伙协议规定生意伙伴之间的关系。",
+    "en": "A partnership agreement governs business partners."
+   }
+  ]
+ },
+ {
+  "id": "ch00-007",
+  "sec": "0.1.4",
+  "pg": 14,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "阿末和文强合伙开诊所，两人互相持有对方的寿险保单。文强去世后，阿末最可能怎样使用赔偿金？",
+   "en": "Ahmad and Boon Keong own a clinic together and hold life policies on each other. After Boon Keong dies, how is Ahmad most likely to use the payout?"
+  },
+  "o": [
+   {
+    "zh": "买下文强在诊所的份额",
+    "en": "To buy Boon Keong’s share of the clinic"
+   },
+   {
+    "zh": "支付诊所的火险保费",
+    "en": "To pay the clinic’s fire premium"
+   },
+   {
+    "zh": "赔偿病人的医疗失误",
+    "en": "To compensate patients for medical errors"
+   },
+   {
+    "zh": "作为自己的退休储蓄",
+    "en": "To save for his own retirement"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "合伙人互相持有保单，是为了用赔偿买下已故者的份额，让家属得到公平补偿，生意也能继续。",
+   "en": "Partners hold policies on each other so the payout can buy the late partner’s share. The family is fairly paid and the business carries on."
+  },
+  "x": [
+   null,
+   {
+    "zh": "火险保费是日常开支，不是这种安排的目的。",
+    "en": "Fire premiums are a running cost, not the aim of this plan."
+   },
+   {
+    "zh": "医疗失误由职业赔偿保险负责。",
+    "en": "Medical errors fall under professional indemnity."
+   },
+   {
+    "zh": "这笔钱是为了处理合伙人的份额，不是个人储蓄。",
+    "en": "The money is for the partner’s share, not personal savings."
+   }
+  ]
+ },
+ {
+  "id": "ch00-008",
+  "sec": "0.1.4",
+  "pg": 14,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一家软件公司为首席工程师投保寿险，公司是受益人。工程师去世后，公司用赔偿金请人、培训新人，并弥补利润损失。这是哪一种用途？",
+   "en": "A software company insures its chief engineer’s life with itself as beneficiary. After the engineer dies, it uses the money to hire and train a replacement and make up lost profit. Which use is this?"
+  },
+  "o": [
+   {
+    "zh": "均衡继承",
+    "en": "Equalising an inheritance"
+   },
+   {
+    "zh": "合伙人收购份额",
+    "en": "A partner buying a share"
+   },
+   {
+    "zh": "资助慈善捐款",
+    "en": "Funding a charity"
+   },
+   {
+    "zh": "保障关键人员",
+    "en": "Key person protection"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "关键人员去世会影响公司营运，赔偿金用来弥补这个损失。",
+   "en": "Losing a key person hurts the business, and the payout makes up for that loss."
+  },
+  "x": [
+   {
+    "zh": "这是遗产安排，受益人是家人。",
+    "en": "That is estate planning, and the beneficiary is a relative."
+   },
+   {
+    "zh": "工程师是员工，没有合伙份额可买。",
+    "en": "The engineer is an employee with no share to buy."
+   },
+   {
+    "zh": "受益人是公司，不是基金会。",
+    "en": "The beneficiary is the company, not a foundation."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch00-009",
+  "sec": "0.2",
+  "pg": 15,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "下列哪一项**不是**普通保险的主要目的？",
+   "en": "Which of these is **NOT** a main purpose of general insurance?"
+  },
+  "o": [
+   {
+    "zh": "为财产损失提供财务保障",
+    "en": "Financial protection against property loss"
+   },
+   {
+    "zh": "为子女的大学学费储蓄",
+    "en": "Saving for children’s university fees"
+   },
+   {
+    "zh": "协助企业管理风险",
+    "en": "Helping businesses manage risk"
+   },
+   {
+    "zh": "促进社会及经济的稳定",
+    "en": "Supporting social and economic stability"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "为教育费储蓄是人寿保险的目的。普通保险的三个目的是财务保障、风险管理、社会及经济的稳定。",
+   "en": "Saving for education is a purpose of life insurance. General insurance has three: financial protection, risk management, and social and economic stability."
+  },
+  "x": [
+   {
+    "zh": "这是普通保险的第一个目的。",
+    "en": "This is its first purpose."
+   },
+   null,
+   {
+    "zh": "这是普通保险的第二个目的。",
+    "en": "This is its second purpose."
+   },
+   {
+    "zh": "这是普通保险的第三个目的。",
+    "en": "This is its third purpose."
+   }
+  ]
+ },
+ {
+  "id": "ch00-010",
+  "sec": "0.2",
+  "pg": 16,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "建筑师李小姐的图则出错，业主要拆掉重建，因此起诉她。哪一种保险最能帮她应付？",
+   "en": "Ms Lee, an architect, makes an error in her drawings. The owner has to rebuild and sues her. Which insurance helps her most?"
+  },
+  "o": [
+   {
+    "zh": "财产保险",
+    "en": "Property insurance"
+   },
+   {
+    "zh": "公众责任保险",
+    "en": "Public liability insurance"
+   },
+   {
+    "zh": "职业赔偿保险",
+    "en": "Professional indemnity insurance"
+   },
+   {
+    "zh": "产品责任保险",
+    "en": "Product liability insurance"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "专业人士在服务中出错、漏做或疏忽，被客户索赔时，由职业赔偿保险负责，包括辩护费、和解费和判决赔偿。",
+   "en": "Claims from errors, omissions or negligence in a professional service fall under professional indemnity, including defence costs, settlements and awards."
+  },
+  "x": [
+   {
+    "zh": "财产保险赔自己财产的损坏，不赔专业失误。",
+    "en": "Property insurance pays for damage to one’s own property, not professional mistakes."
+   },
+   {
+    "zh": "公众责任保险赔营业时造成的人身伤害或财物损坏，不保专业失误。",
+    "en": "Public liability pays for injury or property damage caused by running a business, not professional mistakes."
+   },
+   null,
+   {
+    "zh": "产品责任保险针对有缺陷的货品，图则是专业服务。",
+    "en": "Product liability is for defective goods. Drawings are a professional service."
+   }
+  ]
+ },
+ {
+  "id": "ch00-011",
+  "sec": "0.3",
+  "pg": 17,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "M1",
+   "T1"
+  ],
+  "q": {
+   "zh": "保险怎样帮助企业达到“成本稳定”？",
+   "en": "How does insurance help a business keep its costs stable?"
+  },
+  "o": [
+   {
+    "zh": "保证企业每年都有盈利",
+    "en": "It guarantees a profit every year"
+   },
+   {
+    "zh": "把所有已付保费退还给企业",
+    "en": "It refunds every premium paid"
+   },
+   {
+    "zh": "让企业不必再检查安全设施",
+    "en": "It removes the need for safety checks"
+   },
+   {
+    "zh": "以固定的保费代替难以预测的损失",
+    "en": "It swaps an unpredictable loss for a fixed premium"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "企业付出预先定好的保费，就不必为未知的损失留起大笔储备金，资金可以用来发展业务。",
+   "en": "By paying a premium fixed in advance, a firm need not hold large reserves for unknown losses and can use the money to grow."
+  },
+  "x": [
+   {
+    "zh": "保险补偿损失，不保证盈利。",
+    "en": "Insurance makes good losses. It does not guarantee profit."
+   },
+   {
+    "zh": "保费用来承担风险，不会全部退还。",
+    "en": "Premiums pay for carrying the risk and are not all refunded."
+   },
+   {
+    "zh": "保险鼓励控制损失，安全检查仍然重要。",
+    "en": "Insurance encourages loss control, so safety checks still matter."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch00-012",
+  "sec": "0.3",
+  "pg": 17,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "保险公司派勘查员到槟城一间工厂，建议加装喷水系统并改善电线。这体现保险的哪一项利益？",
+   "en": "An insurer sends a surveyor to a factory in Penang, who advises adding sprinklers and improving the wiring. Which benefit of insurance does this show?"
+  },
+  "o": [
+   {
+    "zh": "损失控制",
+    "en": "Loss control"
+   },
+   {
+    "zh": "强制储蓄",
+    "en": "Compulsory saving"
+   },
+   {
+    "zh": "投资资金",
+    "en": "Investment funds"
+   },
+   {
+    "zh": "创造就业",
+    "en": "Creating jobs"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "勘查员的建议降低损失的次数和严重程度，对保险公司和社会都有好处。",
+   "en": "The surveyor’s advice cuts how often and how badly losses happen, which helps both the insurer and society."
+  },
+  "x": [
+   null,
+   {
+    "zh": "强制储蓄是指定期缴保费，为退休存钱。",
+    "en": "Compulsory saving means building retirement money through regular premiums."
+   },
+   {
+    "zh": "投资资金来自保费和索赔之间的时间差。",
+    "en": "Investment funds come from the gap between premiums and claims."
+   },
+   {
+    "zh": "重点是减少损失，不是提供工作机会。",
+    "en": "The point is fewer losses, not more jobs."
+   }
+  ]
+ },
+ {
+  "id": "ch00-013",
+  "sec": "0.3",
+  "pg": 17,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "为什么保险公司拥有大量资金可以投资在工商业？",
+   "en": "Why do insurers have large sums to invest in trade and industry?"
+  },
+  "o": [
+   {
+    "zh": "再保险公司替它们支付大部分索赔",
+    "en": "Reinsurers pay most of their claims for them"
+   },
+   {
+    "zh": "收保费和付索赔之间有时间差",
+    "en": "There is a gap between collecting premiums and paying claims"
+   },
+   {
+    "zh": "收到的保费全部都是公司的利润",
+    "en": "All the premiums they collect are profit"
+   },
+   {
+    "zh": "代理员的佣金要等保单期满才付",
+    "en": "Agents are not paid commission until policies end"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保费先收进来，索赔往往较迟才付，这段时间内资金可以作长期、中期或短期投资。",
+   "en": "Premiums come in first and claims are often paid later, so the money can be placed in long, medium or short-term investments."
+  },
+  "x": [
+   {
+    "zh": "再保险只分担部分风险，不是这笔投资资金的来源。",
+    "en": "Reinsurance shares part of the risk. It is not where the investment money comes from."
+   },
+   null,
+   {
+    "zh": "保费要用来赔偿损失，不全是利润。",
+    "en": "Premiums are used to pay losses, so they are not all profit."
+   },
+   {
+    "zh": "没有这种规定，资金来自保费，不是佣金。",
+    "en": "There is no such rule. The money comes from premiums, not commission."
+   }
+  ]
+ },
+ {
+  "id": "ch00-014",
+  "sec": "0.3",
+  "pg": 17,
+  "kind": "roman",
+  "level": 2,
+  "past": [
+   "M1",
+   "T1",
+   "S3",
+   "C1",
+   "C2"
+  ],
+  "q": {
+   "zh": "下列哪些是保险带来的利益？",
+   "en": "Which of these are benefits of insurance?"
+  },
+  "st": [
+   {
+    "zh": "让车主和屋主感到安心",
+    "en": "Peace of mind for car and home owners"
+   },
+   {
+    "zh": "在理赔和财务顾问等行业创造就业",
+    "en": "Jobs in fields such as adjusting and financial advice"
+   },
+   {
+    "zh": "企业复原后继续雇用员工",
+    "en": "Firms that recover and keep their staff"
+   },
+   {
+    "zh": "让投保人从损失中赚取利润",
+    "en": "A profit for the insured out of a loss"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 IV",
+    "en": "I and IV"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "保险带来安心、就业和社会利益，但它只补偿损失，不会让投保人从损失中赚钱。",
+   "en": "Insurance brings peace of mind, jobs and social benefit. It makes good a loss but does not let anyone profit from one."
+  },
+  "x": [
+   {
+    "zh": "IV 不对，而且遗漏了 II 和 III。",
+    "en": "IV is wrong, and II and III are missing."
+   },
+   {
+    "zh": "遗漏了 I，安心也是保险的利益。",
+    "en": "It leaves out I. Peace of mind is also a benefit."
+   },
+   null,
+   {
+    "zh": "IV 不对，投保人不应从损失中获利。",
+    "en": "IV is wrong. Nobody should profit from a loss."
+   }
+  ]
+ },
+ {
+  "id": "ch00-015",
+  "sec": "0.4.1",
+  "pg": 18,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "根据课本的 2022 年数字，哪一类保险占普通保险保费的比例最大？",
+   "en": "By the book’s 2022 figures, which class has the largest share of general insurance premiums?"
+  },
+  "o": [
+   {
+    "zh": "火灾",
+    "en": "Fire"
+   },
+   {
+    "zh": "个人意外",
+    "en": "Personal accident"
+   },
+   {
+    "zh": "海上运输",
+    "en": "Marine"
+   },
+   {
+    "zh": "汽车",
+    "en": "Motor"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "汽车占 46.2%，远远超过火灾的 19.7% 和个人意外的 7.4%。",
+   "en": "Motor has 46.2%, well ahead of fire at 19.7% and personal accident at 7.4%."
+  },
+  "x": [
+   {
+    "zh": "火灾排第二，占 19.7%。",
+    "en": "Fire is second with 19.7%."
+   },
+   {
+    "zh": "个人意外占 7.4%。",
+    "en": "Personal accident has 7.4%."
+   },
+   {
+    "zh": "课本没有把它列入前三大。",
+    "en": "The book does not list it among the top three."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch00-016",
+  "sec": "0.4.1",
+  "pg": 19,
+  "kind": "direct",
+  "level": 3,
+  "q": {
+   "zh": "从 2015 年到 2023 年，课本列出的哪一种中介数目每次统计都在增加？",
+   "en": "From 2015 to 2023, which intermediary’s number rose at every count in the book?"
+  },
+  "o": [
+   {
+    "zh": "财务顾问",
+    "en": "Financial advisers"
+   },
+   {
+    "zh": "保险经纪",
+    "en": "Insurance brokers"
+   },
+   {
+    "zh": "寿险代理员",
+    "en": "Life agents"
+   },
+   {
+    "zh": "普通险代理员",
+    "en": "General insurance agents"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "财务顾问由 21 家一路增加到 44 家。",
+   "en": "Financial advisers climbed steadily from 21 to 44."
+  },
+  "x": [
+   null,
+   {
+    "zh": "保险经纪由 29 家减少到 25 家。",
+    "en": "Brokers fell from 29 to 25."
+   },
+   {
+    "zh": "寿险代理员有升有跌，2023 年比 2015 年少。",
+    "en": "Life agents went up and down and were fewer in 2023 than in 2015."
+   },
+   {
+    "zh": "普通险代理员在 2021 年曾经减少。",
+    "en": "General agents dipped in 2021."
+   }
+  ]
+ },
+ {
+  "id": "ch00-017",
+  "sec": "0.4.2",
+  "pg": 19,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "M1"
+  ],
+  "q": {
+   "zh": "按 2013 年金融服务法令，谁可以同时经营人寿和普通保险业务？",
+   "en": "Under the Financial Services Act 2013, who may carry on both life and general business?"
+  },
+  "o": [
+   {
+    "zh": "任何持牌保险公司",
+    "en": "Any licensed insurer"
+   },
+   {
+    "zh": "专业再保险公司",
+    "en": "A professional reinsurer"
+   },
+   {
+    "zh": "银行保险部门",
+    "en": "A bancassurance department"
+   },
+   {
+    "zh": "保险经纪公司",
+    "en": "An insurance broking firm"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "持牌保险公司只能选择其中一种业务，综合保险不再获准。只有专业再保险公司例外。",
+   "en": "A licensed insurer may do one or the other, and composites are no longer allowed. Professional reinsurers are the only exception."
+  },
+  "x": [
+   {
+    "zh": "持牌保险公司只可经营人寿或普通保险，不能兼营。",
+    "en": "A licensed insurer may do life or general business, not both."
+   },
+   null,
+   {
+    "zh": "银行只是分销渠道，不承保风险。",
+    "en": "A bank is a sales channel and carries no insurance risk."
+   },
+   {
+    "zh": "经纪公司替客户安排保险，不承保风险。",
+    "en": "A broker arranges cover for clients and carries no risk."
+   }
+  ]
+ },
+ {
+  "id": "ch00-018",
+  "sec": "0.4.2",
+  "pg": 20,
+  "kind": "roman",
+  "level": 2,
+  "past": [
+   "T1",
+   "S1",
+   "S2"
+  ],
+  "q": {
+   "zh": "在保险市场中，下列哪些属于“卖方”？",
+   "en": "In the insurance market, which of these are sellers?"
+  },
+  "st": [
+   {
+    "zh": "保险公司",
+    "en": "Insurance companies"
+   },
+   {
+    "zh": "Lloyd’s 核保员",
+    "en": "Lloyd’s underwriters"
+   },
+   {
+    "zh": "再保险公司",
+    "en": "Reinsurers"
+   },
+   {
+    "zh": "保险经纪人",
+    "en": "Insurance brokers"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "III 和 IV",
+    "en": "III and IV"
+   },
+   {
+    "zh": "I、II、III 和 IV",
+    "en": "I, II, III and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "卖方是承担风险的一方：保险公司、Lloyd’s 核保员和再保险公司。经纪人是中介。",
+   "en": "Sellers are the ones who carry the risk: insurers, Lloyd’s underwriters and reinsurers. A broker is an intermediary."
+  },
+  "x": [
+   {
+    "zh": "遗漏了 III，再保险公司也是卖方。",
+    "en": "It leaves out III. Reinsurers are sellers too."
+   },
+   {
+    "zh": "IV 是中介，而且遗漏了 I 和 II。",
+    "en": "IV is an intermediary, and I and II are missing."
+   },
+   {
+    "zh": "IV 是中介，不是卖方。",
+    "en": "IV is an intermediary, not a seller."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch00-019",
+  "sec": "0.4.2",
+  "pg": 20,
+  "kind": "case",
+  "level": 1,
+  "past": [
+   "T1",
+   "S2"
+  ],
+  "q": {
+   "zh": "一家贸易公司委托一名全职专业中介，替它选择合适的保单，并向保险公司争取较好的条款。这名中介是谁？",
+   "en": "A trading company asks a full-time professional intermediary to choose suitable policies and negotiate better terms with insurers for it. Who is this intermediary?"
+  },
+  "o": [
+   {
+    "zh": "保险经纪人",
+    "en": "An insurance broker"
+   },
+   {
+    "zh": "保险代理员",
+    "en": "An insurance agent"
+   },
+   {
+    "zh": "银行保险职员",
+    "en": "A bancassurance officer"
+   },
+   {
+    "zh": "保险公司的核保员",
+    "en": "The insurer’s underwriter"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "经纪人代表想买保险的客户，提供建议，并与保险公司协商条款。",
+   "en": "A broker represents the client who wants cover, gives advice and negotiates with insurers."
+  },
+  "x": [
+   null,
+   {
+    "zh": "代理员代表保险公司，不是客户。",
+    "en": "An agent represents the insurer, not the client."
+   },
+   {
+    "zh": "银行保险职员代表银行向银行客户销售。",
+    "en": "Bancassurance staff sell to bank customers for the bank."
+   },
+   {
+    "zh": "核保员替保险公司评估风险。",
+    "en": "An underwriter assesses risks for the insurer."
+   }
+  ]
+ },
+ {
+  "id": "ch00-020",
+  "sec": "0.4.2",
+  "pg": 21,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "课本比较了代理员、财务顾问和经纪人。财务顾问的报酬是什么？",
+   "en": "The book compares agents, financial advisers and brokers. How is a financial adviser paid?"
+  },
+  "o": [
+   {
+    "zh": "只有佣金",
+    "en": "Commission only"
+   },
+   {
+    "zh": "只有固定薪金",
+    "en": "A fixed salary only"
+   },
+   {
+    "zh": "费用及佣金",
+    "en": "Fees and commission"
+   },
+   {
+    "zh": "保险公司的分红",
+    "en": "A share of the insurer’s profit"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "财务顾问可以收费用，也可以收佣金；代理员和经纪人的报酬都是佣金。",
+   "en": "A financial adviser may earn both fees and commission. Agents and brokers are paid by commission."
+  },
+  "x": [
+   {
+    "zh": "只收佣金的是代理员和经纪人。",
+    "en": "Agents and brokers are the ones paid by commission only."
+   },
+   {
+    "zh": "课本列出的报酬不是薪金。",
+    "en": "The book does not list a salary."
+   },
+   null,
+   {
+    "zh": "三种中介都不靠公司分红。",
+    "en": "None of the three is paid from the insurer’s profit."
+   }
+  ]
+ },
+ {
+  "id": "ch00-021",
+  "sec": "0.4.2",
+  "pg": 20,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "努鲁受雇于一家银行，并获得执照，在分行向银行客户销售保险。她代表谁？",
+   "en": "Nurul is employed by a bank and licensed to sell insurance to bank customers at a branch. Whom does she represent?"
+  },
+  "o": [
+   {
+    "zh": "马来西亚国家银行",
+    "en": "Bank Negara Malaysia"
+   },
+   {
+    "zh": "雇用她的银行",
+    "en": "The bank that employs her"
+   },
+   {
+    "zh": "购买保险的客户",
+    "en": "The customers who buy"
+   },
+   {
+    "zh": "承保的保险公司",
+    "en": "The insurer that issues the policy"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "银行保险职员受雇于银行，代表银行向银行客户销售保险产品。",
+   "en": "Bancassurance staff are employed by the bank and sell insurance to its customers on its behalf."
+  },
+  "x": [
+   {
+    "zh": "国家银行是监管机构，不销售保险。",
+    "en": "Bank Negara is the regulator and sells no insurance."
+   },
+   null,
+   {
+    "zh": "代表客户的是经纪人和财务顾问。",
+    "en": "Brokers and financial advisers are the ones who represent clients."
+   },
+   {
+    "zh": "代表保险公司的是保险代理员。",
+    "en": "The insurance agent is the one who represents the insurer."
+   }
+  ]
+ },
+ {
+  "id": "ch00-022",
+  "sec": "0.4.3",
+  "pg": 21,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "汽车险自由化长远来说，对驾驶记录良好的车主有什么好处？",
+   "en": "In the long run, how does motor liberalisation help owners with a good driving record?"
+  },
+  "o": [
+   {
+    "zh": "国家银行统一调低保费",
+    "en": "Bank Negara lowers every premium"
+   },
+   {
+    "zh": "所有车主付同样的保费",
+    "en": "Every owner pays the same premium"
+   },
+   {
+    "zh": "索赔次数不再影响保费",
+    "en": "Their claims no longer affect the premium"
+   },
+   {
+    "zh": "可以享有较低的保费率",
+    "en": "They can enjoy lower rates"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "自由化让保险公司按风险定价，风险低的司机可以付得较少。",
+   "en": "Liberalisation lets insurers price by risk, so low-risk drivers can pay less."
+  },
+  "x": [
+   {
+    "zh": "自由化让保险公司按风险定价，不是由国家银行统一降价。",
+    "en": "Liberalisation lets insurers price by risk. Bank Negara does not cut prices for everyone."
+   },
+   {
+    "zh": "按风险定价后，保费会因人而异。",
+    "en": "With pricing by risk, premiums differ from person to person."
+   },
+   {
+    "zh": "刚好相反：保费按风险定，事故少的司机才付得较少。",
+    "en": "The reverse is true. Price follows risk, so drivers with few accidents pay less."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch00-023",
+  "sec": "0.4.3",
+  "pg": 21,
+  "kind": "not",
+  "level": 3,
+  "q": {
+   "zh": "下列哪一项**不是** 2022 至 2026 年金融部门蓝图的策略？",
+   "en": "Which of these is **NOT** a thrust of the Financial Sector Blueprint 2022 to 2026?"
+  },
+  "o": [
+   {
+    "zh": "推进金融领域的数字化",
+    "en": "Advancing digitalisation of finance"
+   },
+   {
+    "zh": "改善家庭和企业的财务状况",
+    "en": "Improving the finances of households and businesses"
+   },
+   {
+    "zh": "恢复综合保险公司的执照",
+    "en": "Bringing back licences for composite insurers"
+   },
+   {
+    "zh": "支持经济有序地走向绿色转型",
+    "en": "Supporting an orderly move to a greener economy"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "蓝图有五项策略：经济转型、家庭和企业财务、数字化、绿色转型、伊斯兰金融。没有恢复综合保险公司这一项。",
+   "en": "The five thrusts are economic transformation, household and business finances, digitalisation, the green transition and Islamic finance. Bringing back composites is not among them."
+  },
+  "x": [
+   {
+    "zh": "数字化是五项策略之一。",
+    "en": "Digitalisation is one of the five."
+   },
+   {
+    "zh": "这是五项策略之一。",
+    "en": "This is one of the five."
+   },
+   null,
+   {
+    "zh": "绿色转型是五项策略之一。",
+    "en": "The green transition is one of the five."
+   }
+  ]
+ }
+]

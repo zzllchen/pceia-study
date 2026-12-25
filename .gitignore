@@ -1,0 +1,13 @@
+# The textbook and anything that quotes it stays on this PC
+source/
+*.pdf
+content/*.md
+tools/work/
+tools/overlap.mjs
+tools/compare.mjs
+# Tests with paths of one PC
+tools/qa/
+site-private/
+site/_headers
+node_modules/
+.wrangler/

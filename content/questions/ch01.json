@@ -1,0 +1,2449 @@
+[
+ {
+  "id": "ch01-001",
+  "sec": "1.1",
+  "pg": 23,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "现代保险最早的形式之一是海上保险，它起源于哪里？",
+   "en": "Marine insurance is one of the earliest forms of modern insurance. Where did it begin?"
+  },
+  "o": [
+   {
+    "zh": "14 世纪的热那亚和威尼斯",
+    "en": "Genoa and Venice in the 14th century"
+   },
+   {
+    "zh": "17 世纪的伦敦",
+    "en": "London in the 17th century"
+   },
+   {
+    "zh": "公元前 1750 年的巴比伦",
+    "en": "Babylon in 1750 BC"
+   },
+   {
+    "zh": "19 世纪的德国",
+    "en": "Germany in the 19th century"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "海上保险始于 14 世纪的意大利城邦热那亚和威尼斯，后来传遍欧洲。",
+   "en": "Marine insurance started in the Italian city states of Genoa and Venice in the 14th century, then spread across Europe."
+  },
+  "x": [
+   null,
+   {
+    "zh": "17 世纪的伦敦与火险有关，起因是 1666 年的大火。",
+    "en": "17th century London is linked to fire insurance, after the fire of 1666."
+   },
+   {
+    "zh": "巴比伦有的是贸易贷款，不是海上保险合约。",
+    "en": "Babylon had trading loans, not marine insurance contracts."
+   },
+   {
+    "zh": "德国在 19 世纪推行的是强制健康保险。",
+    "en": "Germany introduced compulsory health insurance in the 19th century."
+   }
+  ]
+ },
+ {
+  "id": "ch01-002",
+  "sec": "1.1",
+  "pg": 23,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "哪一个历史事件直接推动了火灾保险的发展？",
+   "en": "Which event led directly to the growth of fire insurance?"
+  },
+  "o": [
+   {
+    "zh": "工业革命",
+    "en": "The Industrial Revolution"
+   },
+   {
+    "zh": "马来西亚独立",
+    "en": "Malaysia's independence"
+   },
+   {
+    "zh": "1666 年伦敦大火",
+    "en": "The Great Fire of London in 1666"
+   },
+   {
+    "zh": "《汉谟拉比法典》的颁布",
+    "en": "The Code of Hammurabi"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "大火之后，尼古拉斯·巴本与 11 位合伙人成立了第一家火灾保险公司。",
+   "en": "After the fire, Nicholas Barbon and 11 partners set up the first fire insurer."
+  },
+  "x": [
+   {
+    "zh": "工业革命扩大了意外险、责任险等种类，时间在 19 世纪。",
+    "en": "The Industrial Revolution widened accident and liability cover, in the 19th century."
+   },
+   {
+    "zh": "独立影响的是本国保险业的法规与增长。",
+    "en": "Independence shaped the rules and growth of the local industry."
+   },
+   null,
+   {
+    "zh": "该法典记载的是贸易贷款的做法。",
+    "en": "The Code recorded the practice of trading loans."
+   }
+  ]
+ },
+ {
+  "id": "ch01-003",
+  "sec": "1.1",
+  "pg": 23,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "古代中国商人把一批货物分装在五艘船上，才驶过危险的水道。这样做最能说明哪一个概念？",
+   "en": "A trader in ancient China splits one cargo over five boats before crossing dangerous water. Which idea does this show best?"
+  },
+  "o": [
+   {
+    "zh": "用再保险转移风险",
+    "en": "Transferring risk by reinsurance"
+   },
+   {
+    "zh": "分散风险来减少单一损失",
+    "en": "Spreading risk to limit any single loss"
+   },
+   {
+    "zh": "完全避开风险",
+    "en": "Avoiding the risk completely"
+   },
+   {
+    "zh": "靠贷款分担贸易成本",
+    "en": "Sharing trading costs through a loan"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "一艘船翻了，只损失部分货物，这就是分散风险。",
+   "en": "If one boat sinks, only part of the cargo is lost. That is spreading risk."
+  },
+  "x": [
+   {
+    "zh": "当时没有保险公司，更没有再保险安排。",
+    "en": "There was no insurer then, let alone reinsurance."
+   },
+   null,
+   {
+    "zh": "商人仍然走这条水道，所以没有避开风险。",
+    "en": "The trader still uses the route, so the risk is not avoided."
+   },
+   {
+    "zh": "以贷款做贸易是巴比伦商人的做法。",
+    "en": "Trading on loans was the Babylonian practice."
+   }
+  ]
+ },
+ {
+  "id": "ch01-004",
+  "sec": "1.1.6",
+  "pg": 24,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "马来西亚在哪一年推出回教保险？",
+   "en": "In which year was takaful introduced in Malaysia?"
+  },
+  "o": [
+   {
+    "zh": "1957 年",
+    "en": "1957"
+   },
+   {
+    "zh": "1963 年",
+    "en": "1963"
+   },
+   {
+    "zh": "1996 年",
+    "en": "1996"
+   },
+   {
+    "zh": "1984 年",
+    "en": "1984"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "回教保险于 1984 年推出，满足穆斯林群体的保险需求。",
+   "en": "Takaful was introduced in 1984 to meet the needs of the Muslim community."
+  },
+  "x": [
+   {
+    "zh": "1957 年是独立的年份。",
+    "en": "1957 is the year of independence."
+   },
+   {
+    "zh": "1963 年的里程碑是保险法令。",
+    "en": "The 1963 milestone is the Insurance Act."
+   },
+   {
+    "zh": "1996 年的里程碑也是保险法令，不是回教保险。",
+    "en": "The 1996 milestone is also an Insurance Act, not takaful."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch01-005",
+  "sec": "1.1.6",
+  "pg": 24,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "在回教保险中，参与者付出的 Tabarru’ 是什么性质？",
+   "en": "In takaful, what is the nature of the Tabarru’ paid by a participant?"
+  },
+  "o": [
+   {
+    "zh": "一笔捐赠",
+    "en": "A donation"
+   },
+   {
+    "zh": "一笔利息",
+    "en": "An interest payment"
+   },
+   {
+    "zh": "一笔贷款",
+    "en": "A loan"
+   },
+   {
+    "zh": "一笔投资利润",
+    "en": "An investment profit"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "Tabarru’ 的意思是捐赠，用来帮助遭遇损失的其他参与者。",
+   "en": "Tabarru’ means donation. It helps other participants who suffer a loss."
+  },
+  "x": [
+   null,
+   {
+    "zh": "利息是 Riba，属于必须避免的元素。",
+    "en": "Interest is Riba, which must be avoided."
+   },
+   {
+    "zh": "参与者是捐款给共同资金，不是借钱给营运商。",
+    "en": "Participants give to a common fund. They do not lend to the operator."
+   },
+   {
+    "zh": "分享利润和损失的概念是 Mudharabah。",
+    "en": "Sharing profit and loss is Mudharabah."
+   }
+  ]
+ },
+ {
+  "id": "ch01-006",
+  "sec": "1.1.6",
+  "pg": 24,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "回教保险必须避免下列哪些元素？",
+   "en": "Which of these must takaful avoid?"
+  },
+  "st": [
+   {
+    "zh": "Riba（利息）",
+    "en": "Riba (interest)"
+   },
+   {
+    "zh": "Gharar（不确定性）",
+    "en": "Gharar (uncertainty)"
+   },
+   {
+    "zh": "Tabarru’（捐赠）",
+    "en": "Tabarru’ (donation)"
+   },
+   {
+    "zh": "Maisir（赌博）",
+    "en": "Maisir (gambling)"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "伊斯兰教法禁止利息、不确定性和赌博。捐赠是回教保险遵循的原则。",
+   "en": "Shariah forbids interest, uncertainty and gambling. Donation is a principle takaful follows."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：赌博同样被禁止。",
+    "en": "This misses IV. Gambling is also forbidden."
+   },
+   {
+    "zh": "III 是应遵循的原则，而且漏了 I。",
+    "en": "III is a principle to follow, and I is missing."
+   },
+   null,
+   {
+    "zh": "III 捐赠不是禁止的元素。",
+    "en": "III, donation, is not forbidden."
+   }
+  ]
+ },
+ {
+  "id": "ch01-007",
+  "sec": "1.1.6",
+  "pg": 24,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一宗涉及回教保险的诉讼中，两位专家对教法问题意见不同。法院应以谁的裁决为依据？",
+   "en": "In a takaful lawsuit, two experts disagree on a Shariah question. Whose ruling must the court follow?"
+  },
+  "o": [
+   {
+    "zh": "马来西亚回教保险协会",
+    "en": "The Malaysian Takaful Association"
+   },
+   {
+    "zh": "国家银行的回教法监察理事会",
+    "en": "Bank Negara's Shariah Advisory Council"
+   },
+   {
+    "zh": "营运商自己的教法顾问",
+    "en": "The operator's own Shariah advisers"
+   },
+   {
+    "zh": "两位专家中资历较深的一位",
+    "en": "The more senior of the two experts"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "2009 年马来西亚中央银行法令确认 SAC 是伊斯兰金融教法事务的专属权力机构，法院须依据它的裁决。",
+   "en": "The Central Bank of Malaysia Act 2009 makes the SAC the sole authority on Shariah in Islamic finance, and courts must follow its ruling."
+  },
+  "x": [
+   {
+    "zh": "协会负责主办 TBE 考试，不作最终教法裁决。",
+    "en": "The association runs the TBE exam. It does not give final Shariah rulings."
+   },
+   null,
+   {
+    "zh": "与 SAC 冲突的其他意见，以 SAC 为准。",
+    "en": "Where other opinions conflict with the SAC, the SAC prevails."
+   },
+   {
+    "zh": "专家意见再资深也不能取代 SAC 的裁决。",
+    "en": "No expert, however senior, takes the place of the SAC's ruling."
+   }
+  ]
+ },
+ {
+  "id": "ch01-008",
+  "sec": "1.1.6",
+  "pg": 25,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "莎拉想在怡保向客户销售回教保险。她必须先通过哪一项考试？",
+   "en": "Sarah wants to sell takaful in Ipoh. Which exam must she pass first?"
+  },
+  "o": [
+   {
+    "zh": "PCEIA",
+    "en": "PCEIA"
+   },
+   {
+    "zh": "CEILLI",
+    "en": "CEILLI"
+   },
+   {
+    "zh": "BAMC",
+    "en": "BAMC"
+   },
+   {
+    "zh": "TBE",
+    "en": "TBE"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "TBE 是回教保险基础考试，由马来西亚回教保险协会主办。要提供回教保险建议或销售，必须通过它并取得执照。",
+   "en": "TBE is the Takaful Basic Examination, run by the Malaysian Takaful Association. Anyone advising on or selling takaful must pass it and be licensed."
+  },
+  "x": [
+   {
+    "zh": "PCEIA 是给保险代理员的考试，不是回教保险。",
+    "en": "PCEIA is for insurance agents, not takaful."
+   },
+   {
+    "zh": "CEILLI 关系到投资连结人寿保险产品。",
+    "en": "CEILLI is about investment-linked life products."
+   },
+   {
+    "zh": "BAMC 是代理社管理课程，不是销售资格考试。",
+    "en": "BAMC is an agency management course, not a licence to sell."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch01-009",
+  "sec": "1.1.6",
+  "pg": 24,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项**不是**塑造马来西亚保险业的主要法令？",
+   "en": "Which of these is **NOT** one of the main laws that shaped insurance in Malaysia?"
+  },
+  "o": [
+   {
+    "zh": "1963 年保险法令",
+    "en": "Insurance Act 1963"
+   },
+   {
+    "zh": "1996 年保险法令",
+    "en": "Insurance Act 1996"
+   },
+   {
+    "zh": "1908 年保险法令",
+    "en": "Insurance Act 1908"
+   },
+   {
+    "zh": "2013 年金融服务法令",
+    "en": "Financial Services Act 2013"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "1908 年是第一家保险公司成立的年份，不是法令的年份。",
+   "en": "1908 is when the first insurance company was set up, not the year of a law."
+  },
+  "x": [
+   {
+    "zh": "1963 年保险法令是独立后的重要里程碑。",
+    "en": "The 1963 Act was a key milestone after independence."
+   },
+   {
+    "zh": "1996 年保险法令是重要里程碑，后来由新法取代。",
+    "en": "The 1996 Act was a key milestone, later replaced."
+   },
+   null,
+   {
+    "zh": "2013 年金融服务法令是三大里程碑中最新的一部。",
+    "en": "The 2013 Act is the newest of the three milestones."
+   }
+  ]
+ },
+ {
+  "id": "ch01-010",
+  "sec": "1.2.1",
+  "pg": 25,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "在保险中，“风险”最常指什么？",
+   "en": "In insurance, what does “risk” usually mean?"
+  },
+  "o": [
+   {
+    "zh": "损失的不确定性",
+    "en": "Uncertainty of loss"
+   },
+   {
+    "zh": "已经发生的损失金额",
+    "en": "The amount already lost"
+   },
+   {
+    "zh": "保险公司收取的保费",
+    "en": "The premium charged"
+   },
+   {
+    "zh": "保单不承保的项目",
+    "en": "Items a policy excludes"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "风险强调结果不确定：可能损失，也可能没有。",
+   "en": "Risk is about an uncertain result: there may or may not be a loss."
+  },
+  "x": [
+   null,
+   {
+    "zh": "已发生的金额是损失，不再不确定。",
+    "en": "An amount already lost is a loss. It is no longer uncertain."
+   },
+   {
+    "zh": "保费是转移风险的代价。",
+    "en": "The premium is the price of transferring risk."
+   },
+   {
+    "zh": "不承保的项目叫除外责任。",
+    "en": "Items not covered are exclusions."
+   }
+  ],
+  "past": [
+   "O1",
+   "C2",
+   "S3"
+  ]
+ },
+ {
+  "id": "ch01-011",
+  "sec": "1.2.1",
+  "pg": 25,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一家保险公司预计今年有 100 宗房屋火灾，实际却有 130 宗。这种差异最能说明什么？",
+   "en": "An insurer expects 100 house fires this year, but 130 happen. What does this difference show best?"
+  },
+  "o": [
+   {
+    "zh": "保险公司没有保险利益",
+    "en": "The insurer has no insurable interest"
+   },
+   {
+    "zh": "火灾属于投机风险",
+    "en": "Fire is a speculative risk"
+   },
+   {
+    "zh": "受保人犯了道德风险",
+    "en": "The insureds caused a moral hazard"
+   },
+   {
+    "zh": "实际损失可能与预期损失不同",
+    "en": "Actual loss can differ from expected loss"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "就算可以预测预期损失，实际结果仍可能不同，这正是风险。",
+   "en": "Even when expected loss can be predicted, the actual result may differ. That is risk."
+  },
+  "x": [
+   {
+    "zh": "保险利益看的是投保人与保险对象的关系。",
+    "en": "Insurable interest is about the policyholder's link to what is insured."
+   },
+   {
+    "zh": "火灾没有获利机会，是纯风险。",
+    "en": "Fire offers no gain, so it is a pure risk."
+   },
+   {
+    "zh": "题目没有提到任何不诚实的行为。",
+    "en": "Nothing in the facts suggests dishonesty."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch01-012",
+  "sec": "1.2.2",
+  "pg": 26,
+  "kind": "case",
+  "level": 1,
+  "q": {
+   "zh": "陈先生用 RM50,000 买入上市公司的股票。他面对的是哪一种风险？",
+   "en": "Mr Tan buys RM50,000 of shares in a listed company. Which type of risk does he face?"
+  },
+  "o": [
+   {
+    "zh": "纯风险",
+    "en": "Pure risk"
+   },
+   {
+    "zh": "投机风险",
+    "en": "Speculative risk"
+   },
+   {
+    "zh": "法律风险",
+    "en": "Legal hazard"
+   },
+   {
+    "zh": "实体风险",
+    "en": "Physical hazard"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "股票可能亏损、获利或持平，有获利机会就是投机风险。",
+   "en": "Shares may lose, gain or break even. A chance of gain makes it speculative."
+  },
+  "x": [
+   {
+    "zh": "纯风险没有获利的机会。",
+    "en": "A pure risk has no chance of gain."
+   },
+   null,
+   {
+    "zh": "法律风险来自法律改变或诉讼，属于危险因素，题目没有涉及。",
+    "en": "A legal hazard comes from a law change or lawsuit. None is involved here."
+   },
+   {
+    "zh": "实体风险是增加损失机会的具体状况，属于危险因素，不是这种分类。",
+    "en": "A physical hazard is a condition that raises the chance of loss, not a type of risk."
+   }
+  ]
+ },
+ {
+  "id": "ch01-013",
+  "sec": "1.2.2",
+  "pg": 26,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "通货膨胀和战争属于哪一种风险？",
+   "en": "Inflation and war are examples of which type of risk?"
+  },
+  "o": [
+   {
+    "zh": "特殊风险",
+    "en": "Particular risk"
+   },
+   {
+    "zh": "投机风险",
+    "en": "Speculative risk"
+   },
+   {
+    "zh": "基本风险",
+    "en": "Fundamental risk"
+   },
+   {
+    "zh": "保留风险",
+    "en": "Retained risk"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "基本风险同时影响很多人或整个社会。",
+   "en": "A fundamental risk hits many people or all of society at once."
+  },
+  "x": [
+   {
+    "zh": "特殊风险只影响个人、家庭或小团体。",
+    "en": "A particular risk hits only a person, family or small group."
+   },
+   {
+    "zh": "投机风险的重点是有获利机会，例如做生意。",
+    "en": "A speculative risk is marked by a chance of gain, as in business."
+   },
+   null,
+   {
+    "zh": "保留是处理风险的方法，不是风险类型。",
+    "en": "Retention is a way to handle risk, not a type of risk."
+   }
+  ],
+  "past": [
+   "S2"
+  ]
+ },
+ {
+  "id": "ch01-014",
+  "sec": "1.2.2",
+  "pg": 26,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "李女士在家中滑倒骨折。从“有没有获利机会”和“影响多少人”两个角度看，这是什么风险？",
+   "en": "Madam Lee slips at home and breaks a bone. Judged by “any chance of gain” and “how many people are hit”, what kind of risk is this?"
+  },
+  "o": [
+   {
+    "zh": "纯风险，也是特殊风险",
+    "en": "Pure and particular"
+   },
+   {
+    "zh": "纯风险，也是基本风险",
+    "en": "Pure and fundamental"
+   },
+   {
+    "zh": "投机风险，也是特殊风险",
+    "en": "Speculative and particular"
+   },
+   {
+    "zh": "投机风险，也是基本风险",
+    "en": "Speculative and fundamental"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "受伤没有获利机会，所以是纯风险；只影响她个人，所以是特殊风险。",
+   "en": "An injury offers no gain, so it is pure. It affects only her, so it is particular."
+  },
+  "x": [
+   null,
+   {
+    "zh": "只有一个人受影响，不是整个社会。",
+    "en": "Only one person is affected, not society."
+   },
+   {
+    "zh": "受伤不可能带来利润。",
+    "en": "An injury cannot bring a profit."
+   },
+   {
+    "zh": "既没有获利机会，也没有影响大众。",
+    "en": "There is no chance of gain and no wide effect."
+   }
+  ],
+  "past": [
+   "M1",
+   "S1",
+   "S2",
+   "S3",
+   "C1",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch01-015",
+  "sec": "1.2.2",
+  "pg": 26,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "下列哪些属于纯风险？",
+   "en": "Which of these are pure risks?"
+  },
+  "st": [
+   {
+    "zh": "工厂发生火灾",
+    "en": "A fire at a factory"
+   },
+   {
+    "zh": "推出一系列新服装",
+    "en": "Launching a new clothing line"
+   },
+   {
+    "zh": "因交通事故受伤",
+    "en": "Injury in a road accident"
+   },
+   {
+    "zh": "投资股票市场",
+    "en": "Investing in the stock market"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II 和 IV",
+    "en": "II and IV"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "火灾和受伤只有损失或没有损失。新产品和股票都可能获利，属于投机风险。",
+   "en": "Fire and injury mean loss or no loss. A new product and shares may bring gain, so they are speculative."
+  },
+  "x": [
+   {
+    "zh": "II 可能赚钱，是投机风险。",
+    "en": "II may make money, so it is speculative."
+   },
+   {
+    "zh": "II 和 IV 都有获利机会。",
+    "en": "II and IV both offer a chance of gain."
+   },
+   {
+    "zh": "IV 投资股票是投机风险。",
+    "en": "IV, investing in shares, is speculative."
+   },
+   null
+  ],
+  "past": [
+   "M1",
+   "S1",
+   "S2",
+   "S3",
+   "C1",
+   "O1",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch01-016",
+  "sec": "1.2.3",
+  "pg": 26,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "增加损失机会或严重程度的状况叫做什么？",
+   "en": "What do we call a condition that raises the chance or size of a loss?"
+  },
+  "o": [
+   {
+    "zh": "损失因素",
+    "en": "Peril"
+   },
+   {
+    "zh": "危险因素",
+    "en": "Hazard"
+   },
+   {
+    "zh": "近因",
+    "en": "Proximate cause"
+   },
+   {
+    "zh": "保险对象",
+    "en": "Subject insured"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "危险因素本身不是损失，但它使损失更容易发生或更严重。",
+   "en": "A hazard is not the loss itself. It makes a loss more likely or worse."
+  },
+  "x": [
+   {
+    "zh": "损失因素是直接造成损失的事件，例如火灾。",
+    "en": "A peril is the event that causes the loss, such as fire."
+   },
+   null,
+   {
+    "zh": "近因是引发损失的主要有效原因。",
+    "en": "Proximate cause is the dominant, effective cause of a loss."
+   },
+   {
+    "zh": "保险对象是被保的物或人。",
+    "en": "The subject insured is the thing or person covered."
+   }
+  ],
+  "past": [
+   "S1",
+   "S3"
+  ]
+ },
+ {
+  "id": "ch01-017",
+  "sec": "1.2.3",
+  "pg": 26,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "新山一间仓库的电线老旧，结果引起火灾，烧毁 RM200,000 的货物。哪一项是“损失因素”？",
+   "en": "Old wiring in a Johor Bahru warehouse starts a fire that destroys RM200,000 of goods. Which one is the “peril”?"
+  },
+  "o": [
+   {
+    "zh": "老旧的电线",
+    "en": "The old wiring"
+   },
+   {
+    "zh": "被烧毁的货物",
+    "en": "The destroyed goods"
+   },
+   {
+    "zh": "火灾",
+    "en": "The fire"
+   },
+   {
+    "zh": "RM200,000 的价值",
+    "en": "The value of RM200,000"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "损失因素是造成损失的事件，这里是火灾。",
+   "en": "The peril is the event that causes the loss. Here it is the fire."
+  },
+  "x": [
+   {
+    "zh": "电线老旧是危险因素，它提高失火的机会。",
+    "en": "Old wiring is a hazard. It raises the chance of fire."
+   },
+   {
+    "zh": "货物是受损的财产。",
+    "en": "The goods are the property that was damaged."
+   },
+   null,
+   {
+    "zh": "金额用来衡量损失的大小。",
+    "en": "The amount measures the size of the loss."
+   }
+  ],
+  "past": [
+   "T1",
+   "S1",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch01-018",
+  "sec": "1.2.3",
+  "pg": 27,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "阿都拉在投保寿险时，故意隐瞒自己每天抽烟的习惯。这是哪一类危险因素？",
+   "en": "When applying for life insurance, Abdullah deliberately hides that he smokes every day. Which hazard is this?"
+  },
+  "o": [
+   {
+    "zh": "道德风险",
+    "en": "Moral hazard"
+   },
+   {
+    "zh": "心理风险",
+    "en": "Morale hazard"
+   },
+   {
+    "zh": "实体风险",
+    "en": "Physical hazard"
+   },
+   {
+    "zh": "法律风险",
+    "en": "Legal hazard"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "存心不诚实，例如谎报吸烟习惯，就是道德风险。",
+   "en": "Deliberate dishonesty, such as lying about smoking, is moral hazard."
+  },
+  "x": [
+   null,
+   {
+    "zh": "心理风险是因有保险而粗心，不是存心欺骗。",
+    "en": "Morale hazard is carelessness because of cover, not deliberate deceit."
+   },
+   {
+    "zh": "重点是他隐瞒事实，不是身体状况本身。",
+    "en": "The point is that he hid a fact, not his physical condition."
+   },
+   {
+    "zh": "法律风险来自法律改变或诉讼。",
+    "en": "Legal hazard comes from law changes or lawsuits."
+   }
+  ],
+  "past": [
+   "M1",
+   "S1",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch01-019",
+  "sec": "1.2.3",
+  "pg": 27,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "黄先生买了屋主保险后，明知屋顶漏水也不修理，因为他觉得“反正保险会赔”。这是哪一类危险因素？",
+   "en": "After buying houseowner cover, Mr Wong leaves a leaking roof unrepaired because “insurance will pay anyway”. Which hazard is this?"
+  },
+  "o": [
+   {
+    "zh": "实体风险",
+    "en": "Physical hazard"
+   },
+   {
+    "zh": "道德风险",
+    "en": "Moral hazard"
+   },
+   {
+    "zh": "法律风险",
+    "en": "Legal hazard"
+   },
+   {
+    "zh": "心理风险",
+    "en": "Morale hazard"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "他没有欺骗，但因为有保险而忽视保养，这是心理风险。",
+   "en": "He did not cheat, but neglects upkeep because he is insured. That is morale hazard."
+  },
+  "x": [
+   {
+    "zh": "漏水的屋顶是实体状况，但题目问的是他不在乎的态度。",
+    "en": "The leaking roof is physical, but the question is about his careless attitude."
+   },
+   {
+    "zh": "道德风险需要不诚实，例如故意弄坏屋顶。",
+    "en": "Moral hazard needs dishonesty, such as breaking the roof on purpose."
+   },
+   {
+    "zh": "没有涉及法规改变或诉讼。",
+    "en": "No law change or lawsuit is involved."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch01-020",
+  "sec": "1.2.3",
+  "pg": 27,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "新法规使保单的索赔过程改变，这属于哪一类危险因素？",
+   "en": "A new regulation changes how claims are handled. Which hazard is this?"
+  },
+  "o": [
+   {
+    "zh": "心理风险",
+    "en": "Morale hazard"
+   },
+   {
+    "zh": "法律风险",
+    "en": "Legal hazard"
+   },
+   {
+    "zh": "实体风险",
+    "en": "Physical hazard"
+   },
+   {
+    "zh": "道德风险",
+    "en": "Moral hazard"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "立法或法规的变化影响保单条款或索赔过程，就是法律风险。",
+   "en": "A change in law that affects policy terms or claims is a legal hazard."
+  },
+  "x": [
+   {
+    "zh": "心理风险与受保人的粗心态度有关。",
+    "en": "Morale hazard is about the insured's careless attitude."
+   },
+   null,
+   {
+    "zh": "实体风险是人或物本身的状况，例如肥胖或地板湿滑。",
+    "en": "A physical hazard is a condition of the person or thing itself, such as obesity or a wet floor."
+   },
+   {
+    "zh": "道德风险与不诚实有关。",
+    "en": "Moral hazard is about dishonesty."
+   }
+  ]
+ },
+ {
+  "id": "ch01-021",
+  "sec": "1.2.3",
+  "pg": 26,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "下列哪些是损失因素（peril）？",
+   "en": "Which of these are perils?"
+  },
+  "st": [
+   {
+    "zh": "洪水",
+    "en": "Flood"
+   },
+   {
+    "zh": "破损的楼梯",
+    "en": "A broken staircase"
+   },
+   {
+    "zh": "盗窃",
+    "en": "Theft"
+   },
+   {
+    "zh": "地震",
+    "en": "Earthquake"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "洪水、盗窃和地震都是造成损失的事件。破损的楼梯只是增加跌倒机会的危险因素。",
+   "en": "Flood, theft and earthquake are events that cause loss. A broken staircase only raises the chance of a fall, so it is a hazard."
+  },
+  "x": [
+   null,
+   {
+    "zh": "II 是实体风险，而且漏了 III 和 IV。",
+    "en": "II is a physical hazard, and III and IV are missing."
+   },
+   {
+    "zh": "II 是危险因素，而且漏了 I。",
+    "en": "II is a hazard, and I is missing."
+   },
+   {
+    "zh": "II 不是损失因素。",
+    "en": "II is not a peril."
+   }
+  ],
+  "past": [
+   "T1",
+   "S1",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch01-022",
+  "sec": "1.2.4",
+  "pg": 27,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "风险管理过程的第一步是什么？",
+   "en": "What is the first step of the risk management process?"
+  },
+  "o": [
+   {
+    "zh": "风险控制",
+    "en": "Risk control"
+   },
+   {
+    "zh": "风险分析",
+    "en": "Risk analysis"
+   },
+   {
+    "zh": "风险鉴定",
+    "en": "Risk identification"
+   },
+   {
+    "zh": "风险转移",
+    "en": "Risk transfer"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "必须先找出风险，才能分析和控制。顺序是鉴定、分析、控制。",
+   "en": "A risk must be found before it can be analysed or controlled. The order is identify, analyse, control."
+  },
+  "x": [
+   {
+    "zh": "控制是第三步。",
+    "en": "Control is the third step."
+   },
+   {
+    "zh": "分析是第二步。",
+    "en": "Analysis is the second step."
+   },
+   null,
+   {
+    "zh": "转移是控制阶段可选用的其中一种策略。",
+    "en": "Transfer is one of the strategies used at the control stage."
+   }
+  ],
+  "past": [
+   "S2"
+  ]
+ },
+ {
+  "id": "ch01-023",
+  "sec": "1.2.4",
+  "pg": 27,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一家公司用统计模型计算水灾造成损失的概率和金额。它正在进行哪一个步骤？",
+   "en": "A company uses a statistical model to work out the chance and cost of flood damage. Which step is this?"
+  },
+  "o": [
+   {
+    "zh": "风险鉴定",
+    "en": "Risk identification"
+   },
+   {
+    "zh": "风险保留",
+    "en": "Risk retention"
+   },
+   {
+    "zh": "定性风险分析",
+    "en": "Qualitative risk analysis"
+   },
+   {
+    "zh": "定量风险分析",
+    "en": "Quantitative risk analysis"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "用统计模型和数字衡量，就是定量分析。",
+   "en": "Measuring with statistics and numbers is quantitative analysis."
+  },
+  "x": [
+   {
+    "zh": "鉴定只是找出有水灾这项风险。",
+    "en": "Identification only finds that flood is a risk."
+   },
+   {
+    "zh": "保留是自己承担损失的处理方法。",
+    "en": "Retention is a way to handle risk by bearing the loss."
+   },
+   {
+    "zh": "定性分析靠评级高低，不靠数字模型。",
+    "en": "Qualitative analysis uses ratings, not numeric models."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch01-024",
+  "sec": "1.2.4",
+  "pg": 28,
+  "kind": "case",
+  "level": 1,
+  "q": {
+   "zh": "一家玩具制造商发现产品有安全问题，马上停产并召回所有产品。这是哪一种风险处理方法？",
+   "en": "A toy maker finds a safety fault, stops production at once and recalls every unit. Which method is this?"
+  },
+  "o": [
+   {
+    "zh": "保留",
+    "en": "Retention"
+   },
+   {
+    "zh": "避开",
+    "en": "Avoidance"
+   },
+   {
+    "zh": "转移",
+    "en": "Transfer"
+   },
+   {
+    "zh": "预防",
+    "en": "Prevention"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "完全停止会带来风险的活动，就是避开风险。",
+   "en": "Stopping the risky activity altogether is avoidance."
+  },
+  "x": [
+   {
+    "zh": "保留是自己承担损失。",
+    "en": "Retention means bearing the loss yourself."
+   },
+   null,
+   {
+    "zh": "转移是把风险交给另一方，例如买保险。",
+    "en": "Transfer passes the risk to another party, such as an insurer."
+   },
+   {
+    "zh": "预防是继续活动，但降低发生的机会。",
+    "en": "Prevention keeps the activity going but lowers the chance of loss."
+   }
+  ],
+  "past": [
+   "X1"
+  ]
+ },
+ {
+  "id": "ch01-025",
+  "sec": "1.2.4",
+  "pg": 29,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "莫哈末的车险索赔中，头 RM400 由他自己承担。这 RM400 反映哪一种风险处理方法？",
+   "en": "On his motor claim, Mohamad pays the first RM400 himself. Which method does the RM400 show?"
+  },
+  "o": [
+   {
+    "zh": "保留",
+    "en": "Retention"
+   },
+   {
+    "zh": "转移",
+    "en": "Transfer"
+   },
+   {
+    "zh": "避开",
+    "en": "Avoidance"
+   },
+   {
+    "zh": "缓解",
+    "en": "Reduction"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "自付额由受保人自己承担，等于他成为这部分的承保人，所以是保留。",
+   "en": "The excess is borne by the insured, who becomes his own insurer for that part. That is retention."
+  },
+  "x": [
+   null,
+   {
+    "zh": "转移的是超过 RM400 的部分。",
+    "en": "What is transferred is the part above RM400."
+   },
+   {
+    "zh": "他仍然开车，没有避开风险。",
+    "en": "He still drives, so the risk is not avoided."
+   },
+   {
+    "zh": "自付额不会减轻撞车的严重程度。",
+    "en": "An excess does not make the crash less severe."
+   }
+  ]
+ },
+ {
+  "id": "ch01-026",
+  "sec": "1.2.4",
+  "pg": 29,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一栋办公楼安装自动喷水灭火系统，并采用耐火材料。业主主要使用哪一种风险处理方法？",
+   "en": "An office building is fitted with sprinklers and fire-resistant materials. Which method is the owner mainly using?"
+  },
+  "o": [
+   {
+    "zh": "转移风险",
+    "en": "Risk transfer"
+   },
+   {
+    "zh": "保留风险",
+    "en": "Risk retention"
+   },
+   {
+    "zh": "缓解和控制风险",
+    "en": "Risk reduction and control"
+   },
+   {
+    "zh": "避开风险",
+    "en": "Risk avoidance"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "这些设施减少火灾损失的可能性和严重程度，属于缓解和控制。",
+   "en": "These features cut the chance and severity of fire loss. That is reduction and control."
+  },
+  "x": [
+   {
+    "zh": "没有把风险交给保险公司或其他人。",
+    "en": "No risk is passed to an insurer or anyone else."
+   },
+   {
+    "zh": "他采取了行动，不是单纯自己承担。",
+    "en": "The owner is acting, not simply bearing the loss."
+   },
+   null,
+   {
+    "zh": "大楼照常使用，火灾风险仍然存在。",
+    "en": "The building is still in use, so the risk of fire remains."
+   }
+  ],
+  "past": [
+   "S2",
+   "S3",
+   "C1"
+  ]
+ },
+ {
+  "id": "ch01-027",
+  "sec": "1.2.4",
+  "pg": 29,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "保险公司把部分风险交给另一家公司承担，这种安排叫做什么？",
+   "en": "An insurer passes part of its risk to another company. What is this called?"
+  },
+  "o": [
+   {
+    "zh": "共同基金",
+    "en": "A common pool"
+   },
+   {
+    "zh": "自我保险",
+    "en": "Self-insurance"
+   },
+   {
+    "zh": "代位求偿",
+    "en": "Subrogation"
+   },
+   {
+    "zh": "再保险",
+    "en": "Reinsurance"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "再保险把风险由保险公司转移给再保险公司。",
+   "en": "Reinsurance transfers risk from the insurer to a reinsurer."
+  },
+  "x": [
+   {
+    "zh": "共同基金是汇集同类保单的保费。",
+    "en": "A common pool gathers the premiums of one class."
+   },
+   {
+    "zh": "自我保险是自己保留风险。",
+    "en": "Self-insurance means keeping the risk yourself."
+   },
+   {
+    "zh": "代位求偿是赔偿后向第三方追讨的权利。",
+    "en": "Subrogation is the right to recover from a third party after paying a claim."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch01-028",
+  "sec": "1.2.4",
+  "pg": 28,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "关于风险管理，下列哪一项说法**不正确**？",
+   "en": "Which statement about risk management is **NOT** correct?"
+  },
+  "o": [
+   {
+    "zh": "分析后可以选择接受部分风险",
+    "en": "After analysis, some risks may be accepted"
+   },
+   {
+    "zh": "完成一次之后就不需要再检讨",
+    "en": "Once done, it never needs to be reviewed"
+   },
+   {
+    "zh": "购买保险是其中一种转移风险的做法",
+    "en": "Buying insurance is one way to transfer risk"
+   },
+   {
+    "zh": "风险登记册可以帮助鉴定风险",
+    "en": "A risk register can help identify risks"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "风险管理是持续的过程，情况改变就要更新和检讨。",
+   "en": "Risk management is continuous. It must be reviewed as things change."
+  },
+  "x": [
+   {
+    "zh": "这句正确：接受风险是控制策略之一。",
+    "en": "This is correct. Accepting a risk is one control strategy."
+   },
+   null,
+   {
+    "zh": "这句正确：保险把财务风险转给保险公司。",
+    "en": "This is correct. Insurance passes the financial risk to the insurer."
+   },
+   {
+    "zh": "这句正确：登记册、集思广益和历史数据都可用来鉴定。",
+    "en": "This is correct. Registers, brainstorming and past data all help identify risk."
+   }
+  ]
+ },
+ {
+  "id": "ch01-029",
+  "sec": "1.3",
+  "pg": 29,
+  "kind": "roman",
+  "level": 1,
+  "q": {
+   "zh": "保险机制的主要功能包括哪些？",
+   "en": "What are the main functions of the insurance mechanism?"
+  },
+  "st": [
+   {
+    "zh": "转移风险",
+    "en": "Transferring risk"
+   },
+   {
+    "zh": "建立共同基金",
+    "en": "Creating a common pool"
+   },
+   {
+    "zh": "计算合理保费",
+    "en": "Working out an equitable premium"
+   },
+   {
+    "zh": "保证受保人获得利润",
+    "en": "Guaranteeing the insured a profit"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "I 和 IV",
+    "en": "I and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "三个互相关联的功能是风险转移、共同基金和合理保费。保险不是让人获利的工具。",
+   "en": "The three linked functions are risk transfer, a common pool and an equitable premium. Insurance is not a way to profit."
+  },
+  "x": [
+   null,
+   {
+    "zh": "IV 错误，而且漏了 II 和 III。",
+    "en": "IV is wrong, and II and III are missing."
+   },
+   {
+    "zh": "IV 错误，而且漏了 I。",
+    "en": "IV is wrong, and I is missing."
+   },
+   {
+    "zh": "IV 错误：保险不保证利润。",
+    "en": "IV is wrong. Insurance does not guarantee a profit."
+   }
+  ],
+  "past": [
+   "M1",
+   "T1",
+   "S3",
+   "C1",
+   "O1",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch01-030",
+  "sec": "1.3",
+  "pg": 30,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "两间面积相同的房屋投保火险，木屋的保费比混凝土屋高。这反映保险机制的哪一项功能？",
+   "en": "Two houses of the same size buy fire cover. The timber one pays more than the concrete one. Which function does this show?"
+  },
+  "o": [
+   {
+    "zh": "代位求偿",
+    "en": "Subrogation"
+   },
+   {
+    "zh": "共同基金的投资",
+    "en": "Investing the common pool"
+   },
+   {
+    "zh": "合理保费的计算",
+    "en": "Working out an equitable premium"
+   },
+   {
+    "zh": "强制储蓄",
+    "en": "Forced saving"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "保费必须反映每位受保人带给基金的风险，木屋的火灾风险较高。",
+   "en": "The premium must reflect the risk each insured brings to the fund, and timber burns more easily."
+  },
+  "x": [
+   {
+    "zh": "代位求偿发生在赔偿之后，与定价无关。",
+    "en": "Subrogation happens after a claim is paid. It has nothing to do with pricing."
+   },
+   {
+    "zh": "投资基金的方式不会造成两间房屋保费不同。",
+    "en": "How the pool is invested does not explain the difference."
+   },
+   null,
+   {
+    "zh": "强制储蓄是人寿储蓄计划的好处。",
+    "en": "Forced saving is a benefit of life savings plans."
+   }
+  ]
+ },
+ {
+  "id": "ch01-031",
+  "sec": "1.3",
+  "pg": 30,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "保险中的“共同基金”是如何运作的？",
+   "en": "How does the “common pool” in insurance work?"
+  },
+  "o": [
+   {
+    "zh": "所有险种的保费混在一起，年底分给受保人",
+    "en": "All classes are mixed and shared out to insureds at year end"
+   },
+   {
+    "zh": "多数人的保费赔偿少数人的损失",
+    "en": "Premiums from many pay the losses of a few"
+   },
+   {
+    "zh": "每位受保人只能取回自己付的保费",
+    "en": "Each insured can only get back what they paid"
+   },
+   {
+    "zh": "再保险公司先付钱，保险公司才赔偿",
+    "en": "The reinsurer pays first, and only then does the insurer pay"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "同类业务的保费汇集成基金，谁遭受损失就由基金赔偿。",
+   "en": "Premiums of one class are gathered into a fund that pays whoever suffers a loss."
+  },
+  "x": [
+   {
+    "zh": "基金按同类业务分开，用来赔偿损失，不是分给大家。",
+    "en": "Each class has its own fund. It pays losses and is not shared out."
+   },
+   null,
+   {
+    "zh": "赔偿看损失大小，不限于自己付过的保费。",
+    "en": "A claim depends on the loss, not on the premium already paid."
+   },
+   {
+    "zh": "赔款来自保费汇集成的基金。再保险是保险公司另外的安排。",
+    "en": "Claims are paid from the fund of premiums. Reinsurance is a separate arrangement by the insurer."
+   }
+  ],
+  "past": [
+   "S2",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch01-032",
+  "sec": "1.4",
+  "pg": 30,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一项损失**不能**投保？",
+   "en": "Which of these losses is **NOT** insurable?"
+  },
+  "o": [
+   {
+    "zh": "机器因日久使用而磨损",
+    "en": "A machine wearing out with use"
+   },
+   {
+    "zh": "店铺意外失火",
+    "en": "An accidental shop fire"
+   },
+   {
+    "zh": "家庭经济支柱早逝",
+    "en": "Early death of a family's breadwinner"
+   },
+   {
+    "zh": "货物在运输途中被盗",
+    "en": "Goods stolen in transit"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "磨损和折旧是不可避免的，不是偶发事件，所以不可保。",
+   "en": "Wear and depreciation are bound to happen. They are not fortuitous, so they cannot be insured."
+  },
+  "x": [
+   null,
+   {
+    "zh": "意外失火不确定又非故意，可以投保。",
+    "en": "An accidental fire is uncertain and unintended, so it is insurable."
+   },
+   {
+    "zh": "死亡的时间不确定，所以可以投保。",
+    "en": "The timing of death is uncertain, so it is insurable."
+   },
+   {
+    "zh": "盗窃是偶发事件，损失也能用金钱衡量。",
+    "en": "Theft is fortuitous, and the loss can be measured in money."
+   }
+  ],
+  "past": [
+   "S1",
+   "S2"
+  ]
+ },
+ {
+  "id": "ch01-033",
+  "sec": "1.4",
+  "pg": 31,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "保险与赌博最重要的分别在于投保人必须有什么？",
+   "en": "What must a policyholder have that separates insurance from gambling?"
+  },
+  "o": [
+   {
+    "zh": "足够的储蓄",
+    "en": "Enough savings"
+   },
+   {
+    "zh": "代理员的推荐",
+    "en": "An agent's recommendation"
+   },
+   {
+    "zh": "一份再保险合约",
+    "en": "A reinsurance contract"
+   },
+   {
+    "zh": "保险利益",
+    "en": "Insurable interest"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "投保人必须在事故发生时蒙受财务损失，才有保险利益；赌徒没有这种关系。",
+   "en": "A policyholder must stand to lose financially if the event happens. A gambler has no such interest."
+  },
+  "x": [
+   {
+    "zh": "储蓄多少不影响合约是否有效。",
+    "en": "Savings do not decide whether the contract is valid."
+   },
+   {
+    "zh": "有没有代理员推荐，与赌博的分别无关。",
+    "en": "An agent's recommendation has nothing to do with it."
+   },
+   {
+    "zh": "再保险是保险公司之间的安排。",
+    "en": "Reinsurance is an arrangement between insurers."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch01-034",
+  "sec": "1.4",
+  "pg": 31,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "要使大数目定律有效发挥作用，必须符合哪些条件？",
+   "en": "Which conditions must hold for the law of large numbers to work?"
+  },
+  "st": [
+   {
+    "zh": "损失风险互相独立",
+    "en": "Losses are independent of each other"
+   },
+   {
+    "zh": "损失偶然或随机发生",
+    "en": "Losses happen by chance"
+   },
+   {
+    "zh": "每宗损失的金额完全相同",
+    "en": "Every loss is exactly the same amount"
+   }
+  ],
+  "o": [
+   {
+    "zh": "只有 I",
+    "en": "I only"
+   },
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II 和 III",
+    "en": "II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "两个条件是互相独立，以及偶然或随机。没有要求每宗金额相同。",
+   "en": "The two conditions are independence and chance. Losses need not be equal in size."
+  },
+  "x": [
+   {
+    "zh": "漏了 II：损失也必须偶然发生。",
+    "en": "This misses II. Losses must also happen by chance."
+   },
+   null,
+   {
+    "zh": "III 不是条件，而且漏了 I。",
+    "en": "III is not a condition, and I is missing."
+   },
+   {
+    "zh": "III 不是条件。",
+    "en": "III is not a condition."
+   }
+  ]
+ },
+ {
+  "id": "ch01-035",
+  "sec": "1.4",
+  "pg": 31,
+  "kind": "direct",
+  "level": 3,
+  "q": {
+   "zh": "为什么太空卫星的保费率特别高？",
+   "en": "Why are premium rates for space satellites so high?"
+  },
+  "o": [
+   {
+    "zh": "卫星属于投机风险",
+    "en": "Satellites are a speculative risk"
+   },
+   {
+    "zh": "卫星业主没有保险利益",
+    "en": "Satellite owners have no insurable interest"
+   },
+   {
+    "zh": "数量少，缺乏历史统计数据",
+    "en": "There are few of them and little past data"
+   },
+   {
+    "zh": "承保卫星违反公共政策",
+    "en": "Covering them is against public policy"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "没有大量相似的风险，保险公司难以准确预测损失，所以保费率大幅提高。",
+   "en": "Without many similar risks, insurers cannot predict losses well, so rates are much higher."
+  },
+  "x": [
+   {
+    "zh": "卫星损毁没有获利机会，是纯风险。",
+    "en": "Losing a satellite brings no gain, so it is a pure risk."
+   },
+   {
+    "zh": "业主会蒙受财务损失，有保险利益。",
+    "en": "The owner would lose money, so there is insurable interest."
+   },
+   null,
+   {
+    "zh": "卫星是合法活动，不违反公共政策。",
+    "en": "Satellites are lawful, so public policy is not an issue."
+   }
+  ]
+ },
+ {
+  "id": "ch01-036",
+  "sec": "1.4",
+  "pg": 31,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一家公司想买保险，赔偿它因违法排污而被判的罚款。保险公司应拒绝，因为这违反可保风险的哪一个特征？",
+   "en": "A company wants cover for fines it receives for illegally discharging pollutants. The insurer should refuse. Which feature of an insurable risk is broken?"
+  },
+  "o": [
+   {
+    "zh": "同质风险",
+    "en": "Homogeneous exposures"
+   },
+   {
+    "zh": "可用金钱衡量",
+    "en": "Measurable in money"
+   },
+   {
+    "zh": "属于特殊风险",
+    "en": "A particular risk"
+   },
+   {
+    "zh": "不违反公共政策",
+    "en": "Not against public policy"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "与非法活动或法律处罚有关的风险不可受保，因为违背公共利益。",
+   "en": "Risks tied to illegal acts or legal penalties cannot be insured, as this goes against the public interest."
+  },
+  "x": [
+   {
+    "zh": "罚款不可保的理由不是数量不足。",
+    "en": "The reason is not a lack of similar risks."
+   },
+   {
+    "zh": "罚款金额可以衡量，所以不是这个问题。",
+    "en": "A fine can be measured in money, so that is not the issue."
+   },
+   {
+    "zh": "罚款只影响这家公司，已属于特殊风险。",
+    "en": "The fine affects only this company, so it is already particular."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch01-037",
+  "sec": "1.4",
+  "pg": 30,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "有人说：“人一定会死，所以死亡不是偶发事件，不可能投保。”哪一项回应最正确？",
+   "en": "Someone says: “Everyone dies, so death is not fortuitous and cannot be insured.” Which reply is best?"
+  },
+  "o": [
+   {
+    "zh": "死亡发生的时间不确定，所以可保",
+    "en": "The timing of death is uncertain, so it is insurable"
+   },
+   {
+    "zh": "寿险是投机风险，所以可保",
+    "en": "Life cover is a speculative risk, so it is insurable"
+   },
+   {
+    "zh": "法律规定寿险不需要符合任何特征",
+    "en": "The law exempts life cover from every feature"
+   },
+   {
+    "zh": "死亡影响整个社会，所以可保",
+    "en": "Death affects all of society, so it is insurable"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "死亡必然发生，但何时发生不可预测，因此符合偶发性的要求。",
+   "en": "Death is certain but its timing cannot be predicted, so it meets the fortuitous test."
+  },
+  "x": [
+   null,
+   {
+    "zh": "死亡没有获利机会，是纯风险。",
+    "en": "Death offers no gain, so it is a pure risk."
+   },
+   {
+    "zh": "寿险同样须符合可保风险的特征，例如保险利益。",
+    "en": "Life cover must still meet the features, such as insurable interest."
+   },
+   {
+    "zh": "个人的死亡属于特殊风险。",
+    "en": "One person's death is a particular risk."
+   }
+  ]
+ },
+ {
+  "id": "ch01-038",
+  "sec": "1.2.2",
+  "pg": 26,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "罗女士担心自己在太平的面包店今晚失火。这个风险属于纯风险，最主要的理由是什么？",
+   "en": "Madam Lo worries that her bakery in Taiping may catch fire tonight. What is the main reason this is a pure risk?"
+  },
+  "o": [
+   {
+    "zh": "火灾会同时影响整个社会",
+    "en": "A fire would affect the whole of society"
+   },
+   {
+    "zh": "火灾可能让她亏损，也可能让她获利",
+    "en": "A fire could bring her either a loss or a profit"
+   },
+   {
+    "zh": "结果只有损失或没有损失",
+    "en": "The only outcomes are a loss or no loss"
+   },
+   {
+    "zh": "她有能力自己承担损失",
+    "en": "She can afford to bear the loss herself"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "纯风险没有获利的机会：面包店要么受损，要么没事。",
+   "en": "A pure risk offers no chance of gain. Either the bakery is damaged or nothing happens."
+  },
+  "x": [
+   {
+    "zh": "影响整个社会的是基本风险，一间店失火只影响少数人。",
+    "en": "A risk that hits all of society is a fundamental risk. One shop fire affects only a few people."
+   },
+   {
+    "zh": "有机会获利的是投机风险，失火不会带来利润。",
+    "en": "A chance of profit makes a risk speculative. A fire brings no profit."
+   },
+   null,
+   {
+    "zh": "能不能自己承担，关系到保留风险，不是风险的分类。",
+    "en": "Being able to bear a loss is about retention, not the type of risk."
+   }
+  ],
+  "past": [
+   "M1",
+   "S1",
+   "S2",
+   "S3",
+   "C1",
+   "O1",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch01-039",
+  "sec": "1.2.4",
+  "pg": 28,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "一家橡胶手套厂检讨火灾风险。下列哪一项**不是**处理风险的方法？",
+   "en": "A rubber glove factory reviews its fire risk. Which of these is **NOT** a method of handling risk?"
+  },
+  "o": [
+   {
+    "zh": "买火险，把财务损失交给保险公司",
+    "en": "Buy fire insurance to pass on the financial loss"
+   },
+   {
+    "zh": "预留一笔钱，自己承担轻微损失",
+    "en": "Set money aside and bear minor losses itself"
+   },
+   {
+    "zh": "制定灾后恢复计划，尽快恢复生产",
+    "en": "Prepare a recovery plan to restart production quickly"
+   },
+   {
+    "zh": "用统计模型算出火灾发生的可能性",
+    "en": "Use a statistical model to work out the chance of a fire"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "处理方法有避开、预防、缓解和控制、保留、转移。用统计模型衡量可能性是风险分析，还没有决定怎样处理风险。",
+   "en": "The methods are avoidance, prevention, reduction and control, retention and transfer. Measuring the chance with a model is risk analysis. Nothing has yet been done about the risk."
+  },
+  "x": [
+   {
+    "zh": "这是处理方法：转移。",
+    "en": "This is a method: transfer."
+   },
+   {
+    "zh": "这是处理方法：保留，而且事先做好预算。",
+    "en": "This is a method: retention, with a budget set in advance."
+   },
+   {
+    "zh": "这是处理方法：缓解和控制。",
+    "en": "This is a method: reduction and control."
+   },
+   null
+  ],
+  "past": [
+   "M1",
+   "T1",
+   "S1",
+   "S2",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch01-040",
+  "sec": "1.2.4",
+  "pg": 29,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "怡保一家印刷厂买了火险。“转移风险”在这里是什么意思？",
+   "en": "A printing firm in Ipoh buys fire insurance. What does “risk transfer” mean here?"
+  },
+  "o": [
+   {
+    "zh": "厂房有了保险，不会再发生火灾",
+    "en": "Once insured, the factory will not have a fire"
+   },
+   {
+    "zh": "火灾的财务损失由保险公司承担",
+    "en": "The insurer bears the financial loss from a fire"
+   },
+   {
+    "zh": "厂房的所有权归保险公司",
+    "en": "Ownership of the factory passes to the insurer"
+   },
+   {
+    "zh": "厂方不必再做防火措施",
+    "en": "The firm no longer needs any fire precautions"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保险转移的是损失带来的财务后果。火灾仍可能发生，但由保险公司按保单赔偿。",
+   "en": "Insurance passes on the financial result of a loss. A fire can still happen, but the insurer pays for it under the policy."
+  },
+  "x": [
+   {
+    "zh": "保险不能阻止火灾发生，只处理它造成的财务损失。",
+    "en": "Insurance cannot stop a fire. It only deals with the financial loss."
+   },
+   null,
+   {
+    "zh": "买保险不会改变厂房的主人。",
+    "en": "Buying insurance does not change who owns the factory."
+   },
+   {
+    "zh": "投保后仍要找出危险因素，采取措施减轻它们。",
+    "en": "Hazards still have to be found and reduced after buying cover."
+   }
+  ],
+  "past": [
+   "T1",
+   "C1",
+   "X1"
+  ]
+ },
+ {
+  "id": "ch01-041",
+  "sec": "1.2.4",
+  "pg": 28,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "麻坡一间家具仓库禁止吸烟，并每月检查电线，使火灾更难发生。这最能说明哪一种风险处理方法？",
+   "en": "A furniture warehouse in Muar bans smoking and checks its wiring every month, so a fire is less likely to start. Which method does this best show?"
+  },
+  "o": [
+   {
+    "zh": "预防",
+    "en": "Prevention"
+   },
+   {
+    "zh": "避开",
+    "en": "Avoidance"
+   },
+   {
+    "zh": "保留",
+    "en": "Retention"
+   },
+   {
+    "zh": "转移",
+    "en": "Transfer"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "预防是用审慎的措施降低损失发生的机会，活动本身照常进行。",
+   "en": "Prevention uses careful measures to lower the chance of a loss, while the activity itself carries on."
+  },
+  "x": [
+   null,
+   {
+    "zh": "仓库照常运作，没有停止会带来风险的活动。",
+    "en": "The warehouse keeps running, so the risky activity has not stopped."
+   },
+   {
+    "zh": "保留是自己承担损失，这里是设法不让损失发生。",
+    "en": "Retention means bearing the loss. Here the aim is to stop it happening."
+   },
+   {
+    "zh": "没有把损失的负担交给保险公司或其他人。",
+    "en": "The burden of loss has not been passed to an insurer or anyone else."
+   }
+  ],
+  "past": [
+   "X1"
+  ]
+ },
+ {
+  "id": "ch01-042",
+  "sec": "1.4",
+  "pg": 31,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "下列哪些是可保风险的特征？",
+   "en": "Which of these are features of an insurable risk?"
+  },
+  "st": [
+   {
+    "zh": "损失偶然发生，不是故意造成",
+    "en": "The loss is accidental, not deliberate"
+   },
+   {
+    "zh": "损失可以用金钱衡量",
+    "en": "The loss can be measured in money"
+   },
+   {
+    "zh": "损失必须影响整个社会",
+    "en": "The loss must affect society as a whole"
+   },
+   {
+    "zh": "承保它不违反公共政策",
+    "en": "Covering it is not against public policy"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "可保风险要偶然发生、能用金钱衡量，又不违反公共政策。它通常只影响特定的个人或企业。",
+   "en": "An insurable risk is accidental, measurable in money and not against public policy. It usually affects only a particular person or business."
+  },
+  "x": [
+   {
+    "zh": "III 错误，而且漏了 II 和 IV。",
+    "en": "III is wrong, and II and IV are missing."
+   },
+   null,
+   {
+    "zh": "III 错误，而且漏了 I。",
+    "en": "III is wrong, and I is missing."
+   },
+   {
+    "zh": "III 错误：影响整个社会的是基本风险，不是可保风险的必要条件。",
+    "en": "III is wrong. A risk that hits all of society is a fundamental risk, not a requirement for insurability."
+   }
+  ],
+  "past": [
+   "M1",
+   "T1",
+   "S1",
+   "S2",
+   "S3",
+   "C1",
+   "X1"
+  ]
+ },
+ {
+  "id": "ch01-043",
+  "sec": "1.2.3",
+  "pg": 27,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "下列哪些情况属于道德风险？",
+   "en": "Which of these are moral hazards?"
+  },
+  "st": [
+   {
+    "zh": "车主故意撞坏旧车，再向保险公司索赔",
+    "en": "An owner wrecks an old car on purpose, then claims for it"
+   },
+   {
+    "zh": "投保人在投保书上谎报自己的病历",
+    "en": "An applicant lies about past illnesses on the proposal form"
+   },
+   {
+    "zh": "仓库的屋梁已经腐朽",
+    "en": "A warehouse has rotting roof beams"
+   },
+   {
+    "zh": "新法令改变了责任索赔的程序",
+    "en": "A new law changes the process for liability claims"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "道德风险来自不诚实：故意制造损失和谎报资料都是。腐朽的屋梁是实体风险，法令改变是法律风险。",
+   "en": "Moral hazard comes from dishonesty, such as causing a loss on purpose or giving false information. Rotting beams are a physical hazard and a law change is a legal hazard."
+  },
+  "x": [
+   null,
+   {
+    "zh": "III 是实体风险，而且漏了 II。",
+    "en": "III is a physical hazard, and II is missing."
+   },
+   {
+    "zh": "III 是实体风险，IV 是法律风险，而且漏了 I。",
+    "en": "III is physical and IV is legal, and I is missing."
+   },
+   {
+    "zh": "III 是实体风险，IV 是法律风险，都与不诚实无关。",
+    "en": "III is physical and IV is legal. Neither involves dishonesty."
+   }
+  ],
+  "past": [
+   "M1",
+   "S1",
+   "C1",
+   "P1",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch01-044",
+  "sec": "1.4",
+  "pg": 31,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "一家保险公司承保的同类房屋由 500 间增加到 50,000 间。按大数目定律，最可能出现什么结果？",
+   "en": "An insurer's portfolio of similar houses grows from 500 to 50,000. What does the law of large numbers suggest?"
+  },
+  "o": [
+   {
+    "zh": "每间房屋发生火灾的机会降低",
+    "en": "Each house becomes less likely to catch fire"
+   },
+   {
+    "zh": "保险公司不会再有任何损失",
+    "en": "The insurer will have no more losses"
+   },
+   {
+    "zh": "每宗索赔的金额变得一样",
+    "en": "Every claim becomes the same size"
+   },
+   {
+    "zh": "实际损失更接近预测的损失",
+    "en": "Actual losses come closer to the predicted losses"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "相似的风险越多，整体损失就越容易预测。定律改善的是预测，不是单一房屋的安全。",
+   "en": "The more similar risks there are, the easier it is to predict total losses. The law improves the forecast, not the safety of any one house."
+  },
+  "x": [
+   {
+    "zh": "承保数量增加，不会改变个别房屋的火灾风险。",
+    "en": "Insuring more houses does not change the fire risk of any one house."
+   },
+   {
+    "zh": "损失仍会发生，只是更容易预测。",
+    "en": "Losses still happen. They are just easier to predict."
+   },
+   {
+    "zh": "定律讲的是整体预测，不要求每宗金额相同。",
+    "en": "The law is about the overall forecast. Claims need not be equal in size."
+   },
+   null
+  ],
+  "past": [
+   "S1",
+   "S2",
+   "X1"
+  ]
+ },
+ {
+  "id": "ch01-045",
+  "sec": "1.4",
+  "pg": 31,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "张先生想买保险，保障自己的股票明年不会跌价。为什么这种风险一般不可保？",
+   "en": "Mr Cheong wants insurance against his shares falling in price next year. Why is this risk generally not insurable?"
+  },
+  "o": [
+   {
+    "zh": "股票的价值不能用金钱衡量",
+    "en": "The value of shares cannot be measured in money"
+   },
+   {
+    "zh": "股票跌价时他不会有任何财务损失",
+    "en": "He loses nothing financially when the shares fall"
+   },
+   {
+    "zh": "股票可能涨价获利，属于投机风险",
+    "en": "Shares may rise and bring a profit, so it is a speculative risk"
+   },
+   {
+    "zh": "买卖股票违反公共政策",
+    "en": "Trading in shares is against public policy"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "保险主要承保只会带来损失的纯风险。股票可涨可跌，有获利的机会，所以不符合这个特征。",
+   "en": "Insurance mainly covers pure risks, which can only bring a loss. Shares can rise or fall, so there is a chance of profit and this feature is not met."
+  },
+  "x": [
+   {
+    "zh": "股票有市价，涨跌都可以用金钱计算。",
+    "en": "Shares have a market price, so a rise or fall can be worked out in money."
+   },
+   {
+    "zh": "股票跌价会让他亏钱，所以有财务损失。",
+    "en": "A fall in price costs him money, so there is a financial loss."
+   },
+   null,
+   {
+    "zh": "买卖股票是合法活动。",
+    "en": "Trading in shares is a lawful activity."
+   }
+  ],
+  "past": [
+   "M1",
+   "S1"
+  ]
+ }
+]

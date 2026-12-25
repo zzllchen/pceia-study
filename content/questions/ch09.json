@@ -1,0 +1,2823 @@
+[
+ {
+  "id": "ch09-001",
+  "sec": "9.1",
+  "pg": 58,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "按照书中的流程图，索赔过程的四个步骤怎样排列？",
+   "en": "In what order do the four steps of a claim run in the book's flow chart?"
+  },
+  "o": [
+   {
+    "zh": "索赔核实、损失通知、索赔记录、建议与取消",
+    "en": "Claim verification, loss notification, claim recording, offer and discharge"
+   },
+   {
+    "zh": "损失通知、索赔核实、索赔记录、建议与取消",
+    "en": "Loss notification, claim verification, claim recording, offer and discharge"
+   },
+   {
+    "zh": "损失通知、索赔记录、索赔核实、建议与取消",
+    "en": "Loss notification, claim recording, claim verification, offer and discharge"
+   },
+   {
+    "zh": "索赔记录、损失通知、索赔核实、建议与取消",
+    "en": "Claim recording, loss notification, claim verification, offer and discharge"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "先有投保人的通知，保险公司才登记，然后核实，最后提出处理结果并结案。",
+   "en": "The policyholder gives notice first, then the insurer records the claim, verifies it, and finally puts forward the outcome and closes the case."
+  },
+  "x": [
+   {
+    "zh": "还没有收到通知，就没有索赔可以核实。",
+    "en": "There is nothing to verify until notice is given."
+   },
+   {
+    "zh": "接到通知要立即登记，核实在登记之后。",
+    "en": "A claim is recorded as soon as it is notified. Verification comes after that."
+   },
+   null,
+   {
+    "zh": "登记是因为收到通知，所以通知在前。",
+    "en": "A claim is recorded because notice was received, so notice comes first."
+   }
+  ]
+ },
+ {
+  "id": "ch09-002",
+  "sec": "9.2.1",
+  "pg": 58,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "损失发生后，投保人即刻通知保险公司，这件事在索赔中有什么地位？",
+   "en": "After a loss, what is the effect of the policyholder giving the insurer immediate notice?"
+  },
+  "o": [
+   {
+    "zh": "等于保险公司已经接受这宗索赔",
+    "en": "It means the insurer has accepted the claim"
+   },
+   {
+    "zh": "是保险公司负责赔偿的先决条件",
+    "en": "It is a condition precedent to the insurer's liability"
+   },
+   {
+    "zh": "可以代替填写索赔表格",
+    "en": "It takes the place of the claim form"
+   },
+   {
+    "zh": "只是一项礼貌上的建议，不影响结果",
+    "en": "It is a courtesy that does not affect the result"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "先决条件的意思是：投保人要先做到这一点，保险公司才有责任赔偿。",
+   "en": "A condition precedent is something the policyholder must do before the insurer becomes liable."
+  },
+  "x": [
+   {
+    "zh": "通知之后还要登记、核实和调查，不等于已经接受。",
+    "en": "The claim still has to be recorded, verified and investigated. Notice is not acceptance."
+   },
+   null,
+   {
+    "zh": "通知之后，投保人仍要提呈索赔表格和支持文件。",
+    "en": "The policyholder must still hand in the claim form and supporting documents."
+   },
+   {
+    "zh": "没有及时通知，保险公司可能不必负责。",
+    "en": "Without prompt notice the insurer may not be liable."
+   }
+  ]
+ },
+ {
+  "id": "ch09-003",
+  "sec": "9.2.1",
+  "pg": 58,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "拉吉撞车后没有受伤。慧敏在另一宗车祸中伤残，并且住院。按车险保单，两人通知保险公司的期限分别是多久？",
+   "en": "Raj is not hurt in his car accident. Hui Min is disabled and in hospital after a separate one. Under their motor policies, how long does each have to notify the insurer?"
+  },
+  "o": [
+   {
+    "zh": "拉吉 14 天内；慧敏 30 天内或尽快",
+    "en": "Raj within 14 days; Hui Min within 30 days or as soon as practicable"
+   },
+   {
+    "zh": "拉吉 30 天内或尽快；慧敏 7 天内",
+    "en": "Raj within 30 days or as soon as practicable; Hui Min within 7 days"
+   },
+   {
+    "zh": "拉吉和慧敏都是 7 天内",
+    "en": "Both Raj and Hui Min within 7 days"
+   },
+   {
+    "zh": "拉吉 7 天内；慧敏 30 天内或尽快",
+    "en": "Raj within 7 days; Hui Min within 30 days or as soon as practicable"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "没有因事故伤残或住院是 7 天；因事故伤残并住院是 30 天或尽快。",
+   "en": "It is 7 days if not disabled or in hospital because of the accident, and 30 days or as soon as practicable if disabled and in hospital."
+  },
+  "x": [
+   {
+    "zh": "14 天是另一条规则的开头：提呈索赔资料是 14 至 30 天。",
+    "en": "14 days belongs to another rule: claim details are due in 14 to 30 days."
+   },
+   {
+    "zh": "刚好对调了：伤残住院的人才有较长的时间。",
+    "en": "This is the wrong way round. The person in hospital gets the longer time."
+   },
+   {
+    "zh": "慧敏伤残住院，期限放宽到 30 天或尽快。",
+    "en": "Hui Min is disabled and in hospital, so her limit is 30 days or as soon as practicable."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-004",
+  "sec": "9.2.1",
+  "pg": 58,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "投保人要在什么期限内，把完整资料和索赔表格交给保险公司？",
+   "en": "By when must the policyholder give the insurer full details and the claim form?"
+  },
+  "o": [
+   {
+    "zh": "保单规定的 14 至 30 天内",
+    "en": "Within the 14 to 30 days set by the policy"
+   },
+   {
+    "zh": "保单规定的 3 至 7 天内",
+    "en": "Within the 3 to 7 days set by the policy"
+   },
+   {
+    "zh": "保单规定的 30 至 60 天内",
+    "en": "Within the 30 to 60 days set by the policy"
+   },
+   {
+    "zh": "保单到期之前的任何时间",
+    "en": "Any time before the policy expires"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "损失通知要即刻发出，完整资料则在保单规定的 14 至 30 天内提呈。",
+   "en": "Notice of loss is immediate. Full details follow within the 14 to 30 days stated in the policy."
+  },
+  "x": [
+   null,
+   {
+    "zh": "7 天是车险中没有伤残住院时的通知期限，不是交资料的期限。",
+    "en": "7 days is the motor notice limit when no one is disabled or in hospital, not the limit for details."
+   },
+   {
+    "zh": "最长是 30 天，不是从 30 天开始算。",
+    "en": "30 days is the upper limit, not the starting point."
+   },
+   {
+    "zh": "保单定下了具体天数，不能等到期才交。",
+    "en": "The policy sets a number of days. It cannot wait until expiry."
+   }
+  ]
+ },
+ {
+  "id": "ch09-005",
+  "sec": "9.2.1",
+  "pg": 58,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "阿都拉的车有综合车险，在大道上抛锚。他当天就通知了保险公司，却把车丢在路边两天，没有请人看守或拖走，结果零件被拆光。他没有做到哪一项责任？",
+   "en": "Abdullah's car has comprehensive cover and breaks down on the highway. He tells his insurer the same day, but leaves the car by the road for two days with no one watching it and no tow truck, and its parts are stripped. Which duty has he failed to carry out?"
+  },
+  "o": [
+   {
+    "zh": "把传票转交给保险公司",
+    "en": "Passing a summons to the insurer"
+   },
+   {
+    "zh": "采取合理步骤保护车辆",
+    "en": "Taking steps to protect the vehicle"
+   },
+   {
+    "zh": "在期限内通知保险公司",
+    "en": "Notifying the insurer in time"
+   },
+   {
+    "zh": "得到书面同意才承认责任",
+    "en": "Getting written consent to admit fault"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "综合车险要求投保人合理保护车辆，意外或故障后不可以弃置车辆，无人看管。",
+   "en": "Comprehensive motor cover requires reasonable steps to protect the vehicle. It must not be left unattended after an accident or breakdown."
+  },
+  "x": [
+   {
+    "zh": "这是责任险索赔的责任，题目里没有人控告他。",
+    "en": "That duty concerns liability claims, and no one is suing him here."
+   },
+   null,
+   {
+    "zh": "他当天就通知了，这一项已经做到。",
+    "en": "He gave notice the same day, so this duty was met."
+   },
+   {
+    "zh": "没有第三者向他索赔，他也没有承认过责任。",
+    "en": "No third party is claiming, and he has not admitted anything."
+   }
+  ]
+ },
+ {
+  "id": "ch09-006",
+  "sec": "9.2.1",
+  "pg": 58,
+  "kind": "not",
+  "level": 3,
+  "q": {
+   "zh": "责任险的投保人被第三方索赔。下列哪一件事**不需要**先得到保险公司书面同意？",
+   "en": "A third party claims against a liability policyholder. Which of these does **NOT** need the insurer's written consent first?"
+  },
+  "o": [
+   {
+    "zh": "把收到的传票转交保险公司",
+    "en": "Passing a summons on to the insurer"
+   },
+   {
+    "zh": "写信向对方承认责任",
+    "en": "Writing to the other side to admit liability"
+   },
+   {
+    "zh": "回复对方律师的信函",
+    "en": "Replying to the other side's lawyer"
+   },
+   {
+    "zh": "直接向法庭承认传票",
+    "en": "Acknowledging the summons to the court"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "把令状、传票和法律文件交给保险公司，是投保人本来就要履行的责任。",
+   "en": "Handing writs, summonses and legal papers to the insurer is something the policyholder is already bound to do."
+  },
+  "x": [
+   null,
+   {
+    "zh": "没有事先书面同意，不应承认任何责任。",
+    "en": "Liability must not be admitted without prior written consent."
+   },
+   {
+    "zh": "没有事先书面同意，不应回复任何信函。",
+    "en": "Letters must not be answered without prior written consent."
+   },
+   {
+    "zh": "没有事先书面同意，不应承认传票。",
+    "en": "A summons must not be acknowledged without prior written consent."
+   }
+  ]
+ },
+ {
+  "id": "ch09-007",
+  "sec": "9.2.1",
+  "pg": 58,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "代理员佩珊的客户撞到别人的车，对方要求客户当场签一张“我负全责”的字条。佩珊应该怎样建议客户？",
+   "en": "A client of Pei Shan, an agent, hits another car. The other driver wants the client to sign a note saying “I am fully liable”. What should Pei Shan advise?"
+  },
+  "o": [
+   {
+    "zh": "在字条上写明由保险公司赔偿，才签名",
+    "en": "Sign only after adding that the insurer will pay"
+   },
+   {
+    "zh": "可以口头认错，但不要签任何文件",
+    "en": "Admit fault by word of mouth, but sign nothing"
+   },
+   {
+    "zh": "先不要承认责任，马上通知保险公司",
+    "en": "Do not admit liability, and notify the insurer at once"
+   },
+   {
+    "zh": "不要签字，等收到传票才通知保险公司",
+    "en": "Sign nothing, and notify the insurer once a summons comes"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "没有保险公司事先书面同意，不应承认责任；损失通知也要即刻发出。",
+   "en": "Liability must not be admitted without the insurer's prior written consent, and notice must be given immediately."
+  },
+  "x": [
+   {
+    "zh": "加上这句话，签名还是等于承认责任，而且没有事先书面同意。",
+    "en": "Signing still admits liability, whatever is added, and there is no prior written consent."
+   },
+   {
+    "zh": "口头认错也是承认责任，同样要先得到书面同意。",
+    "en": "Admitting fault verbally is still an admission and needs prior written consent."
+   },
+   null,
+   {
+    "zh": "不签字是对的，但通知要即刻发出，不能等到传票来。",
+    "en": "Not signing is right, but notice must be immediate and cannot wait for a summons."
+   }
+  ]
+ },
+ {
+  "id": "ch09-008",
+  "sec": "9.2.2",
+  "pg": 59,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "关于保险索赔登记册，下列哪一项说法**不正确**？",
+   "en": "Which statement about the claims register is **NOT** correct?"
+  },
+  "o": [
+   {
+    "zh": "接到索赔通知后要立即登记",
+    "en": "Claims are entered as soon as they are notified"
+   },
+   {
+    "zh": "还没有解决的索赔不可以删除",
+    "en": "Outstanding claims may not be removed"
+   },
+   {
+    "zh": "登记后 7 天内要通知索赔人已经收到",
+    "en": "The claimant is sent an acknowledgement within 7 days of entry"
+   },
+   {
+    "zh": "只可以保存在电脑数据库里",
+    "en": "It may be kept only in a computer database"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "索赔记录可以用任何形式储存：电脑、人工，或两者同用。",
+   "en": "Claim records may take any form: electronic, manual or both."
+  },
+  "x": [
+   {
+    "zh": "说法正确：每家保险公司都要即刻更新登记册。",
+    "en": "This is correct. Every insurer must update its register straight away."
+   },
+   {
+    "zh": "说法正确：只要索赔还没有解决，就要保留在记录中。",
+    "en": "This is correct. A claim stays on record until it is settled."
+   },
+   {
+    "zh": "说法正确：索赔记录在案后，公司要在 7 天内发出收悉通知书。",
+    "en": "This is correct. Once a claim is on record, the insurer acknowledges it within 7 days."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-009",
+  "sec": "9.2.4",
+  "pg": 59,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "在马来西亚，保险理赔员必须符合什么条件，才可以开展理赔业务？",
+   "en": "What must a loss adjuster do before practising in Malaysia?"
+  },
+  "o": [
+   {
+    "zh": "已经注册",
+    "en": "Be registered"
+   },
+   {
+    "zh": "受雇于投保人",
+    "en": "Be employed by the policyholder"
+   },
+   {
+    "zh": "持有代理员合约",
+    "en": "Hold an agency contract"
+   },
+   {
+    "zh": "由法庭委任",
+    "en": "Be appointed by a court"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "理赔员是由保险公司委任的独立专业人士，必须注册才能执业。",
+   "en": "An adjuster is an independent professional appointed by the insurer, and must be registered to practise."
+  },
+  "x": [
+   null,
+   {
+    "zh": "理赔员由保险公司委任，不是投保人的雇员。",
+    "en": "The insurer appoints the adjuster. The adjuster is not the policyholder's employee."
+   },
+   {
+    "zh": "代理员负责销售，与理赔员是两种身份。",
+    "en": "Agents sell insurance. An adjuster is a different role."
+   },
+   {
+    "zh": "委任的是保险公司，不是法庭。",
+    "en": "The insurer makes the appointment, not a court."
+   }
+  ]
+ },
+ {
+  "id": "ch09-010",
+  "sec": "9.2.4",
+  "pg": 59,
+  "kind": "roman",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "下列哪些属于理赔员的职责？",
+   "en": "Which of these are duties of a loss adjuster?"
+  },
+  "st": [
+   {
+    "zh": "鉴定可以向疏忽第三方追讨的代位求偿权利",
+    "en": "Identifying subrogation rights against a negligent third party"
+   },
+   {
+    "zh": "替投保人缴付更新保费",
+    "en": "Paying the renewal premium for the policyholder"
+   },
+   {
+    "zh": "计算其他保险公司应分摊的比例",
+    "en": "Working out the share due from other insurers"
+   },
+   {
+    "zh": "协助投保人提供损失的详情",
+    "en": "Helping the policyholder give details of the loss"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "理赔员要查清损失、找出追偿机会并算出分摊比例。缴付保费是投保人自己的责任。",
+   "en": "The adjuster looks into the loss, finds chances of recovery and works out contribution. Paying the premium is the policyholder's own duty."
+  },
+  "x": [
+   {
+    "zh": "漏了 IV：协助提供损失详情也是职责。",
+    "en": "This misses IV. Helping with details of the loss is also a duty."
+   },
+   null,
+   {
+    "zh": "II 不是理赔员的工作，而且漏了 I。",
+    "en": "II is not the adjuster's job, and I is missing."
+   },
+   {
+    "zh": "II 不是理赔员的工作。",
+    "en": "II is not the adjuster's job."
+   }
+  ]
+ },
+ {
+  "id": "ch09-011",
+  "sec": "9.2.4",
+  "pg": 59,
+  "kind": "not",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "下列哪一项**不是**书中列出的理赔员职责？",
+   "en": "Which of these is **NOT** a duty of the adjuster listed in the book?"
+  },
+  "o": [
+   {
+    "zh": "建议改善风险的措施",
+    "en": "Suggesting ways to improve the risk"
+   },
+   {
+    "zh": "需要出庭时协助追查证人",
+    "en": "Helping trace witnesses if the case goes to court"
+   },
+   {
+    "zh": "即时协助，避免损失加重",
+    "en": "Giving prompt help to stop the loss growing"
+   },
+   {
+    "zh": "决定保单来年的保费率",
+    "en": "Setting next year's premium rate"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "保费率由承保方面决定。理赔员只处理损失的原因、金额和相关协助。",
+   "en": "Rates are an underwriting decision. The adjuster deals with the cause and amount of the loss and gives related help."
+  },
+  "x": [
+   {
+    "zh": "这是职责：向保险公司提出建议，避免同类损失再发生。",
+    "en": "This is a duty: advising the insurer how to avoid similar losses."
+   },
+   {
+    "zh": "这是职责：必须出庭时，协助追查证人。",
+    "en": "This is a duty when a court appearance is needed."
+   },
+   {
+    "zh": "这是职责：维护投保人的利益，降低进一步的损失。",
+    "en": "This is a duty: protecting the policyholder's interests and limiting further loss."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-012",
+  "sec": "9.3",
+  "pg": 60,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "索赔人填写的初期索赔表格，主要用来做什么？",
+   "en": "What is the initial claim form mainly for?"
+  },
+  "o": [
+   {
+    "zh": "证明保险公司接受责任",
+    "en": "Proving that the insurer accepts liability"
+   },
+   {
+    "zh": "定出最后的赔款数额",
+    "en": "Fixing the final claim amount"
+   },
+   {
+    "zh": "收集有关索赔的基本资料",
+    "en": "Collecting basic information about the claim"
+   },
+   {
+    "zh": "代替警方报告等支持文件",
+    "en": "Replacing documents such as the police report"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "表格先收集基本资料，表格上的声明再由支持文件证明。",
+   "en": "The form collects the basics. Supporting documents then back up what it says."
+  },
+  "x": [
+   {
+    "zh": "填表时索赔还没有核实，保险公司没有接受任何责任。",
+    "en": "The claim has not been verified at this stage, so nothing has been accepted."
+   },
+   {
+    "zh": "金额要经过调查才能确定。",
+    "en": "The amount is fixed only after investigation."
+   },
+   null,
+   {
+    "zh": "索赔人仍要提供支持文件来证明表格的内容。",
+    "en": "The claimant must still supply documents to support the form."
+   }
+  ]
+ },
+ {
+  "id": "ch09-013",
+  "sec": "9.3",
+  "pg": 60,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "林先生在工地意外身亡，家属就他的个人意外保单提出死亡索赔。除了死亡证书和警方报告，书中还列出哪一组文件？",
+   "en": "Mr Lim dies in an accident at a building site and his family makes a death claim under his personal accident policy. Besides the death certificate and police report, which documents does the book list?"
+  },
+  "o": [
+   {
+    "zh": "消防局报告、照片和技师报告",
+    "en": "Fire brigade report, photos and technician's report"
+   },
+   {
+    "zh": "验尸报告、埋葬证书和受雇书",
+    "en": "Post-mortem report, burial certificate and letter of employment"
+   },
+   {
+    "zh": "注册卡、路税和驾照的副本",
+    "en": "Copies of the registration card, road tax and driver's licence"
+   },
+   {
+    "zh": "购物单、修理账单和销售记录",
+    "en": "Purchase bills, repair bills and sales records"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "个人意外死亡索赔要五种文件：验尸报告、死亡证书、埋葬证书、警方报告和受雇书。",
+   "en": "A personal accident death claim needs five documents: post-mortem report, death certificate, burial certificate, police report and letter of employment."
+  },
+  "x": [
+   {
+    "zh": "这些是火险索赔的文件。",
+    "en": "These support a fire claim."
+   },
+   null,
+   {
+    "zh": "这些是车辆本身损坏索赔的文件。",
+    "en": "These support a claim for damage to one's own vehicle."
+   },
+   {
+    "zh": "这些用来证明财物损失，属于火险和盗窃保险。",
+    "en": "These prove property losses, for fire and theft claims."
+   }
+  ]
+ },
+ {
+  "id": "ch09-014",
+  "sec": "9.3",
+  "pg": 60,
+  "kind": "not",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "投保人为自己车辆的损坏提出索赔。下列哪一项**不是**书中为这类索赔列出的文件？",
+   "en": "A policyholder claims for damage to their own vehicle. Which document does the book **NOT** list for this claim?"
+  },
+  "o": [
+   {
+    "zh": "警方报告",
+    "en": "Police report"
+   },
+   {
+    "zh": "车辆注册卡的核实副本",
+    "en": "Certified copy of the registration card"
+   },
+   {
+    "zh": "司机身份证的核实副本",
+    "en": "Certified copy of the driver's identity card"
+   },
+   {
+    "zh": "消防局报告",
+    "en": "Fire brigade report"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "消防局报告只列在火险之下，而且只在损失庞大时才需要。",
+   "en": "A fire brigade report is listed only under fire insurance, and only for a large loss."
+  },
+  "x": [
+   {
+    "zh": "车辆本身损坏索赔需要警方报告。",
+    "en": "A police report is needed for own damage to a vehicle."
+   },
+   {
+    "zh": "需要注册卡和路税的核实副本。",
+    "en": "Certified copies of the registration card and road tax are needed."
+   },
+   {
+    "zh": "需要司机驾照和身份证的核实副本。",
+    "en": "Certified copies of the driver's licence and identity card are needed."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-015",
+  "sec": "9.3",
+  "pg": 60,
+  "kind": "roman",
+  "level": 3,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "怡保一间货仓失火，损失高达 RM3,000,000。这宗火险索赔要准备下列哪些文件？",
+   "en": "A warehouse in Ipoh burns and the loss reaches RM3,000,000. Which of these does this fire claim need?"
+  },
+  "st": [
+   {
+    "zh": "受雇书",
+    "en": "Letter of employment"
+   },
+   {
+    "zh": "照片",
+    "en": "Photos"
+   },
+   {
+    "zh": "警方报告",
+    "en": "Police report"
+   },
+   {
+    "zh": "消防局报告",
+    "en": "Fire brigade report"
+   }
+  ],
+  "o": [
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "II 和 IV",
+    "en": "II and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "火险索赔要照片；损失庞大时，还要警方报告和消防局报告。受雇书属于个人意外死亡索赔。",
+   "en": "A fire claim needs photos, and for a large loss also police and fire brigade reports. A letter of employment belongs to a personal accident death claim."
+  },
+  "x": [
+   null,
+   {
+    "zh": "I 不属于火险，而且漏了 IV。",
+    "en": "I does not belong to fire insurance, and IV is missing."
+   },
+   {
+    "zh": "漏了 III：损失庞大时也要警方报告。",
+    "en": "This misses III. A large loss also needs a police report."
+   },
+   {
+    "zh": "I 是个人意外死亡索赔的文件。",
+    "en": "I is for a personal accident death claim."
+   }
+  ]
+ },
+ {
+  "id": "ch09-016",
+  "sec": "9.4",
+  "pg": 60,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "普通保险契约大多补偿实际损失。哪一种却支付固定的赔偿额？",
+   "en": "Most general insurance contracts make good the actual loss. Which one pays a fixed sum instead?"
+  },
+  "o": [
+   {
+    "zh": "火灾保险",
+    "en": "Fire insurance"
+   },
+   {
+    "zh": "盗窃保险",
+    "en": "Theft insurance"
+   },
+   {
+    "zh": "个人意外保险",
+    "en": "Personal accident insurance"
+   },
+   {
+    "zh": "综合车辆保险",
+    "en": "Comprehensive motor insurance"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "个人意外保险是补偿原则的例外，按约定支付固定数额。",
+   "en": "Personal accident is the exception to indemnity and pays an agreed fixed sum."
+  },
+  "x": [
+   {
+    "zh": "火险按实际损失补偿。",
+    "en": "Fire insurance pays according to the actual loss."
+   },
+   {
+    "zh": "盗窃保险按实际损失补偿。",
+    "en": "Theft insurance pays according to the actual loss."
+   },
+   null,
+   {
+    "zh": "综合车险按车辆的实际损失补偿。",
+    "en": "Comprehensive motor pays according to the actual loss to the vehicle."
+   }
+  ]
+ },
+ {
+  "id": "ch09-017",
+  "sec": "9.4",
+  "pg": 60,
+  "kind": "not",
+  "level": 1,
+  "q": {
+   "zh": "下列哪一项**不是**书中列出的索赔清算方式？",
+   "en": "Which of these is **NOT** a way of settling a claim listed in the book?"
+  },
+  "o": [
+   {
+    "zh": "更换受损物品",
+    "en": "Replacing the damaged item"
+   },
+   {
+    "zh": "免收来年保费",
+    "en": "Waiving next year's premium"
+   },
+   {
+    "zh": "支付现金赔偿",
+    "en": "Paying cash"
+   },
+   {
+    "zh": "修理受损物品",
+    "en": "Repairing the damaged item"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "书中的方式是现金、修理、更换和重置，没有用保费来抵赔款。",
+   "en": "The book lists cash, repair, replacement and reinstatement. Waiving premium is not one of them."
+  },
+  "x": [
+   {
+    "zh": "更换是四种方式之一。",
+    "en": "Replacement is one of the four ways."
+   },
+   null,
+   {
+    "zh": "现金赔偿是四种方式之一。",
+    "en": "Cash is one of the four ways."
+   },
+   {
+    "zh": "修理是四种方式之一。",
+    "en": "Repair is one of the four ways."
+   }
+  ]
+ },
+ {
+  "id": "ch09-018",
+  "sec": "9.4",
+  "pg": 60,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "为什么保险公司必须为责任险索赔保留足够的储备金？",
+   "en": "Why must an insurer hold enough reserves for liability claims?"
+  },
+  "o": [
+   {
+    "zh": "责任险的赔款不能向再保险公司追回",
+    "en": "Its payments cannot be recovered from reinsurers"
+   },
+   {
+    "zh": "责任险索赔必须在 7 天内付清",
+    "en": "Liability claims must be paid within 7 days"
+   },
+   {
+    "zh": "法院规定储备金要等于已收的保费",
+    "en": "Courts require reserves equal to the premiums"
+   },
+   {
+    "zh": "官司可能拖很久，还要顾及通货膨胀",
+    "en": "Cases can drag on, and inflation adds to the cost"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "索赔陷入漫长的法律程序时，要很久才解决，未偿索赔还要按通货膨胀调整。",
+   "en": "A claim caught in long legal proceedings takes time to settle, and outstanding claims are adjusted for inflation."
+  },
+  "x": [
+   {
+    "zh": "有再保险时，保险公司可以向再保险公司追回它分担的部分。",
+    "en": "With reinsurance, the insurer can recover the share the reinsurer bears."
+   },
+   {
+    "zh": "责任险索赔往往很久才能解决，没有这个规定。",
+    "en": "There is no such rule. Liability claims often take a long time."
+   },
+   {
+    "zh": "书中没有这样的规定。储备金是为了支付未来的索赔。",
+    "en": "The book has no such rule. Reserves are there to pay future claims."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-019",
+  "sec": "9.4",
+  "pg": 61,
+  "kind": "roman",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "下列哪些情况，保险公司可以拒绝承担责任？",
+   "en": "In which of these situations may an insurer refuse liability?"
+  },
+  "st": [
+   {
+    "zh": "损失不是由受保风险造成",
+    "en": "The loss was not caused by an insured peril"
+   },
+   {
+    "zh": "保单因违反基本条款而无效",
+    "en": "The policy is void for breach of a fundamental condition"
+   },
+   {
+    "zh": "索赔金额高过投保人已付的保费",
+    "en": "The claim is larger than the premium the policyholder has paid"
+   },
+   {
+    "zh": "投保人隐瞒了自己知道的重要事实",
+    "en": "The policyholder hid a material fact they knew about"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "I、II、IV 都是书中列出的理由。保费只是转移风险的代价，赔款高过保费很正常。",
+   "en": "I, II and IV are all grounds in the book. A premium is only the price of transferring risk, so a claim larger than the premium is normal."
+  },
+  "x": [
+   null,
+   {
+    "zh": "漏了 IV：没有透露重要事实也是理由。",
+    "en": "This misses IV. Non-disclosure of a material fact is also a ground."
+   },
+   {
+    "zh": "III 不是理由，而且漏了 I。",
+    "en": "III is not a ground, and I is missing."
+   },
+   {
+    "zh": "III 不是理由。",
+    "en": "III is not a ground."
+   }
+  ]
+ },
+ {
+  "id": "ch09-020",
+  "sec": "9.4",
+  "pg": 61,
+  "kind": "case",
+  "level": 3,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "志强为店铺投保火险。要保书问有没有存放易燃品，他明知店里有大量汽油，却没有说明。店铺后来失火，火势因汽油蔓延。保险公司最适合用哪一个理由拒绝承担责任？",
+   "en": "Chee Keong insures his shop against fire. The proposal form asks about flammable goods. He knows there is a lot of petrol inside but does not say so. A fire breaks out and the petrol spreads it. Which ground best supports the insurer in refusing liability?"
+  },
+  "o": [
+   {
+    "zh": "损失不是火灾造成的",
+    "en": "The loss was not caused by fire"
+   },
+   {
+    "zh": "投保额低于店铺的价值",
+    "en": "The sum insured was below the shop's value"
+   },
+   {
+    "zh": "没有透露重要事实",
+    "en": "A material fact was not disclosed"
+   },
+   {
+    "zh": "投保人没有保险利益",
+    "en": "The policyholder had no insurable interest"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "存放大量汽油会影响保险公司的决定，他知道却没有说，就是没有透露重要事实。",
+   "en": "A large store of petrol would affect the insurer's decision. He knew and did not say, which is non-disclosure of a material fact."
+  },
+  "x": [
+   {
+    "zh": "损失正是火灾造成的，火灾是受保风险。",
+    "en": "Fire did cause the loss, and fire is the insured peril."
+   },
+   {
+    "zh": "保额不足只会按比例减少赔款，题目也没有提到。",
+    "en": "Under-insurance only reduces the payment in proportion, and the facts do not mention it."
+   },
+   null,
+   {
+    "zh": "店铺是他自己的，他有保险利益。",
+    "en": "It is his own shop, so he has an insurable interest."
+   }
+  ]
+ },
+ {
+  "id": "ch09-021",
+  "sec": "9.4",
+  "pg": 61,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "保险公司拒绝承担责任时，必须告诉保单持有人什么？",
+   "en": "What must an insurer tell the policyholder when it refuses liability?"
+  },
+  "o": [
+   {
+    "zh": "拒绝的理由和理赔员的完整报告",
+    "en": "The reasons and the adjuster's full report"
+   },
+   {
+    "zh": "拒绝的理由和上诉途径",
+    "en": "The reasons and how to appeal"
+   },
+   {
+    "zh": "只需说明索赔已经被拒绝",
+    "en": "Only that the claim is refused"
+   },
+   {
+    "zh": "上诉途径，但不必说明理由",
+    "en": "How to appeal, but not the reasons"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保险公司要给正当理由，并说明其他上诉途径和 OFS 的资料。",
+   "en": "The insurer must give valid reasons, advice on other ways to appeal, and information about the OFS."
+  },
+  "x": [
+   {
+    "zh": "理由要说明，但书中没有要求交出理赔员的报告。",
+    "en": "Reasons are required, but the book does not ask for the adjuster's report."
+   },
+   null,
+   {
+    "zh": "只说结果不够，还要有正当理由和上诉途径。",
+    "en": "The result alone is not enough. Valid reasons and ways to appeal are needed too."
+   },
+   {
+    "zh": "拒绝承担责任，一定要有正当理由。",
+    "en": "Valid reasons must always be given for refusing liability."
+   }
+  ]
+ },
+ {
+  "id": "ch09-022",
+  "sec": "9.5",
+  "pg": 61,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "保险公司在什么时候，才对受损财产的残值享有权益？",
+   "en": "When does an insurer gain an interest in the salvage of damaged property?"
+  },
+  "o": [
+   {
+    "zh": "收到投保人的损失通知之后",
+    "en": "After receiving notice of the loss"
+   },
+   {
+    "zh": "委任理赔员展开调查之后",
+    "en": "After appointing an adjuster to investigate"
+   },
+   {
+    "zh": "投保人缴付更新保费之后",
+    "en": "After the policyholder pays the renewal premium"
+   },
+   {
+    "zh": "向投保人支付全损赔款之后",
+    "en": "After paying the policyholder for a total loss"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "支付全损赔款之后，保险公司对受损财产的剩余价值享有公平权益。",
+   "en": "Once it has paid for a total loss, the insurer has an equitable interest in the remaining value of the property."
+  },
+  "x": [
+   {
+    "zh": "只收到通知，还没有赔偿，财产仍属于投保人。",
+    "en": "Notice alone is not payment. The property still belongs to the policyholder."
+   },
+   {
+    "zh": "调查阶段还没有赔偿，没有残值权。",
+    "en": "Nothing has been paid during the investigation, so there is no salvage right."
+   },
+   {
+    "zh": "残值权来自赔偿全损，与更新保费无关。",
+    "en": "Salvage rights come from paying a total loss, not from a renewal premium."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-023",
+  "sec": "9.5",
+  "pg": 61,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "装修工人疏忽，引起火灾，烧坏黄女士的公寓。火险公司赔了她 RM60,000，然后向装修公司追讨这笔钱。火险公司行使的是什么权利？",
+   "en": "Careless renovation workers start a fire that damages Madam Wong's apartment. Her fire insurer pays her RM60,000, then claims the money from the renovation company. Which right is the insurer using?"
+  },
+  "o": [
+   {
+    "zh": "代位求偿权利",
+    "en": "Subrogation"
+   },
+   {
+    "zh": "分摊权利",
+    "en": "Contribution"
+   },
+   {
+    "zh": "残值权",
+    "en": "Salvage"
+   },
+   {
+    "zh": "保险利益",
+    "en": "Insurable interest"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "保险公司先赔投保人，再向造成损失的第三者追讨，就是代位求偿。",
+   "en": "The insurer pays the policyholder first, then recovers from the third party who caused the loss. That is subrogation."
+  },
+  "x": [
+   null,
+   {
+    "zh": "分摊是向其他保险公司追讨，装修公司不是保险公司。",
+    "en": "Contribution is claimed from other insurers. The renovation company is not one."
+   },
+   {
+    "zh": "残值是受损财产剩下的价值，要付了全损赔款才有。",
+    "en": "Salvage is what the damaged property is still worth, after a total loss payment."
+   },
+   {
+    "zh": "保险利益是投保的条件，不是追讨的权利。",
+    "en": "Insurable interest is needed to take out insurance. It is not a right of recovery."
+   }
+  ]
+ },
+ {
+  "id": "ch09-024",
+  "sec": "9.5",
+  "pg": 61,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "清算索赔后，保险公司可能向下列哪些对象追偿？",
+   "en": "After settling a claim, from which of these may the insurer seek recovery?"
+  },
+  "st": [
+   {
+    "zh": "共同保险公司",
+    "en": "A co-insurer"
+   },
+   {
+    "zh": "再保险公司",
+    "en": "A reinsurer"
+   },
+   {
+    "zh": "凭分摊权利，向其他保险公司",
+    "en": "Other insurers, under the right of contribution"
+   },
+   {
+    "zh": "凭代位求偿权利，向造成损失的第三者",
+    "en": "The third party who caused the loss, under subrogation"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "III 和 IV",
+    "en": "III and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "追偿对象是共同保险公司、再保险公司、其他保险公司（分摊）和造成损失的第三者（代位求偿）。",
+   "en": "Recovery may come from co-insurers, reinsurers, other insurers (contribution) and the third party who caused the loss (subrogation)."
+  },
+  "x": [
+   {
+    "zh": "漏了 III 和 IV。",
+    "en": "This misses III and IV."
+   },
+   {
+    "zh": "漏了 I 和 II。",
+    "en": "This misses I and II."
+   },
+   {
+    "zh": "漏了 IV：有代位求偿权利时，可以向造成损失的第三者追偿。",
+    "en": "This misses IV. Under subrogation the insurer may recover from the third party who caused the loss."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-025",
+  "sec": "9.5",
+  "pg": 61,
+  "kind": "calc",
+  "level": 3,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "一批机器全损，保险公司赔了 RM200,000，其中再保险公司分担 60%。残骸其后卖得 RM30,000，按相同比例分享。再保险公司可以分得多少？",
+   "en": "Some machinery is a total loss. The insurer pays RM200,000, of which the reinsurer bears 60%. The wreck later sells for RM30,000, shared in the same proportion. How much does the reinsurer receive?"
+  },
+  "o": [
+   {
+    "zh": "RM12,000",
+    "en": "RM12,000"
+   },
+   {
+    "zh": "RM18,000",
+    "en": "RM18,000"
+   },
+   {
+    "zh": "RM30,000",
+    "en": "RM30,000"
+   },
+   {
+    "zh": "RM120,000",
+    "en": "RM120,000"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "再保险公司分担了 60% 赔款，就享有 60% 残值：RM30,000 x 60% = RM18,000。",
+   "en": "The reinsurer bore 60% of the claim, so it gets 60% of the salvage: RM30,000 x 60% = RM18,000."
+  },
+  "x": [
+   {
+    "zh": "RM12,000 是保险公司自己留下的 40%。",
+    "en": "RM12,000 is the 40% the insurer keeps."
+   },
+   null,
+   {
+    "zh": "RM30,000 是全部残值，要与保险公司分享。",
+    "en": "RM30,000 is the whole salvage, which has to be shared."
+   },
+   {
+    "zh": "RM120,000 是再保险公司分担的赔款，不是分得的残值。",
+    "en": "RM120,000 is the reinsurer's share of the claim, not of the salvage."
+   }
+  ]
+ },
+ {
+  "id": "ch09-026",
+  "sec": "9.6",
+  "pg": 61,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "在哪一种情况下，平均条款会减少投保人的赔款？",
+   "en": "In which situation does the average condition cut the policyholder's payment?"
+  },
+  "o": [
+   {
+    "zh": "投保额低于财产价值，发生部分损失",
+    "en": "Sum insured below the value, with a partial loss"
+   },
+   {
+    "zh": "投保额等于财产价值，发生部分损失",
+    "en": "Sum insured equal to the value, with a partial loss"
+   },
+   {
+    "zh": "投保额高于财产价值，发生部分损失",
+    "en": "Sum insured above the value, with a partial loss"
+   },
+   {
+    "zh": "以约定价值投保，发生部分损失",
+    "en": "Insured on an agreed value basis, with a partial loss"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "平均条款针对不足额投保的部分损失，按投保额占财产价值的比例赔偿。",
+   "en": "Average deals with partial losses on under-insured property. It pays in the proportion the sum insured bears to the value."
+  },
+  "x": [
+   null,
+   {
+    "zh": "投保额足够，比例是 100%，不会减少。",
+    "en": "The cover is enough, so the proportion is 100% and nothing is cut."
+   },
+   {
+    "zh": "投保额超过价值，没有保额不足的问题。",
+    "en": "The sum insured is above the value, so there is no under-insurance."
+   },
+   {
+    "zh": "约定价值保单是例外，没有按比例分摊的平均条款。",
+    "en": "Agreed value policies are the exception. They carry no average condition."
+   }
+  ]
+ },
+ {
+  "id": "ch09-027",
+  "sec": "9.6",
+  "pg": 61,
+  "kind": "calc",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "一间店铺的存货在损失发生时值 RM500,000，火险投保额是 RM400,000。火灾烧掉 RM150,000 的存货，保单有平均条款。保险公司应付多少？",
+   "en": "A shop's stock is worth RM500,000 at the time of the loss and is insured against fire for RM400,000. A fire destroys RM150,000 of it. The policy has an average condition. How much is payable?"
+  },
+  "o": [
+   {
+    "zh": "RM150,000",
+    "en": "RM150,000"
+   },
+   {
+    "zh": "RM100,000",
+    "en": "RM100,000"
+   },
+   {
+    "zh": "RM187,500",
+    "en": "RM187,500"
+   },
+   {
+    "zh": "RM120,000",
+    "en": "RM120,000"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "应付赔款 = RM400,000 ÷ RM500,000 x RM150,000 = RM120,000。",
+   "en": "Payable = RM400,000 ÷ RM500,000 x RM150,000 = RM120,000."
+  },
+  "x": [
+   {
+    "zh": "这是全部损失，没有按保额不足的比例减少。",
+    "en": "This is the whole loss, with no reduction for under-insurance."
+   },
+   {
+    "zh": "这是财产价值与投保额的差额，不是赔款。",
+    "en": "This is the gap between value and sum insured, not the payment."
+   },
+   {
+    "zh": "分子和分母对调了，赔款不可能高过损失。",
+    "en": "The fraction is upside down. A payment cannot exceed the loss."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-028",
+  "sec": "9.6",
+  "pg": 61,
+  "kind": "calc",
+  "level": 3,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "陈家的房屋和火险投保额原本都是 RM600,000。增建后房屋价值升到 RM750,000，投保额没有更新。其后失火，损失 RM50,000，保单有平均条款。屋主要自己承担多少？",
+   "en": "The Tan family's house and its fire cover were both RM600,000. An extension raised the value to RM750,000 but the sum insured was never updated. A fire then causes a loss of RM50,000 and the policy has an average condition. How much must the owner bear?"
+  },
+  "o": [
+   {
+    "zh": "RM40,000",
+    "en": "RM40,000"
+   },
+   {
+    "zh": "RM50,000",
+    "en": "RM50,000"
+   },
+   {
+    "zh": "RM10,000",
+    "en": "RM10,000"
+   },
+   {
+    "zh": "RM150,000",
+    "en": "RM150,000"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "赔款是 RM600,000 ÷ RM750,000 x RM50,000 = RM40,000，屋主自己承担 RM50,000 - RM40,000 = RM10,000。",
+   "en": "The payment is RM600,000 ÷ RM750,000 x RM50,000 = RM40,000, so the owner bears RM50,000 - RM40,000 = RM10,000."
+  },
+  "x": [
+   {
+    "zh": "RM40,000 是保险公司的赔款，题目问的是屋主承担的部分。",
+    "en": "RM40,000 is what the insurer pays. The question asks what the owner bears."
+   },
+   {
+    "zh": "平均条款只减少赔款，不会全部不赔。",
+    "en": "Average reduces the payment. It does not wipe it out."
+   },
+   null,
+   {
+    "zh": "RM150,000 是房屋增加的价值，不是要承担的损失。",
+    "en": "RM150,000 is the rise in value, not the loss to be borne."
+   }
+  ]
+ },
+ {
+  "id": "ch09-029",
+  "sec": "9.6",
+  "pg": 61,
+  "kind": "calc",
+  "level": 3,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "一间店铺在失火时值 RM400,000，火险投保额是 RM450,000。火灾损失 RM60,000，保单有平均条款，没有自赔额。应付赔款是多少？",
+   "en": "A shop is worth RM400,000 when it catches fire and is insured for RM450,000. The fire loss is RM60,000. The policy has an average condition and no excess. How much is payable?"
+  },
+  "o": [
+   {
+    "zh": "RM67,500",
+    "en": "RM67,500"
+   },
+   {
+    "zh": "RM60,000",
+    "en": "RM60,000"
+   },
+   {
+    "zh": "RM53,333",
+    "en": "RM53,333"
+   },
+   {
+    "zh": "RM50,000",
+    "en": "RM50,000"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "投保额高于财产价值，没有保额不足，所以不用平均法，按实际损失赔 RM60,000。",
+   "en": "The sum insured is above the value, so there is no under-insurance and no average. The actual loss of RM60,000 is paid."
+  },
+  "x": [
+   {
+    "zh": "硬套公式会得到这个数，但补偿不可以超过实际损失。",
+    "en": "Forcing the formula gives this figure, but indemnity cannot exceed the actual loss."
+   },
+   null,
+   {
+    "zh": "这是把分子和分母对调的结果；投保额足够，不必打折。",
+    "en": "This comes from turning the fraction upside down. The cover is enough, so nothing is cut."
+   },
+   {
+    "zh": "这是投保额与价值的差额，不是赔款。",
+    "en": "This is the gap between sum insured and value, not the payment."
+   }
+  ]
+ },
+ {
+  "id": "ch09-030",
+  "sec": "9.6",
+  "pg": 61,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "为了避免部分损失时赔款被减少，投保人应该做哪些事？",
+   "en": "To avoid a reduced payment on a partial loss, what should a policyholder do?"
+  },
+  "st": [
+   {
+    "zh": "更新保单时检讨投保额",
+    "en": "Review the sum insured at renewal"
+   },
+   {
+    "zh": "增建或改良后提高投保额",
+    "en": "Raise the sum insured after extensions or improvements"
+   },
+   {
+    "zh": "参考通货膨胀和生活费用指数",
+    "en": "Take inflation and the cost of living index into account"
+   },
+   {
+    "zh": "一直保持买入财产时的投保额",
+    "en": "Keep the sum insured at the figure used when the property was bought"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "投保额要跟得上现有的市场价值或重置价值，所以要定期检讨，并反映增建和通货膨胀。",
+   "en": "The sum insured must keep up with current market or reinstatement value, so it needs regular review for improvements and inflation."
+  },
+  "x": [
+   {
+    "zh": "漏了 III：通货膨胀也会令投保额不足。",
+    "en": "This misses III. Inflation also leaves cover too low."
+   },
+   {
+    "zh": "漏了 II：增建会提高财产价值。",
+    "en": "This misses II. Extensions raise the value of the property."
+   },
+   {
+    "zh": "IV 会令投保额越来越不足，而且漏了 I。",
+    "en": "IV leaves the cover further and further behind, and I is missing."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-031",
+  "sec": "9.7",
+  "pg": 61,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "车辆承保局（MIB）主要为谁提供赔偿？",
+   "en": "Whom does the Motor Insurers' Bureau (MIB) mainly compensate?"
+  },
+  "o": [
+   {
+    "zh": "被无受保司机撞伤的第三者",
+    "en": "Third parties injured by an uninsured driver"
+   },
+   {
+    "zh": "车辆被盗的综合车险投保人",
+    "en": "Comprehensive policyholders whose cars are stolen"
+   },
+   {
+    "zh": "倒闭保险公司的保单持有人",
+    "en": "Policyholders of an insurer that has failed"
+   },
+   {
+    "zh": "没有买保险而自己受伤的司机",
+    "en": "Uninsured drivers who injure themselves"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "司机没有有效保险，受害者就得不到保险赔偿，MIB 为这些第三者受害者填补空缺。",
+   "en": "When a driver has no valid insurance, the victim gets no insurance payment. MIB fills that gap for third-party victims."
+  },
+  "x": [
+   null,
+   {
+    "zh": "车辆被盗由投保人自己的综合车险赔偿。",
+    "en": "Theft of the car is paid by the policyholder's own comprehensive policy."
+   },
+   {
+    "zh": "MIB 只处理公路意外的受害者，不处理保险公司倒闭。",
+    "en": "MIB deals with road accident victims, not failed insurers."
+   },
+   {
+    "zh": "MIB 保障的是第三者受害者，不是违法不买保险的司机本人。",
+    "en": "MIB protects third-party victims, not the driver who failed to insure."
+   }
+  ],
+  "past": [
+   "C1",
+   "S3",
+   "C2"
+  ]
+ },
+ {
+  "id": "ch09-032",
+  "sec": "9.7",
+  "pg": 62,
+  "kind": "not",
+  "level": 2,
+  "q": {
+   "zh": "关于车辆承保局（MIB），下列哪一项说法**不正确**？",
+   "en": "Which statement about the Motor Insurers' Bureau (MIB) is **NOT** correct?"
+  },
+  "o": [
+   {
+    "zh": "它是一家保证有限责任公司",
+    "en": "It is a company limited by guarantee"
+   },
+   {
+    "zh": "它的会员是普通保险公司",
+    "en": "Its members are general insurers"
+   },
+   {
+    "zh": "它持有资产来应付潜在负债",
+    "en": "It holds assets to meet its potential liabilities"
+   },
+   {
+    "zh": "替代协议涵盖沙巴和砂拉越",
+    "en": "The replacement agreement covers Sabah and Sarawak"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "MIB 没有资产来应付潜在负债，要靠会员公司在有需要时保证付款。",
+   "en": "MIB has no assets against its potential liabilities. Its members must guarantee payment when needed."
+  },
+  "x": [
+   {
+    "zh": "说法正确：这是它的公司形式。",
+    "en": "This is correct. That is the form of company it takes."
+   },
+   {
+    "zh": "说法正确：会员就是普通保险公司，由它们保证支付负债。",
+    "en": "This is correct. The general insurers are its members and guarantee its liabilities."
+   },
+   null,
+   {
+    "zh": "说法正确：1992 年起的替代协议涵盖沙巴和砂拉越。",
+    "en": "This is correct. The agreement in force from 1992 covers Sabah and Sarawak."
+   }
+  ]
+ },
+ {
+  "id": "ch09-033",
+  "sec": "9.7",
+  "pg": 62,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "关丹一名骑士被撞死，肇事司机逃走，一直找不到。骑士的家属可以从 MIB 得到什么？",
+   "en": "A motorcyclist is killed in Kuantan. The driver flees and is never found. What may the family get from MIB?"
+  },
+  "o": [
+   {
+    "zh": "按特定条款必定获得的全额赔偿",
+    "en": "Full compensation, guaranteed by a specific clause"
+   },
+   {
+    "zh": "由 MIB 自行决定的抚恤金",
+    "en": "A compassionate payment at MIB's discretion"
+   },
+   {
+    "zh": "没有，撞后逃完全排除在外",
+    "en": "Nothing, as hit and run is wholly excluded"
+   },
+   {
+    "zh": "只有电单车的修理费",
+    "en": "Only the cost of repairing the motorcycle"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "协议没有为撞后逃设特定条款，但 MIB 可以自行决定给死伤者或家属抚恤金。",
+   "en": "The agreement has no specific clause for hit and run, but MIB may choose to make a compassionate payment to those hurt or to the family."
+  },
+  "x": [
+   {
+    "zh": "书中说明没有这样的特定条款，所以不是必定获得。",
+    "en": "The book says there is no such specific clause, so nothing is guaranteed."
+   },
+   null,
+   {
+    "zh": "没有特定条款不等于排除，MIB 仍可自行决定。",
+    "en": "Having no specific clause does not mean exclusion. MIB can still decide to pay."
+   },
+   {
+    "zh": "抚恤金针对死亡或受伤，不是修理费。",
+    "en": "The payment is for death or injury, not repairs."
+   }
+  ],
+  "past": [
+   "S3"
+  ]
+ },
+ {
+  "id": "ch09-034",
+  "sec": "9.7",
+  "pg": 62,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "1992 年 1 月 1 日起的 MIB 替代主协议，为汽车意外的受害者带来什么安排？",
+   "en": "What does the MIB agreement in force from 1 January 1992 offer victims of motor accidents?"
+  },
+  "o": [
+   {
+    "zh": "撞坏的车辆由 MIB 负责修理",
+    "en": "MIB repairs their damaged vehicles"
+   },
+   {
+    "zh": "撞后逃的受害者必定获得赔偿",
+    "en": "Hit and run victims are guaranteed payment"
+   },
+   {
+    "zh": "司机的保单由 MIB 重新生效",
+    "en": "MIB brings the driver's policy back into force"
+   },
+   {
+    "zh": "法庭判决之前就可以获得津贴",
+    "en": "An allowance can be paid before the court's judgment"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "受害者提出申请后，可以在法庭判决之前拿到抚恤金或津贴。",
+   "en": "On application, a victim can receive a compassionate payment or allowance before the court gives judgment."
+  },
+  "x": [
+   {
+    "zh": "协议谈的是给受害者的抚恤金或津贴，不是修车。",
+    "en": "The agreement speaks of payments or allowances to victims, not vehicle repairs."
+   },
+   {
+    "zh": "撞后逃没有特定条款，由 MIB 自行决定。",
+    "en": "There is no specific clause for hit and run. MIB decides."
+   },
+   {
+    "zh": "MIB 赔偿受害者，不会令无效的保单恢复。",
+    "en": "MIB pays victims. It does not revive an invalid policy."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-035",
+  "sec": "9.8",
+  "pg": 62,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "按以撞还撞协议（KFK）的“回转与平衡”原则，各保险公司同意放弃什么？",
+   "en": "Under the “swings and roundabouts” principle of the Knock-for-Knock (KFK) agreement, what do insurers agree to give up?"
+  },
+  "o": [
+   {
+    "zh": "向另一方行使代位求偿权利",
+    "en": "Using subrogation against the other side"
+   },
+   {
+    "zh": "向自己的投保人扣除自赔额",
+    "en": "Deducting the excess from their own policyholder"
+   },
+   {
+    "zh": "处理自己投保人的车损索赔",
+    "en": "Handling their own policyholder's damage claim"
+   },
+   {
+    "zh": "向再保险公司追讨分担款项",
+    "en": "Recovering a share from reinsurers"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "各公司只赔自己的投保人，互不追讨，长期下来没有一方吃亏或得益。",
+   "en": "Each pays its own policyholder and none pursues the others. Over time no insurer gains or loses."
+  },
+  "x": [
+   null,
+   {
+    "zh": "自赔额如有，在协议下照样适用。",
+    "en": "The excess, if there is one, still applies under the agreement."
+   },
+   {
+    "zh": "刚好相反：各公司就是要处理自己投保人的索赔。",
+    "en": "The opposite is true. Each insurer handles its own policyholder's claim."
+   },
+   {
+    "zh": "协议只涉及保险公司之间的代位求偿，没有提到再保险。",
+    "en": "The agreement concerns subrogation between insurers, not reinsurance."
+   }
+  ]
+ },
+ {
+  "id": "ch09-036",
+  "sec": "9.8",
+  "pg": 62,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "关于以撞还撞协议（KFK），哪些说法正确？",
+   "en": "Which statements about the Knock-for-Knock (KFK) agreement are correct?"
+  },
+  "st": [
+   {
+    "zh": "只要其中一方有综合车险就适用",
+    "en": "It applies as long as one party has comprehensive cover"
+   },
+   {
+    "zh": "它是 1987 年订立的市场协议",
+    "en": "It is a market agreement made in 1987"
+   },
+   {
+    "zh": "由马来西亚普通保险公会的会员执行",
+    "en": "It is applied by members of the General Insurance Association of Malaysia"
+   },
+   {
+    "zh": "目的包括减少第三者索赔的行政开销",
+    "en": "One aim is to cut the administrative cost of third-party claims"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "III 和 IV",
+    "en": "III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "KFK 要求事故涉及的各方都有综合车险，所以 I 错。其余三项都符合书中的描述。",
+   "en": "KFK needs every party in the accident to have comprehensive cover, so I is wrong. The other three match the book."
+  },
+  "x": [
+   {
+    "zh": "I 错：各方都要有综合车险。III 和 IV 也漏了。",
+    "en": "I is wrong because every party needs comprehensive cover. III and IV are also missing."
+   },
+   null,
+   {
+    "zh": "漏了 II：协议确实在 1987 年订立。",
+    "en": "This misses II. The agreement was indeed made in 1987."
+   },
+   {
+    "zh": "I 错：各方都要有综合车险。",
+    "en": "I is wrong. Every party needs comprehensive cover."
+   }
+  ],
+  "past": [
+   "B1"
+  ]
+ },
+ {
+  "id": "ch09-037",
+  "sec": "9.8",
+  "pg": 62,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "郭先生的私家车和一辆的士在芙蓉相撞，两辆车都有综合车险。这宗事故能不能按 KFK 处理？",
+   "en": "Mr Kok's private car and a taxi collide in Seremban. Both have comprehensive cover. Can this accident be handled under KFK?"
+  },
+  "o": [
+   {
+    "zh": "能，双方都有综合车险",
+    "en": "Yes, both have comprehensive cover"
+   },
+   {
+    "zh": "能，2018 年附录把的士纳入",
+    "en": "Yes, the 2018 appendix brought taxis in"
+   },
+   {
+    "zh": "不能，的士是取酬载客的车辆",
+    "en": "No, a taxi carries passengers for reward"
+   },
+   {
+    "zh": "不能，两家保险公司必须相同",
+    "en": "No, both must be with the same insurer"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "KFK 排除用于出租或取酬载客的车辆，例如的士和巴士，有综合车险也一样。",
+   "en": "KFK excludes vehicles carrying passengers for hire or reward, such as taxis and buses, even with comprehensive cover."
+  },
+  "x": [
+   {
+    "zh": "各方有综合车险只是前提，还要看车辆有没有被排除。",
+    "en": "Comprehensive cover is only the starting point. The vehicle must also not be excluded."
+   },
+   {
+    "zh": "2018 年附录 2 纳入的是电子叫车车辆，不是的士。",
+    "en": "Appendix 2 of 2018 brought in e-hailing vehicles, not taxis."
+   },
+   null,
+   {
+    "zh": "KFK 是不同保险公司之间的协议，不要求同一家。",
+    "en": "KFK is an agreement between different insurers. They need not be the same."
+   }
+  ]
+ },
+ {
+  "id": "ch09-038",
+  "sec": "9.8",
+  "pg": 62,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "阿兹曼的车停在红灯前，被后面的车撞坏。他没有过错，按 KFK 的 2018 年附录 2，选择向自己的综合车险索赔车损。他的无索赔折扣（NCD）会怎样？",
+   "en": "Azman's car is hit from behind while waiting at a red light. He is not at fault and, under Appendix 2 of 2018 to KFK, chooses to claim the damage from his own comprehensive policy. What happens to his no claim discount (NCD)?"
+  },
+  "o": [
+   {
+    "zh": "降到零，重新累积",
+    "en": "It drops to zero and starts again"
+   },
+   {
+    "zh": "减少一半，来年恢复",
+    "en": "It is halved and restored next year"
+   },
+   {
+    "zh": "暂停，等对方赔款后恢复",
+    "en": "It is suspended until the other side pays"
+   },
+   {
+    "zh": "不会被剥夺，照样保留",
+    "en": "It is not lost and stays as it is"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "投保人或其授权驾驶员没有过错，选择向自己的保险公司索赔，NCD 权利不会被剥夺。",
+   "en": "When the policyholder or authorised driver is not at fault and claims from their own insurer, the NCD entitlement is not forfeited."
+  },
+  "x": [
+   {
+    "zh": "附录 2 保留没有过错者的 NCD，不会归零。",
+    "en": "Appendix 2 protects the NCD of someone not at fault. It does not go to zero."
+   },
+   {
+    "zh": "附录 2 没有减半的安排。",
+    "en": "Appendix 2 has no such halving."
+   },
+   {
+    "zh": "保留 NCD 不必等对方赔款。",
+    "en": "Keeping the NCD does not depend on the other side paying."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-039",
+  "sec": "9.8",
+  "pg": 62,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "两辆私家车在巴生相撞，双方都有综合车险，按 KFK 处理。佩玲的修车费是 RM7,500，她的保单有 RM500 自赔额，也就是索赔时自己先承担的数目。佩玲的保险公司要付多少？",
+   "en": "Two private cars collide in Klang. Both have comprehensive cover and KFK applies. Repairs to Pei Ling's car cost RM7,500. Her policy has an excess of RM500, the first part of a claim that she bears herself. How much does her own insurer pay?"
+  },
+  "o": [
+   {
+    "zh": "RM7,000",
+    "en": "RM7,000"
+   },
+   {
+    "zh": "RM7,500",
+    "en": "RM7,500"
+   },
+   {
+    "zh": "RM8,000",
+    "en": "RM8,000"
+   },
+   {
+    "zh": "RM500",
+    "en": "RM500"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "KFK 下由自己的保险公司赔偿，自赔额照样适用：RM7,500 - RM500 = RM7,000。",
+   "en": "Under KFK her own insurer pays, and the excess still applies: RM7,500 - RM500 = RM7,000."
+  },
+  "x": [
+   null,
+   {
+    "zh": "漏了扣除自赔额，KFK 没有免除它。",
+    "en": "This leaves out the excess, which KFK does not waive."
+   },
+   {
+    "zh": "自赔额要从赔款扣除，不是加上去。",
+    "en": "The excess is taken off the payment, not added to it."
+   },
+   {
+    "zh": "RM500 是佩玲自己承担的部分。",
+    "en": "RM500 is the part Pei Ling bears."
+   }
+  ]
+ },
+ {
+  "id": "ch09-040",
+  "sec": "9.9",
+  "pg": 62,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "2001 年开始实施的汽车维修估价中央数据库，由谁开发？",
+   "en": "Who developed the central database for motor repair estimates that came into use in 2001?"
+  },
+  "o": [
+   {
+    "zh": "国家银行（BNM）",
+    "en": "Bank Negara Malaysia (BNM)"
+   },
+   {
+    "zh": "车辆承保局（MIB）",
+    "en": "Motor Insurers' Bureau (MIB)"
+   },
+   {
+    "zh": "Motordata Research Consortium",
+    "en": "Motordata Research Consortium"
+   },
+   {
+    "zh": "马来西亚普通保险公会（PIAM）",
+    "en": "General Insurance Association of Malaysia (PIAM)"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "数据库由 Motordata 开发，让维修估价更客观、更透明，减少串通欺诈。",
+   "en": "Motordata developed it to make repair estimates more objective and open, and to reduce collusion."
+  },
+  "x": [
+   {
+    "zh": "国家银行颁布索赔处理指南，不是数据库的开发者。",
+    "en": "BNM issued the claims guidelines. It did not develop the database."
+   },
+   {
+    "zh": "MIB 赔偿无受保司机造成的受害者。",
+    "en": "MIB compensates victims of uninsured drivers."
+   },
+   null,
+   {
+    "zh": "公会会员执行的是 KFK 协议。",
+    "en": "Its members apply the KFK agreement."
+   }
+  ]
+ },
+ {
+  "id": "ch09-041",
+  "sec": "9.9",
+  "pg": 63,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "同一个车辆登记号的同一宗索赔，在索赔处理中心（CPC）出现两次。按书中的流程，接下来会怎样？",
+   "en": "The same claim for one vehicle registration number appears twice in the Claims Processing Centre (CPC). What happens next, according to the book?"
+  },
+  "o": [
+   {
+    "zh": "CPC 自动把两宗索赔都拒绝",
+    "en": "The CPC rejects both claims automatically"
+   },
+   {
+    "zh": "有关保险公司会收到欺诈提醒",
+    "en": "The insurers concerned are warned of possible fraud"
+   },
+   {
+    "zh": "国家银行吊销维修厂的执照",
+    "en": "Bank Negara revokes the workshop's licence"
+   },
+   {
+    "zh": "两宗索赔合并，付双倍赔款",
+    "en": "The claims are merged and paid twice over"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "Motordata 会提醒有关保险公司：重复的索赔可能涉及欺诈。",
+   "en": "Motordata alerts the insurers concerned that a repeated claim may be fraudulent."
+  },
+  "x": [
+   {
+    "zh": "系统只发出提醒，是否拒绝由保险公司决定。",
+    "en": "The system only raises an alert. The insurer decides whether to refuse."
+   },
+   null,
+   {
+    "zh": "书中没有这样的步骤，数据库只检查重复索赔。",
+    "en": "The book has no such step. The database only checks for duplicates."
+   },
+   {
+    "zh": "检查重复就是为了防止重复支付。",
+    "en": "The point of the check is to prevent paying twice."
+   }
+  ]
+ },
+ {
+  "id": "ch09-042",
+  "sec": "9.10",
+  "pg": 64,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "按书中的说明，仲裁是在上法庭之前，解决哪一类争执？",
+   "en": "According to the book, which kind of dispute does arbitration settle before the matter goes to court?"
+  },
+  "o": [
+   {
+    "zh": "代理员的佣金怎样计算",
+    "en": "How the agent's commission is worked out"
+   },
+   {
+    "zh": "保单应不应该更新",
+    "en": "Whether the policy should be renewed"
+   },
+   {
+    "zh": "保险公司有没有责任",
+    "en": "Whether the insurer is liable"
+   },
+   {
+    "zh": "索赔额应该是多少",
+    "en": "How much the claim should be"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "仲裁针对与索赔额有关的争执，通常写在保单条款里，先由仲裁官解决。",
+   "en": "Arbitration deals with disputes over the claim amount. It is usually a policy condition, and an arbitrator settles the matter first."
+  },
+  "x": [
+   {
+    "zh": "佣金是保险公司与代理员之间的事，不是索赔纠纷。",
+    "en": "Commission is between insurer and agent. It is not a claim dispute."
+   },
+   {
+    "zh": "更新保单不属于索赔纠纷。",
+    "en": "Renewal is not a claim dispute."
+   },
+   {
+    "zh": "有没有责任是另一类争执，书中的仲裁只提到索赔额。",
+    "en": "Liability is the other kind of dispute. The book links arbitration only to the amount."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-043",
+  "sec": "9.10",
+  "pg": 64,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "OFS 裁定保险公司赔偿 RM30,000。保险公司觉得太多，索赔人觉得太少。按课本第 9 章，这个决定对谁有约束力？",
+   "en": "The OFS decides that an insurer must pay RM30,000. The insurer thinks it is too much, the claimant too little. According to chapter 9 of the book, who is bound by the decision?"
+  },
+  "o": [
+   {
+    "zh": "只有保险公司",
+    "en": "The insurer only"
+   },
+   {
+    "zh": "只有索赔人",
+    "en": "The claimant only"
+   },
+   {
+    "zh": "双方都受约束",
+    "en": "Both sides"
+   },
+   {
+    "zh": "双方都不受约束",
+    "en": "Neither side"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "第 9 章说，OFS 的决定约束保险公司，但不约束投保人或索赔人。第 3 章补充，投诉人接受决定后，双方都受约束。",
+   "en": "Chapter 9 says an OFS decision binds the insurer but not the policyholder or claimant. Chapter 3 adds that once the complainant accepts it, both sides are bound."
+  },
+  "x": [
+   null,
+   {
+    "zh": "刚好相反，索赔人不受约束。",
+    "en": "It is the other way round. The claimant is not bound."
+   },
+   {
+    "zh": "索赔人不满意，仍可以走其他途径。",
+    "en": "A claimant who disagrees can still use another route."
+   },
+   {
+    "zh": "保险公司必须遵守决定。",
+    "en": "The insurer must follow the decision."
+   }
+  ]
+ },
+ {
+  "id": "ch09-044",
+  "sec": "9.10",
+  "pg": 64,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "谈判和仲裁都不能解决纠纷时，投保人有权采取哪一种成本高昂、需时又长的行动？",
+   "en": "When negotiation and arbitration both fail, which costly and slow step may the policyholder take?"
+  },
+  "o": [
+   {
+    "zh": "调解",
+    "en": "Mediation"
+   },
+   {
+    "zh": "分摊",
+    "en": "Contribution"
+   },
+   {
+    "zh": "诉讼",
+    "en": "Litigation"
+   },
+   {
+    "zh": "代位求偿",
+    "en": "Subrogation"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "投保人有权通过法院程序采取法律行动，但费用高，也可能需要很长时间。",
+   "en": "The policyholder has the right to take legal action through the courts, but it is expensive and can take a long time."
+  },
+  "x": [
+   {
+    "zh": "调解由 OFS 裁决，是法院以外的替代渠道，书中没有说它成本高昂。",
+    "en": "Mediation is decided by the OFS outside the courts. The book does not call it costly."
+   },
+   {
+    "zh": "分摊是几家保险公司之间分担赔款。",
+    "en": "Contribution is several insurers sharing a claim."
+   },
+   null,
+   {
+    "zh": "代位求偿是保险公司赔款后向第三者追讨，不是投保人的行动。",
+    "en": "Subrogation is the insurer recovering from a third party after paying. It is not a step the policyholder takes."
+   }
+  ]
+ },
+ {
+  "id": "ch09-045",
+  "sec": "9.10",
+  "pg": 64,
+  "kind": "roman",
+  "level": 2,
+  "q": {
+   "zh": "书中提到，下列哪些原因会引起索赔纠纷？",
+   "en": "According to the book, which of these can cause a claim dispute?"
+  },
+  "st": [
+   {
+    "zh": "索赔清算延迟",
+    "en": "Slow settlement of the claim"
+   },
+   {
+    "zh": "没有签署要保书",
+    "en": "An unsigned proposal form"
+   },
+   {
+    "zh": "维修质量欠佳",
+    "en": "Poor quality repairs"
+   },
+   {
+    "zh": "没有零件",
+    "en": "No spare parts"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 III",
+    "en": "I and III"
+   },
+   {
+    "zh": "II 和 IV",
+    "en": "II and IV"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "四项都在书中的清单里。其他原因还有没有保险利益、没有透露重要事实和客户服务欠佳。",
+   "en": "All four are on the book's list. Others are no insurable interest, non-disclosure of a material fact and poor customer service."
+  },
+  "x": [
+   {
+    "zh": "漏了 II 和 IV，两者都会引起纠纷。",
+    "en": "This misses II and IV, and both cause disputes."
+   },
+   {
+    "zh": "漏了 I 和 III，两者都会引起纠纷。",
+    "en": "This misses I and III, and both cause disputes."
+   },
+   {
+    "zh": "漏了 IV：没有零件会拖延修理，也会引起纠纷。",
+    "en": "This misses IV. A lack of parts holds up repairs and also causes disputes."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-046",
+  "sec": "9.11",
+  "pg": 64,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "丽珍的车有综合车险，车被偷后一直找不到，保险公司付足了应付的保险金额。她的保单会怎样？",
+   "en": "Li Zhen's car has comprehensive cover. It is stolen and never found, and the insurer pays the full amount due under the policy. What happens to her policy?"
+  },
+  "o": [
+   {
+    "zh": "继续有效，投保额不变",
+    "en": "It continues with the same sum insured"
+   },
+   {
+    "zh": "终止，因为已经全部损失",
+    "en": "It ends, because this was a total loss"
+   },
+   {
+    "zh": "继续有效，投保额减半",
+    "en": "It continues with half the sum insured"
+   },
+   {
+    "zh": "暂停，直到找回车辆",
+    "en": "It is suspended until the car is found"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "保险主旨全部损失，保险金额又已付足，保单就终止。车辆被盗是书中的例子之一。",
+   "en": "When the subject matter is a total loss and the sum insured has been paid in full, the policy ends. Theft of a car is one of the book's examples."
+  },
+  "x": [
+   {
+    "zh": "保障的车辆已经没有了，保单不会继续。",
+    "en": "The insured car is gone, so the policy does not continue."
+   },
+   null,
+   {
+    "zh": "减少投保额是部分损失的处理方法，而且减的是已付数额，不是一半。",
+    "en": "Reducing the sum insured is for partial losses, and it drops by the amount paid, not by half."
+   },
+   {
+    "zh": "书中没有暂停的安排，付足之后就终止。",
+    "en": "The book has no such suspension. Once paid in full, the policy ends."
+   }
+  ]
+ },
+ {
+  "id": "ch09-047",
+  "sec": "9.11",
+  "pg": 64,
+  "kind": "direct",
+  "level": 3,
+  "q": {
+   "zh": "发生部分损失并赔款之后，标准火险保单的“损失恢复条款”有什么作用？",
+   "en": "After a partial loss has been paid, what does the “reinstatement of loss clause” in a standard fire policy do?"
+  },
+  "o": [
+   {
+    "zh": "让保单到期后自动更新一年",
+    "en": "Renews the policy for a year on expiry"
+   },
+   {
+    "zh": "让保险公司取回已付的赔款",
+    "en": "Lets the insurer take back the payment"
+   },
+   {
+    "zh": "让投保额自动回到原本数额",
+    "en": "Returns the sum insured to its original figure"
+   },
+   {
+    "zh": "让投保人不必再付任何保费",
+    "en": "Frees the policyholder from any further premium"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "投保额自动恢复到原本数额，直到保险期满，投保人要缴付按比例的额外保费。",
+   "en": "The sum insured goes back to the original figure until the period ends, and the policyholder pays an extra pro rata premium."
+  },
+  "x": [
+   {
+    "zh": "条款只管到这次保险期限截止为止，不会更新保单。",
+    "en": "The clause runs only to the end of the current period. It does not renew the policy."
+   },
+   {
+    "zh": "恢复的是投保额，不是取回赔款。",
+    "en": "What is restored is the sum insured, not the money paid."
+   },
+   null,
+   {
+    "zh": "刚好相反，恢复投保额要缴付按比例的额外保费。",
+    "en": "The opposite is true. An extra pro rata premium is due."
+   }
+  ]
+ },
+ {
+  "id": "ch09-048",
+  "sec": "9.11",
+  "pg": 64,
+  "kind": "calc",
+  "level": 3,
+  "past": [
+   "B1"
+  ],
+  "q": {
+   "zh": "一栋厂房值 RM600,000，火险投保额也是 RM600,000。第一次火灾赔了 RM150,000，投保额没有恢复。厂房修好后仍值 RM600,000，同年再失火，损失 RM80,000。按平均条款，第二次应赔多少？",
+   "en": "A factory building is worth RM600,000 and insured against fire for RM600,000. The first fire is paid at RM150,000 and the sum insured is not reinstated. Once repaired, the building is again worth RM600,000. A second fire that year causes a loss of RM80,000. Under average, how much is payable for the second fire?"
+  },
+  "o": [
+   {
+    "zh": "RM60,000",
+    "en": "RM60,000"
+   },
+   {
+    "zh": "RM80,000",
+    "en": "RM80,000"
+   },
+   {
+    "zh": "RM20,000",
+    "en": "RM20,000"
+   },
+   {
+    "zh": "RM150,000",
+    "en": "RM150,000"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "投保额剩下 RM600,000 - RM150,000 = RM450,000。赔款 = RM450,000 ÷ RM600,000 x RM80,000 = RM60,000。",
+   "en": "The sum insured is down to RM600,000 - RM150,000 = RM450,000. Payment = RM450,000 ÷ RM600,000 x RM80,000 = RM60,000."
+  },
+  "x": [
+   null,
+   {
+    "zh": "没有恢复投保额，第二次已经保额不足，不能全赔。",
+    "en": "The sum insured was not reinstated, so the second loss is under-insured and not paid in full."
+   },
+   {
+    "zh": "RM20,000 是投保人自己承担的部分。",
+    "en": "RM20,000 is the part the policyholder bears."
+   },
+   {
+    "zh": "RM150,000 是第一次火灾的赔款。",
+    "en": "RM150,000 is the payment for the first fire."
+   }
+  ]
+ },
+ {
+  "id": "ch09-049",
+  "sec": "9.12",
+  "pg": 65,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "按书中的处理时间表，在主要城市以外的地点，保险公司要在几天内委任理赔员？",
+   "en": "In the book's timetable, how soon must an insurer appoint an adjuster outside the major towns?"
+  },
+  "o": [
+   {
+    "zh": "7 天",
+    "en": "7 days"
+   },
+   {
+    "zh": "14 天",
+    "en": "14 days"
+   },
+   {
+    "zh": "21 天",
+    "en": "21 days"
+   },
+   {
+    "zh": "30 天",
+    "en": "30 days"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "委任理赔员的时限是主要城市 7 天，其他地点 14 天。",
+   "en": "The limit for appointing an adjuster is 7 days in major towns and 14 days elsewhere."
+  },
+  "x": [
+   {
+    "zh": "7 天只适用于主要城市。",
+    "en": "7 days applies only in major towns."
+   },
+   null,
+   {
+    "zh": "21 天是付款给 RM1,000,000 以上索赔的时限。",
+    "en": "21 days is for paying claims above RM1,000,000."
+   },
+   {
+    "zh": "30 天是车险中伤残住院者通知保险公司的期限。",
+    "en": "30 days is for motor policyholders who are disabled and in hospital to notify the insurer."
+   }
+  ]
+ },
+ {
+  "id": "ch09-050",
+  "sec": "9.12",
+  "pg": 65,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "槟城一宗火险索赔获得批准，赔款是 RM1,500,000，不属于可偿还的索赔。按书中的时间表，保险公司要在几天内付款？",
+   "en": "A fire claim in Penang is approved for RM1,500,000. It is not a reimbursement claim. How soon must the insurer pay, according to the book's timetable?"
+  },
+  "o": [
+   {
+    "zh": "7 天",
+    "en": "7 days"
+   },
+   {
+    "zh": "14 天",
+    "en": "14 days"
+   },
+   {
+    "zh": "30 天",
+    "en": "30 days"
+   },
+   {
+    "zh": "21 天",
+    "en": "21 days"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "赔款在 RM1,000,000 以上，付款时限是 21 天。",
+   "en": "The payment is above RM1,000,000, so the limit is 21 days."
+  },
+  "x": [
+   {
+    "zh": "付款 7 天只适用于可偿还的索赔。",
+    "en": "Payment within 7 days is only for reimbursement claims."
+   },
+   {
+    "zh": "付款 14 天适用于 RM1,000,000 以下。",
+    "en": "Payment within 14 days is for claims below RM1,000,000."
+   },
+   {
+    "zh": "时间表的付款时限最长是 21 天。",
+    "en": "The longest payment limit in the timetable is 21 days."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-051",
+  "sec": "9.12",
+  "pg": 65,
+  "kind": "not",
+  "level": 3,
+  "q": {
+   "zh": "按书中的处理时间表，下列哪一项工作的时限**不是** 7 天？",
+   "en": "In the book's timetable, which of these tasks does **NOT** have a limit of 7 days?"
+  },
+  "o": [
+   {
+    "zh": "理赔员提呈报告",
+    "en": "The adjuster submitting the report"
+   },
+   {
+    "zh": "保险公司审批索赔",
+    "en": "The insurer approving the claim"
+   },
+   {
+    "zh": "保险公司拒绝索赔",
+    "en": "The insurer rejecting the claim"
+   },
+   {
+    "zh": "登记后确认收到通知",
+    "en": "Acknowledging the notice after registration"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "拒绝索赔的时限是 14 天，其余三项都是 7 天。",
+   "en": "The limit for rejecting a claim is 14 days. The other three are all 7 days."
+  },
+  "x": [
+   {
+    "zh": "理赔员要在 7 天内提呈报告。",
+    "en": "The adjuster must report within 7 days."
+   },
+   {
+    "zh": "保险公司要在 7 天内审批。",
+    "en": "The insurer must approve within 7 days."
+   },
+   null,
+   {
+    "zh": "索赔登记后 7 天内要发出确认书。",
+    "en": "The acknowledgement is due within 7 days of registration."
+   }
+  ]
+ },
+ {
+  "id": "ch09-052",
+  "sec": "9.12",
+  "pg": 64,
+  "kind": "roman",
+  "level": 3,
+  "q": {
+   "zh": "关于国家银行在 1995 年 2 月颁布的索赔处理指南，哪些说法正确？",
+   "en": "Which statements about Bank Negara's claims guidelines of February 1995 are correct?"
+  },
+  "st": [
+   {
+    "zh": "第一部分涉及汽车以外的索赔",
+    "en": "Part 1 covers non-motor claims"
+   },
+   {
+    "zh": "第二部分涉及汽车保险索赔",
+    "en": "Part 2 covers motor claims"
+   },
+   {
+    "zh": "规定所有保险公司使用相同的保费率",
+    "en": "They require all insurers to use the same premium rates"
+   },
+   {
+    "zh": "要求为每个处理索赔的人员设定权限",
+    "en": "They require an authority limit for each person handling claims"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I、II 和 IV",
+    "en": "I, II and IV"
+   },
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "II、III 和 IV",
+    "en": "II, III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "指南分为非汽车和汽车两部分，并要求设定处理人员的权限。它管的是索赔，不是保费率。",
+   "en": "The guidelines have a non-motor part and a motor part, and call for authority limits. They deal with claims, not premium rates."
+  },
+  "x": [
+   null,
+   {
+    "zh": "漏了 IV：指南也要求设定权限。",
+    "en": "This misses IV. Authority limits are also required."
+   },
+   {
+    "zh": "III 不正确，而且漏了 I。",
+    "en": "III is wrong, and I is missing."
+   },
+   {
+    "zh": "III 不正确：指南没有规定保费率。",
+    "en": "III is wrong. The guidelines do not set premium rates."
+   }
+  ]
+ },
+ {
+  "id": "ch09-053",
+  "sec": "9.7",
+  "pg": 62,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "按 1968 年的 MIB 主协议，西马法庭判一名没有保险的司机赔偿受伤的第三者。28 天过去，他仍没有付款。受害者可以向谁取得赔款？",
+   "en": "Under the 1968 MIB agreement, a West Malaysian court orders an uninsured driver to compensate an injured third party. After 28 days the driver still has not paid. Who pays the victim?"
+  },
+  "o": [
+   {
+    "zh": "国家银行，由它先付一半",
+    "en": "Bank Negara, which pays half first"
+   },
+   {
+    "zh": "MIB，由它支付判决的全额",
+    "en": "MIB, which pays the judgment in full"
+   },
+   {
+    "zh": "MIB，由它酌情付一笔抚恤金",
+    "en": "MIB, which may choose to pay a compassionate sum"
+   },
+   {
+    "zh": "没有人，因为司机没有保险",
+    "en": "Nobody, because the driver was uninsured"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "判决的赔款在 28 天内没有付清，MIB 就负责付全额。1992 年起的替代协议还让受害者在判决之前就能申请津贴。",
+   "en": "If the judgment stays unpaid for 28 days, MIB pays it in full. The replacement agreement from 1992 also lets a victim apply for an allowance before judgment."
+  },
+  "x": [
+   {
+    "zh": "国家银行是监管机构，不支付意外赔款。",
+    "en": "Bank Negara is the regulator. It does not pay accident compensation."
+   },
+   null,
+   {
+    "zh": "酌情付抚恤金是找不到肇事司机时的做法。这里已有判决。",
+    "en": "A discretionary payment is for cases where the driver cannot be traced. Here there is a judgment."
+   },
+   {
+    "zh": "MIB 就是为无受保司机的受害者而设。",
+    "en": "MIB exists for the victims of uninsured drivers."
+   }
+  ]
+ }
+]
