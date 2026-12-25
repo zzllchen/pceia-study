@@ -828,8 +828,8 @@
     },
     {
      "t": "trap",
-     "zh": "三种中介里，只有 **财务顾问** 收“费用及佣金”，另外两种只收佣金。",
-     "en": "Of the three, only the **financial adviser** is paid by fees and commission. The other two earn commission only."
+     "zh": "三种中介里，只有 **财务顾问** 收“费用及佣金”，另外两种只收佣金。分销渠道有两类：**传统** 是代理员和经纪人；**替代** 是财务顾问、银行保险、特定团体合作和电话营销。",
+     "en": "Of the three, only the **financial adviser** is paid by fees and commission. The other two earn commission only. Distribution has two kinds: **traditional** (agents and brokers) and **alternative** (financial advisers, bancassurance, affinity groups and telemarketing)."
     }
    ]
   },

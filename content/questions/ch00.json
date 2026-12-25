@@ -1202,5 +1202,54 @@
     "en": "The green transition is one of the five."
    }
   ]
+ },
+ {
+  "id": "ch00-024",
+  "sec": "0.4.2",
+  "pg": 19,
+  "kind": "direct",
+  "level": 1,
+  "q": {
+   "zh": "下列哪一个属于保险的 **替代** 分销渠道？",
+   "en": "Which of these is an **alternative** distribution channel for insurance?"
+  },
+  "o": [
+   {
+    "zh": "保险代理员",
+    "en": "An insurance agent"
+   },
+   {
+    "zh": "保险经纪人",
+    "en": "An insurance broker"
+   },
+   {
+    "zh": "银行保险",
+    "en": "Bancassurance"
+   },
+   {
+    "zh": "再保险公司",
+    "en": "A reinsurer"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "替代渠道有财务顾问、银行保险、特定团体合作和电话营销。",
+   "en": "Alternative channels are financial advisers, bancassurance, affinity groups and telemarketing."
+  },
+  "x": [
+   {
+    "zh": "代理员是传统渠道。",
+    "en": "Agents are a traditional channel."
+   },
+   {
+    "zh": "经纪人也是传统渠道。",
+    "en": "Brokers are a traditional channel too."
+   },
+   null,
+   {
+    "zh": "再保险公司承接保险公司的风险，不是卖保单给公众的渠道。",
+    "en": "A reinsurer takes risk from insurers. It does not sell policies to the public."
+   }
+  ]
  }
 ]

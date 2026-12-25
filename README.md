@@ -4,7 +4,7 @@ Study notes, practice questions and timed mock exams for the Malaysian PCEIA ins
 
 **Open it: https://pceia.marketing-wfcsystems.workers.dev**
 
-- 11 chapters of notes, 627 multiple-choice questions with a reason for every option, 270 revision cards
+- 11 chapters of notes, 636 multiple-choice questions with a reason for every option, 270 revision cards
 - A day plan that works back from the exam date
 - Works offline after the first visit; progress stays in the browser
 

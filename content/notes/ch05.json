@@ -38,7 +38,7 @@
       ]},
       {"t": "key", "zh": "在马来西亚，所有保险代理都是通过 **明文协议** 建立，也就是签 **书面契约**。", "en": "In Malaysia every insurance agency is created by **express agreement**, in a **written contract**."},
       {"t": "p", "zh": "代理合约（课本写“代理协议”或“代理契约”）会列明权力、职务、期限、佣金和其他报酬。", "en": "The agency contract sets out powers, duties, duration, commission and other pay."},
-      {"t": "trap", "zh": "看清楚问法。问“**可以通过哪些方式**建立代理关系”，三种都对，课本自测题的标准答案也是三种全选；问“**实际上以什么形式**委托”，答案是书面契约。", "en": "Read the question closely. Asked **in which ways** an agency can arise, all three are right, and the book's own self-test key accepts all three. Asked **what form** is actually used, the answer is a written contract."}
+      {"t": "trap", "zh": "看清楚问法。问“**可以通过哪些方式**建立代理关系”，三种都对，课本自测题问的是“在马来西亚**如何建立**”，标准答案也是三种全选。问“**实际上以什么形式**委托”，答案才是书面契约。", "en": "Read the question closely. Asked **in which ways** an agency can arise, all three are right. The book's own self-test asks **how** the relationship is created in Malaysia, and its key is all three. Only when asked **what form** is actually used is the answer a written contract."}
     ]},
     {"id": "5.1.3", "pg": 116, "title": {"zh": "代理员的执照考试", "en": "Licensing exams"}, "blocks": [
       {"t": "ul", "items": [
@@ -119,7 +119,7 @@
     {"f": {"zh": "建立代理关系的三种方式", "en": "Three ways to create an agency"}, "b": {"zh": "协议、追认、客观需要", "en": "Agreement, ratification, necessity"}, "pg": 115},
     {"f": {"zh": "追认", "en": "Ratification"}, "b": {"zh": "代理员先越权行事，主方事后认可", "en": "The agent acts without power and the principal accepts it afterwards"}, "pg": 116},
     {"f": {"zh": "客观需要的代理", "en": "Agency of necessity"}, "b": {"zh": "紧急时，因对方无法作决定而代为决定", "en": "Deciding for someone in an emergency because they cannot"}, "pg": 116},
-    {"f": {"zh": "本地保险代理怎样建立？", "en": "How is insurance agency created in Malaysia?"}, "b": {"zh": "明文协议，签书面契约", "en": "By express agreement in a written contract"}, "pg": 116},
+    {"f": {"zh": "本地保险代理实际上用什么形式委托？", "en": "What form do agency appointments take in Malaysia?"}, "b": {"zh": "明文协议，签书面契约", "en": "By express agreement in a written contract"}, "pg": 116},
     {"f": {"zh": "代理员的五项责任", "en": "The agent's five duties"}, "b": {"zh": "服从、技能谨慎、亲自、真诚、交账", "en": "Obey, skill and care, in person, good faith, account"}, "pg": 116},
     {"f": {"zh": "哪些工作可以交给职员？", "en": "What work may be passed to staff?"}, "b": {"zh": "日常文书和行政工作", "en": "Routine clerical and administrative work"}, "pg": 116},
     {"f": {"zh": "主方的两项责任", "en": "The principal's two duties"}, "b": {"zh": "支付约定报酬；赔偿代理员", "en": "Pay the agreed remuneration; indemnify the agent"}, "pg": 117},

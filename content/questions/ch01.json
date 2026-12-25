@@ -2445,5 +2445,54 @@
    "M1",
    "S1"
   ]
+ },
+ {
+  "id": "ch01-046",
+  "sec": "1.2.4",
+  "pg": 27,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "哪一句最能说明“风险管理”是什么？",
+   "en": "Which sentence best describes “risk management”?"
+  },
+  "o": [
+   {
+    "zh": "有系统地识别和分析风险，并用符合经济效益的措施加以控制",
+    "en": "Systematically identifying and analysing risks, and controlling them with economical measures"
+   },
+   {
+    "zh": "把企业的所有风险都转移给保险公司",
+    "en": "Passing every risk of a business to an insurer"
+   },
+   {
+    "zh": "在损失发生以后，计算应得的赔款",
+    "en": "Working out the claim after a loss has happened"
+   },
+   {
+    "zh": "停止一切可能带来损失的业务活动",
+    "en": "Stopping every activity that could cause a loss"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "定义有三个部分：识别、分析，再用合乎经济效益的措施控制。对象是会影响资产或盈利能力的风险。",
+   "en": "The definition has three parts: identify, analyse, then control economically. It concerns risks to assets or earning power."
+  },
+  "x": [
+   null,
+   {
+    "zh": "转移只是处理风险的方法之一。",
+    "en": "Transfer is only one way of treating risk."
+   },
+   {
+    "zh": "这是索赔的工作，风险管理在损失之前就要做。",
+    "en": "That is claims work. Risk management starts before any loss."
+   },
+   {
+    "zh": "这是避开风险，只是方法之一，而且不一定合乎经济效益。",
+    "en": "That is avoidance, only one method and not always economical."
+   }
+  ]
  }
 ]

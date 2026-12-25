@@ -4793,5 +4793,103 @@
     "en": "This insurance normally has a limit, and the employer bears anything above it."
    }
   ]
+ },
+ {
+  "id": "ch07-091",
+  "sec": "7.3.3",
+  "pg": 31,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "火灾烧坏面包厂的烤炉，工厂停工六个星期，毛利少了 RM90,000。这 RM90,000 属于哪一种损失？",
+   "en": "Fire destroys the ovens of a bakery, which stops work for six weeks and loses RM90,000 of gross profit. What kind of loss is the RM90,000?"
+  },
+  "o": [
+   {
+    "zh": "直接的实质损失，由火险赔",
+    "en": "Direct physical loss, paid by fire insurance"
+   },
+   {
+    "zh": "相应损失，可由业务中断保险赔",
+    "en": "Consequential loss, which business interruption insurance can pay"
+   },
+   {
+    "zh": "第三者责任，由公众责任保险赔",
+    "en": "Third party liability, paid by public liability insurance"
+   },
+   {
+    "zh": "自然损耗，任何保单都不赔",
+    "en": "Wear and tear, which no policy pays"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "少赚的毛利是跟着实质损坏而来的相应损失（间接损失），正是业务中断保险的对象。",
+   "en": "Lost gross profit is a consequential (indirect) loss that follows physical damage. That is what business interruption insurance is for."
+  },
+  "x": [
+   {
+    "zh": "火险赔的是烤炉本身，不是停工少赚的钱。",
+    "en": "Fire insurance pays for the ovens, not for income lost while work stops."
+   },
+   null,
+   {
+    "zh": "没有第三者受伤或财物受损。",
+    "en": "No third party was hurt or lost property."
+   },
+   {
+    "zh": "停工是火灾造成的，不是自然损耗。",
+    "en": "The stoppage came from a fire, not from wear and tear."
+   }
+  ]
+ },
+ {
+  "id": "ch07-092",
+  "sec": "7.1",
+  "pg": 40,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "课本把下列哪一种保险归入“其他意外保险”这一类？",
+   "en": "Which of these does the book place in the “miscellaneous accident” class?"
+  },
+  "o": [
+   {
+    "zh": "船舶保险",
+    "en": "Hull insurance"
+   },
+   {
+    "zh": "公众责任保险",
+    "en": "Public liability insurance"
+   },
+   {
+    "zh": "忠诚保证保险",
+    "en": "Fidelity guarantee insurance"
+   },
+   {
+    "zh": "承包商全险",
+    "en": "Contractors’ all risks insurance"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "其他意外保险包括个人意外，以及货币、忠诚保证（也叫忠信担保）和债券。",
+   "en": "Miscellaneous accident covers personal accident, plus money, fidelity guarantee and bonds."
+  },
+  "x": [
+   {
+    "zh": "船舶保险属于海上保险。",
+    "en": "Hull insurance is marine insurance."
+   },
+   {
+    "zh": "公众责任属于责任保险。",
+    "en": "Public liability is liability insurance."
+   },
+   null,
+   {
+    "zh": "承包商全险属于工程保险。",
+    "en": "Contractors’ all risks is engineering insurance."
+   }
+  ]
  }
 ]

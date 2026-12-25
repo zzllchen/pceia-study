@@ -89,7 +89,7 @@
         [{"zh": "投保人", "en": "Policyholder"}, {"zh": "保费", "en": "The premium"}],
         [{"zh": "保险公司", "en": "Insurer"}, {"zh": "承诺承保或赔偿", "en": "The promise to cover or indemnify"}]
       ]},
-      {"t": "trap", "zh": "这里的“报酬”是法律用语，不是薪水，也不是代理员的佣金。", "en": "“Consideration” is a legal term. It is not a salary, and not the agent's commission."},
+      {"t": "trap", "zh": "这里的“报酬”是法律用语，不是薪水，也不是代理员的佣金。如果只问保险契约的“报酬”是什么意思，课本自测题的答案是 **为得到保险而付的保费**。", "en": "“Consideration” is a legal term. It is not a salary, and not the agent's commission. Asked simply what it means in an insurance contract, the self-test answer is **the premium paid to obtain the insurance**."},
       {"t": "table", "head": [{"zh": "情况", "en": "Situation"}, {"zh": "规则", "en": "Rule"}], "rows": [
         [{"zh": "英国法律", "en": "English law"}, {"zh": "同意付保费就够了，还没有付款，契约也可能成立", "en": "Agreeing to pay is enough. A contract may exist before any payment"}],
         [{"zh": "马来西亚：汽车、个人旅行、个人意外保险", "en": "Malaysia: motor, personal travel, personal accident"}, {"zh": "“保障前付款”：实际付了保费，契约才完成，公司才承担风险", "en": "“Cash before cover”: the premium must actually be paid to complete the contract and put the insurer on risk"}],

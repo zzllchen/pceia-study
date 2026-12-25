@@ -106,7 +106,7 @@
         [{"zh": "雇员", "en": "Employee"}, {"zh": "公司替关键员工投保", "en": "A company insures a key employee"}],
         [{"zh": "赡养或教育费所依赖的人", "en": "A person relied on for maintenance or education"}, {"zh": "受抚养人替主要照顾者投保；自测题也把孩子对父母的生命算作有保险利益", "en": "A dependant insures the main caregiver. The self-test also counts a child's interest in a parent's life"}]
       ]},
-      {"t": "key", "zh": "人寿保险的保险利益，只需要在 **保单生效时** 存在。", "en": "For life insurance, insurable interest is needed only **when the policy takes effect**."},
+      {"t": "key", "zh": "人寿保险的保险利益，只需要在 **保单生效时** 存在。房东对房客的生命 **没有** 保险利益。", "en": "For life insurance, insurable interest is needed only **when the policy takes effect**. A landlord has **no** insurable interest in a tenant's life."},
       {"t": "ul", "items": [
         {"zh": "**团体人寿**：保单不会只因团体保单持有人没有保险利益就无效", "en": "**Group life**: the policy is not void merely because the group policy owner has no insurable interest"},
         {"zh": "**债权人**：法令没有明文列出，但普通法和行业惯例承认债权人对债务人的生命有保险利益，以 **债务金额** 为限（《马来西亚阿特金法院表格》也支持）", "en": "**Creditors**: the Act does not name them, but common law and practice accept that a creditor may insure a debtor's life **up to the debt** (Atkin's Court Forms Malaysia supports this)"}
@@ -250,7 +250,7 @@
         {"zh": "RM250,000 ÷ RM500,000 = 一半", "en": "RM250,000 ÷ RM500,000 = one half"},
         {"zh": "赔款 = **RM30,000**，另一半自己承担", "en": "Payment = **RM30,000**. The insured bears the other half"}
       ]},
-      {"t": "trap", "zh": "人寿和个人意外付 **约定的一次性金额或收入的倍数**，不看实际损失，因为生命和肢体无法用金钱衡量。", "en": "Life and personal accident pay **an agreed lump sum or a multiple of income**, not the actual loss, because life and limb cannot be priced."}
+      {"t": "trap", "zh": "人寿和个人意外付 **约定的一次性金额或收入的倍数**，不看实际损失，因为生命和肢体无法用金钱衡量。课本把这类保险叫“**利益政策**”或“**基于利益的保险**”。", "en": "Life and personal accident pay **an agreed lump sum or a multiple of income**, not the actual loss, because life and limb cannot be priced. The book calls these **benefit policies**, or benefit-based insurance."}
     ]},
     {"id": "2.3.4", "pg": 59, "title": {"zh": "普通：代位求偿与残值", "en": "General: subrogation and salvage"}, "blocks": [
       {"t": "p", "zh": "保险公司赔了受保人，就可以代替受保人向肇事的第三方追讨同一笔钱。受保人不会得到两次赔偿，肇事者也不能逃避责任。", "en": "After paying the insured, the insurer may recover the same money from the third party at fault. The insured is not paid twice, and the wrongdoer does not escape."},

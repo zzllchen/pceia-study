@@ -4601,5 +4601,103 @@
    },
    null
   ]
+ },
+ {
+  "id": "ch02-086",
+  "sec": "2.2.2",
+  "pg": 70,
+  "kind": "case",
+  "level": 2,
+  "q": {
+   "zh": "黄先生把房子租给一名租客，租客没有欠租。黄先生想以自己为投保人，替租客买一份人寿保险。他对租客的生命有保险利益吗？",
+   "en": "Mr Wong rents his house to a tenant who owes no rent. He wants to take out life insurance on the tenant, with himself as policyholder. Does he have an insurable interest in the tenant’s life?"
+  },
+  "o": [
+   {
+    "zh": "有，因为租约是一份有效的合约",
+    "en": "Yes, because the tenancy is a valid contract"
+   },
+   {
+    "zh": "有，但只限于一年的租金",
+    "en": "Yes, but only up to one year’s rent"
+   },
+   {
+    "zh": "有，只要租客书面同意",
+    "en": "Yes, as long as the tenant agrees in writing"
+   },
+   {
+    "zh": "没有，房东对房客的生命没有保险利益",
+    "en": "No, a landlord has no insurable interest in a tenant’s life"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "房东和房客不属于视为有保险利益的关系，例如配偶、子女、雇员或赡养自己的人。",
+   "en": "Landlord and tenant is not one of the deemed relationships, such as spouse, child, employee or a person who maintains you."
+  },
+  "x": [
+   {
+    "zh": "有租约，不等于对对方的生命有保险利益。",
+    "en": "A tenancy does not create an interest in the other person’s life."
+   },
+   {
+    "zh": "没有这个规定。以金额为限的是债权人对债务人，而这名租客没有欠钱。",
+    "en": "There is no such rule. A limit by amount applies to creditors, and this tenant owes nothing."
+   },
+   {
+    "zh": "同意不能代替保险利益。",
+    "en": "Consent cannot replace insurable interest."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch02-087",
+  "sec": "2.3.3",
+  "pg": 59,
+  "kind": "direct",
+  "level": 2,
+  "q": {
+   "zh": "下列哪一种保险属于“利益政策”，也就是基于利益的保险，而 **不是** 赔偿契约？",
+   "en": "Which of these is a “benefit policy” (benefit-based insurance) and **not** a contract of indemnity?"
+  },
+  "o": [
+   {
+    "zh": "火险",
+    "en": "Fire insurance"
+   },
+   {
+    "zh": "个人意外保险",
+    "en": "Personal accident insurance"
+   },
+   {
+    "zh": "汽车综合保险",
+    "en": "Comprehensive motor insurance"
+   },
+   {
+    "zh": "盗窃保险",
+    "en": "Burglary insurance"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "生命和肢体的损失无法用金钱衡量，所以个人意外保险付事先约定的金额。",
+   "en": "The loss of life or limb cannot be measured in money, so personal accident cover pays an agreed amount."
+  },
+  "x": [
+   {
+    "zh": "火险赔实际损失，是赔偿契约。",
+    "en": "Fire insurance pays the actual loss, so it is indemnity."
+   },
+   null,
+   {
+    "zh": "汽车综合保险赔实际损失，是赔偿契约。",
+    "en": "Comprehensive motor pays the actual loss, so it is indemnity."
+   },
+   {
+    "zh": "盗窃保险赔实际损失，是赔偿契约。",
+    "en": "Burglary insurance pays the actual loss, so it is indemnity."
+   }
+  ]
  }
 ]

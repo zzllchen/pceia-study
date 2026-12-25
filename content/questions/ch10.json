@@ -2736,5 +2736,54 @@
     "en": "That rule is about claims. No accident happened here."
    }
   ]
+ },
+ {
+  "id": "ch10-053",
+  "sec": "10.10",
+  "pg": 70,
+  "kind": "case",
+  "level": 3,
+  "q": {
+   "zh": "一家公司代理机构的董事想买入一家损失调整公司的股份。这家损失调整公司没有上市。按 GIARR 的规定，他可以这样做吗？",
+   "en": "A director of a corporate agency wants to buy shares in a loss adjusting company that is not listed. Under GIARR, may the director do so?"
+  },
+  "o": [
+   {
+    "zh": "可以，损失调整不算保险业务",
+    "en": "Yes, loss adjusting is not insurance business"
+   },
+   {
+    "zh": "可以，只要告诉客户",
+    "en": "Yes, as long as clients are told"
+   },
+   {
+    "zh": "不可以，只有股票已上市的公司才例外",
+    "en": "No, the only exception is a company whose shares are listed"
+   },
+   {
+    "zh": "可以，只要不担任它的董事",
+    "en": "Yes, as long as the director does not join its board"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "公司代理机构的员工、董事和股东不可在其他保险业公司拥有权益，包括经纪和损失调整，除非该公司已上市。",
+   "en": "Staff, directors and shareholders of a corporate agency may not hold an interest in another insurance business, including broking and loss adjusting, unless it is listed."
+  },
+  "x": [
+   {
+    "zh": "规定写明，保险业务包括经纪和损失调整。",
+    "en": "The rule says insurance business includes broking and loss adjusting."
+   },
+   {
+    "zh": "告诉客户并不能免除这项限制。",
+    "en": "Telling clients does not lift the restriction."
+   },
+   null,
+   {
+    "zh": "持有股份就是拥有权益，不担任董事也受限制。",
+    "en": "Holding shares is itself an interest, even without a board seat."
+   }
+  ]
  }
 ]

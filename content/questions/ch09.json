@@ -2819,5 +2819,54 @@
     "en": "MIB exists for the victims of uninsured drivers."
    }
   ]
+ },
+ {
+  "id": "ch09-054",
+  "sec": "9.6",
+  "pg": 61,
+  "kind": "calc",
+  "level": 2,
+  "q": {
+   "zh": "一份火险保单附有“均值条款”。失火时，货物的实际价值是 RM400,000，投保额是 RM300,000，损失是 RM80,000，没有自赔额。保险公司应该赔多少？",
+   "en": "A fire policy carries an “average clause”. At the time of the fire the goods are worth RM400,000, the sum insured is RM300,000 and the loss is RM80,000, with no excess. How much should the insurer pay?"
+  },
+  "o": [
+   {
+    "zh": "RM20,000",
+    "en": "RM20,000"
+   },
+   {
+    "zh": "RM60,000",
+    "en": "RM60,000"
+   },
+   {
+    "zh": "RM80,000",
+    "en": "RM80,000"
+   },
+   {
+    "zh": "RM300,000",
+    "en": "RM300,000"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "均值条款就是平均条款，按比例赔：RM300,000 ÷ RM400,000 x RM80,000 = RM60,000。",
+   "en": "The average clause pays in proportion: RM300,000 ÷ RM400,000 x RM80,000 = RM60,000."
+  },
+  "x": [
+   {
+    "zh": "RM20,000 是投保人自己承担的部分。",
+    "en": "RM20,000 is the part the policyholder bears."
+   },
+   null,
+   {
+    "zh": "保额不足，不能拿到全部损失。",
+    "en": "The goods are under-insured, so the full loss is not paid."
+   },
+   {
+    "zh": "RM300,000 是投保额，不是应付赔款。",
+    "en": "RM300,000 is the sum insured, not the amount payable."
+   }
+  ]
  }
 ]

@@ -60,7 +60,7 @@
         {"zh": "鉴定 **代位求偿** 的权利，以便向疏忽的第三方追讨", "en": "Identify **subrogation** rights against a negligent third party"},
         {"zh": "计算其他保险公司应 **分摊** 多少", "en": "Work out the **contribution** due from other insurers"}
       ]},
-      {"t": "trap", "zh": "理赔员由保险公司委任，但身份独立，职责也包括维护投保人的利益。说他“由投保人委任”或“只为保险公司服务”都不对。", "en": "The insurer appoints the adjuster, yet the adjuster is independent and also looks after the policyholder's interests. “Appointed by the policyholder” and “serves only the insurer” are both wrong."}
+      {"t": "trap", "zh": "理赔员由保险公司委任，但身份独立，职责也包括维护投保人的利益。说他“由投保人委任”或“只为保险公司服务”都不对。问谁负责调查损失时，选项里就算有“损失评估员”，课本的答案仍是 **理赔员**（也写“损失理赔员”）。", "en": "The insurer appoints the adjuster, yet the adjuster is independent and also looks after the policyholder's interests. “Appointed by the policyholder” and “serves only the insurer” are both wrong. If asked who investigates the loss and an option says “loss assessor”, the book’s answer is still the **loss adjuster**."}
     ]},
     {"id": "9.3", "pg": 60, "title": {"zh": "索赔文件", "en": "Claim documents"}, "blocks": [
       {"t": "p", "zh": "初期索赔表格用来收集 **基本资料**。索赔人还要用文件证明表格上写的内容，需要哪些文件，看索赔和保险的种类。", "en": "The initial claim form collects **basic information**. The claimant must then support it with documents, which depend on the type of claim and insurance."},
@@ -106,7 +106,7 @@
     ]},
     {"id": "9.6", "pg": 61, "title": {"zh": "平均法（保额不足）", "en": "Average (under-insurance)"}, "blocks": [
       {"t": "key", "zh": "应付赔款 = **投保额 ÷ 风险价值 x 损失额**。风险价值是损失发生时财产的价值。", "en": "Claim payable = **sum insured ÷ value at risk x loss**. Value at risk is what the property is worth when the loss happens."},
-      {"t": "p", "zh": "两个条件同时成立才用：投保额 **低于** 财产价值，而且是 **部分损失**。大多数财产保单都有平均条款，“约定价值”保单例外。", "en": "It applies when two things are both true: the sum insured is **below** the value, and the loss is **partial**. Most property policies carry an average condition. “Agreed value” policies do not."},
+      {"t": "p", "zh": "两个条件同时成立才用：投保额 **低于** 财产价值，而且是 **部分损失**。大多数财产保单都有平均条款，“约定价值”保单例外。考题也可能写成“**均值条款**”、“按平均额计算”或“**均分**”原则，意思都一样。但几家保险公司“按比例分摊”损失，是第 2 章的 **分摊** 原则，不要混淆。“约定价值”就是第 7 章的“商定价值”。", "en": "It applies when two things are both true: the sum insured is **below** the value, and the loss is **partial**. Most property policies carry an average condition (also called the **average clause**). “Agreed value” policies do not. Do not confuse it with several insurers sharing one loss in proportion, which is **contribution** (chapter 2)."},
       {"t": "calc", "zh": "货仓存货保额不足，应赔多少", "en": "Warehouse stock under-insured: what is payable", "steps": [
         {"zh": "损失发生时存货值 RM800,000，投保额 RM600,000，火灾损失 RM200,000", "en": "The stock is worth RM800,000 at the time of loss, insured for RM600,000, and the fire loss is RM200,000"},
         {"zh": "比例：RM600,000 ÷ RM800,000 = 75%", "en": "Proportion: RM600,000 ÷ RM800,000 = 75%"},

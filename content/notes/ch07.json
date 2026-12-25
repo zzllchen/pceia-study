@@ -12,7 +12,7 @@
   ],
   "sections": [
     {"id": "7.1", "pg": 24, "title": {"zh": "什么是普通保险", "en": "What general insurance is"}, "blocks": [
-      {"t": "key", "zh": "人寿保险 **以外** 的保险业务，都叫普通保险，大致分为 **车险** 和 **非车险**。", "en": "All insurance business **other than** life is general insurance. It splits broadly into **motor** and **non-motor**."},
+      {"t": "key", "zh": "人寿保险 **以外** 的保险业务，都叫普通保险，大致分为 **车险** 和 **非车险**。其中“**其他意外保险**”这一类，包括个人意外、货币、忠诚保证和债券。", "en": "All insurance business **other than** life is general insurance. It splits broadly into **motor** and **non-motor**. One class, **miscellaneous accident**, takes in personal accident, money, fidelity guarantee and bonds."},
       {"t": "ul", "items": [
         {"zh": "经营执照：必须按 2013 年金融服务法令（FSA）获得授权", "en": "Licence: the insurer must be authorised under the Financial Services Act 2013 (FSA)"},
         {"zh": "合约期限：主要是一年或更短", "en": "Contract length: mostly one year or shorter"},
@@ -27,7 +27,7 @@
         [{"zh": "惩罚（第 90(2) 条）", "en": "Penalty (s.90(2))"}, {"zh": "罚款不超过 RM1,000，或监禁不超过 3 个月；驾照可吊销 12 个月", "en": "Fine up to RM1,000 or jail up to 3 months; the licence may be suspended for 12 months"}],
         [{"zh": "最低保障", "en": "Minimum cover"}, {"zh": "对任何人 **死亡或人身伤害** 的法律责任，由授权保险公司签发", "en": "Legal liability for **death or bodily injury** to any person, issued by an authorised insurer"}]
       ]},
-      {"t": "p", "zh": "强制的理由有三个：", "en": "There are three reasons for making it compulsory:"},
+      {"t": "p", "zh": "强制的理由有以下三个（“赔偿撞后逃的受害者”**不是** 其中之一）：", "en": "There are three reasons it is compulsory (paying victims of hit-and-run drivers is **not** one of them):"},
       {"t": "ul", "items": [
         {"zh": "有钱赔偿道路交通事故的受害者", "en": "Money is there to compensate road accident victims"},
         {"zh": "法院判决赔偿时，有资金可以付", "en": "Funds are ready when a court awards damages"},
@@ -51,7 +51,7 @@
         [{"zh": "第三者、火灾和盗窃", "en": "Third party, fire and theft"}, {"zh": "保", "en": "Yes"}, {"zh": "保", "en": "Yes"}, {"zh": "只保火灾、盗窃", "en": "Fire and theft only"}],
         [{"zh": "综合保单", "en": "Comprehensive"}, {"zh": "保", "en": "Yes"}, {"zh": "保", "en": "Yes"}, {"zh": "保障最全面", "en": "Widest cover"}]
       ]},
-      {"t": "key", "zh": "第三者、火灾和盗窃保单的保费，是综合保单的 **75%**。", "en": "The premium for third party, fire and theft is **75%** of the comprehensive premium."},
+      {"t": "key", "zh": "第三者、火灾和盗窃保单的保费，是综合保单的 **75%**。法令保单的保费最低，第三者保单高一点，综合保单最高。", "en": "The premium for third party, fire and theft is **75%** of the comprehensive premium. The Act policy is the cheapest, third party costs a little more, and comprehensive costs the most."},
       {"t": "p", "zh": "法令保单是法定的最低保障，但在马来西亚 **不单独出售**，而是和第三者保险一起提供。原因是人身伤害责任没有上限，保费却很低，风险太高。", "en": "The Act policy is the legal minimum, but in Malaysia it is **not sold on its own**. It comes with third party cover, because liability for injury is unlimited while the premium is low, so the risk is too high."},
       {"t": "ul", "items": [
         {"zh": "第三者保单：保费低，最受 **旧车** 车主欢迎；保险公司挑选得更严格，因为收的保费少，赔偿责任却可能拖很多年", "en": "Third party: cheap, so popular with owners of **old cars**. Insurers are choosy, because the premium is small but liability claims can run on for years"},
@@ -93,7 +93,7 @@
         {"zh": "挡风玻璃：RM1,200 x 15% = RM180", "en": "Windscreen: RM1,200 x 15% = RM180"},
         {"zh": "合计 RM530（两项都高过最低收费）", "en": "Total RM530 (both are above the minimum)"}
       ]},
-      {"t": "p", "zh": "**自付额**（也叫免赔额、自赔额）是索赔时投保人先自己承担的第一笔钱。它减少琐碎的小额索赔，也让投保人像没有保险一样小心。", "en": "The **excess** is the first amount of a claim that the policyholder bears. It keeps out small claims that cost a lot to handle, and makes the policyholder as careful as an uninsured person."},
+      {"t": "p", "zh": "**自付额**（也叫免赔额、自赔额、自负额）是索赔时投保人先自己承担的第一笔钱。它减少琐碎的小额索赔，也让投保人像没有保险一样小心。", "en": "The **excess** is the first amount of a claim that the policyholder bears. It keeps out small claims that cost a lot to handle, and makes the policyholder as careful as an uninsured person."},
       {"t": "key", "zh": "**强制性自付额 RM400**：另外加在保单自付额之上，只用于 A 部分的索赔，**火灾和盗窃除外**。", "en": "**Compulsory excess of RM400**: added on top of the policy excess, for Section A claims only, **except fire and theft**."},
       {"t": "p", "zh": "出现以下任何一种情况，就要付 RM400：", "en": "The RM400 applies in any of these cases:"},
       {"t": "ul", "items": [
@@ -110,9 +110,9 @@
         {"zh": "车辆 **超载** 或受压造成的损坏", "en": "Damage from **overloading** or strain"},
         {"zh": "车辆本身或附属 **锅炉爆炸** 造成的损坏", "en": "Damage from **explosion of the vehicle or an attached boiler**"}
       ]},
-      {"t": "key", "zh": "乘客责任一般 **不强制**，只有两种例外：① 收费载客（巴士、客车、的士）；② 乘客因为 **雇用契约** 而乘车，例如坐公司车的雇员。", "en": "Passenger liability is generally **not compulsory**. Two exceptions: (1) passengers carried for hire or reward (bus, coach, taxi); (2) people carried under a **contract of employment**, such as staff in the company vehicle."},
-      {"t": "p", "zh": "收费载客的巴士和的士，保障包括乘客 **上车和下车** 的时候。商用车辆保单没有“收费载客”这一项除外条款，这一点和私用汽车不同。", "en": "For buses and taxis the cover includes passengers **getting in and out**. Unlike the private car policy, the commercial policy does not carry the “hire or reward” exclusion."},
-      {"t": "trap", "zh": "巴士司机、售票员、罗里跟车员在工作中受伤，不靠汽车保险，应由 **工伤赔偿或雇主责任保险** 保障。", "en": "A bus driver, conductor or lorry attendant hurt at work is not a motor claim. **Workmen's compensation or employers' liability** is the right cover."},
+      {"t": "key", "zh": "乘客责任一般 **不强制**，只有两种例外：① 收费载客，课本写“**出租或取酬**”（巴士、客车、的士）；② 乘客因为 **雇用契约** 而乘车，例如坐公司车的雇员。", "en": "Passenger liability is generally **not compulsory**. Two exceptions: (1) passengers carried for hire or reward (bus, coach, taxi); (2) people carried under a **contract of employment**, such as staff in the company vehicle."},
+      {"t": "p", "zh": "收费载客的巴士和的士，保障包括乘客 **上车和下车** 的时候。商用车辆保单没有“收费载客”这一项除外条款，这一点和私用汽车不同。课本另外列明：其他乘客死伤的法律责任不保，除非他是因雇用契约而必须乘坐。", "en": "For buses and taxis the cover includes passengers **getting in and out**. Unlike the private car policy, the commercial policy does not carry the “hire or reward” exclusion. The book also states that liability for the death or injury of other passengers is not covered, unless a contract of employment requires them to ride."},
+      {"t": "trap", "zh": "巴士司机、售票员、罗里跟车员在工作中受伤，不靠汽车保险，应由 **工伤赔偿（课本也写“劳工赔偿”）或雇主责任保险** 保障。", "en": "A bus driver, conductor or lorry attendant hurt at work is not a motor claim. **Workmen's compensation or employers' liability** is the right cover."},
       {"t": "p", "zh": "**汽车贸易保险** 又叫“**公路风险**”保险，给制造、维修、经销汽车的车商购买。只保三种情况的损失：在指定地理范围内的公路上、暂时送修途中、在投保人的营业场所内。车商的车辆要有汽车贸易准证或牌照；上公路使用，就必须投保。", "en": "**Motor trade insurance**, also called “**road risks**” insurance, is for businesses that make, repair or deal in vehicles. It covers loss in three situations only: on the road within the stated area, while being taken temporarily for repair, and at the policyholder's premises. A dealer's vehicles need a motor trade permit or plate, and must be insured when used on a public road."}
     ]},
     {"id": "7.2.7", "pg": 28, "title": {"zh": "电子叫车保险", "en": "E-hailing insurance"}, "blocks": [
@@ -166,7 +166,7 @@
       {"t": "trap", "zh": "“全险”不是什么都赔。手表被扒手 **偷走** 会赔，被骗子 **骗走** 不赔。", "en": "“All risks” does not mean everything. A watch **stolen** by a pickpocket is covered. A watch lost to a **conman** is not."}
     ]},
     {"id": "7.3.3", "pg": 31, "title": {"zh": "业务中断保险", "en": "Business interruption insurance"}, "blocks": [
-      {"t": "p", "zh": "火险赔烧坏的机器，业务中断（BI）保险赔停工时 **少赚的钱**。前提是停产由 **实质损坏** 直接造成，赔款按公式计算，以现金支付。", "en": "Fire insurance pays for the burnt machine. Business interruption (BI) insurance pays for the **income lost** while work stops. The stoppage must result directly from **physical damage**. The claim is worked out by formula and paid in cash."},
+      {"t": "p", "zh": "火险赔烧坏的机器，业务中断（BI，也写“营业中断”）保险赔停工时 **少赚的钱**，课本自测题叫“因物质损失而导致的 **相应损失**”，也就是跟着实质损坏而来的损失。前提是停产由 **实质损坏** 直接造成，赔款按公式计算，以现金支付。", "en": "Fire insurance pays for the burnt machine. Business interruption (BI) insurance pays for the **income lost** while work stops, which the self-test calls **consequential loss** following physical damage. The stoppage must result directly from **physical damage**. The claim is worked out by formula and paid in cash."},
       {"t": "ul", "items": [
         {"zh": "营业额减少造成的 **毛利损失**", "en": "**Loss of gross profit** from reduced turnover"},
         {"zh": "为了减少毛利损失而 **增加的工作成本**，例如用快递从海外进口配件", "en": "**Increased cost of working** spent to cut that loss, such as express freight for spare parts from overseas"}
@@ -290,7 +290,7 @@
         {"zh": "买家：商业航空公司、公司飞机拥有者、私人飞机拥有者、飞行俱乐部", "en": "Buyers: airlines, corporate aircraft owners, private owners and flying clubs"}
       ]},
       {"t": "key", "zh": "商业航空公司通常买 **机队保单**，一张保单保障旗下所有飞机。", "en": "Airlines usually buy a **fleet policy**, which covers all the aircraft they own and operate."},
-      {"t": "p", "zh": "马来西亚的航空风险由多家公司合起来承担，这个组织叫 **马来西亚航空基金**（Malaysian Aviation Pool），成员是 8 家本地保险公司和 4 家再保公司。没有一家公司能单独承担一家大型航空公司的风险。", "en": "Malaysian aviation risks are shared by the **Malaysian Aviation Pool**: 8 local insurers and 4 reinsurers. No single insurer can carry a large airline alone."},
+      {"t": "p", "zh": "马来西亚的航空风险由多家公司合起来承担，这个组织叫 **马来西亚航空基金**（Malaysian Aviation Pool），成员是 8 家本地保险公司和 4 家再保公司。没有一家公司能单独承担一家大型航空公司的风险。课本印的承保能力是 RM393 亿，看来像误印，考题问到就照课本答。", "en": "Malaysian aviation risks are shared by the **Malaysian Aviation Pool**: 8 local insurers and 4 reinsurers. No single insurer can carry a large airline alone. The book prints a capacity of RM39.3 billion. It looks like a misprint, but answer with it if asked."},
       {"t": "p", "zh": "**蒙特利尔公约**：1999 年通过，2003 年生效，规范国际航班乘客的权利。", "en": "**Montreal Convention**: adopted in 1999, in force from 2003. It sets the rights of passengers on international flights."}
     ]},
     {"id": "7.4.4", "pg": 37, "title": {"zh": "货物运输保险", "en": "Goods in transit insurance"}, "blocks": [
@@ -331,7 +331,7 @@
       {"t": "p", "zh": "**不保**：承包商的员工、合约责任、马来西亚以外的伤害、工伤赔偿法下的责任、战争与恐怖主义、网络责任、石棉肺。", "en": "**Not covered**: contractors' employees, liability taken on by contract, injury outside Malaysia, liability under workmen's compensation law, war and terrorism, cyber liability and asbestosis."}
     ]},
     {"id": "7.6.1", "pg": 39, "title": {"zh": "工伤赔偿保险", "en": "Workmen's compensation insurance"}, "blocks": [
-      {"t": "p", "zh": "依据 **1952 年工伤赔偿法令**。工人因工作发生意外而受伤，雇主就要付赔偿金、治疗和康复费用（第 4 条）。雇主必须买 **强制保险**，特别是为没有资格参加 SOCSO 的员工（第 26 条）。", "en": "It follows the **Workmen's Compensation Act 1952**. If a worker is hurt in an accident arising from work, the employer pays compensation, treatment and rehabilitation (section 4). The employer must buy **compulsory insurance**, especially for employees who cannot join SOCSO (section 26)."},
+      {"t": "p", "zh": "依据 **1952 年工伤赔偿法令**（也译“工人赔偿法令”）。工人因工作发生意外而受伤，雇主就要付赔偿金、治疗和康复费用（第 4 条）。雇主必须买 **强制保险**，特别是为没有资格参加 SOCSO 的员工（第 26 条）。", "en": "It follows the **Workmen's Compensation Act 1952**. If a worker is hurt in an accident arising from work, the employer pays compensation, treatment and rehabilitation (section 4). The employer must buy **compulsory insurance**, especially for employees who cannot join SOCSO (section 26)."},
       {"t": "table", "head": [{"zh": "比较", "en": "Point"}, {"zh": "工伤赔偿", "en": "Workmen's compensation"}, {"zh": "雇主责任", "en": "Employers' liability"}], "rows": [
         [{"zh": "要证明疏忽吗", "en": "Prove negligence?"}, {"zh": "不用，**无过错责任**", "en": "No, **no-fault**"}, {"zh": "要，才得到“全额”赔偿", "en": "Yes, to get “full” damages"}],
         [{"zh": "赔什么", "en": "What is paid"}, {"zh": "医疗、复健、收入损失、受抚养者利益，按 **固定制度**", "en": "Medical, rehabilitation, lost income and dependants' benefits, on a **fixed scale**"}, {"zh": "普通法责任，包括疼痛和痛苦等 **一般损害赔偿**", "en": "Common law liability, including **general damages** such as pain and suffering"}],

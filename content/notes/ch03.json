@@ -267,7 +267,7 @@
       {"t": "trap", "zh": "看钱的用途：给恐怖分子是 **TF**；用在大规模杀伤性武器是 **PF**；掩盖犯罪来源是 **ML**。", "en": "Ask what the money is for. For terrorists: **TF**. For weapons of mass destruction: **PF**. To hide a criminal source: **ML**."}
     ]},
     {"id": "3.6.6", "pg": 86, "title": {"zh": "报告机构的预防措施", "en": "Preventive measures for reporting institutions"}, "blocks": [
-      {"t": "p", "zh": "保险公司是报告机构，法律要求它做五件事：评估风险、进行客户尽职调查、提交可疑交易报告和现金门槛报告、保留记录、实施合规计划。", "en": "An insurer is a reporting institution. The law requires five things: assess risk, carry out customer due diligence, file suspicious transaction and cash threshold reports, keep records, and run a compliance programme."},
+      {"t": "p", "zh": "保险公司是报告机构，法律要求它做五件事：评估风险、进行客户尽职调查、提交可疑交易报告和现金门槛报告、保留记录、实施合规计划。尽职调查的对象是客户 **和受益所有人**。", "en": "An insurer is a reporting institution. The law requires five things: assess risk, carry out customer due diligence, file suspicious transaction and cash threshold reports, keep records, and run a compliance programme. Due diligence covers the customer **and the beneficial owner**."},
       {"t": "p", "zh": "**风险评估** 要在接受客户、扩大或继续业务关系之前做。推出新产品、新交付方式或采用新技术时，也要评估。", "en": "**Risk assessment** comes before taking on a customer or extending or continuing the relationship. It is also needed for new products, new delivery channels and new technology."},
       {"t": "table", "head": [{"zh": "比较", "en": "Compare"}, {"zh": "客户尽职调查（CDD）", "en": "Customer due diligence (CDD)"}, {"zh": "加强客户尽职调查（ECDD）", "en": "Enhanced CDD (ECDD)"}], "rows": [
         [{"zh": "对谁", "en": "For whom"}, {"zh": "客户", "en": "Customers"}, {"zh": "高风险客户（HRC）", "en": "Higher-risk customers (HRC)"}],

@@ -2908,5 +2908,54 @@
    },
    null
   ]
+ },
+ {
+  "id": "ch08-056",
+  "sec": "8.8",
+  "pg": 52,
+  "kind": "direct",
+  "level": 3,
+  "q": {
+   "zh": "核保盗窃保险时，“建筑物的结构”这个考虑因素主要看什么？",
+   "en": "When underwriting burglary insurance, what does the “structure of the building” consideration mainly look at?"
+  },
+  "o": [
+   {
+    "zh": "建筑材料会不会助长火势",
+    "en": "Whether the building materials would feed a fire"
+   },
+   {
+    "zh": "大楼的年龄和市价",
+    "en": "The age and market value of the building"
+   },
+   {
+    "zh": "附近有没有河流或斜坡",
+    "en": "Whether a river or slope is nearby"
+   },
+   {
+    "zh": "可以进出的地方，例如门窗",
+    "en": "Where people can get in and out, such as doors and windows"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "盗窃风险取决于贼容易从哪里进出，所以看入口和出口点。",
+   "en": "Burglary risk depends on how easily a thief can get in and out, so entry and exit points matter."
+  },
+  "x": [
+   {
+    "zh": "这是火险的费率因子“建筑物种类”。",
+    "en": "That is the fire rating factor “type of building”."
+   },
+   {
+    "zh": "课本没有把这两项列为盗窃保险的考虑因素。",
+    "en": "The book does not list these for burglary."
+   },
+   {
+    "zh": "这与水灾和山崩有关，不是盗窃。",
+    "en": "That matters for flood and landslip, not burglary."
+   },
+   null
+  ]
  }
 ]

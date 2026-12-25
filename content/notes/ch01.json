@@ -12,7 +12,7 @@
   ],
   "sections": [
     {"id": "1.1", "pg": 23, "title": {"zh": "保险的历史", "en": "History of insurance"}, "blocks": [
-      {"t": "p", "zh": "保险的雏形是“分散”与“分担”。古代中国商人把货物分装在几艘船上，一艘翻了也不会全部损失；巴比伦商人则靠贷款做贸易，货物送到才还钱。", "en": "Insurance began as spreading and sharing. Traders in ancient China split cargo over several boats so one sinking would not ruin them. Babylonian traders borrowed to trade and repaid only when the goods arrived."},
+      {"t": "p", "zh": "保险的雏形是“分散”与“分担”。古代中国商人把货物分装在几艘船上，一艘翻了也不会全部损失；巴比伦商人则靠贷款做贸易，货物送到才还钱。19 世纪，随着工业革命，又多了意外、责任和部分信用风险保险。", "en": "Insurance began as spreading and sharing. Traders in ancient China split cargo over several boats so one sinking would not ruin them. Babylonian traders borrowed to trade and repaid only when the goods arrived. In the 19th century, with the Industrial Revolution, came accident, liability and some credit risk insurance."},
       {"t": "table", "head": [{"zh": "时间", "en": "When"}, {"zh": "发生什么", "en": "What happened"}], "rows": [
         [{"zh": "约公元前 1750 年", "en": "About 1750 BC"}, {"zh": "巴比伦的贸易贷款，写进《汉谟拉比法典》", "en": "Babylonian trading loans, recorded in the Code of Hammurabi"}],
         [{"zh": "14 世纪", "en": "14th century"}, {"zh": "热那亚与威尼斯出现海上保险，是现代保险最早的形式之一", "en": "Marine insurance in Genoa and Venice, one of the earliest forms of modern insurance"}],
@@ -30,7 +30,7 @@
         [{"zh": "1984", "en": "1984"}, {"zh": "推出回教保险", "en": "Takaful introduced"}],
         [{"zh": "2009", "en": "2009"}, {"zh": "2009 年中央银行法令确认回教法监察理事会（SAC）的专属权力", "en": "The Central Bank of Malaysia Act 2009 confirmed the sole authority of the Shariah Advisory Council (SAC)"}]
       ]},
-      {"t": "p", "zh": "回教保险建立在互助和分担风险上。参与者捐款到共同基金，谁遭遇损失就从基金赔偿；营运商只是受托人、经理和企业家。", "en": "Takaful is built on mutual help and shared risk. Participants donate to a common fund that pays whoever suffers a loss. The operator acts as trustee, manager and entrepreneur."},
+      {"t": "p", "zh": "回教保险建立在互助和分担风险上。参与者捐款到共同基金，谁遭遇损失就从基金赔偿；营运商只是受托人、经理和企业家。“Takaful”来自阿拉伯语，意思是互相保证、互相保护。", "en": "Takaful is built on mutual help and shared risk. Participants donate to a common fund that pays whoever suffers a loss. The operator acts as trustee, manager and entrepreneur. “Takaful” comes from Arabic and means guaranteeing and protecting each other."},
       {"t": "table", "head": [{"zh": "必须避免", "en": "Must avoid"}, {"zh": "必须遵循", "en": "Must follow"}], "rows": [
         [{"zh": "Riba（利息）", "en": "Riba (interest)"}, {"zh": "Mudharabah（共享利润和损失）", "en": "Mudharabah (sharing profit and loss)"}],
         [{"zh": "Gharar（不确定性）", "en": "Gharar (uncertainty)"}, {"zh": "Tabarru’（捐赠）", "en": "Tabarru’ (donation)"}],
@@ -79,7 +79,7 @@
         {"zh": "**分析**：衡量影响和可能性，分为定性（评级）和定量（统计模型）；找出关键资产的弱点，选出可以接受的风险", "en": "**Analyse**: measure impact and likelihood, either qualitative (ratings) or quantitative (statistics); find the weak points of key assets and pick the risks that are acceptable"},
         {"zh": "**控制**：决定怎样处理不可接受的风险，监视无法控制的风险，并实行应急计划", "en": "**Control**: decide how to handle the risks you cannot accept, watch the ones you cannot control, and put a contingency plan in place"}
       ]},
-      {"t": "key", "zh": "风险管理是 **持续的过程**，不是做一次就完成。", "en": "Risk management is **continuous**, not a one-off job."},
+      {"t": "key", "zh": "风险管理的定义：**有系统地** 识别和分析会影响企业资产或盈利能力的风险，再用 **符合经济效益** 的措施去控制。它是 **持续的过程**，不是做一次就完成。", "en": "Risk management means **systematically** identifying and analysing risks to a business’s assets or earning power, then controlling them in an **economical** way. Risk management is **continuous**, not a one-off job."},
       {"t": "table", "head": [{"zh": "处理方法", "en": "Method"}, {"zh": "做什么", "en": "What you do"}, {"zh": "例子", "en": "Example"}], "rows": [
         [{"zh": "避开", "en": "Avoid"}, {"zh": "不做有风险的事", "en": "Do not do the risky thing"}, {"zh": "停产并召回有缺陷的产品", "en": "Stop production and recall a faulty product"}],
         [{"zh": "预防", "en": "Prevent"}, {"zh": "降低发生的机会", "en": "Lower the chance"}, {"zh": "在河边的房子外围建墙", "en": "Build a wall around a riverside house"}],
@@ -95,7 +95,7 @@
         {"zh": "**共同基金**：同类保费放在一起，用来赔偿少数遭受损失的人", "en": "**Common pool**: premiums of one class go into a fund that pays the few who suffer losses"},
         {"zh": "**合理保费**：每个人付的保费要反映自己带来的风险", "en": "**Equitable premium**: each person pays according to the risk they bring"}
       ]},
-      {"t": "p", "zh": "所以木屋的火险保费比混凝土房屋高，吸烟又有心脏病史的人比健康的非吸烟者付更多寿险保费。", "en": "That is why a timber house pays more for fire cover than a concrete one, and a smoker with heart disease pays more for life cover than a healthy non-smoker."},
+      {"t": "p", "zh": "所以木屋的火险保费比混凝土房屋高，吸烟又有心脏病史的人比健康的非吸烟者付更多寿险保费。寿险保费还要看年龄、性别、病史和职业；房屋保险的保费还要看地点、建筑类型和安全设施。", "en": "That is why a timber house pays more for fire cover than a concrete one, and a smoker with heart disease pays more for life cover than a healthy non-smoker. Life premiums also depend on age, sex, medical history and occupation. Home insurance premiums also depend on location, building type and safety features."},
       {"t": "trap", "zh": "转移的是 **财务后果**，不是事件本身。买了火险，房子还是可能失火。", "en": "What moves is the **financial result**, not the event. A house with fire cover can still burn."}
     ]},
     {"id": "1.4", "pg": 30, "title": {"zh": "可保风险的七个特征", "en": "Seven features of an insurable risk"}, "blocks": [
