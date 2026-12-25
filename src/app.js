@@ -398,7 +398,6 @@
       <div class="f"><label for="exam2"><b>${t('考试日期', 'Exam date')}</b></label><input type="date" id="exam2" value="${S.exam}"></div>
       <div class="f"><b>${t('外观', 'Appearance')}</b>${seg('theme', S.theme, [['auto', t('自动', 'Auto')], ['light', t('浅色', 'Light')], ['dark', t('深色', 'Dark')]])}</div>
       <div class="f"><b>${t('进度', 'Progress')}</b><p class="small soft">${t('进度只存在这台设备的这个浏览器里，不会上传，也不会同步到其他设备。', 'Progress stays in this browser on this device. It is not uploaded and does not sync.')}</p><div><button class="btn bad" data-act="wipe">${t('清除全部进度', 'Erase all progress')}</button></div></div>
-      <div class="f"><b>${t('关于', 'About')}</b><p class="small soft">${t('自学工具，不是 Aii 的官方网站。笔记和题目是我们自己写的，答案以第十版课本为准。', 'A self-study tool, not an official Aii site. The notes and questions are our own, and the answers follow the 10th edition textbook.')}</p></div>
       <div class="f"><b>${t('关于', 'About')}</b><p class="small soft">${t('内容按 PCEIA 课本第十版（2025）自行编写，题目不是真实考题。本站与亚洲保险学院（Aii）没有关系。', 'Written in our own words from the 10th edition PCEIA textbook (2025). These are not real exam questions. This site is not connected with the Asian Institute of Insurance (Aii).')}</p></div>`, t('设置', 'Settings'));
   }
   let toastT = 0;
