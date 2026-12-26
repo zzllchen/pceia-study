@@ -3878,5 +3878,57 @@
    },
    null
   ]
+ },
+ {
+  "id": "ch03-074",
+  "sec": "3.8",
+  "pg": 96,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "按教科书，哪一项最符合马来西亚普通保险公会（PIAM）的使命？",
+   "en": "According to the textbook, which best matches the mission of the General Insurance Association of Malaysia (PIAM)?"
+  },
+  "o": [
+   {
+    "zh": "监管保险公司的偿付能力",
+    "en": "Supervising the solvency of insurers"
+   },
+   {
+    "zh": "裁决保险公司和客户的争议",
+    "en": "Deciding disputes between insurers and clients"
+   },
+   {
+    "zh": "服务会员，创造良好营商环境",
+    "en": "Serving its members and building a good business climate"
+   },
+   {
+    "zh": "保险公司倒闭时，保障保单利益",
+    "en": "Protecting policy benefits when an insurer fails"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "PIAM 是普通保险公司的行业协会。它为会员的利益服务，并与各方合作，营造良好的商业环境。",
+   "en": "PIAM is the trade association of general insurers. It serves the interests of its members and works with others to build a good business climate."
+  },
+  "x": [
+   {
+    "zh": "监管偿付能力是国家银行（BNM）的工作。",
+    "en": "Supervising solvency is the work of Bank Negara Malaysia (BNM)."
+   },
+   {
+    "zh": "争议可以交给金融服务监察员（OFS）处理。",
+    "en": "Disputes can go to the Ombudsman for Financial Services (OFS)."
+   },
+   null,
+   {
+    "zh": "保单利益由 PIDM 管理的 TIPS 保障。",
+    "en": "Policy benefits are protected by TIPS, which PIDM runs."
+   }
+  ]
  }
 ]

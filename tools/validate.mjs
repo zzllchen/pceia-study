@@ -98,7 +98,7 @@ for (const ch of want) {
       if (new Set((q.o || []).map(o => squash(o.zh || ''))).size !== 4) E(w, 'two options are the same');
       if (!(q.a >= 0 && q.a <= 3)) E(w, 'bad a'); else pos[q.a]++;
       if (q.x?.length !== 4) E(w, 'x needs 4 entries'); else q.x.forEach((x, i) => { if (i === q.a) { if (x !== null) E(w, 'x must be null at the right answer'); } else { text(`${w} x ${i}`, x); nums(`${w} x ${i}`, x); } });
-      if (q.past && !(Array.isArray(q.past) && q.past.length && q.past.every(p => /^(M1|B1|T1|S[123]|C1|C2|P1|O1|E1|X1)$/.test(p)))) E(w, 'past must list source ids from content/PAST.md');
+      if (q.past && !(Array.isArray(q.past) && q.past.length && q.past.every(p => /^(M1|B[123]|T1|S[123]|C1|C2|P1|O1|E1|X1)$/.test(p)))) E(w, 'past must list source ids from content/PAST.md');
       const body = JSON.stringify([q.why, q.x]);
       if (/选项\s*[ABCDabcd1-4一二三四]|第[一二三四]个选项|\boptions?\s+[A-D1-4]\b|(first|second|third|fourth|last) option/i.test(body)) E(w, 'refers to an option by letter or position');
       if (q.kind !== 'roman' && /以上(全部|皆|都)|all of the above|none of the above/i.test(JSON.stringify(q.o))) E(w, 'all of the above in a non-roman question');

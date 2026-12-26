@@ -7,7 +7,9 @@
   "level": 1,
   "past": [
    "B1",
-   "M1"
+   "M1",
+   "B2",
+   "B3"
   ],
   "q": {
    "zh": "下列哪一项最能说明“核保”？",
@@ -158,7 +160,9 @@
   "level": 2,
   "past": [
    "B1",
-   "M1"
+   "M1",
+   "B2",
+   "B3"
   ],
   "q": {
    "zh": "保险公司职员艾达今天处理四件事。哪一件**不是**核保工作？",
@@ -308,7 +312,9 @@
   "kind": "roman",
   "level": 2,
   "past": [
-   "B1"
+   "B1",
+   "B2",
+   "B3"
   ],
   "q": {
    "zh": "一项归因风险经评估后可以接受。保险公司可以怎样处理？",
@@ -1363,7 +1369,8 @@
   "kind": "roman",
   "level": 3,
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "陈先生填写**车险**要保书。依图表 8-3，保险公司需要用下列哪些资料来核保和定价？",
@@ -1534,7 +1541,8 @@
   "kind": "roman",
   "level": 3,
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "按图表 8-3，下列哪些是**火险**的核保考虑因素？",
@@ -1976,7 +1984,8 @@
    }
   ],
   "past": [
-   "C1"
+   "C1",
+   "B2"
   ]
  },
  {
@@ -2026,6 +2035,9 @@
     "zh": "车辆记录与船运货物无关。",
     "en": "Vehicle records say nothing about cargo on a ship."
    }
+  ],
+  "past": [
+   "B3"
   ]
  },
  {
@@ -2075,6 +2087,10 @@
     "en": "The exclusions of the standard policy still apply."
    },
    null
+  ],
+  "past": [
+   "B2",
+   "B3"
   ]
  },
  {
@@ -2307,6 +2323,9 @@
     "zh": "IV 不对：海上开放保险使用证书。",
     "en": "IV is wrong. Marine open covers use certificates."
    }
+  ],
+  "past": [
+   "B2"
   ]
  },
  {
@@ -2316,7 +2335,8 @@
   "kind": "direct",
   "level": 1,
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "保单和保险契约是什么关系？",
@@ -2604,6 +2624,9 @@
     "en": "The policy had expired, so there is no contract under which to pay any share."
    },
    null
+  ],
+  "past": [
+   "B2"
   ]
  },
  {
@@ -2704,7 +2727,8 @@
    }
   ],
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ]
  },
  {
@@ -2763,7 +2787,8 @@
   "kind": "not",
   "level": 2,
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "一间店屋投保火险。按图表 8-3，下列哪一项**不是**火险列出的因素？",
@@ -2956,6 +2981,162 @@
     "en": "That matters for flood and landslip, not burglary."
    },
    null
+  ]
+ },
+ {
+  "id": "ch08-057",
+  "sec": "8.1",
+  "pg": 48,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "两名核保员看同一份火险申请，一人想接受，一人想拒绝。他们应该主要参考什么来决定？",
+   "en": "Two underwriters look at the same fire application. One wants to accept it and the other wants to decline. What should they mainly refer to?"
+  },
+  "o": [
+   {
+    "zh": "公司的核保指南和准则",
+    "en": "The company's underwriting guide and rules"
+   },
+   {
+    "zh": "代理员可以赚取的佣金",
+    "en": "The commission the agent would earn"
+   },
+   {
+    "zh": "其他公司去年收的保费",
+    "en": "The premium another insurer charged last year"
+   },
+   {
+    "zh": "投保人愿意支付的保费",
+    "en": "The premium the proposer is willing to pay"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "核保指南和公司的准则，说明哪些风险可以接受，哪些应该拒绝。",
+   "en": "The underwriting guide and the company's rules show which risks may be accepted and which should be declined."
+  },
+  "x": [
+   null,
+   {
+    "zh": "佣金是代理员的报酬，不能说明风险可不可以接受。",
+    "en": "Commission is the agent's pay. It says nothing about whether the risk is acceptable."
+   },
+   {
+    "zh": "别家公司的保费，不是本公司接受风险的标准。",
+    "en": "Another insurer's premium is not this company's standard for accepting risks."
+   },
+   {
+    "zh": "保费要与风险相称，不是看投保人愿意付多少。",
+    "en": "The premium must match the risk, not what the proposer is willing to pay."
+   }
+  ]
+ },
+ {
+  "id": "ch08-058",
+  "sec": "8.6",
+  "pg": 50,
+  "kind": "calc",
+  "level": 3,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "一辆车的基本保费是 RM1,600。车主享有 25% 无索赔折扣（NCD），并加保 RM1,000 的挡风镜，收费是挡风镜投保额的 15%。按课本的计算次序，未加税的总保费是多少？",
+   "en": "A car's basic premium is RM1,600. The owner has a 25% no claim discount (NCD) and adds a RM1,000 windscreen at 15% of its sum insured. Following the book's order of calculation, what is the total premium before tax?"
+  },
+  "o": [
+   {
+    "zh": "RM1,200",
+    "en": "RM1,200"
+   },
+   {
+    "zh": "RM1,312.50",
+    "en": "RM1,312.50"
+   },
+   {
+    "zh": "RM1,750",
+    "en": "RM1,750"
+   },
+   {
+    "zh": "RM1,350",
+    "en": "RM1,350"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "先从基本保费扣除无索赔折扣，再加上附加利益。RM1,600 x 75% = RM1,200，RM1,000 x 15% = RM150，合计 RM1,350。",
+   "en": "Take the no claim discount off the basic premium first, then add the extra benefits. RM1,600 x 75% = RM1,200 and RM1,000 x 15% = RM150, a total of RM1,350."
+  },
+  "x": [
+   {
+    "zh": "漏了加保挡风镜的 RM150。",
+    "en": "This leaves out the RM150 for the windscreen."
+   },
+   {
+    "zh": "折扣只从基本保费扣除，不用来减挡风镜的收费。",
+    "en": "The discount comes off the basic premium only, not the windscreen charge."
+   },
+   {
+    "zh": "漏了扣除 25% 的无索赔折扣。",
+    "en": "This leaves out the 25% no claim discount."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch08-059",
+  "sec": "8.10.6",
+  "pg": 55,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "黄老板的工厂火险每年更新，已经五年。今年他加装了高温烤炉，更新时如实告诉保险公司。公司可以怎样做？",
+   "en": "Mr Wong has renewed his factory's fire policy every year for five years. This year he installed high-temperature ovens, and he tells the insurer truthfully at renewal. What may the insurer do?"
+  },
+  "o": [
+   {
+    "zh": "只能按旧保费更新，因为他是老客户",
+    "en": "Only renew at the old premium, as he is a long-time client"
+   },
+   {
+    "zh": "重新评估风险，再定出相称的保费率",
+    "en": "Assess the risk again and set a rate that matches it"
+   },
+   {
+    "zh": "不必处理，因为保单会自动延长一年",
+    "en": "Do nothing, as the policy extends itself for a year"
+   },
+   {
+    "zh": "先照旧更新，等有索赔才评估风险",
+    "en": "Renew as before and assess the risk only after a claim"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "更新等于订立新契约，不是自动延续。公司会重新评估风险，再按风险收取更新保费。",
+   "en": "Renewal is like making a new contract. It is not automatic. The insurer assesses the risk again and charges a renewal premium to match."
+  },
+  "x": [
+   {
+    "zh": "更新犹如订立新契约，公司不必沿用旧的保费率。",
+    "en": "Renewal is like a new contract, so the insurer need not keep the old rate."
+   },
+   null,
+   {
+    "zh": "普通保险契约多数为期一年，要更新才会继续。",
+    "en": "Most general insurance contracts last one year and continue only if renewed."
+   },
+   {
+    "zh": "风险要在更新时评估，不是等到索赔才做。",
+    "en": "The risk is assessed at renewal, not after a claim."
+   }
   ]
  }
 ]

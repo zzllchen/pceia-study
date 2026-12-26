@@ -509,7 +509,8 @@
   "past": [
    "O1",
    "C2",
-   "S3"
+   "S3",
+   "B2"
   ]
  },
  {
@@ -1429,6 +1430,9 @@
     "en": "Subrogation is the right to recover from a third party after paying a claim."
    },
    null
+  ],
+  "past": [
+   "B2"
   ]
  },
  {

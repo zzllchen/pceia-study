@@ -55,7 +55,9 @@
   "kind": "direct",
   "level": 1,
   "past": [
-   "B1"
+   "B1",
+   "B2",
+   "B3"
   ],
   "q": {
    "zh": "损失发生后，投保人即刻通知保险公司，这件事在索赔中有什么地位？",
@@ -251,6 +253,9 @@
     "zh": "没有第三者向他索赔，他也没有承认过责任。",
     "en": "No third party is claiming, and he has not admitted anything."
    }
+  ],
+  "past": [
+   "B3"
   ]
  },
  {
@@ -584,7 +589,8 @@
   "kind": "direct",
   "level": 1,
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "索赔人填写的初期索赔表格，主要用来做什么？",
@@ -899,6 +905,10 @@
     "zh": "修理是四种方式之一。",
     "en": "Repair is one of the four ways."
    }
+  ],
+  "past": [
+   "B2",
+   "B3"
   ]
  },
  {
@@ -957,7 +967,9 @@
   "kind": "roman",
   "level": 2,
   "past": [
-   "B1"
+   "B1",
+   "B2",
+   "B3"
   ],
   "q": {
    "zh": "下列哪些情况，保险公司可以拒绝承担责任？",
@@ -1351,7 +1363,8 @@
   "kind": "direct",
   "level": 2,
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "在哪一种情况下，平均条款会减少投保人的赔款？",
@@ -1403,7 +1416,8 @@
   "kind": "calc",
   "level": 2,
   "past": [
-   "B1"
+   "B1",
+   "B3"
   ],
   "q": {
    "zh": "一间店铺的存货在损失发生时值 RM500,000，火险投保额是 RM400,000。火灾烧掉 RM150,000 的存货，保单有平均条款。保险公司应付多少？",
@@ -1939,7 +1953,8 @@
    }
   ],
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ]
  },
  {
@@ -2194,7 +2209,8 @@
   "kind": "direct",
   "level": 2,
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "按书中的说明，仲裁是在上法庭之前，解决哪一类争执？",
@@ -2454,6 +2470,9 @@
     "zh": "书中没有暂停的安排，付足之后就终止。",
     "en": "The book has no such suspension. Once paid in full, the policy ends."
    }
+  ],
+  "past": [
+   "B3"
   ]
  },
  {
@@ -2866,6 +2885,322 @@
    {
     "zh": "RM300,000 是投保额，不是应付赔款。",
     "en": "RM300,000 is the sum insured, not the amount payable."
+   }
+  ],
+  "past": [
+   "B3"
+  ]
+ },
+ {
+  "id": "ch09-055",
+  "sec": "9.2.1",
+  "pg": 58,
+  "kind": "case",
+  "level": 1,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "慧敏的药店失窃，她已经即刻通知保险公司。接着，她要填写哪一份文件，连同损失资料和支持文件一起提交？",
+   "en": "Hui Min's pharmacy is burgled and she has notified the insurer at once. Which document must she then complete and hand in with the loss details and supporting papers?"
+  },
+  "o": [
+   {
+    "zh": "索赔表格",
+    "en": "A claim form"
+   },
+   {
+    "zh": "要保书",
+    "en": "A proposal form"
+   },
+   {
+    "zh": "更新通知",
+    "en": "A renewal notice"
+   },
+   {
+    "zh": "临时保单",
+    "en": "A cover note"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "通知损失之后，投保人还要在保单规定的期限内交上索赔表格，并附上损失资料、索赔人身份和支持文件。",
+   "en": "After giving notice, the policyholder must hand in the claim form within the policy's time limit, with details of the loss, proof of identity and supporting papers."
+  },
+  "x": [
+   null,
+   {
+    "zh": "要保书在投保时填写，用来评估风险。",
+    "en": "A proposal form is completed when applying for cover. It is used to assess the risk."
+   },
+   {
+    "zh": "更新通知由保险公司发出，提醒客户保单快到期。",
+    "en": "A renewal notice comes from the insurer to remind the client that the policy is about to expire."
+   },
+   {
+    "zh": "临时保单由保险公司发出，在正式保单发出前提供保障。",
+    "en": "A cover note comes from the insurer and gives cover until the policy is issued."
+   }
+  ]
+ },
+ {
+  "id": "ch09-056",
+  "sec": "9.2.4",
+  "pg": 59,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "B2"
+  ],
+  "q": {
+   "zh": "哪一项最能说明保险理赔员的身份和工作？",
+   "en": "Which best describes who a loss adjuster is and what the adjuster does?"
+  },
+  "o": [
+   {
+    "zh": "投保人聘请的顾问，替他争取最高的赔款",
+    "en": "An adviser hired by the policyholder to win the highest payment"
+   },
+   {
+    "zh": "法庭委派的官员，裁定保险公司该不该赔",
+    "en": "An officer sent by the court to rule on whether the insurer must pay"
+   },
+   {
+    "zh": "保险公司的雇员，负责定出来年的保费率",
+    "en": "An employee of the insurer who sets next year's premium rate"
+   },
+   {
+    "zh": "保险公司委任的独立专家，查明起因和损失额",
+    "en": "An independent expert appointed by the insurer to find the cause and amount of loss"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "理赔员由保险公司委任，但身份独立。他调查损失的起因，并定出损失的金额。",
+   "en": "The insurer appoints the adjuster, but the adjuster is independent. The adjuster looks into the cause of the loss and works out the amount."
+  },
+  "x": [
+   {
+    "zh": "委任他的是保险公司，他要定出实际的损失金额，不是争取最高赔款。",
+    "en": "The insurer makes the appointment. The adjuster works out the actual loss, not the highest payment."
+   },
+   {
+    "zh": "委任他的是保险公司，不是法庭。",
+    "en": "The insurer makes the appointment, not the court."
+   },
+   {
+    "zh": "他是独立的专业人士。定保费率是核保的工作。",
+    "en": "The adjuster is an independent professional. Setting rates is underwriting work."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-057",
+  "sec": "9.6",
+  "pg": 61,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B2"
+  ],
+  "q": {
+   "zh": "四位业主各自为一栋建筑物投保火险，保单都有平均条款。谁的财产属于不足额投保？",
+   "en": "Four owners each insure a building against fire, and every policy has an average condition. Whose property is under-insured?"
+  },
+  "o": [
+   {
+    "zh": "陈先生：现值 RM400,000，投保额 RM400,000",
+    "en": "Mr Tan: worth RM400,000 now, insured for RM400,000"
+   },
+   {
+    "zh": "法蒂玛：现值 RM350,000，投保额 RM380,000",
+    "en": "Fatimah: worth RM350,000 now, insured for RM380,000"
+   },
+   {
+    "zh": "拉惹：现值 RM600,000，投保额 RM450,000",
+    "en": "Raja: worth RM600,000 now, insured for RM450,000"
+   },
+   {
+    "zh": "李小姐：现值 RM500,000，投保额 RM500,000",
+    "en": "Miss Lee: worth RM500,000 now, insured for RM500,000"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "拉惹的投保额 RM450,000 低于现值 RM600,000，所以是不足额投保。发生部分损失时，赔款会按比例减少。",
+   "en": "Raja's sum insured of RM450,000 is below the current value of RM600,000, so the property is under-insured. A partial loss would be paid in proportion."
+  },
+  "x": [
+   {
+    "zh": "投保额等于现值，保额足够。",
+    "en": "The sum insured equals the value, so the cover is enough."
+   },
+   {
+    "zh": "投保额高过现值，这是超额投保。",
+    "en": "The sum insured is above the value. This is over-insurance."
+   },
+   null,
+   {
+    "zh": "投保额与现值相同，没有不足。",
+    "en": "The sum insured is the same as the value, so there is no shortfall."
+   }
+  ]
+ },
+ {
+  "id": "ch09-058",
+  "sec": "9.8",
+  "pg": 62,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "慧琳驾车不小心撞上苏莱曼的车，责任全在慧琳。两辆都是私家车，双方都有综合保险，按以撞还撞协议（KFK）处理。不计自赔额，两辆车的修理费由谁付？",
+   "en": "Hui Lin carelessly drives into Sulaiman's car and is fully at fault. Both are private cars with comprehensive cover, and the Knock-for-Knock (KFK) agreement applies. Ignoring any excess, who pays for repairs to the two cars?"
+  },
+  "o": [
+   {
+    "zh": "慧琳的保险公司付两辆车的修理费",
+    "en": "Hui Lin's insurer pays for both cars"
+   },
+   {
+    "zh": "苏莱曼的保险公司付两辆车的修理费",
+    "en": "Sulaiman's insurer pays for both cars"
+   },
+   {
+    "zh": "两家公司平均分担两辆车的总修理费",
+    "en": "The two insurers split the total cost equally"
+   },
+   {
+    "zh": "两家公司各付自己客户的修理费",
+    "en": "Each insurer pays for its own client's car"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "KFK 不看谁有过错。每家保险公司处理自己投保人的车损，也不向对方的公司追讨。",
+   "en": "KFK does not look at who is at fault. Each insurer handles its own policyholder's damage and does not recover from the other insurer."
+  },
+  "x": [
+   {
+    "zh": "这是按过错索赔的做法，KFK 下不论责任在谁。",
+    "en": "This is how a claim based on fault works. Under KFK, fault does not matter."
+   },
+   {
+    "zh": "KFK 没有要求无过错一方的公司负担全部损失。",
+    "en": "KFK does not make the innocent side's insurer carry the whole loss."
+   },
+   {
+    "zh": "协议是各付各的客户，不是平分总数。",
+    "en": "Each pays for its own client. The total is not split."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch09-059",
+  "sec": "9.10",
+  "pg": 64,
+  "kind": "not",
+  "level": 1,
+  "past": [
+   "B2",
+   "B3"
+  ],
+  "q": {
+   "zh": "索赔人和保险公司对赔款有争执。下列哪一项**不是**课本第 9 章列出的解决渠道？",
+   "en": "A claimant and an insurer disagree over a payment. Which of these is **NOT** a way to settle it listed in chapter 9 of the book?"
+  },
+  "o": [
+   {
+    "zh": "把争执交给仲裁官解决",
+    "en": "Taking the dispute to an arbitrator"
+   },
+   {
+    "zh": "通过 OFS 进行调解",
+    "en": "Mediation through the OFS"
+   },
+   {
+    "zh": "请车辆承保局（MIB）裁决",
+    "en": "A ruling by the Motor Insurers' Bureau (MIB)"
+   },
+   {
+    "zh": "通过法院提出诉讼",
+    "en": "Bringing a case in court"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "书中的四种渠道是谈判、仲裁、调解和诉讼。MIB 的工作是赔偿被无受保司机伤害的第三者，不裁决索赔纠纷。",
+   "en": "The four ways in the book are negotiation, arbitration, mediation and litigation. MIB compensates third parties hurt by uninsured drivers. It does not rule on claim disputes."
+  },
+  "x": [
+   {
+    "zh": "仲裁是书中列出的渠道，用来解决赔款额的争执。",
+    "en": "Arbitration is listed in the book for disputes over the amount."
+   },
+   {
+    "zh": "书中把 OFS 列在调解这个渠道。",
+    "en": "The book lists the OFS under mediation."
+   },
+   null,
+   {
+    "zh": "诉讼是书中列出的最后一种渠道。",
+    "en": "Litigation is the last way listed in the book."
+   }
+  ]
+ },
+ {
+  "id": "ch09-060",
+  "sec": "9.11",
+  "pg": 64,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "芙蓉一间文具店的盗窃保险，投保额是 RM80,000，保单没有恢复投保额的条款。店里失窃，保险公司赔了 RM15,000。这份保单之后会怎样？",
+   "en": "A stationery shop in Seremban has burglary insurance with a sum insured of RM80,000 and no clause to reinstate it. After a theft, the insurer pays RM15,000. What happens to the policy?"
+  },
+  "o": [
+   {
+    "zh": "立刻终止，因为公司已经赔过一次",
+    "en": "It ends at once, because a claim has been paid"
+   },
+   {
+    "zh": "继续有效，投保额减到 RM65,000",
+    "en": "It continues, with the sum insured cut to RM65,000"
+   },
+   {
+    "zh": "继续有效，投保额仍是 RM80,000",
+    "en": "It continues, with the sum insured still RM80,000"
+   },
+   {
+    "zh": "继续有效，但不能再提出索赔",
+    "en": "It continues, but no more claims can be made"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "部分损失不会令保单终止，但投保额会减去已付的赔款：RM80,000 - RM15,000 = RM65,000。",
+   "en": "A partial loss does not end the policy, but the sum insured drops by the amount paid: RM80,000 - RM15,000 = RM65,000."
+  },
+  "x": [
+   {
+    "zh": "索赔属于全部损失，而且付足保险金额，保单才会因为这次索赔而终止。",
+    "en": "A claim ends the policy only when it is a total loss and the sum insured is paid in full."
+   },
+   null,
+   {
+    "zh": "保单没有恢复条款，投保额会减去已付的数额。",
+    "en": "There is no reinstatement clause, so the sum insured drops by the amount paid."
+   },
+   {
+    "zh": "保单仍然有效，余下的投保额可以继续保障。",
+    "en": "The policy is still in force, and the remaining sum insured still gives cover."
    }
   ]
  }

@@ -49,7 +49,8 @@
   ],
   "past": [
    "B1",
-   "X1"
+   "X1",
+   "B3"
   ]
  },
  {
@@ -264,6 +265,9 @@
     "zh": "运载货物的 C 级准证车辆是商业车辆。",
     "en": "Goods vehicles with a C permit are commercial vehicles."
    }
+  ],
+  "past": [
+   "B2"
   ]
  },
  {
@@ -1281,7 +1285,8 @@
    null
   ],
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ]
  },
  {
@@ -1582,6 +1587,9 @@
     "zh": "损坏轻微也可能令业务严重中断，同样受保。",
     "en": "Slight damage can still stop a business badly, and it is covered."
    }
+  ],
+  "past": [
+   "B3"
   ]
  },
  {
@@ -2557,6 +2565,9 @@
     "en": "IV belongs to hull insurance, and III is missing."
    },
    null
+  ],
+  "past": [
+   "B2"
   ]
  },
  {
@@ -4268,7 +4279,8 @@
   "kind": "case",
   "level": 2,
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "古玛驾车撞到一名电单车骑士。骑士受伤，电单车损坏，古玛的车也凹陷。哪一项属于法律要求的最低保障？",
@@ -4320,7 +4332,9 @@
   "kind": "roman",
   "level": 2,
   "past": [
-   "B1"
+   "B1",
+   "B2",
+   "B3"
   ],
   "q": {
    "zh": "下列哪些说法符合普通保险的特点？",
@@ -4494,7 +4508,8 @@
   "kind": "direct",
   "level": 2,
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "有些全险保单不逐项列出风险。它们怎样界定保障范围？",
@@ -4546,7 +4561,8 @@
   "kind": "case",
   "level": 2,
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "槟城一家五金店的货架倒下，压伤一名正在选购的顾客。顾客向店主索偿。店主应靠哪一种保险应付？",
@@ -4841,6 +4857,9 @@
     "zh": "停工是火灾造成的，不是自然损耗。",
     "en": "The stoppage came from a fire, not from wear and tear."
    }
+  ],
+  "past": [
+   "B3"
   ]
  },
  {
@@ -4889,6 +4908,597 @@
    {
     "zh": "承包商全险属于工程保险。",
     "en": "Contractors’ all risks is engineering insurance."
+   }
+  ]
+ },
+ {
+  "id": "ch07-093",
+  "sec": "7.3.5",
+  "pg": 32,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B2"
+  ],
+  "q": {
+   "zh": "志明租下美芬的公寓，搬进自己买的家具和电器。他想用一张保单，保障这些东西在家里被火烧毁、被爆裂的水管浸坏，或被人破门偷走。哪一种保险最合适？",
+   "en": "Chee Meng rents Mei Fen's condominium unit and moves in furniture and appliances he bought himself. He wants one policy to cover them at home against fire, a burst water pipe and a break-in. Which insurance suits him best?"
+  },
+  "o": [
+   {
+    "zh": "屋主保险",
+    "en": "Houseowner insurance"
+   },
+   {
+    "zh": "住户保险",
+    "en": "Householder insurance"
+   },
+   {
+    "zh": "基本火险",
+    "en": "Basic fire insurance"
+   },
+   {
+    "zh": "公众责任保险",
+    "en": "Public liability insurance"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "家具和电器是屋内财物，由住户保险保障。它的受保风险包括火患、水管爆裂和强行盗窃。",
+   "en": "Furniture and appliances are household contents, which householder insurance covers. Its perils include fire, burst pipes and forcible theft."
+  },
+  "x": [
+   {
+    "zh": "屋主保险保建筑物和固定装置，而公寓属于美芬。",
+    "en": "Houseowner insurance covers the building and its fixtures, and the unit belongs to Mei Fen."
+   },
+   null,
+   {
+    "zh": "基本火险不保盗窃，也不保水管爆裂。",
+    "en": "Basic fire insurance covers neither theft nor burst pipes."
+   },
+   {
+    "zh": "公众责任保险赔偿第三者的损失，不赔自己的财物。",
+    "en": "Public liability insurance pays for losses of third parties, not for your own property."
+   }
+  ]
+ },
+ {
+  "id": "ch07-094",
+  "sec": "7.3.4",
+  "pg": 32,
+  "kind": "not",
+  "level": 2,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "下列哪一处房产**不适合**投保屋主保险？",
+   "en": "Which of these properties is **NOT** suitable for houseowner insurance?"
+  },
+  "o": [
+   {
+    "zh": "屋主一家自住的双层排屋",
+    "en": "A terrace house the owner lives in"
+   },
+   {
+    "zh": "出租给家庭居住的公寓",
+    "en": "A condominium rented out as a home"
+   },
+   {
+    "zh": "退休夫妇居住的组屋单位",
+    "en": "A flat where a retired couple lives"
+   },
+   {
+    "zh": "整栋用来做生意的店屋",
+    "en": "A shophouse used only for business"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "屋主保险专为私人住宅而设，例如房屋、组屋和公寓。整栋做生意的店屋不是私人住宅。",
+   "en": "Houseowner insurance is for private homes such as houses, flats and condominiums. A shophouse used only for business is not a private home."
+  },
+  "x": [
+   {
+    "zh": "自住的排屋是私人住宅。",
+    "en": "A terrace house the owner lives in is a private home."
+   },
+   {
+    "zh": "租客住在里面，公寓仍是住宅用途。",
+    "en": "The tenants live there, so the unit is still used as a home."
+   },
+   {
+    "zh": "组屋单位也可以投保屋主保险。",
+    "en": "A flat can also be insured under a houseowner policy."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-095",
+  "sec": "7.2",
+  "pg": 24,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "B2"
+  ],
+  "q": {
+   "zh": "警察在路障截停阿祥，发现他的汽车没有任何有效的保险。强制汽车投保的是哪一项法令？",
+   "en": "Police stop Ah Siang at a roadblock and find that his car has no valid insurance at all. Which Act makes motor insurance compulsory?"
+  },
+  "o": [
+   {
+    "zh": "1987 年陆路交通法令",
+    "en": "The Road Transport Act 1987"
+   },
+   {
+    "zh": "2010 年陆路公共交通法令",
+    "en": "The Land Public Transport Act 2010"
+   },
+   {
+    "zh": "1969 年雇员社会保障法令",
+    "en": "The Employees' Social Security Act 1969"
+   },
+   {
+    "zh": "2013 年金融服务法令",
+    "en": "The Financial Services Act 2013"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "1987 年陆路交通法令管制公路上的车辆。按这项法令，没有有效的第三者风险保障就用车，是不合法的。",
+   "en": "The Road Transport Act 1987 controls vehicles on the road. Under it, using a vehicle without valid third party cover is unlawful."
+  },
+  "x": [
+   null,
+   {
+    "zh": "课本在电子叫车的规定中提到这项法令，它不是强制汽车保险的来源。",
+    "en": "The book mentions this Act for e-hailing rules. It is not the source of compulsory motor insurance."
+   },
+   {
+    "zh": "这项法令规定雇主和雇员缴付社会保险，与汽车保险无关。",
+    "en": "This Act makes employers and employees pay social security contributions. It does not deal with motor insurance."
+   },
+   {
+    "zh": "这项法令规定保险公司要获得授权才可以营业。",
+    "en": "This Act requires insurers to be authorised before doing business."
+   }
+  ]
+ },
+ {
+  "id": "ch07-096",
+  "sec": "7.2.3",
+  "pg": 26,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B2",
+   "B3"
+  ],
+  "q": {
+   "zh": "吴小姐的私家车有综合保险，没有加保附加利益。她倒车时撞坏别人的铁门，自己的车尾也凹陷。不计自付额，保单怎样赔？",
+   "en": "Miss Goh's private car has comprehensive cover with no extensions. While reversing, she damages someone's metal gate and dents the back of her own car. Ignoring any excess, how does the policy pay?"
+  },
+  "o": [
+   {
+    "zh": "车尾由 A 部分赔，铁门由 B 部分赔",
+    "en": "Section A pays for her car and Section B for the gate"
+   },
+   {
+    "zh": "车尾由 B 部分赔，铁门由 A 部分赔",
+    "en": "Section B pays for her car and Section A for the gate"
+   },
+   {
+    "zh": "铁门由 B 部分赔，她的车尾不赔",
+    "en": "Section B pays for the gate and her car is not covered"
+   },
+   {
+    "zh": "车尾由 A 部分赔，别人的铁门不赔",
+    "en": "Section A pays for her car and the gate is not covered"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "A 部分保自己车辆的损失或损坏，B 部分保对第三者的责任。综合保险两部分都有，所以两项都赔。",
+   "en": "Section A covers loss of or damage to her own car, and Section B covers liability to third parties. Comprehensive cover has both, so both are paid."
+  },
+  "x": [
+   null,
+   {
+    "zh": "两个部分对调了：A 部分保自己的车，B 部分保第三者。",
+    "en": "The sections are swapped. Section A is for her own car and Section B for third parties."
+   },
+   {
+    "zh": "不赔自己的车是第三者保单的情况，综合保单会赔。",
+    "en": "Leaving out her own car is how a third party policy works. A comprehensive policy pays for it."
+   },
+   {
+    "zh": "撞坏别人的铁门是对第三者的责任，B 部分会赔。",
+    "en": "Damaging someone's gate is a third party liability, and Section B pays for it."
+   }
+  ]
+ },
+ {
+  "id": "ch07-097",
+  "sec": "7.3.1",
+  "pg": 30,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B2"
+  ],
+  "q": {
+   "zh": "四处房产都只有基本火险，没有加保特殊风险。它们各自发生爆炸，事前都没有起火。哪一宗爆炸的损失受保？",
+   "en": "Four properties each have only basic fire insurance with no special perils added. Each suffers an explosion with no fire beforehand. Which explosion loss is covered?"
+  },
+  "o": [
+   {
+    "zh": "工厂的蒸汽锅炉爆炸",
+    "en": "A factory's steam boiler explodes"
+   },
+   {
+    "zh": "货仓存放的化学品爆炸",
+    "en": "Chemicals stored in a warehouse explode"
+   },
+   {
+    "zh": "家里煮饭用的煤气爆炸",
+    "en": "Gas used for cooking at home explodes"
+   },
+   {
+    "zh": "修车厂焊接用的乙炔气爆炸",
+    "en": "Acetylene for welding explodes in a workshop"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "基本火险保火灾、闪电和家用煤气爆炸。其他爆炸不在保障之内，要付额外保费加保。",
+   "en": "Basic fire insurance covers fire, lightning and domestic gas explosion. Other explosions are outside it and need extra premium."
+  },
+  "x": [
+   {
+    "zh": "工厂锅炉爆炸不是家用煤气爆炸，基本火险不保。",
+    "en": "A factory boiler explosion is not a domestic gas explosion, so basic fire insurance does not cover it."
+   },
+   {
+    "zh": "化学品爆炸不是家用煤气爆炸，要另外加保。",
+    "en": "A chemical explosion is not a domestic gas explosion. It needs added cover."
+   },
+   null,
+   {
+    "zh": "乙炔气用于商业工作，不属于家用煤气。",
+    "en": "Acetylene is used for commercial work. It is not domestic gas."
+   }
+  ]
+ },
+ {
+  "id": "ch07-098",
+  "sec": "7.3.1",
+  "pg": 30,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B2"
+  ],
+  "q": {
+   "zh": "关丹一间木屋旁边是大片茅草地，旱季常有野火。屋主只有基本火险，希望房子被野火烧毁时也获得赔偿。他应该怎样做？",
+   "en": "A wooden house in Kuantan stands beside a large lalang field where wild fires are common in dry months. The owner has only basic fire insurance and wants to be paid if a wild fire burns the house down. What should he do?"
+  },
+  "o": [
+   {
+    "zh": "不用做什么，基本火险保障任何火灾",
+    "en": "Nothing, as basic fire insurance covers any fire"
+   },
+   {
+    "zh": "付额外保费，加保丛林或野草失火",
+    "en": "Pay extra premium to add bush or lalang fire"
+   },
+   {
+    "zh": "提高投保额，野火就会自动受保",
+    "en": "Raise the sum insured, which brings in wild fires"
+   },
+   {
+    "zh": "改买盗窃保险，它保障户外的火灾",
+    "en": "Switch to burglary insurance, which covers outdoor fires"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "草原或丛林燃烧是基本火险的除外条款，但丛林或野草失火是可以加保的特殊风险，要付额外保费。",
+   "en": "Burning of grassland or jungle is excluded from basic fire insurance. Bush or lalang fire is a special peril that can be added for extra premium."
+  },
+  "x": [
+   {
+    "zh": "基本火险列明不保森林、草原或丛林的燃烧。",
+    "en": "Basic fire insurance states that burning forest, grassland or jungle is not covered."
+   },
+   null,
+   {
+    "zh": "投保额只影响赔多少，不会增加受保的风险。",
+    "en": "The sum insured affects how much is paid. It does not add perils."
+   },
+   {
+    "zh": "盗窃保险不赔火灾造成的损失。",
+    "en": "Burglary insurance does not pay for fire losses."
+   }
+  ]
+ },
+ {
+  "id": "ch07-099",
+  "sec": "7.4.1",
+  "pg": 34,
+  "kind": "not",
+  "level": 1,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "下列哪一项**不是**海上保险的主要保障对象？",
+   "en": "Which of these is **NOT** a main subject of marine insurance?"
+  },
+  "o": [
+   {
+    "zh": "货轮的船身和机器",
+    "en": "The hull and machinery of a cargo ship"
+   },
+   {
+    "zh": "海运途中的出口货物",
+    "en": "Export goods being shipped by sea"
+   },
+   {
+    "zh": "船厂里正在建造的船",
+    "en": "A ship being built in a shipyard"
+   },
+   {
+    "zh": "客机的机壳和零件",
+    "en": "The hull and parts of an airliner"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "海上保险保船舶和机械、货物和货运，以及建造中的船。客机由航空保险保障。",
+   "en": "Marine insurance covers ships and machinery, cargo and freight, and ships under construction. An airliner comes under aviation insurance."
+  },
+  "x": [
+   {
+    "zh": "船身和机器由船舶保险保障，属于海上保险。",
+    "en": "Hull insurance covers the hull and machinery, and it is part of marine insurance."
+   },
+   {
+    "zh": "海运货物由海上货物保险保障。",
+    "en": "Goods shipped by sea are covered by marine cargo insurance."
+   },
+   {
+    "zh": "船舶建造风险也是海上保险的一类。",
+    "en": "Builders' risks for ships are also part of marine insurance."
+   },
+   null
+  ]
+ },
+ {
+  "id": "ch07-100",
+  "sec": "7.3.1",
+  "pg": 29,
+  "kind": "roman",
+  "level": 2,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "按课本的分类，下列哪些保险属于财产保险？",
+   "en": "In the book, which of these are classed as property insurance?"
+  },
+  "st": [
+   {
+    "zh": "业务中断保险",
+    "en": "Business interruption insurance"
+   },
+   {
+    "zh": "船舶保险",
+    "en": "Hull insurance"
+   },
+   {
+    "zh": "住户保险",
+    "en": "Householder insurance"
+   },
+   {
+    "zh": "盗窃保险",
+    "en": "Burglary insurance"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、III 和 IV",
+    "en": "I, III and IV"
+   },
+   {
+    "zh": "III 和 IV",
+    "en": "III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "课本把业务中断、住户和盗窃保险列为财产保险。船舶虽然也是财产，却由海上保险另外处理。",
+   "en": "The book lists business interruption, householder and burglary insurance under property insurance. A ship is property too, but marine insurance deals with it separately."
+  },
+  "x": [
+   {
+    "zh": "II 不对，而且漏了 III 和 IV。",
+    "en": "II is wrong, and III and IV are missing."
+   },
+   null,
+   {
+    "zh": "漏了 I：业务中断保险也属于财产保险。",
+    "en": "This misses I. Business interruption is property insurance too."
+   },
+   {
+    "zh": "II 不对：船舶由专门的海上保险处理。",
+    "en": "II is wrong. Ships are handled by marine insurance."
+   }
+  ]
+ },
+ {
+  "id": "ch07-101",
+  "sec": "7.2.2",
+  "pg": 25,
+  "kind": "direct",
+  "level": 2,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "课本介绍了四种车险保障。从保障最窄到最全面，应该怎样排列？",
+   "en": "The book describes four types of motor cover. What is the order from the narrowest to the fullest?"
+  },
+  "o": [
+   {
+    "zh": "法令；第三者；综合；第三者、火灾和盗窃",
+    "en": "Act; third party; comprehensive; third party, fire and theft"
+   },
+   {
+    "zh": "第三者；法令；第三者、火灾和盗窃；综合",
+    "en": "Third party; Act; third party, fire and theft; comprehensive"
+   },
+   {
+    "zh": "法令；第三者；第三者、火灾和盗窃；综合",
+    "en": "Act; third party; third party, fire and theft; comprehensive"
+   },
+   {
+    "zh": "第三者；第三者、火灾和盗窃；法令；综合",
+    "en": "Third party; third party, fire and theft; Act; comprehensive"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "法令保障只保他人死伤。第三者多保他人的财物，再下一种多保自己车辆的火灾和盗窃，综合保障最全面。",
+   "en": "Act cover is only for death or injury to others. Third party adds their property, the next adds fire and theft of your own car, and comprehensive is the fullest."
+  },
+  "x": [
+   {
+    "zh": "综合保障最全面，应该排在最后。",
+    "en": "Comprehensive is the fullest, so it comes last."
+   },
+   {
+    "zh": "法令保障是法定的最低保障，应该排在最前。",
+    "en": "Act cover is the legal minimum, so it comes first."
+   },
+   null,
+   {
+    "zh": "法令保障最窄，不会排在第三者之后。",
+    "en": "Act cover is the narrowest, so it cannot come after third party."
+   }
+  ]
+ },
+ {
+  "id": "ch07-102",
+  "sec": "7.7.4",
+  "pg": 42,
+  "kind": "not",
+  "level": 3,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "下列四种保障都可能与工程或机器有关。按课本的分类，哪一种**不属于**工程保险？",
+   "en": "All four of these may be linked to building work or machines. In the book, which one is **NOT** classed as engineering insurance?"
+  },
+  "o": [
+   {
+    "zh": "履约债券",
+    "en": "A performance bond"
+   },
+   {
+    "zh": "电子设备保单",
+    "en": "An electronic equipment policy"
+   },
+   {
+    "zh": "熔炉或压力设备保单",
+    "en": "A boiler and pressure plant policy"
+   },
+   {
+    "zh": "承包商全险保单",
+    "en": "A contractors' all risks policy"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "履约债券是保证保险，归入“其他意外保险”，虽然它常与建筑工程一起签发。其余三种都是工程保险。",
+   "en": "A performance bond is a form of guarantee insurance and falls under miscellaneous accident, although it is often issued with building work. The other three are engineering insurance."
+  },
+  "x": [
+   null,
+   {
+    "zh": "电子设备是可更新的工程保单。",
+    "en": "Electronic equipment is a renewable engineering policy."
+   },
+   {
+    "zh": "熔炉或压力设备是可更新的工程保单。",
+    "en": "Boiler and pressure plant is a renewable engineering policy."
+   },
+   {
+    "zh": "承包商全险是不可更新的工程保单。",
+    "en": "Contractors' all risks is a non-renewable engineering policy."
+   }
+  ]
+ },
+ {
+  "id": "ch07-103",
+  "sec": "7.2.3",
+  "pg": 27,
+  "kind": "calc",
+  "level": 3,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "家豪的车险保单，每宗索赔的自付额是 RM500。一年内他有两宗受保的车损索赔：第一宗损失 RM3,000，第二宗损失 RM400。强制性自付额不适用。保险公司一共赔多少？",
+   "en": "Ka Ho's motor policy has an excess of RM500 for each claim. In one year he has two insured damage claims: the first loss is RM3,000 and the second is RM400. The compulsory excess does not apply. How much does the insurer pay in total?"
+  },
+  "o": [
+   {
+    "zh": "RM3,400",
+    "en": "RM3,400"
+   },
+   {
+    "zh": "RM2,900",
+    "en": "RM2,900"
+   },
+   {
+    "zh": "RM2,500",
+    "en": "RM2,500"
+   },
+   {
+    "zh": "RM2,400",
+    "en": "RM2,400"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "自付额是每宗索赔由投保人先承担的第一笔钱。第一宗赔 RM3,000 - RM500 = RM2,500。第二宗只有 RM400，全部由他自己承担。",
+   "en": "The excess is the first part of each claim, borne by the policyholder. The first claim pays RM3,000 - RM500 = RM2,500. The second is only RM400, so he bears all of it."
+  },
+  "x": [
+   {
+    "zh": "这是两宗损失的总数，没有扣除自付额。",
+    "en": "This is the total of both losses with no excess taken off."
+   },
+   {
+    "zh": "这只从总数扣了一次 RM500，但两宗索赔要分开计算。",
+    "en": "This takes RM500 off the total once, but each claim is worked out separately."
+   },
+   null,
+   {
+    "zh": "这从总数扣了两次 RM500，但第二宗损失只有 RM400，最多只能扣 RM400。",
+    "en": "This takes RM500 off the total twice. The second loss is only RM400, so no more than RM400 can come off it."
    }
   ]
  }

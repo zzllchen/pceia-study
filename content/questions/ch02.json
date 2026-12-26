@@ -120,6 +120,9 @@
     "zh": "IV 近因的作用是确定责任，不是防止多赔。",
     "en": "IV, proximate cause, settles liability. It does not prevent over-payment."
    }
+  ],
+  "past": [
+   "B3"
   ]
  },
  {
@@ -2239,6 +2242,9 @@
     "en": "This is a possible result. The insurer may pursue the fraud."
    },
    null
+  ],
+  "past": [
+   "B2"
   ]
  },
  {
@@ -3594,6 +3600,9 @@
     "en": "Contribution does not apply, and it never goes by premium."
    },
    null
+  ],
+  "past": [
+   "B3"
   ]
  },
  {
@@ -4068,6 +4077,9 @@
     "zh": "这是合理措施，课本例子的业主也这样做。",
     "en": "This is a reasonable step. The owner in the book's example did it."
    }
+  ],
+  "past": [
+   "B3"
   ]
  },
  {
@@ -4697,6 +4709,58 @@
    {
     "zh": "盗窃保险赔实际损失，是赔偿契约。",
     "en": "Burglary insurance pays the actual loss, so it is indemnity."
+   }
+  ]
+ },
+ {
+  "id": "ch02-088",
+  "sec": "2.1",
+  "pg": 34,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B2"
+  ],
+  "q": {
+   "zh": "何太太只买了一份火险，保障她的洗衣店，投保额 RM50,000，足够保障全部财产。店铺失火，实际损失 RM18,000。她认为自己付了多年保费，应该拿到 RM50,000。保险公司只付 RM18,000，依据的是哪一项原则？",
+   "en": "Mrs Ho has just one fire policy on her laundry. The sum insured of RM50,000 is enough for all the property. A fire causes an actual loss of RM18,000. After years of premiums, she feels she should get RM50,000. The insurer pays only RM18,000. Which principle is it applying?"
+  },
+  "o": [
+   {
+    "zh": "近因",
+    "en": "Proximate cause"
+   },
+   {
+    "zh": "赔偿",
+    "en": "Indemnity"
+   },
+   {
+    "zh": "代位求偿",
+    "en": "Subrogation"
+   },
+   {
+    "zh": "分摊",
+    "en": "Contribution"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "赔偿原则让受保人回到损失前的财务状况，不让她从损失中获利。实际损失是 RM18,000，就赔 RM18,000。",
+   "en": "Indemnity puts the insured back in her position before the loss, with no profit. The actual loss is RM18,000, so RM18,000 is paid."
+  },
+  "x": [
+   {
+    "zh": "近因用来找出损失的主要原因，不决定赔款的上限。",
+    "en": "Proximate cause finds the main cause of a loss. It does not limit the amount paid."
+   },
+   null,
+   {
+    "zh": "代位求偿是公司赔款后，向有过错的第三方追讨。",
+    "en": "Subrogation is the insurer recovering from a third party at fault after paying."
+   },
+   {
+    "zh": "分摊用于几份保单保障同一项风险，她只有一份保单。",
+    "en": "Contribution applies when several policies cover the same risk. She has only one."
    }
   ]
  }

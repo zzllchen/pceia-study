@@ -1306,7 +1306,8 @@
   "kind": "case",
   "level": 1,
   "past": [
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "代理员想拜访准保客陈女士，但事先没有预约。按行为准则，他应该怎样做？",
@@ -1650,6 +1651,9 @@
     "en": "Seeing that the form is fully completed is part of the agent's job."
    },
    null
+  ],
+  "past": [
+   "B3"
   ]
  },
  {
@@ -1699,6 +1703,9 @@
     "zh": "收款时就要确认和记录，不能等到交款以后。",
     "en": "The payment must be acknowledged and recorded on receipt, not after it is passed on."
    }
+  ],
+  "past": [
+   "B3"
   ]
  },
  {
@@ -1797,6 +1804,9 @@
     "zh": "代理员应立刻把收到的资料转交公司。",
     "en": "The agent should pass on information received straight away."
    }
+  ],
+  "past": [
+   "B2"
   ]
  },
  {
@@ -2783,6 +2793,233 @@
    {
     "zh": "持有股份就是拥有权益，不担任董事也受限制。",
     "en": "Holding shares is itself an interest, even without a board seat."
+   }
+  ]
+ },
+ {
+  "id": "ch10-054",
+  "sec": "10.13",
+  "pg": 71,
+  "kind": "direct",
+  "level": 1,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "新注册的代理员签署了遵守行为准则的声明书。他经营普通保险业务时，必须秉持什么原则？",
+   "en": "A newly registered agent signs the declaration to follow the code of conduct. Which principle must guide the general insurance work?"
+  },
+  "o": [
+   {
+    "zh": "买者自慎，风险由客户承担",
+    "en": "Buyer beware, with the risk on the client"
+   },
+   {
+    "zh": "以至高真诚和诚信办事",
+    "en": "Acting with utmost good faith and integrity"
+   },
+   {
+    "zh": "以争取最多生意为先",
+    "en": "Putting the most business first"
+   },
+   {
+    "zh": "以自己的佣金收入为先",
+    "en": "Putting personal commission first"
+   }
+  ],
+  "a": 1,
+  "why": {
+   "zh": "行为准则引导代理员以至高真诚和诚信经营业务，所以每位注册代理员都要签署声明书。",
+   "en": "The code guides agents to do business with utmost good faith and integrity, so every registered agent signs the declaration."
+  },
+  "x": [
+   {
+    "zh": "“买者自慎”不适用于保险契约，双方都要坦诚。",
+    "en": "Insurance contracts do not follow “buyer beware”. Both sides must be open."
+   },
+   null,
+   {
+    "zh": "争取生意时，不可以误导客户或隐瞒重要事实。",
+    "en": "Winning business never allows misleading a client or hiding material facts."
+   },
+   {
+    "zh": "代理员不应把自己的利益放在前面。",
+    "en": "An agent should not put personal gain first."
+   }
+  ]
+ },
+ {
+  "id": "ch10-055",
+  "sec": "10.13b",
+  "pg": 72,
+  "kind": "case",
+  "level": 1,
+  "past": [
+   "B2"
+  ],
+  "q": {
+   "zh": "代理员雅婷念出要保书的问题，何先生逐题回答，雅婷照写。按行为准则，她应该让何先生明白，这些答案由谁负责？",
+   "en": "Agent Ya Ting reads out the questions on a proposal form. Mr Ho answers each one and she writes his answers down. Under the code, who should she make clear is responsible for the answers?"
+  },
+  "o": [
+   {
+    "zh": "何先生自己",
+    "en": "Mr Ho himself"
+   },
+   {
+    "zh": "代理员雅婷",
+    "en": "Agent Ya Ting"
+   },
+   {
+    "zh": "公司的核保员",
+    "en": "The insurer's underwriter"
+   },
+   {
+    "zh": "PIAM 的理事会",
+    "en": "The PIAM board"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "准则要求代理员说清楚：准保单持有人要对自己提供的资料和声明负责。代理员可以协助，但不能影响他的答案。",
+   "en": "The code asks agents to make this clear: the prospective policyholder is responsible for the information and statements given. The agent may help but must not influence the answers."
+  },
+  "x": [
+   null,
+   {
+    "zh": "雅婷只是照写，答案是何先生提供的。",
+    "en": "Ya Ting only writes them down. The answers come from Mr Ho."
+   },
+   {
+    "zh": "核保员根据答案评估风险，不为答案负责。",
+    "en": "The underwriter uses the answers to assess the risk and is not responsible for them."
+   },
+   {
+    "zh": "理事会管理代理员的注册，与客户的答案无关。",
+    "en": "The board deals with the registration of agents, not with clients' answers."
+   }
+  ]
+ },
+ {
+  "id": "ch10-056",
+  "sec": "10.13b",
+  "pg": 72,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "代理员向准保客介绍一份住户保单，只讲了保单会赔什么。按行为准则，他还必须提醒客户注意什么？",
+   "en": "An agent presents a householder policy to a prospect and talks only about what it pays for. Under the code, what else must the agent point out?"
+  },
+  "o": [
+   {
+    "zh": "自己可以赚取多少佣金",
+    "en": "How much commission the agent earns"
+   },
+   {
+    "zh": "其他客户的索赔记录",
+    "en": "Other clients' claims records"
+   },
+   {
+    "zh": "保单的限制和除外条款",
+    "en": "The policy's limits and exclusions"
+   },
+   {
+    "zh": "保险公司去年的盈利",
+    "en": "The insurer's profit last year"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "准则要求代理员解释重要条款，并指出保单有什么限制、什么不保，让客户明白自己买的是什么。",
+   "en": "The code asks agents to explain the important terms and point out the limits and what is not covered, so that clients understand what they are buying."
+  },
+  "x": [
+   {
+    "zh": "准则没有要求代理员说明自己的佣金。",
+    "en": "The code does not ask agents to state their commission."
+   },
+   {
+    "zh": "其他客户的资料要保密，不能拿来介绍保单。",
+    "en": "Other clients' information is confidential and must not be used to present a policy."
+   },
+   null,
+   {
+    "zh": "公司的盈利，不能说明这份保单保什么、不保什么。",
+    "en": "The insurer's profit does not show what this policy covers or leaves out."
+   }
+  ]
+ },
+ {
+  "id": "ch10-057",
+  "sec": "10.13c",
+  "pg": 73,
+  "kind": "roman",
+  "level": 2,
+  "past": [
+   "B2",
+   "B3"
+  ],
+  "q": {
+   "zh": "关于代理员的工作，下列哪些做法符合普通保险中介的行为准则？",
+   "en": "Which of these actions by an agent fit the general insurance intermediaries' code of conduct?"
+  },
+  "st": [
+   {
+    "zh": "获得主方授权后，向客户代收保费",
+    "en": "Collecting premium from clients once the principal has authorised it"
+   },
+   {
+    "zh": "客户索赔时，协助他填写索赔表格",
+    "en": "Helping a client fill in the claim form"
+   },
+   {
+    "zh": "自行到现场调查损失，并定出赔款",
+    "en": "Going to the scene to investigate the loss and fix the payment"
+   },
+   {
+    "zh": "代表保险公司批准客户的索赔",
+    "en": "Approving a client's claim for the insurer"
+   }
+  ],
+  "o": [
+   {
+    "zh": "I 和 II",
+    "en": "I and II"
+   },
+   {
+    "zh": "I、II 和 III",
+    "en": "I, II and III"
+   },
+   {
+    "zh": "III 和 IV",
+    "en": "III and IV"
+   },
+   {
+    "zh": "以上全部",
+    "en": "All of the above"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "代理员获授权后可以代收保费，也应该协助客户填表。准则没有给他调查损失、理赔、清算或批准索赔的权利。",
+   "en": "An authorised agent may collect premium and should help the client with the form. The code gives no right to investigate losses, or to adjust, settle or approve claims."
+  },
+  "x": [
+   null,
+   {
+    "zh": "III 不对：准则没有让代理员调查损失或定出赔款。",
+    "en": "III is wrong. The code does not let an agent investigate a loss or fix the payment."
+   },
+   {
+    "zh": "III 和 IV 都不对，而且漏了 I 和 II。",
+    "en": "III and IV are both wrong, and I and II are missing."
+   },
+   {
+    "zh": "III 和 IV 不对，准则没有给代理员这些权利。",
+    "en": "III and IV are wrong. The code gives the agent no such rights."
    }
   ]
  }

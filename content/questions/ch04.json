@@ -199,7 +199,8 @@
   ],
   "past": [
    "M1",
-   "B1"
+   "B1",
+   "B2"
   ]
  },
  {
@@ -320,6 +321,10 @@
     "en": "Fundamental risks are disasters such as war, terrorism and nuclear risk. Theft is not one."
    },
    null
+  ],
+  "past": [
+   "B2",
+   "B3"
   ]
  },
  {
@@ -369,6 +374,10 @@
     "zh": "损失可以用金钱计算，问题是规模太大。",
     "en": "The losses can be measured in money. The problem is their size."
    }
+  ],
+  "past": [
+   "B2",
+   "B3"
   ]
  },
  {
@@ -2595,7 +2604,8 @@
   "past": [
    "C1",
    "S3",
-   "B1"
+   "B1",
+   "B2"
   ],
   "q": {
    "zh": "一份火灾保单把某项风险列为除外责任。受保人愿意多付保费，把它加进保障。保险公司用什么更改保单？",
@@ -2792,6 +2802,162 @@
     "zh": "条款含糊不会令契约无效，只影响怎样解释。",
     "en": "An unclear term does not make the contract void. It only affects how it is read."
    }
+  ]
+ },
+ {
+  "id": "ch04-053",
+  "sec": "4.1.1",
+  "pg": 100,
+  "kind": "not",
+  "level": 1,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "按课本对保单基本结构的说明，下列哪一项**不是**保单的组成部分？",
+   "en": "According to the book's outline of a policy, which of these is **NOT** one of its parts?"
+  },
+  "o": [
+   {
+    "zh": "执行条款",
+    "en": "The operative clause"
+   },
+   {
+    "zh": "附表",
+    "en": "The schedule"
+   },
+   {
+    "zh": "更新通知",
+    "en": "The renewal notice"
+   },
+   {
+    "zh": "见证声明",
+    "en": "The attestation"
+   }
+  ],
+  "a": 2,
+  "why": {
+   "zh": "保单由六个部分组成：序言条款、执行条款、附表、除外责任、条件和见证声明。更新通知是保单到期前另外发出的文件。",
+   "en": "A policy has six parts: recital clause, operative clause, schedule, exclusions, conditions and attestation. A renewal notice is a separate document sent before the policy expires."
+  },
+  "x": [
+   {
+    "zh": "执行条款说明什么事件发生时保单会赔付。",
+    "en": "The operative clause says which event makes the policy pay."
+   },
+   {
+    "zh": "附表记录受保人、保险期限和金额等资料。",
+    "en": "The schedule records details such as the insured, the period and the amounts."
+   },
+   null,
+   {
+    "zh": "见证声明是授权人签名确认的部分。",
+    "en": "The attestation is the part signed by an authorised person."
+   }
+  ]
+ },
+ {
+  "id": "ch04-054",
+  "sec": "4.1.1",
+  "pg": 100,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B3"
+  ],
+  "q": {
+   "zh": "林小姐想写信到保险公司的注册地址。按课本对保单结构的说明，她应该看保单的哪个地方？",
+   "en": "Miss Lim wants to write to the insurer's registered address. According to the book's outline of a policy, where should she look?"
+  },
+  "o": [
+   {
+    "zh": "保单抬头",
+    "en": "The policy heading"
+   },
+   {
+    "zh": "附表",
+    "en": "The schedule"
+   },
+   {
+    "zh": "执行条款",
+    "en": "The operative clause"
+   },
+   {
+    "zh": "见证声明",
+    "en": "The attestation"
+   }
+  ],
+  "a": 0,
+  "why": {
+   "zh": "课本在序言条款下说明，保单抬头写明保险公司的注册名称和地址。受保人的资料则写在附表。",
+   "en": "Under the recital clause, the book says the policy heading gives the insurer's registered name and address. The insured's details are in the schedule."
+  },
+  "x": [
+   null,
+   {
+    "zh": "附表放的是受保人、风险和受保事项的资料。",
+    "en": "The schedule holds details of the insured, the risk and what is insured."
+   },
+   {
+    "zh": "执行条款说明什么事件会引发赔付。",
+    "en": "The operative clause says which event leads to payment."
+   },
+   {
+    "zh": "见证声明确认保单已经按法律要求的形式签署。",
+    "en": "The attestation confirms that the policy was signed in the form the law requires."
+   }
+  ]
+ },
+ {
+  "id": "ch04-055",
+  "sec": "4.1.1",
+  "pg": 101,
+  "kind": "case",
+  "level": 2,
+  "past": [
+   "B2"
+  ],
+  "q": {
+   "zh": "战争期间，炮弹击中店主自己的店铺，引起大火。店主只有一份普通的火险保单。按课本第 4 章的说明，保险公司通常怎样处理？",
+   "en": "During a war, a shell hits a shop owner's own shop and starts a fire. The owner has only an ordinary fire policy. According to chapter 4 of the book, what will the insurer normally do?"
+  },
+  "o": [
+   {
+    "zh": "赔偿，因为店铺是被火烧毁的",
+    "en": "Pay, because the shop was destroyed by fire"
+   },
+   {
+    "zh": "赔偿，因为损失不是店主造成的",
+    "en": "Pay, because the owner did not cause the loss"
+   },
+   {
+    "zh": "不赔，因为店主没有保险利益",
+    "en": "Not pay, because the owner has no insurable interest"
+   },
+   {
+    "zh": "不赔，因为保单通常排除战争",
+    "en": "Not pay, because policies normally exclude war"
+   }
+  ],
+  "a": 3,
+  "why": {
+   "zh": "战争可能造成灾难性的损失，所以保单通常把它排除。这场火由战争引起，火险通常不会赔。",
+   "en": "War can cause catastrophic losses, so policies normally exclude it. This fire was caused by war, so the fire policy will normally not pay."
+  },
+  "x": [
+   {
+    "zh": "这场火由战争引起，而战争是保单通常不保的风险。",
+    "en": "War caused this fire, and war is a risk the policy normally does not cover."
+   },
+   {
+    "zh": "不是店主造成，不等于受保。保单通常排除战争。",
+    "en": "Not being at fault does not mean being covered. Policies normally exclude war."
+   },
+   {
+    "zh": "店铺是他自己的，烧毁会令他亏损，所以他有保险利益。",
+    "en": "The shop is his own and its loss costs him money, so he has an insurable interest."
+   },
+   null
   ]
  }
 ]
